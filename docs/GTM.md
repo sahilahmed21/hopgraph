@@ -23,13 +23,13 @@ Each claim was compared with `bench/report-w2-eval-1.md` and `bench/report-eval-
 
 | Claim | Verdict |
 |---|---|
-| 2Wiki F1 0.528 to 0.600, all-gold 0.484 to 0.625, p < 0.001 | Matches the report. `tests/test_app.py` now fails if `proveit/web/results.json` drifts from the reports. |
+| 2Wiki F1 0.528 to 0.591, all-gold 0.484 to 0.625, p < 0.001 | Matches `bench/report-w2-eval-1-replay.md` (the exactly replayable rescoring; the live report said 0.600 before the single-flight fix). `tests/test_app.py` now fails if `proveit/web/results.json` drifts from the reports. |
 | "Setting frozen before the 2Wiki run" | True. `bench/frozen.json` was selected on 50 MuSiQue tune questions and 2Wiki ran once. There is exactly one 2Wiki result and no tuning on it. |
 | MuSiQue shows no significant gain | Stated on the site and in the README. Keep it. It is the strongest honesty signal we have. |
 | Cost per question is the same as vector RAG | True at the assumed prices ($0.00055 both). The prices are our assumptions, not Azure rates. The site says so. |
 | Retrieval adds about 180 ms | The report says 190.4 ms median against 10.1 ms for dense, a difference of about 180 ms, at concurrency 4. A concurrency-1 pass has not been run, so do not quote a clean single-query figure. |
 | Four-hop questions "stay hard" | True for all-gold (0.000 dense, 0.052 graph). Do not claim a four-hop gain. Four-hop F1 is high for every arm, and BM25 is highest (0.783 against 0.721 for the graph and 0.679 for dense). The no-retrieval arm scores 0.429 on these questions, which suggests many four-hop answers are guessable (for example comparisons with two possible answers). This is our reading and has not been tested. |
-| "The gain comes from the entity links, not the database" | Supported by the plain-dict control (F1 0.596 against 0.600). It is also the biggest threat to the pitch: a judge can ask what HydraDB adds. The honest answer is the stored path and sources, a query interface over the graph, and persistence. Say this directly rather than hoping nobody asks. |
+| "The gain comes from the entity links, not the database" | Supported by the plain-dict control (F1 0.591 for both, identical answers). It is also the biggest threat to the pitch: a judge can ask what HydraDB adds. The honest answer is the stored path and sources, a query interface over the graph, and persistence. Say this directly rather than hoping nobody asks. |
 
 Problems found while auditing, with the fix:
 

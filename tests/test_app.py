@@ -112,8 +112,8 @@ def test_results_json_matches_bench_reports():
     from proveit.app import WEB
 
     root = WEB.parent.parent / "bench"
-    reports = {"2wiki": (root / "report-w2-eval-1.md").read_text(encoding="utf-8"),
-               "musique": (root / "report-eval-final-1.md").read_text(encoding="utf-8")}
+    reports = {"2wiki": (root / "report-w2-eval-1-replay.md").read_text(encoding="utf-8"),
+               "musique": (root / "report-eval-final-2.md").read_text(encoding="utf-8")}
     data = json.loads((WEB / "results.json").read_text(encoding="utf-8"))["benchmarks"]
     for key, bench in data.items():
         row = {a["id"]: a for a in bench["arms"]}

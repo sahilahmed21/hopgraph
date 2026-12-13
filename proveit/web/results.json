@@ -1,41 +1,214 @@
 {
-  "note": "Copied from bench/report-w2-eval-1.md and bench/report-eval-final-1.md. tests/test_app.py checks every number against those reports. Prices are assumptions (PROVEIT_PRICES), not Azure rates.",
+  "note": "Accuracy (em, f1, recall, allgold) from bench/report-w2-eval-1-replay.md (w2-eval-1 rescored from the cache, so `make eval` reproduces it exactly) and bench/report-eval-final-2.md. usd, retr_ms and e2e_ms come from the live runs (replay does not measure them). tests/test_app.py checks every accuracy number against those reports. Prices are assumptions (PROVEIT_PRICES), not Azure rates.",
   "benchmarks": {
     "2wiki": {
       "title": "2WikiMultiHopQA",
-      "questions": 500, "paired": 496,
+      "questions": 500,
+      "paired": 496,
       "summary": "Graph retrieval beats the dense baseline. Same text, same reader, same 1,000-token budget; setting frozen on MuSiQue before this run.",
       "arms": [
-        {"id": "closed", "label": "No retrieval", "em": 0.242, "f1": 0.328, "recall": 0.000, "allgold": 0.000, "usd": 0.00004, "retr_ms": 0.0, "e2e_ms": 1528},
-        {"id": "bm25", "label": "BM25", "em": 0.433, "f1": 0.486, "recall": 0.678, "allgold": 0.377, "usd": 0.00054, "retr_ms": 17.2, "e2e_ms": 1716},
-        {"id": "dense", "label": "Vector RAG (baseline)", "em": 0.462, "f1": 0.528, "recall": 0.750, "allgold": 0.484, "usd": 0.00055, "retr_ms": 10.1, "e2e_ms": 1701},
-        {"id": "hybrid", "label": "BM25 + vector", "em": 0.448, "f1": 0.506, "recall": 0.742, "allgold": 0.466, "usd": 0.00055, "retr_ms": 14.2, "e2e_ms": 1693},
-        {"id": "dsge", "label": "Graph on HydraDB", "em": 0.528, "f1": 0.600, "recall": 0.827, "allgold": 0.625, "usd": 0.00055, "retr_ms": 190.4, "e2e_ms": 1885, "hero": true},
-        {"id": "dsge-dict", "label": "Graph on plain dicts (control)", "em": 0.524, "f1": 0.596, "recall": 0.827, "allgold": 0.625, "usd": 0.00055, "retr_ms": 12.5, "e2e_ms": 1706}
+        {
+          "id": "closed",
+          "label": "No retrieval",
+          "em": 0.242,
+          "f1": 0.328,
+          "recall": 0.0,
+          "allgold": 0.0,
+          "usd": 4e-05,
+          "retr_ms": 0.0,
+          "e2e_ms": 1528
+        },
+        {
+          "id": "bm25",
+          "label": "BM25",
+          "em": 0.433,
+          "f1": 0.485,
+          "recall": 0.678,
+          "allgold": 0.377,
+          "usd": 0.00054,
+          "retr_ms": 17.2,
+          "e2e_ms": 1716
+        },
+        {
+          "id": "dense",
+          "label": "Vector RAG (baseline)",
+          "em": 0.46,
+          "f1": 0.528,
+          "recall": 0.75,
+          "allgold": 0.484,
+          "usd": 0.00055,
+          "retr_ms": 10.1,
+          "e2e_ms": 1701
+        },
+        {
+          "id": "hybrid",
+          "label": "BM25 + vector",
+          "em": 0.448,
+          "f1": 0.506,
+          "recall": 0.742,
+          "allgold": 0.466,
+          "usd": 0.00055,
+          "retr_ms": 14.2,
+          "e2e_ms": 1693
+        },
+        {
+          "id": "dsge",
+          "label": "Graph on HydraDB",
+          "em": 0.52,
+          "f1": 0.591,
+          "recall": 0.827,
+          "allgold": 0.625,
+          "usd": 0.00055,
+          "retr_ms": 190.4,
+          "e2e_ms": 1885,
+          "hero": true
+        },
+        {
+          "id": "dsge-dict",
+          "label": "Graph on plain dicts (control)",
+          "em": 0.52,
+          "f1": 0.591,
+          "recall": 0.827,
+          "allgold": 0.625,
+          "usd": 0.00055,
+          "retr_ms": 12.5,
+          "e2e_ms": 1706
+        }
       ],
       "paired_vs_dense": [
-        {"label": "Graph on HydraDB", "f1": [0.072, 0.039, 0.105], "allgold": [0.141, 0.109, 0.173], "em": "54 vs 21, p < 0.001"},
-        {"label": "BM25 + vector", "f1": [-0.022, -0.053, 0.009], "allgold": [-0.018, -0.042, 0.006], "em": "26 vs 33, p = 0.435"}
+        {
+          "label": "Graph on HydraDB",
+          "f1": [
+            0.063,
+            0.032,
+            0.095
+          ],
+          "allgold": [
+            0.141,
+            0.109,
+            0.173
+          ],
+          "em": "49 vs 19, p < 0.001"
+        },
+        {
+          "label": "BM25 + vector",
+          "f1": [
+            -0.022,
+            -0.053,
+            0.009
+          ],
+          "allgold": [
+            -0.018,
+            -0.042,
+            0.006
+          ],
+          "em": "27 vs 33, p = 0.519"
+        }
       ],
       "hops": [
-        {"hops": 2, "n": 400, "dense": [0.492, 0.600], "dsge": [0.571, 0.762]},
-        {"hops": 4, "n": 96, "dense": [0.679, 0.000], "dsge": [0.721, 0.052]}
+        {
+          "hops": 2,
+          "n": 400,
+          "dense": [
+            0.492,
+            0.6
+          ],
+          "dsge": [
+            0.565,
+            0.762
+          ]
+        },
+        {
+          "hops": 4,
+          "n": 96,
+          "dense": [
+            0.679,
+            0.0
+          ],
+          "dsge": [
+            0.7,
+            0.052
+          ]
+        }
       ]
     },
     "musique": {
       "title": "MuSiQue",
-      "questions": 150, "paired": 150,
-      "summary": "No significant gain. Graph F1 is level with the dense baseline, and the plain-dict control does as well as HydraDB.",
+      "questions": 150,
+      "paired": 150,
+      "summary": "No significant gain. Graph F1 is level with the dense baseline (+0.014, CI crosses zero), and the plain-dict control matches HydraDB exactly.",
       "arms": [
-        {"id": "closed", "label": "No retrieval", "em": 0.067, "f1": 0.178, "recall": 0.000, "allgold": 0.000, "usd": 0.00004},
-        {"id": "bm25", "label": "BM25", "em": 0.127, "f1": 0.232, "recall": 0.500, "allgold": 0.167, "usd": 0.00050},
-        {"id": "dense", "label": "Vector RAG (baseline)", "em": 0.287, "f1": 0.428, "recall": 0.670, "allgold": 0.373, "usd": 0.00051},
-        {"id": "hybrid", "label": "BM25 + vector", "em": 0.267, "f1": 0.373, "recall": 0.606, "allgold": 0.253, "usd": 0.00051},
-        {"id": "dsge", "label": "Graph on HydraDB", "em": 0.300, "f1": 0.425, "recall": 0.683, "allgold": 0.413, "usd": 0.00051, "hero": true},
-        {"id": "dsge-dict", "label": "Graph on plain dicts (control)", "em": 0.313, "f1": 0.440, "recall": 0.683, "allgold": 0.413, "usd": 0.00051}
+        {
+          "id": "closed",
+          "label": "No retrieval",
+          "em": 0.067,
+          "f1": 0.178,
+          "recall": 0.0,
+          "allgold": 0.0,
+          "usd": 4e-05
+        },
+        {
+          "id": "bm25",
+          "label": "BM25",
+          "em": 0.127,
+          "f1": 0.232,
+          "recall": 0.5,
+          "allgold": 0.167,
+          "usd": 0.0005
+        },
+        {
+          "id": "dense",
+          "label": "Vector RAG (baseline)",
+          "em": 0.287,
+          "f1": 0.428,
+          "recall": 0.67,
+          "allgold": 0.373,
+          "usd": 0.00051
+        },
+        {
+          "id": "hybrid",
+          "label": "BM25 + vector",
+          "em": 0.267,
+          "f1": 0.373,
+          "recall": 0.606,
+          "allgold": 0.253,
+          "usd": 0.00051
+        },
+        {
+          "id": "dsge",
+          "label": "Graph on HydraDB",
+          "em": 0.313,
+          "f1": 0.442,
+          "recall": 0.683,
+          "allgold": 0.413,
+          "usd": 0.00051,
+          "hero": true
+        },
+        {
+          "id": "dsge-dict",
+          "label": "Graph on plain dicts (control)",
+          "em": 0.313,
+          "f1": 0.442,
+          "recall": 0.683,
+          "allgold": 0.413,
+          "usd": 0.00051
+        }
       ],
       "paired_vs_dense": [
-        {"label": "Graph on HydraDB", "f1": [-0.002, -0.044, 0.039], "allgold": [0.040, -0.020, 0.100], "em": null}
+        {
+          "label": "Graph on HydraDB",
+          "f1": [
+            0.014,
+            -0.028,
+            0.058
+          ],
+          "allgold": [
+            0.04,
+            -0.02,
+            0.1
+          ],
+          "em": "7 vs 3, p = 0.344"
+        }
       ],
       "hops": []
     }

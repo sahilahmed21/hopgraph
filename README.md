@@ -2,20 +2,20 @@
 
 Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer multi-hop questions better than vector RAG over the same text, with the same reader LLM and the same token budget?
 
-**Short answer, measured on two benchmarks with one frozen setting:** the graph arm (dense-seeded graph expansion, DSGE) beats a strong dense baseline clearly on **2WikiMultiHopQA** (F1 +0.072, 95% CI [+0.039, +0.105]; all-gold evidence +0.141, CI [+0.109, +0.173]; 500 questions) and **does not** beat it on **MuSiQue** (F1 -0.002, CI [-0.044, +0.039]; 150 questions). A plain-dict control running the same algorithm on the same extracted facts gets the same accuracy, so the gain comes from the entity-linking data; HydraDB adds the database read, the path and sources, and about 180 ms per question. The DSGE setting was chosen on 50 MuSiQue tune questions and never tuned on 2Wiki.
+**Short answer, measured on two benchmarks with one frozen setting:** the graph arm (dense-seeded graph expansion, DSGE) beats a strong dense baseline clearly on **2WikiMultiHopQA** (F1 +0.063, 95% CI [+0.032, +0.095]; all-gold evidence +0.141, CI [+0.109, +0.173]; 496 paired questions) and **does not** beat it on **MuSiQue** (F1 +0.014, CI [-0.028, +0.058]; 150 questions). A plain-dict control running the same algorithm on the same extracted facts gets the same accuracy, so the gain comes from the entity-linking data; HydraDB adds the database read, the path and sources, and about 180 ms per question. The DSGE setting was chosen on 50 MuSiQue tune questions and never tuned on 2Wiki.
 
 ## Results: 2WikiMultiHopQA (500 dev questions, 1,000-token context, run once, frozen setting)
 
 | arm | EM | F1 | evidence recall | all-gold | $/question |
 |---|---|---|---|---|---|
 | closed book | 0.242 | 0.328 | 0.000 | 0.000 | 0.00004 |
-| BM25 | 0.433 | 0.486 | 0.678 | 0.377 | 0.00054 |
-| dense (strong baseline) | 0.462 | 0.528 | 0.750 | 0.484 | 0.00055 |
+| BM25 | 0.433 | 0.485 | 0.678 | 0.377 | 0.00054 |
+| dense (strong baseline) | 0.460 | 0.528 | 0.750 | 0.484 | 0.00055 |
 | hybrid | 0.448 | 0.506 | 0.742 | 0.466 | 0.00055 |
-| **DSGE on HydraDB** | **0.528** | **0.600** | **0.827** | **0.625** | 0.00055 |
-| DSGE on plain dicts (control) | 0.524 | 0.596 | 0.827 | 0.625 | 0.00055 |
+| **DSGE on HydraDB** | **0.520** | **0.591** | **0.827** | **0.625** | 0.00055 |
+| DSGE on plain dicts (control) | 0.520 | 0.591 | 0.827 | 0.625 | 0.00055 |
 
-496 paired questions (4 excluded: content-filter refusals). Paired vs dense: DSGE F1 +0.072 [+0.039, +0.105], all-gold +0.141 [+0.109, +0.173], EM only-DSGE-correct 54 vs only-dense 21 (McNemar p < 0.001). Hybrid is not better than dense. Questions with 4 gold paragraphs stay hard for every arm (all-gold 0.000 dense, 0.052 DSGE). Retrieval latency p50: dense 10 ms, DSGE on dicts 12.5 ms, DSGE on HydraDB 190 ms (concurrency 4; a concurrency-1 pass is not run yet). Full report: `bench/report-w2-eval-1.md`.
+496 paired questions (4 excluded: content-filter refusals). Paired vs dense: DSGE F1 +0.063 [+0.032, +0.095], all-gold +0.141 [+0.109, +0.173], EM only-DSGE-correct 49 vs only-dense 19 (McNemar p < 0.001). Hybrid is not better than dense. Questions with 4 gold paragraphs stay hard for every arm (all-gold 0.000 dense, 0.052 DSGE). Retrieval latency p50: dense 10 ms, DSGE on dicts 12.5 ms, DSGE on HydraDB 190 ms (concurrency 4; a concurrency-1 pass is not run yet). Accuracy is from `bench/report-w2-eval-1-replay.md`: run `w2-eval-1` rescored from the cache, which `make eval` reproduces exactly. The live report `bench/report-w2-eval-1.md` (latency and cost) shows slightly higher F1 (0.600) because of a harness bug, since fixed: when two arms sent the same prompt at the same moment, each was scored on its own reply but the cache kept one, so 18 of 2,480 answers did not replay.
 
 ## Results: MuSiQue (150 held-out dev questions, 1,000-token context, run once with the frozen setting)
 
@@ -25,10 +25,10 @@ Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer
 | BM25 | 0.127 | 0.232 | 0.500 | 0.167 | 0.00050 |
 | dense (strong baseline) | 0.287 | 0.428 | 0.670 | 0.373 | 0.00051 |
 | hybrid (BM25 + dense, RRF) | 0.267 | 0.373 | 0.606 | 0.253 | 0.00051 |
-| **DSGE on HydraDB** | 0.300 | 0.425 | 0.683 | 0.413 | 0.00051 |
-| DSGE on plain dicts (control) | 0.313 | 0.440 | 0.683 | 0.413 | 0.00051 |
+| **DSGE on HydraDB** | 0.313 | 0.442 | 0.683 | 0.413 | 0.00051 |
+| DSGE on plain dicts (control) | 0.313 | 0.442 | 0.683 | 0.413 | 0.00051 |
 
-Paired against dense (95% bootstrap CI): DSGE F1 -0.002 [-0.044, +0.039]; DSGE all-gold +0.040 [-0.020, +0.100]. DSGE on dicts: F1 +0.013 [-0.029, +0.056]. Hybrid is worse than dense (F1 -0.055, all-gold -0.120 [-0.187, -0.053]). Full table with McNemar tests and the per-hop split: `bench/report-eval-final-1.md`.
+Paired against dense (95% bootstrap CI): DSGE F1 +0.014 [-0.028, +0.058]; DSGE all-gold +0.040 [-0.020, +0.100]; EM 7 vs 3 (p = 0.344). Hybrid is worse than dense (F1 -0.055, all-gold -0.120 [-0.187, -0.053]). Full table with McNemar tests and the per-hop split: `bench/report-eval-final-2.md` (same method as `eval-final-1`, rerun after the single-flight fix so it replays exactly; 2 new reader calls, $0.001).
 
 Reading the table:
 - The graph arm does not beat a strong dense baseline here. The plain-dict control gets the same accuracy as the graph on HydraDB, so on this benchmark the graph store adds provenance and a path, not accuracy.
