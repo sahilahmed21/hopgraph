@@ -47,7 +47,7 @@ Estimate: about $4.5 for extraction, $0.7 for `w3-eval-1` and $0.8 for `w3-dense
 
 The harness had a bug: identical concurrent reader calls from two arms could get different replies, but the cache kept only one, so a replay of `w2-eval-1` differed on 18 of 2,480 answers. Commit 4836ecb makes identical concurrent calls share one provider call. The method (retrieval, packer, prompt, reader, metrics) is unchanged. `w3-eval-1` and `w3-dense3k-1` run with this fix, so their numbers replay exactly from cache. `w2-eval-1` and the MuSiQue run are rescored in replay mode, and those replayed numbers are the ones reported.
 
-## Amendment 2 (2026-12-13 23:3x IST, after the runs): HydraDB arm rerun as `w3-eval-2`
+## Amendment 2 (2026-12-13, after the runs; commit fb6d24c): HydraDB arm rerun as `w3-eval-2`
 
 The `w3-eval-1` `dsge` arm is invalid. Its graph never loaded: after a Docker crash and restart, the local HydraDB 0.5.0 container rejected every write ("Operation `put_opts` with mode `PutMode::Update` not yet implemented by LocalFileSystem"). The `w3` namespace stayed empty, so `dsge` fell back to the dense ranking, and the report shows it equal to dense. The run is kept as `bench/report-w3-eval-1-invalid-dsge.md`.
 
