@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+  workflow_dispatch:
+
+env:
+  READER: azure:gpt-5.4-mini-assistant-dev
+  EMBEDDER: azure:text-embedding-3-small
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e .[dev]
+      - run: python -m pytest -q
+
+  # Reruns every reported accuracy number offline from the published replay bundle and fails on any difference.
+  replay:
+    needs: test
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PROVEIT_AZURE_ENDPOINT: https://offline.invalid  # replay mode never calls a provider; a cache miss is an error
+      PROVEIT_AZURE_API_KEY: offline
+      PROVEIT_AZURE_API_VERSION: offline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e .[dev,data]
+      - name: Download and verify the replay bundle
+        run: |
+          gh release download replay-v1 --pattern '*.tgz' --pattern SHA256SUMS
+          sha256sum -c SHA256SUMS
+          tar -xzf replay-cache.tgz && tar -xzf snapshots.tgz
+      - name: Rebuild the benchmark samples (fixed seeds) and check their hashes
+        run: |
+          python -m proveit data --n-tune 50 --n-eval 150 --seed 0
+          python -m proveit data2wiki --n 500 --seed 0
+          python scripts/check_data.py
+      - name: Replay 2WikiMultiHopQA (w2-eval-1)
+        run: python -m proveit eval --split eval --data data2wiki --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-w2 --reference dense --namespace w2 --snapshot results/w2-snapshot.jsonl
+      - name: Replay MuSiQue (eval-final-2)
+        run: python -m proveit eval --split eval --data data --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-mu --reference dense --namespace full --snapshot results/snapshot.jsonl
+      - name: Compare with the committed reports
+        run: python scripts/check_replay.py results/report-ci-w2.md bench/report-w2-eval-1-replay.md results/report-ci-mu.md bench/report-eval-final-2.md
