@@ -42,3 +42,7 @@ Estimate: about $4.5 for extraction, $0.7 for `w3-eval-1` and $0.8 for `w3-dense
 ## Reporting
 
 `bench/report-w3-eval-1.md` and `bench/report-w3-dense3k-1.md`, plus an H4 paired table, go into the README next to `w2-eval-1`, whatever they show. If H1 fails, the README states that the 2Wiki gain did not replicate.
+
+## Amendment 1 (2026-12-13, before any w3 eval call; extraction in progress)
+
+The harness had a bug: identical concurrent reader calls from two arms could get different replies, but the cache kept only one, so a replay of `w2-eval-1` differed on 18 of 2,480 answers. Commit 4836ecb makes identical concurrent calls share one provider call. The method (retrieval, packer, prompt, reader, metrics) is unchanged. `w3-eval-1` and `w3-dense3k-1` run with this fix, so their numbers replay exactly from cache. `w2-eval-1` and the MuSiQue run are rescored in replay mode, and those replayed numbers are the ones reported.
