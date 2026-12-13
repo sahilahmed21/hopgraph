@@ -17,6 +17,14 @@ Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer
 
 496 paired questions (4 excluded: content-filter refusals). Paired vs dense: DSGE F1 +0.063 [+0.032, +0.095], all-gold +0.141 [+0.109, +0.173], EM only-DSGE-correct 49 vs only-dense 19 (McNemar p < 0.001). Hybrid is not better than dense. Questions with 4 gold paragraphs stay hard for every arm (all-gold 0.000 dense, 0.052 DSGE). Retrieval latency p50: dense 10 ms, DSGE on dicts 12.5 ms, DSGE on HydraDB 190 ms (concurrency 4; a concurrency-1 pass is not run yet). Accuracy is from `bench/report-w2-eval-1-replay.md`: run `w2-eval-1` rescored from the cache, which `make eval` reproduces exactly. The live report `bench/report-w2-eval-1.md` (latency and cost) shows slightly higher F1 (0.600) because of a harness bug, since fixed: when two arms sent the same prompt at the same moment, each was scored on its own reply but the cache kept one, so 18 of 2,480 answers did not replay.
 
+## Why the graph helps on 2Wiki and not on MuSiQue
+
+`scripts/mechanism.py` compares, question by question, the passages each arm packed (`bench/mechanism-w2-eval-1.md`, `bench/mechanism-eval-final-2.md`).
+
+- **2Wiki:** DSGE packed 107 needed paragraphs that dense did not (in 105 questions) and dropped 18. All-gold flipped up in 73 questions and down in 3. 33 of its 49 exact-match wins had one of those added paragraphs. Vector search ranked the added paragraphs at median **33** (25th percentile 12, 75th percentile 70, max 434), and 39 of them sat beyond rank 50. A 1,000-token budget holds about 10 paragraphs, so a vector index would have to read 3 to 7 times deeper to reach them. The graph reaches them because the paragraph shares an entity with a passage the question did match.
+- **MuSiQue:** the paragraphs DSGE added were already near the budget edge (median dense rank 11.5, max 41), and gains about equal losses (22 added, 19 lost; all-gold up 14, down 8). There is little deep evidence to recover, so there is no accuracy gain.
+- **By 2Wiki question type:** the gain is in compositional questions (n=224: all-gold 0.433 to 0.679, EM 0.228 to 0.353) and inference questions (n=63: all-gold 0.556 to 0.746). Comparison questions name both entities, so vector search already finds both paragraphs (all-gold 0.956), and DSGE is slightly worse there (EM 0.841 to 0.814). This was found after the run and is not used to route questions: that would be tuning on the evaluation set.
+
 ## Results: MuSiQue (150 held-out dev questions, 1,000-token context, run once with the frozen setting)
 
 | arm | EM | F1 | evidence recall | all-gold | $/question |
