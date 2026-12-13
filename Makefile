@@ -48,4 +48,4 @@ eval-2wiki:
 	$(MAKE) eval $(W2) SPLIT=eval RUN_ID=w2-eval
 
 serve-2wiki:
-	$(MAKE) serve $(W2) SERVE_ARGS="--examples-split eval --outcomes-run w2-eval-1"
+	$(MAKE) serve $(W2) SERVE_ARGS="--examples-split eval --results-db results/replay.sqlite --outcomes-run w2-eval-1-replay"
