@@ -27,7 +27,7 @@ Each claim was compared with `bench/report-w2-eval-1.md` and `bench/report-eval-
 | "Setting frozen before the 2Wiki run" | True. `bench/frozen.json` was selected on 50 MuSiQue tune questions and 2Wiki ran once. There is exactly one 2Wiki result and no tuning on it. |
 | MuSiQue shows no significant gain | Stated on the site and in the README. Keep it. It is the strongest honesty signal we have. |
 | Cost per question is the same as vector RAG | True at the assumed prices ($0.00055 both). The prices are our assumptions, not Azure rates. The site says so. |
-| Retrieval adds about 180 ms | The report says 190.4 ms median against 10.1 ms for dense, a difference of about 180 ms, at concurrency 4. A concurrency-1 pass has not been run, so do not quote a clean single-query figure. |
+| Retrieval adds about 150 ms | `bench/report-w2-latency-c1.md`: 162 ms median against 9.8 ms for dense, one query at a time. At concurrency 4 it was 190 ms (w2) and 618 ms (w3), so quote the single-query figure with that caveat. |
 | Four-hop questions "stay hard" | True for all-gold (0.000 dense, 0.052 graph). Do not claim a four-hop gain. Four-hop F1 is high for every arm, and BM25 is highest (0.783 against 0.721 for the graph and 0.679 for dense). The no-retrieval arm scores 0.429 on these questions, which suggests many four-hop answers are guessable (for example comparisons with two possible answers). This is our reading and has not been tested. |
 | "The gain comes from the entity links, not the database" | Supported by the plain-dict control (F1 0.591 for both, identical answers). It is also the biggest threat to the pitch: a judge can ask what HydraDB adds. The honest answer is the stored path and sources, a query interface over the graph, and persistence. Say this directly rather than hoping nobody asks. |
 
@@ -58,7 +58,7 @@ Where we are weak: other teams are choosing domain benchmarks (legal MAUD, tempo
 |---|---|---|
 | Reader cost per question | $0.00055 for every arm | `bench/report-w2-eval-1.md` |
 | Graph build | $4.48 for 3,317 paragraphs, about $1.35 per 1,000 | ingest log, 2Wiki |
-| Extra retrieval time | about 180 ms on HydraDB, about 2 ms on plain dicts | report p50 values |
+| Extra retrieval time | about 150 ms on HydraDB, about 3 ms on plain dicts | p50, concurrency 1 |
 | Extracted graph size | 37,185 entities and 25,330 relations for 3,317 paragraphs | ingest log |
 
 The graph build is a one-time cost per corpus and is the only extra cost compared with vector RAG. Incremental updates to a corpus have not been measured here, so do not claim them.

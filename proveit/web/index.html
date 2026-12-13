@@ -67,13 +67,13 @@
   <div class="grid3">
     <div class="card plain"><h3>Analysts joining facts across reports</h3><p>Questions like "who runs the company that bought X" need two documents that rarely share words. The graph finds the second one.</p></div>
     <div class="card plain"><h3>Teams that must show their sources</h3><p>Each answer lists the passages used and the link that brought each one in, which suits review, audit and compliance work.</p></div>
-    <div class="card plain"><h3>Teams already running vector RAG</h3><p>Same reader, same prompt size and the same cost per question. Retrieval adds about 180 ms on HydraDB.</p></div>
+    <div class="card plain"><h3>Teams already running vector RAG</h3><p>Same reader, same prompt size and the same cost per question. Retrieval adds about 150 ms on HydraDB.</p></div>
   </div>
   <h3 style="margin-top:26px">What it costs, measured</h3>
   <div class="scroll"><table>
     <tr><th>Item</th><th>Vector RAG</th><th>Graph retrieval</th></tr>
     <tr><td>Reader cost per question</td><td>$0.00055</td><td>$0.00055</td></tr>
-    <tr><td>Retrieval time, median</td><td>10 ms</td><td>190 ms on HydraDB, 12.5 ms on plain dicts</td></tr>
+    <tr><td>Retrieval time, median</td><td>10 ms</td><td>162 ms on HydraDB, 12 ms on plain dicts (one query at a time)</td></tr>
     <tr><td>One-time graph build</td><td>none</td><td>$4.48 for 3,317 paragraphs (about $1.35 per 1,000)</td></tr>
   </table></div>
   <p class="muted small">Prices are our assumptions for the model calls, not the provider's rates. We have not yet tested this on a customer's own documents.</p>
