@@ -1,6 +1,6 @@
 # Go-to-market audit and plan
 
-Audit date: 2026-12-13, about 39 hours before the 2026-12-15 09:00 IST deadline. Every status below was checked in the repository on this date. Claims about market size, customers or willingness to pay are deliberately absent: we have no evidence for them, and section 5 says how to get some.
+Audit date: 2026-12-13, updated 2026-12-14 (rows 1 and 5 refreshed), before the 2026-12-15 09:00 IST deadline. Every status below was checked in the repository on this date. Claims about market size, customers or willingness to pay are deliberately absent: we have no evidence for them, and section 5 says how to get some.
 
 ## 1. Submission requirements: status
 
@@ -8,11 +8,11 @@ The organizers asked for five things plus a form that has not been published yet
 
 | # | Requirement | Status | What is missing |
 |---|---|---|---|
-| 1 | Deployed site users can use | Not done. The site runs locally (`proveit serve`). | A host and a public HTTPS URL. `Dockerfile`, `deploy/docker-compose.prod.yml`, `deploy/Caddyfile` and `deploy/env.example` now exist but have never been run (Docker was down on the build machine). |
+| 1 | Deployed site users can use | Done, with a caveat. https://sahilahmed21.github.io/hopgraph/ (GitHub Pages) calls the live server `https://collosal.tailc7e35b.ts.net:8443` (Tailscale Funnel to a home PC) and falls back to recorded results when it is offline. | The live server is one PC with one shared rate limit and a $2.50 spend cap; it went down once on 2026-12-14 when Docker crashed. Needs a watchdog and sleep disabled. The Docker/Caddy production files are still untested. |
 | 2 | Repo folder with the benchmark harness | Built, untested on a clean machine. | `make eval` has never run on Linux. The cache and HydraDB volume are not published. Nothing is committed to git. |
 | 3 | Technical walkthrough video, no AI voiceover, owner's face on screen | Not started. Only the owner can record it. | Script in section 7. |
 | 4 | Launch video for social media | Not started. Only the owner can record it. | Script in section 8. |
-| 5 | Open-sourced GitHub repo | Not done. | Public repo and a commit with secrets and large data excluded. `LICENSE` is added. |
+| 5 | Open-sourced GitHub repo | Done. https://github.com/sahilahmed21/hopgraph is public, MIT licence, CI green on `replay` and `test`. | Secrets, caches and data are excluded. |
 | 6 | Submission form | Not yet published by the organizers. | Watch Discord. |
 
 Judging is equal weight between engineering and go-to-market. The submission is only complete when items 1 to 5 exist, so items 1, 2 and 5 are the critical path.

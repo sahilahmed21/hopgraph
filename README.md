@@ -1,4 +1,6 @@
-# Prove It: graph vs vector RAG on MuSiQue, built on HydraDB and SelfGraph
+# HopGraph: graph vs vector RAG on 2WikiMultiHopQA and MuSiQue, built on HydraDB and SelfGraph
+
+Live demo (screen a person, see their relatives with the source for every hop): https://sahilahmed21.github.io/hopgraph/ . If the live server is offline the page falls back to recorded results.
 
 Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer multi-hop questions better than vector RAG over the same text, with the same reader LLM and the same token budget?
 
@@ -102,15 +104,24 @@ make eval READER=azure:<deployment> EMBEDDER=azure:<embedding deployment> RUN_ID
 
 **Verified on a clean machine by CI** (`.github/workflows/ci.yml`, every push): it downloads release `replay-v2` (105 MB: the cache entries every reported run uses, and the Evidence snapshots), checks SHA256, rebuilds both benchmark samples from the public datasets and checks their hashes against the committed manifests, replays every arm except the HydraDB one offline, and fails if any EM, F1, recall or all-gold number differs from `bench/report-w2-eval-1-replay.md`, `bench/report-eval-final-2.md`, `bench/report-w3-eval-2.md` or `bench/report-w3-dense3k-1.md`. The HydraDB arm needs the database volume; its answers are identical to the plain-dict control's in both reports, because both indexes return the same rows.
 
-Not yet verified: the Docker deployment (`deploy/docker-compose.prod.yml`).
+Not verified: the Docker deployment (`deploy/docker-compose.prod.yml`) and the HydraDB arm in CI. We tried to load the graph into a fresh HydraDB in CI, could not finish it in time, and dropped that job. The HydraDB arm was checked locally: its answers equal the in-memory copy's on every question in both samples.
 
 ## Honest limits
 
-- Two benchmarks, one reader model. MuSiQue has only 150 evaluation questions, so a 3-point gain cannot be detected there (minimum detectable F1 difference about 0.06); 2Wiki has 500.
-- Two paragraphs per benchmark were refused by the model's content filter during extraction, and 4 questions during answering.
-- MuSiQue test labels are hidden, so we hold out part of the dev set. MuSiQue's licence is unconfirmed.
-- LLM extraction is not deterministic; the frozen graph is the cached extraction. Two paragraphs were refused by the model's content filter and are absent from the graph (baselines still see them).
-- A graph arm can only help where extracted entities link the gold passages (about one third of pairs).
+- **Scope.** Both benchmarks are general Wikipedia questions, not an industry's documents. The relatives-screening demo uses Wikipedia people as a stand-in for the real thing (sanctions, filings, news); we have no accuracy result on compliance documents. The brief asks for a benchmark "for your use case"; we found no finance, medical or legal multi-hop set with an official split and exact-match scoring that fit in the time (FinMultiHopQA is judged by LLMs and states no official split; FinanceBench is single-document; LegalBench-RAG scores spans).
+- **2Wiki questions are templated from Wikidata.** Family and date relations are structured by construction, which favours a graph. Treat the 2Wiki gain as evidence for relation-style multi-hop questions, not for all text.
+- **The gain is modest.** F1 +0.063 over a dense baseline with the same reader and token budget. We did not add a reranker arm or tune the dense baseline (hybrid was no better than dense in our runs).
+- **By-question-type results are post hoc.** The bridge and family-wording slices (`bench/by-type-w2.md`, `bench/by-type-w3.md`) were chosen after seeing the data. They point the same way on both samples, but the family-wording F1 gain on the fresh sample has a CI that crosses 0. Comparison questions are slightly worse with the graph. On 4-hop questions BM25 has the best F1 (0.783 vs DSGE 0.700) and every arm is near zero on all-gold.
+- **Latency.** Graph retrieval on HydraDB is much slower than dense (p50 about 160 ms one at a time vs about 10 ms; 0.7 s at 4 in flight, 3.2 s at 16 in flight on one node, `bench/load.md`). The reader call dominates end to end.
+- **Cost.** Per-question reader cost is equal at equal context. The "one third" comparison is a 1,000-token graph context against a 3,000-token dense context. Building the graph costs extra once: $4.71 for 3,302 paragraphs at assumed Azure prices (dense indexing is embeddings only).
+- **Coverage.** The extracted graph holds 77% of the 233 gold family links in the w2 sample (76% on w3) and 44% of non-family links; date links are 8 to 13%. The screening page flags each relative as confirmed only when one cited paragraph names both people (74% of 509 sampled direct relatives). Entity merging can attach a wrong relative to a person.
+- **Not measured.** Superseded or changing facts (the brief's temporal case). Versioned edges are roadmap only.
+- **Single reader model.** MuSiQue has 150 evaluation questions, so a 3-point gain cannot be detected there (minimum detectable F1 difference about 0.06); 2Wiki has 500.
+- **Replay.** `make eval` replays cached model calls, so it needs the `replay-v2` release and spends nothing; `FRESH=1` needs your own provider keys and will not reproduce byte for byte, because LLM extraction is not deterministic.
+- **Content filter.** Two paragraphs per benchmark were refused during extraction and 4 questions during answering.
+- **Licence.** MuSiQue test labels are hidden, so we hold out part of the dev set. MuSiQue's licence is unconfirmed.
+- **Public demo.** The live page shares one rate limit across all visitors (30 requests a minute, $2.50 model-spend cap), behind a home server; a replay fallback covers outages.
+- A graph arm can only help where extracted entities link the gold passages (about one third of pairs on MuSiQue).
 
 ## More
 
