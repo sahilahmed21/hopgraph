@@ -211,6 +211,43 @@ def test_concurrency_limit_is_respected(tmp_path):
     assert live["max"] <= 2
 
 
+def test_identical_concurrent_calls_share_one_provider_call(tmp_path):
+    n, lock = {"calls": 0}, threading.Lock()
+
+    class Varying(Fake):
+        def chat(self, *a):  # a nondeterministic model: every real call answers differently
+            with lock:
+                n["calls"] += 1
+                k = n["calls"]
+            time.sleep(0.05)
+            return {"text": f"answer {k}", "in_tok": 1, "out_tok": 1}
+
+    g, _ = gw(tmp_path, concurrency=4)
+
+    async def go():
+        p = Varying()
+        return await asyncio.gather(*[g.chat(p, "s", "same prompt") for _ in range(3)], g.chat(p, "s", "other"))
+
+    a, b, c, d = run(go())
+    assert a == b == c and d != a and n["calls"] == 2
+    g2, _ = gw(tmp_path, mode="replay")
+    assert run(g2.chat(Fake(), "s", "same prompt")) == a  # replay gives every arm the answer it was scored on
+
+
+def test_shared_call_failure_reaches_every_waiter(tmp_path):
+    class Boom(Fake):
+        def chat(self, *a):
+            time.sleep(0.05)
+            raise ProviderError("bad request", retriable=False)
+
+    g, _ = gw(tmp_path)
+
+    async def go():
+        return await asyncio.gather(*[g.chat(Boom(), "s", "same") for _ in range(2)], return_exceptions=True)
+
+    assert all(isinstance(r, ProviderError) for r in run(go()))
+
+
 # -- providers: request building and error mapping against a fake transport ---------------------
 def test_gemini_chat_and_embed_request_shape(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY", "k")

@@ -156,6 +156,7 @@ class Gateway:
         self.cap_usd, self.concurrency, self.max_retries = cap_usd, concurrency, max_retries
         self.backoff_base, self.backoff_max, self._sleep, self._rng = backoff_base, backoff_max, sleep, rng
         self._sems: dict[str, asyncio.Semaphore] = {}
+        self._inflight: dict[str, asyncio.Future] = {}
         self._spent = ledger.paid_usd(run_id)  # resume keeps the cap honest
 
     # -- public API ---------------------------------------------------------------------------
@@ -222,13 +223,29 @@ class Gateway:
             return hit
         if self.mode == "replay":
             raise CacheMiss(f"chat call not in cache (key {key[:12]})")
-        self._check_cap(provider)
-        res, ms = await self._with_retry(provider, "chat", key,
-                                         lambda: provider.chat(system, user, schema, temperature))
-        res = {**res, "ms": ms}
-        self.cache.put(key, res)
-        self._log(provider, key, "chat", res["in_tok"], res["out_tok"], ms, cached=False)
-        return res
+        # Single flight: identical concurrent calls (two arms that packed the same context) share one provider call,
+        # so every caller gets the answer the cache keeps and a replay reproduces each arm exactly.
+        if key in self._inflight:
+            res = await asyncio.shield(self._inflight[key])
+            self._log(provider, key, "chat", res["in_tok"], res["out_tok"], res["ms"], cached=True)
+            return res
+        fut = asyncio.get_running_loop().create_future()
+        self._inflight[key] = fut
+        try:
+            self._check_cap(provider)
+            res, ms = await self._with_retry(provider, "chat", key,
+                                             lambda: provider.chat(system, user, schema, temperature))
+            res = {**res, "ms": ms}
+            self.cache.put(key, res)
+            self._log(provider, key, "chat", res["in_tok"], res["out_tok"], ms, cached=False)
+            fut.set_result(res)
+            return res
+        except BaseException as e:
+            fut.set_exception(e)
+            fut.exception()  # mark retrieved: no "never retrieved" warning when nobody else was waiting
+            raise
+        finally:
+            self._inflight.pop(key, None)
 
     def _check_cap(self, provider: Provider) -> None:
         if self.cap_usd is None:
