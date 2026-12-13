@@ -66,12 +66,45 @@ class Ask(BaseModel):
         return v
 
 
+class Screen(BaseModel):
+    name: str
+
+    @field_validator("name")
+    @classmethod
+    def _len(cls, v: str) -> str:
+        v = v.strip()
+        if not 2 <= len(v) <= 100:
+            raise ValueError("name must be 2 to 100 characters")
+        return v
+
+
 class Service:
     def __init__(self, rag: Any, graph: Any, gateway: Any, *, reader: Any, corpus: dict[str, dict],
-                 examples: list[dict], budget: int = 1000, backend: str = "unknown", chain: Any = None):
+                 examples: list[dict], budget: int = 1000, backend: str = "unknown", chain: Any = None, screener: Any = None,
+                 screen_examples: list[str] | None = None):
         self.rag, self.graph, self.gw, self.reader = rag, graph, gateway, reader
         self.corpus, self.examples, self.budget, self.backend = corpus, examples, budget, backend
         self.chain = chain  # ChainExplainer (HydraDB only): display-only evidence chain for the graph side
+        self.screener, self.screen_examples = screener, screen_examples or []  # Screener (HydraDB only): relatives screening
+
+    async def retrieve(self, question: str) -> dict:
+        """Graph retrieval only, for teams that bring their own reader: passages with the reason each was picked, and the
+        evidence chain. No reader call; the only model call is the query embedding."""
+        ctx = await self.graph.retrieve(question, self.budget)
+        chain = asyncio.create_task(self.chain.explain(list(ctx.pids), question)) if self.chain is not None else None
+        out = {"question": question, "budget_tokens": self.budget, "retrieval_ms": round(ctx.latency_ms, 1),
+               "passages": [{"pid": p.pid, "title": self.corpus.get(p.pid, {}).get("title", ""), "text": p.text, "why": p.why}
+                            for p in ctx.passages], "path": ctx.trace.get("path", [])}
+        if chain:
+            out["chain"] = await chain
+        return out
+
+    async def screen(self, name: str) -> dict:
+        found = self.screener.find(name)
+        if not found:
+            return {"found": False, "name": name, "suggestions": self.screener.suggest(name)}
+        return {"found": True, "ambiguous": [{"sid": s, "name": self.screener.people[s]} for s in found[1:]],
+                **await self.screener.screen(found[0])}
 
     async def _side(self, arm: Any, question: str) -> tuple[dict, float]:
         chain = None
@@ -128,6 +161,8 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
         app.add_middleware(CORSMiddleware, allow_origins=list(cors_origins), allow_methods=["GET", "POST"],
                            allow_headers=["content-type"])
     limiter = RateLimit(rate_per_min)
+    screen_rate = rate_per_min * 4  # reads HydraDB only, no model call: cheaper than a question
+    screen_limiter = RateLimit(screen_rate)
 
     @app.post("/api/ask")
     async def ask(body: Ask, request: Request):
@@ -140,6 +175,29 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
         except asyncio.TimeoutError:
             raise HTTPException(504, "timed out")
 
+    @app.post("/api/retrieve")
+    async def retrieve(body: Ask, request: Request):
+        if not limiter.allow(request.client.host if request.client else "?"):
+            raise HTTPException(429, f"rate limit: {rate_per_min} questions per minute")
+        try:
+            return await asyncio.wait_for(svc.retrieve(body.question), timeout=30)
+        except BudgetExceeded:
+            raise HTTPException(429, "demo budget used up")
+        except asyncio.TimeoutError:
+            raise HTTPException(504, "timed out")
+
+    @app.post("/api/screen")
+    async def screen(body: Screen, request: Request):
+        if svc.screener is None:
+            raise HTTPException(404, "screening needs the HydraDB backend")
+        if not screen_limiter.allow(request.client.host if request.client else "?"):
+            raise HTTPException(429, f"rate limit: {screen_rate} screens per minute")
+        return await svc.screen(body.name)
+
+    @app.get("/api/screen/suggest")
+    async def suggest(q: str = ""):
+        return svc.screener.suggest(q[:100]) if svc.screener is not None else []
+
     @app.get("/api/examples")
     async def examples():
         return svc.examples
@@ -150,7 +208,8 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
 
     @app.get("/api/meta")
     async def meta():
-        return {"backend": svc.backend, "passages": len(svc.corpus), "chain": svc.chain is not None}
+        return {"backend": svc.backend, "passages": len(svc.corpus), "chain": svc.chain is not None,
+                "screen": svc.screener is not None, "screen_examples": svc.screen_examples}
 
     @app.get("/")
     async def page():

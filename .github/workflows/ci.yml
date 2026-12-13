@@ -59,3 +59,5 @@ jobs:
           python scripts/by_type.py results/results.sqlite ci-w3 data2wiki-c/questions.jsonl dsge-dict | tail -n +2 | diff - <(tail -n +2 bench/by-type-w3.md)
           python scripts/coverage.py results/w2-snapshot.jsonl data2wiki/questions.jsonl data2wiki/raw/dev.parquet | diff - bench/coverage-w2.md
           python scripts/coverage.py results/w3-snapshot.jsonl data2wiki-c/questions.jsonl data2wiki/raw/dev.parquet | diff - bench/coverage-w3.md
+          python scripts/role_check.py results/w2-snapshot.jsonl data2wiki/questions.jsonl data2wiki/raw/dev.parquet | diff - bench/role-check-w2.md
+          python scripts/role_check.py results/w3-snapshot.jsonl data2wiki-c/questions.jsonl data2wiki/raw/dev.parquet | diff - bench/role-check-w3.md

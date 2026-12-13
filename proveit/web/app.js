@@ -140,6 +140,81 @@ async function ask(question) {
 
 $('f').addEventListener('submit', (e) => { e.preventDefault(); ask($('q').value); });
 
+// ---------- screening ----------
+const skey = (n) => n.trim().toLowerCase();
+const steptext = (st) => [st.from, st.type.toLowerCase().replace(/_/g, ' '), st.to];
+
+function relcard(r) {
+  const c = el('div', 'relcard');
+  const h = el('div', 'relh');
+  h.append(el('b', '', r.name), el('span', 'badge graph', r.role), el('span', 'badge dense', r.hops === 1 ? 'direct' : '2 steps'),
+    el('span', 'badge ' + (r.confirmed ? 'ok' : 'warn'), r.confirmed ? 'source names both' : 'not confirmed: check the source'));
+  const path = el('div', 'relpath');
+  r.path.forEach((st, i) => { const [a, rel, b] = steptext(st); if (i) path.append(el('br')); path.append(a + ' ', el('span', 'rel', rel), ' ' + b); });
+  c.append(h, path);
+  r.sources.forEach((x) => {
+    const d = el('details', 'src');
+    d.append(el('summary', '', 'Source: ' + (x.title || x.pid)), el('div', 't', short(x.text || '', 420)));
+    c.append(d);
+  });
+  if (!r.sources.length) c.append(el('div', 'muted small', 'No source paragraph found for this link.'));
+  return c;
+}
+
+function showScreen(j) {
+  const host = $('sres'); host.replaceChildren();
+  if (!j.found) {
+    host.append(el('div', 'empty', '"' + j.name + '" is not in this demo\'s graph.'));
+    if (j.suggestions && j.suggestions.length) {
+      const chips = el('div', 'chips'); chips.append(el('span', 'muted small', 'Did you mean: '));
+      j.suggestions.forEach((x) => { const b = el('button', 'chip', x.name); b.type = 'button'; b.onclick = () => { $('sq').value = x.name; screen(x.name); }; chips.append(b); });
+      host.append(chips);
+    }
+    return;
+  }
+  const n1 = j.relatives.filter((r) => r.hops === 1).length, n2 = j.relatives.length - n1;
+  host.append(el('h3', '', j.person.name + ': ' + n1 + ' direct and ' + n2 + ' two-step relatives in the graph'));
+  if (j.relatives.length) host.append(el('p', 'muted small', j.confirmed + ' of ' + j.relatives.length + ' links are confirmed by a source paragraph that names both people.'));
+  if (j.ambiguous && j.ambiguous.length) host.append(el('p', 'muted small', 'Other people share this name; showing the first match.'));
+  if (j.error) host.append(el('div', 'empty', 'The graph could not be read just now. Try again.'));
+  else if (!j.relatives.length) host.append(el('div', 'empty', 'No family links for this person in the graph.'));
+  const grid = el('div', 'relgrid'); j.relatives.forEach((r) => grid.append(relcard(r))); host.append(grid);
+}
+
+async function screen(name) {
+  const st = $('sstatus'), go = $('sgo');
+  const rec = CFG && CFG.screens && CFG.screens[skey(name)];
+  if (rec && API === null) {
+    st.className = 'status'; st.textContent = 'Recorded result from the live demo (' + CFG.exported_at + ', commit ' + CFG.git_sha + ').';
+    showScreen(rec); return;
+  }
+  if (API === null) {
+    st.className = 'status err'; st.textContent = 'Live screening is offline right now: the demo server runs on the author\'s machine. The example people above replay real recorded results.';
+    return;
+  }
+  st.className = 'status'; st.textContent = 'Reading the graph in HydraDB…'; go.disabled = true;
+  try {
+    const r = await fetch(API + '/api/screen', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name }) });
+    if (!r.ok) {
+      const j = await r.json().catch(() => ({}));
+      st.className = 'status err'; st.textContent = typeof j.detail === 'string' ? j.detail : 'Could not screen (error ' + r.status + '). Try again in a moment.';
+      return;
+    }
+    const j = await r.json();
+    st.textContent = j.found ? 'Read from HydraDB in ' + j.ms + ' ms. No model call, no cost.' : '';
+    showScreen(j);
+  } catch (e) {
+    st.className = 'status err'; st.textContent = 'Could not reach the server. Check your connection and try again.';
+  } finally { go.disabled = false; }
+}
+
+$('sf').addEventListener('submit', (e) => { e.preventDefault(); screen($('sq').value); });
+
+function screenChips(names) {
+  const host = $('sex'); host.replaceChildren();
+  names.forEach((n) => { const b = el('button', 'chip', n); b.type = 'button'; b.onclick = () => { $('sq').value = n; screen(n); }; host.append(b); });
+}
+
 function examples(xs) {
   const host = $('examples');
   let group = null, box = host;
@@ -161,6 +236,8 @@ function meta(m) {
     ? 'Closest passages, then passages linked through shared entities read from HydraDB'
     : 'Closest passages, then passages linked through shared entities (local preview on plain dicts, same algorithm)';
   const sub = document.querySelector('#graph .sub'); if (sub) sub.textContent = $('graphsub').textContent;
+  $('screen-box').hidden = !m.screen;
+  screenChips(m.screen_examples || []);
 }
 
 // config.json exists only in the static export; on the live server it is a 404 and the page talks to its own origin.
@@ -219,7 +296,7 @@ function showBench(key) {
 fetch('static/results.json').then((r) => r.json()).then((j) => {
   RESULTS = j;
   const w = j.benchmarks['2wiki'], d = w.arms.find((a) => a.id === 'dense'), g = w.arms.find((a) => a.hero);
-  $('headline').textContent = `On ${w.title}, the graph found every needed paragraph for ${(g.allgold * 100).toFixed(1)}% of questions, against ${(d.allgold * 100).toFixed(1)}% for vector RAG (${w.paired} questions).`;
+  $('headline').textContent = `On ${w.title}, the graph retrieved every source a question needs for ${(g.allgold * 100).toFixed(1)}% of questions, against ${(d.allgold * 100).toFixed(1)}% for vector RAG (${w.paired} questions).`;
   showBench('2wiki');
   document.querySelectorAll('.tabs button').forEach((t) => t.addEventListener('click', () => showBench(t.dataset.b)));
 });

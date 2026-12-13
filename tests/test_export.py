@@ -9,10 +9,18 @@ from proveit.app import Service, create_app
 from tests.test_app import CORPUS, EXAMPLES, FakeArm, FakeGateway
 
 
+def cfg_screens(tmp_path):
+    return json.loads((tmp_path / "site" / "config.json").read_text(encoding="utf-8"))["screens"]
+
+
 def test_export_writes_page_and_recorded_answers(tmp_path, monkeypatch):
     def fake(url, body=None, timeout=90):
         if url.endswith("/api/meta"):
-            return {"backend": "hydradb", "passages": 2, "chain": True}
+            return {"backend": "hydradb", "passages": 2, "chain": True, "screen": True, "screen_examples": ["Ann Lee", "Gone"]}
+        if url.endswith("/api/screen"):
+            if body["name"] == "Gone":
+                raise OSError("down")
+            return {"found": True, "person": {"name": body["name"]}, "relatives": []}
         if url.endswith("/api/examples"):
             return [{"id": "q1", "question": "Who? "}, {"id": "q2", "question": "Bad"}]
         if body["question"] == "Bad":
@@ -23,6 +31,7 @@ def test_export_writes_page_and_recorded_answers(tmp_path, monkeypatch):
     rep = export.export_static("http://x/", tmp_path / "site", "https://live.example/")
     cfg = json.loads((tmp_path / "site" / "config.json").read_text(encoding="utf-8"))
     assert rep["answers"] == 1 and rep["chains"] == 1 and rep["failed"] and rep["failed"][0].startswith("q2")
+    assert rep["screens"] == 1 and set(cfg_screens(tmp_path)) == {"ann lee"} and any(f.startswith("screen Gone") for f in rep["failed"])
     assert set(cfg["answers"]) == {"Who?"} and cfg["live_api"] == "https://live.example" and cfg["meta"]["backend"] == "hydradb"
     assert (tmp_path / "site" / "index.html").exists() and (tmp_path / "site" / "static" / "app.js").exists()
     assert 'src="static/app.js"' in (tmp_path / "site" / "index.html").read_text(encoding="utf-8")

@@ -106,6 +106,7 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--ingest-log", type=Path, default=Path("results/graph-gate.ingest.sqlite"))
     v.add_argument("--cap-usd", type=float, default=5.0, help="hard spend cap for the public demo")
     v.add_argument("--rate-per-min", type=int, default=10)
+    v.add_argument("--screen-example", action="append", default=[], help="person name shown as a clickable example on the screening panel (repeat)")
     v.add_argument("--behind-proxy", action="store_true", help="trust X-Forwarded-For (per-visitor rate limit behind Caddy); only when the app port is reachable by the proxy alone")
     v.add_argument("--cors-origin", action="append", default=[], help="origin allowed to call the API, e.g. https://<user>.github.io (repeatable)")
     v.add_argument("--outcomes-run", help="eval run id in results/results.sqlite: sample questions are real graph-won / vector-won outcomes")
@@ -383,10 +384,11 @@ async def _serve(a) -> None:
     fz = json.loads(a.frozen.read_text(encoding="utf-8"))
     gw = Gateway(cache_dir=a.cache, ledger=Ledger(a.ledger), run_id="demo", mode="live", cap_usd=a.cap_usd, concurrency=4)
     dn = await Dense.build(corpus, gw, make_provider(a.embedder, prices))
-    async def run(index, backend: str, chain=None) -> None:
+    async def run(index, backend: str, chain=None, screener=None) -> None:
         graph = DSGE(dn, index, seeds=fz["seeds"], lam=fz["lam"], hub_cap=fz["hub_cap"])
         svc = Service(dn, graph, gw, reader=make_provider(a.reader, prices), corpus={c["pid"]: c for c in corpus},
-                      examples=examples, budget=fz["budget"], backend=backend, chain=chain)
+                      examples=examples, budget=fz["budget"], backend=backend, chain=chain, screener=screener,
+                      screen_examples=[n for n in a.screen_example if screener and screener.find(n)])
         await uvicorn.Server(uvicorn.Config(create_app(svc, a.rate_per_min, tuple(a.cors_origin)), host=a.host, port=a.port, log_level="info",
                                         proxy_headers=a.behind_proxy, forwarded_allow_ips="*" if a.behind_proxy else None)).serve()
 
@@ -400,7 +402,10 @@ async def _serve(a) -> None:
         from .chain import ChainExplainer
 
         index = HydraIndex(sg.run_cypher, a.namespace)
-        await run(index, "hydradb", ChainExplainer(sg.run_cypher, index, a.namespace))
+        from .screen import Screener
+
+        screener = await Screener.build(sg.run_cypher, a.namespace, {c["pid"]: c for c in corpus})
+        await run(index, "hydradb", ChainExplainer(sg.run_cypher, index, a.namespace), screener)
 
 
 async def _tune(a) -> str:
