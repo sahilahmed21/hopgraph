@@ -46,3 +46,17 @@ Estimate: about $4.5 for extraction, $0.7 for `w3-eval-1` and $0.8 for `w3-dense
 ## Amendment 1 (2026-12-13, before any w3 eval call; extraction in progress)
 
 The harness had a bug: identical concurrent reader calls from two arms could get different replies, but the cache kept only one, so a replay of `w2-eval-1` differed on 18 of 2,480 answers. Commit 4836ecb makes identical concurrent calls share one provider call. The method (retrieval, packer, prompt, reader, metrics) is unchanged. `w3-eval-1` and `w3-dense3k-1` run with this fix, so their numbers replay exactly from cache. `w2-eval-1` and the MuSiQue run are rescored in replay mode, and those replayed numbers are the ones reported.
+
+## Amendment 2 (2026-12-13 23:3x IST, after the runs): HydraDB arm rerun as `w3-eval-2`
+
+The `w3-eval-1` `dsge` arm is invalid. Its graph never loaded: after a Docker crash and restart, the local HydraDB 0.5.0 container rejected every write ("Operation `put_opts` with mode `PutMode::Update` not yet implemented by LocalFileSystem"). The `w3` namespace stayed empty, so `dsge` fell back to the dense ranking, and the report shows it equal to dense. The run is kept as `bench/report-w3-eval-1-invalid-dsge.md`.
+
+The same cached extraction was loaded, without new model calls, into a fresh HydraDB container on its own volume: 3,283 paragraphs, 36,047 entities, 24,768 relations, identical to the SQLite store. `w3-eval-2` then ran `dense,dsge,dsge-dict` once, with the method unchanged. `dense` and `dsge-dict` are identical to `w3-eval-1`, because every reader reply came from the cache. Only 4 new reader calls were made ($0.001).
+
+## Result (reported as registered)
+
+- H1 confirmed: DSGE F1 0.598 vs dense 0.527, +0.071 [+0.039, +0.106] (499 paired; 1 content-filter error).
+- H2 confirmed: all-gold 0.607 vs 0.471, +0.136 [+0.104, +0.170]. EM 54 vs 27, McNemar p = 0.004.
+- H3 confirmed: `dsge-dict` is identical to `dsge` on every question.
+- H4: DSGE at 1,000 tokens vs dense at 3,000 tokens, 497 paired: F1 +0.036 [+0.005, +0.068], all-gold +0.028 [-0.006, +0.062], EM 40 vs 26 (p = 0.109). Reader cost per question: $0.00055 vs $0.00154.
+- Spend: extraction $3.99, `w3-eval-1` $0.54, `w3-dense3k-1` $0.76, `w3-eval-2` $0.001. Total $5.29.
