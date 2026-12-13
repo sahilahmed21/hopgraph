@@ -44,8 +44,8 @@ def _usable(r: dict) -> bool:
     return len(set(titles)) == len(titles) and bool(r.get("answer")) and all(t in titles for t, _ in r["supporting_facts"])
 
 
-def build(rows: list[dict], n: int, seed: int) -> tuple[list[dict], list[dict]]:
-    usable = sorted((r for r in rows if _usable(r)), key=lambda r: r["_id"])
+def build(rows: list[dict], n: int, seed: int, exclude: frozenset[str] = frozenset()) -> tuple[list[dict], list[dict]]:
+    usable = sorted((r for r in rows if _usable(r) and r["_id"] not in exclude), key=lambda r: r["_id"])
     if n > len(usable):
         raise ValueError(f"asked for {n} questions, only {len(usable)} usable rows")
     picked = random.Random(seed).sample(usable, n)
@@ -66,11 +66,13 @@ def build(rows: list[dict], n: int, seed: int) -> tuple[list[dict], list[dict]]:
     return questions, sorted(corpus.values(), key=lambda c: c["pid"])
 
 
-def make_data(raw: Path, out: Path, n: int, seed: int) -> dict:
+def make_data(raw: Path, out: Path, n: int, seed: int, exclude: list[Path] = ()) -> dict:
+    """`exclude`: questions.jsonl files of earlier samples; their ids are never drawn again (fresh confirmation sample)."""
     if not raw.exists():
         fetch_raw(raw)
     rows = [json.loads(line) for line in raw.read_text(encoding="utf-8").splitlines() if line]
-    questions, corpus = build(rows, n, seed)
+    ex = frozenset(json.loads(line)["id"] for f in exclude for line in f.read_text(encoding="utf-8").splitlines() if line)
+    questions, corpus = build(rows, n, seed, ex)
     out.mkdir(parents=True, exist_ok=True)
     manifest = {
         "dataset": DATASET, "split_source": "dev", "seed": seed, "n_tune": 0, "n_eval": n,
@@ -80,5 +82,7 @@ def make_data(raw: Path, out: Path, n: int, seed: int) -> dict:
         "sha256": {"questions.jsonl": _write_jsonl(out / "questions.jsonl", questions),
                    "corpus.jsonl": _write_jsonl(out / "corpus.jsonl", corpus)},
     }
+    if ex:  # only for fresh samples, so the original manifest stays byte-identical
+        manifest["excluded_ids"] = len(ex)
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     return manifest

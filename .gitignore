@@ -14,3 +14,4 @@ deploy/token.txt
 deploy/.env
 data2wiki/raw/
 data2wiki/*.jsonl
+data2wiki-c/*.jsonl

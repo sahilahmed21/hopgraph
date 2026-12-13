@@ -115,11 +115,12 @@ def main(argv: list[str] | None = None) -> int:
     w.add_argument("--out", type=Path, default=Path("data2wiki"))
     w.add_argument("--n", type=int, default=500)
     w.add_argument("--seed", type=int, default=0)
+    w.add_argument("--exclude", type=Path, nargs="*", default=[], help="questions.jsonl of earlier samples; their ids are not drawn")
     a = ap.parse_args(argv)
     if a.cmd == "data2wiki":
         from .data_2wiki import make_data as make_2wiki
 
-        print(json.dumps(make_2wiki(a.raw, a.out, a.n, a.seed), indent=2))
+        print(json.dumps(make_2wiki(a.raw, a.out, a.n, a.seed, a.exclude), indent=2))
     elif a.cmd == "serve":
         asyncio.run(_serve(a))
     elif a.cmd == "tune":

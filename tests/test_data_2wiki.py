@@ -62,3 +62,12 @@ def test_make_data_writes_files_and_manifest(tmp_path):
     assert m["hops"] and m["types"] and m["dataset"] == "2WikiMultihopQA"
     again = make_data(raw, tmp_path / "out2", 12, seed=0)
     assert again["sha256"] == m["sha256"]
+
+
+def test_exclude_never_draws_earlier_ids(tmp_path):
+    raw = tmp_path / "raw.jsonl"
+    raw.write_text("".join(json.dumps(r) + "\n" for r in ROWS), encoding="utf-8")
+    first = make_data(raw, tmp_path / "a", 12, seed=0)
+    fresh = make_data(raw, tmp_path / "b", 12, seed=0, exclude=[tmp_path / "a" / "questions.jsonl"])
+    ids = lambda d: {json.loads(l)["id"] for l in (tmp_path / d / "questions.jsonl").read_text().splitlines()}
+    assert not ids("a") & ids("b") and fresh["excluded_ids"] == 12 and "excluded_ids" not in first
