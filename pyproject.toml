@@ -1,0 +1,25 @@
+[project]
+name = "proveit"
+version = "0.1.0"
+description = "SelfGraph-on-HydraDB vs vector RAG on MuSiQue: reproducible eval"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = [
+  "pydantic==2.14.4", "numpy==2.5.5", "rank-bm25==0.2.2",
+  "selfgraph @ git+https://github.com/hydra-db/selfgraph.git@935488f9bc9a1b4a50607c0c171e27c86206b22a",
+  "neo4j==6.4.1",
+  "fastapi==0.168.0", "uvicorn==0.56.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "httpx==0.29.0"]
+data = ["pyarrow==26.0.1"]  # only to convert the 2Wiki parquet once (`proveit data2wiki`)
+
+[tool.setuptools]
+packages = ["proveit", "proveit.gateway"]
+
+[tool.setuptools.package-data]
+proveit = ["web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

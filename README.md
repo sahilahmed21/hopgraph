@@ -1,0 +1,83 @@
+# Prove It: graph vs vector RAG on MuSiQue, built on HydraDB and SelfGraph
+
+Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer multi-hop questions better than vector RAG over the same text, with the same reader LLM and the same token budget?
+
+**Short answer, measured on two benchmarks with one frozen setting:** the graph arm (dense-seeded graph expansion, DSGE) beats a strong dense baseline clearly on **2WikiMultiHopQA** (F1 +0.072, 95% CI [+0.039, +0.105]; all-gold evidence +0.141, CI [+0.109, +0.173]; 500 questions) and **does not** beat it on **MuSiQue** (F1 -0.002, CI [-0.044, +0.039]; 150 questions). A plain-dict control running the same algorithm on the same extracted facts gets the same accuracy, so the gain comes from the entity-linking data; HydraDB adds the database read, the path and sources, and about 180 ms per question. The DSGE setting was chosen on 50 MuSiQue tune questions and never tuned on 2Wiki.
+
+## Results: 2WikiMultiHopQA (500 dev questions, 1,000-token context, run once, frozen setting)
+
+| arm | EM | F1 | evidence recall | all-gold | $/question |
+|---|---|---|---|---|---|
+| closed book | 0.242 | 0.328 | 0.000 | 0.000 | 0.00004 |
+| BM25 | 0.433 | 0.486 | 0.678 | 0.377 | 0.00054 |
+| dense (strong baseline) | 0.462 | 0.528 | 0.750 | 0.484 | 0.00055 |
+| hybrid | 0.448 | 0.506 | 0.742 | 0.466 | 0.00055 |
+| **DSGE on HydraDB** | **0.528** | **0.600** | **0.827** | **0.625** | 0.00055 |
+| DSGE on plain dicts (control) | 0.524 | 0.596 | 0.827 | 0.625 | 0.00055 |
+
+496 paired questions (4 excluded: content-filter refusals). Paired vs dense: DSGE F1 +0.072 [+0.039, +0.105], all-gold +0.141 [+0.109, +0.173], EM only-DSGE-correct 54 vs only-dense 21 (McNemar p < 0.001). Hybrid is not better than dense. Questions with 4 gold paragraphs stay hard for every arm (all-gold 0.000 dense, 0.052 DSGE). Retrieval latency p50: dense 10 ms, DSGE on dicts 12.5 ms, DSGE on HydraDB 190 ms (concurrency 4; a concurrency-1 pass is not run yet). Full report: `bench/report-w2-eval-1.md`.
+
+## Results: MuSiQue (150 held-out dev questions, 1,000-token context, run once with the frozen setting)
+
+| arm | EM | F1 | evidence recall | all-gold | $/question |
+|---|---|---|---|---|---|
+| closed book | 0.067 | 0.178 | 0.000 | 0.000 | 0.00004 |
+| BM25 | 0.127 | 0.232 | 0.500 | 0.167 | 0.00050 |
+| dense (strong baseline) | 0.287 | 0.428 | 0.670 | 0.373 | 0.00051 |
+| hybrid (BM25 + dense, RRF) | 0.267 | 0.373 | 0.606 | 0.253 | 0.00051 |
+| **DSGE on HydraDB** | 0.300 | 0.425 | 0.683 | 0.413 | 0.00051 |
+| DSGE on plain dicts (control) | 0.313 | 0.440 | 0.683 | 0.413 | 0.00051 |
+
+Paired against dense (95% bootstrap CI): DSGE F1 -0.002 [-0.044, +0.039]; DSGE all-gold +0.040 [-0.020, +0.100]. DSGE on dicts: F1 +0.013 [-0.029, +0.056]. Hybrid is worse than dense (F1 -0.055, all-gold -0.120 [-0.187, -0.053]). Full table with McNemar tests and the per-hop split: `bench/report-eval-final-1.md`.
+
+Reading the table:
+- The graph arm does not beat a strong dense baseline here. The plain-dict control gets the same accuracy as the graph on HydraDB, so on this benchmark the graph store adds provenance and a path, not accuracy.
+- On the 4-hop questions all arms are near zero all-gold; extracted entities link only about a third of gold passage pairs (`docs/RESEARCH.md` section 11).
+- Tuning data (50 questions, 12 declared settings): DSGE all-gold 0.500 vs dense 0.380, F1 0.581 vs 0.516. Most of that did not carry over, which is the usual cost of choosing a setting on a small split. The setting was frozen in `bench/frozen.json` before the eval split was read and eval was run once.
+- Latency: the MuSiQue eval report's "retr p50" column mixes a live query-embedding call into whichever arm ran first (dense 1,286 ms), so do not compare arms from it. That was fixed afterwards (query embeddings are prepared before timing); the 2Wiki report has comparable numbers.
+- Cost is dominated by the reader context (about 990 tokens per question) and is identical across arms. Ingest cost: $4.71 for 3,302 paragraphs at assumed Azure prices (2.64M input and 1.69M output tokens). Prices in the tables are assumptions (`PROVEIT_PRICES`), not our Azure rates.
+
+## What is built
+
+- `proveit/gateway`: every model call goes through one gateway with a content-addressed cache, ledger, spend cap, retry with backoff, and replay mode. Replay makes reruns free and deterministic.
+- `proveit/ingest.py`: SelfGraph `insert.text` over 3,304 de-duplicated MuSiQue paragraphs with an LLM extractor; graph restored into HydraDB by replaying cached extraction.
+- `proveit/retrievers.py`, `pack.py`: BM25, dense, hybrid, closed-book; one shared token-budget packer for all arms.
+- `proveit/dsge.py`: DSGE. Top 5 dense passages are seeds; their SelfGraph `Evidence` entity mentions are read from HydraDB (one equality query per id, namespace-scoped); passages sharing an entity are boosted by seed similarity times their own similarity to the question. `lam = 0` equals dense. `HydraIndex` (HydraDB) and `DictIndex` (plain dicts) run the same algorithm on the same rows.
+- `proveit/harness.py`, `metrics.py`, `report.py`: EM/F1, evidence recall, all-gold, paired bootstrap CIs, exact McNemar, per-hop split, latency and cost per question. An error in any arm excludes the question from every arm.
+- `proveit/app.py`: demo API and page, dense RAG and DSGE side by side with path and sources.
+- The earlier entity-seeded, graph-first design is kept as a measured failure (all-gold 0.120 vs dense 0.380 on tune); see `docs/RESEARCH.md`.
+
+## Reproduce
+
+Needs Python 3.12 and HydraDB 0.5.0 (`docker compose -f deploy/docker-compose.yml up -d`, token in `deploy/token.txt`).
+
+```
+pip install -e .[dev]
+make test
+make data N_EVAL=150      # downloads MuSiQue dev, fixed seed 0, 50 tune + 150 eval
+python -m proveit data2wiki --n 500   # 2Wiki dev sample (needs pip install -e .[data])
+# graph: replay cached extraction into HydraDB (free) or run `proveit ingest` live with your keys
+make eval READER=azure:<deployment> EMBEDDER=azure:<embedding deployment> RUN_ID=main
+```
+
+`make eval` replays from `cache/` (no provider calls, a cache miss is an error); `FRESH=1 make eval ...` calls the providers. Provider env: `PROVEIT_AZURE_ENDPOINT`, `PROVEIT_AZURE_API_KEY`, `PROVEIT_AZURE_API_VERSION`, `PROVEIT_HYDRA_TOKEN`. `make tune` reruns the declared 12-setting grid on the tune split and rewrites `bench/frozen.json`. The cache and HydraDB volume are too large for git and will be published as release assets (not done yet).
+
+Not yet verified: the full `make eval` on a clean Linux machine (developed on Windows, where `make` is not installed), and the Docker deployment (`deploy/docker-compose.prod.yml`).
+
+## Honest limits
+
+- Two benchmarks, one reader model. MuSiQue has only 150 evaluation questions, so a 3-point gain cannot be detected there (minimum detectable F1 difference about 0.06); 2Wiki has 500.
+- Two paragraphs per benchmark were refused by the model's content filter during extraction, and 4 questions during answering.
+- MuSiQue test labels are hidden, so we hold out part of the dev set. MuSiQue's licence is unconfirmed.
+- LLM extraction is not deterministic; the frozen graph is the cached extraction. Two paragraphs were refused by the model's content filter and are absent from the graph (baselines still see them).
+- A graph arm can only help where extracted entities link the gold passages (about one third of pairs).
+
+## More
+
+- `docs/GTM.md`: submission status, claim audit, positioning and scripts.
+- `docs/RESEARCH.md`, `docs/ARCHITECTURE.md`: experiments and design.
+- Demo: `proveit serve` (HydraDB) or `proveit serve --snapshot results/w2-snapshot.jsonl` (plain-dict graph, no database); the page source is `proveit/web/`, and `proveit/web/theme.css` holds every colour, font and radius.
+
+## Licence
+
+MIT (see `LICENSE`).

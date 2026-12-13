@@ -1,0 +1,23 @@
+{
+  "dataset": "2WikiMultihopQA",
+  "hops": {
+    "2": 403,
+    "4": 97
+  },
+  "n_eval": 500,
+  "n_paragraphs": 3319,
+  "n_questions": 500,
+  "n_tune": 0,
+  "seed": 0,
+  "sha256": {
+    "corpus.jsonl": "6d3fdd6311a8288de967041f2202d228829ff095bb017085c89b1b1ad475f312",
+    "questions.jsonl": "32c90af1de6e48f172c5be8d16f2236f77dc5e7d73e2aca6992d74f68cd923cc"
+  },
+  "split_source": "dev",
+  "types": {
+    "bridge_comparison": 97,
+    "comparison": 114,
+    "compositional": 226,
+    "inference": 63
+  }
+}

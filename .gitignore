@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# secrets and local state
+.env
+cache/
+results/
+# raw benchmark download (licence not confirmed, do not redistribute)
+data/raw/
+# frozen benchmark text: regenerate with make data (licence unconfirmed); manifest.json holds the hashes
+data/*.jsonl
+deploy/token.txt
+deploy/.env
+data2wiki/raw/
+data2wiki/*.jsonl

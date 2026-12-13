@@ -1,0 +1,73 @@
+# Production demo host: HydraDB + API + Caddy on one small VPS. UNTESTED end to end (Docker was unavailable on the build machine).
+#
+# Setup once, from the repo root:
+#   head -c 48 /dev/urandom | base64 | tr -d '/+=\n' | head -c 43 > deploy/token.txt && chmod 644 deploy/token.txt
+#   cp deploy/env.example deploy/.env      # fill in the model keys, PROVEIT_HYDRA_TOKEN (= token.txt) and SITE_ADDRESS
+#   put cache/, data2wiki/, bench/, results/w2.ingest.sqlite and results/results.sqlite in the repo folder (release assets)
+# Start:  docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env up -d --build
+# First run only, fill the graph (about 1 hour, free from the cache): see README, Reproduce (proveit ingest --hydra-uri).
+#
+# The API and Caddy share HydraDB's network namespace: HydraDB advertises 127.0.0.1:7687 to bolt clients, which only works
+# from inside that namespace. Only ports 80 and 443 are published; HydraDB's own ports are never exposed.
+services:
+  hydradb:
+    image: ghcr.io/hydra-db/hydradb:0.5.0
+    user: "0:0"
+    restart: unless-stopped
+    environment:
+      CLOUD_PROVIDER: local
+      LOCAL_PATH: /data
+      GRAPH_NAMESPACE: local
+      GRAPH_ID: default
+      GRAPH_CELL_ID: cell-0
+      GRAPH_CELLS: cell-0
+      GRAPH_DATA_PATH: data
+      GRAPH_ALLOW_PLAINTEXT: "true"
+      GRAPH_AUTH_TOKEN_FILE: /token.txt
+      GRAPH_DATA_CACHE_BYTES: "268435456"
+      GRAPH_DATA_CACHE_DIR: /var/cache/slatedb
+      GRAPH_NODE_ID: node-0
+      GRAPH_BOLT_ADDR: 0.0.0.0:7687
+      GRAPH_ADVERTISED_BOLT_ADDR: 127.0.0.1:7687
+      GRAPH_BOLT_NODE_ADDRESSES: node-0=127.0.0.1:7687
+      GRAPH_HTTP_ADDR: 0.0.0.0:8443
+      GRAPH_ADMIN_ADDR: 0.0.0.0:9090
+      RUST_MIN_STACK: "33554432"
+      RUST_LOG: info
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - hydra-data:/data
+      - ./token.txt:/token.txt:ro
+
+  api:
+    build: ..
+    restart: unless-stopped
+    network_mode: "service:hydradb"
+    depends_on: [hydradb]
+    env_file: .env
+    volumes:
+      - ../cache:/app/cache
+      - ../data2wiki:/app/data2wiki:ro
+      - ../bench:/app/bench:ro
+      - ../results:/app/results
+    command: >
+      serve --reader ${READER} --embedder ${EMBEDDER}
+      --hydra-uri bolt://127.0.0.1:7687 --data data2wiki --namespace w2 --ingest-log results/w2.ingest.sqlite
+      --examples-split eval --outcomes-run w2-eval-1 --host 127.0.0.1 --port 8000 --behind-proxy --cap-usd 5 --rate-per-min 10
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    network_mode: "service:hydradb"
+    depends_on: [api]
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+
+volumes:
+  hydra-data:
+  caddy-data:

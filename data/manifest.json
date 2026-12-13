@@ -1,0 +1,18 @@
+{
+  "dataset": "dgslibisey/MuSiQue",
+  "hops": {
+    "2": 109,
+    "3": 56,
+    "4": 35
+  },
+  "n_eval": 150,
+  "n_paragraphs": 3304,
+  "n_questions": 200,
+  "n_tune": 50,
+  "seed": 0,
+  "sha256": {
+    "corpus.jsonl": "914908bafd461d7c1044f5e2371415a4179d235b384bbe4ed616ecbbedb49f8f",
+    "questions.jsonl": "a09f25a85662ec77a4dab3953fe748d45d564e66f3264f3d8d1b3b65bc13fd3d"
+  },
+  "split_source": "validation"
+}

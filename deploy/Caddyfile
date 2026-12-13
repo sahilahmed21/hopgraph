@@ -1,0 +1,6 @@
+# Caddy terminates HTTPS and forwards to the API. Set SITE_ADDRESS in deploy/.env to the real domain
+# (Caddy then gets a certificate itself); the default :80 serves plain HTTP for a first check by IP.
+{$SITE_ADDRESS::80} {
+	encode gzip
+	reverse_proxy 127.0.0.1:8000
+}

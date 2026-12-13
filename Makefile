@@ -1,0 +1,51 @@
+PY ?= python
+N_TUNE ?= 50
+# N_EVAL is deliberately unset: eval size is not decided yet. Run: make data N_EVAL=150
+N_EVAL ?=
+SEED ?= 0
+
+.PHONY: test data tune serve eval-2wiki serve-2wiki
+
+test:
+	$(PY) -m pytest -q
+
+data:
+	@test -n "$(N_EVAL)" || (echo "set N_EVAL, e.g. make data N_EVAL=150" && exit 2)
+	$(PY) -m proveit data --n-tune $(N_TUNE) --n-eval $(N_EVAL) --seed $(SEED)
+
+# Reproduce reported numbers offline from the cache. FRESH=1 calls the providers (needs keys and money).
+# Set READER and EMBEDDER (provider specs, e.g. gemini:<model>); models are not decided yet.
+RUN_ID ?= main
+SPLIT ?= eval
+BUDGET ?= 1000
+ARMS ?= closed,bm25,dense,hybrid,dsge,dsge-dict
+HYDRA_URI ?= bolt://127.0.0.1:7687
+# MuSiQue is the default benchmark; `make eval-2wiki` / `make serve-2wiki` switch all four to 2WikiMultiHopQA.
+DATA ?= data
+NAMESPACE ?= full
+SNAPSHOT ?= results/snapshot.jsonl
+INGEST_LOG ?= results/graph-gate.ingest.sqlite
+MODE := $(if $(FRESH),fresh,replay)
+
+.PHONY: eval recall
+recall:
+	$(PY) -m proveit recall --split $(SPLIT) --budget $(BUDGET)
+
+eval:
+	@test -n "$(READER)" || (echo "set READER, e.g. make eval READER=gemini:<model> EMBEDDER=gemini:<model>" && exit 2)
+	$(PY) -m proveit eval --split $(SPLIT) --arms $(ARMS) --reader $(READER) $(if $(EMBEDDER),--embedder $(EMBEDDER)) --budget $(BUDGET) --mode $(MODE) --run-id $(RUN_ID) --hydra-uri $(HYDRA_URI) --data $(DATA) --namespace $(NAMESPACE) --snapshot $(SNAPSHOT)
+
+# Declared DSGE grid on the tune split, graph read from HydraDB. Writes bench/frozen.json and bench/tune-grid.md.
+tune:
+	$(PY) -m proveit tune --embedder $(EMBEDDER) --hydra-uri $(HYDRA_URI)
+
+serve:
+	$(PY) -m proveit serve --reader $(READER) --embedder $(EMBEDDER) --hydra-uri $(HYDRA_URI) --data $(DATA) --namespace $(NAMESPACE) --ingest-log $(INGEST_LOG) $(SERVE_ARGS)
+
+# 2WikiMultiHopQA: 500 dev questions in split eval, graph in HydraDB namespace w2, frozen setting from MuSiQue tune.
+W2 = DATA=data2wiki NAMESPACE=w2 SNAPSHOT=results/w2-snapshot.jsonl INGEST_LOG=results/w2.ingest.sqlite
+eval-2wiki:
+	$(MAKE) eval $(W2) SPLIT=eval RUN_ID=w2-eval
+
+serve-2wiki:
+	$(MAKE) serve $(W2) SERVE_ARGS="--examples-split eval --outcomes-run w2-eval-1"
