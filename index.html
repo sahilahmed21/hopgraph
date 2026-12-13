@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HopGraph: screen the person, find the relatives, show the source</title>
+<meta name="description" content="Relatives screening and multi-hop questions on a HydraDB graph. Every relative comes with the relation and the source paragraph. Measured against vector RAG on 2WikiMultiHopQA; every number reruns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/theme.css">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <b>HopGraph</b>
+  <a href="#try">Screen</a><a href="#ask">Ask</a><a href="#evidence">Results</a><a href="#how">How it works</a><a href="#fit">Who it fits</a><a href="#reproduce">Reproduce</a>
+</div></nav>
+
+<main>
+<section id="try"><div class="wrap">
+  <h1>Screen the person. Find the relatives. Show the source for every hop.</h1>
+  <p class="lede">A check on a politically exposed person also covers their family and close associates (FATF Recommendation 12). Vector search finds the person's page and misses the relative's page, because the two look nothing alike. HopGraph follows the links through a graph in HydraDB and cites the paragraph behind every hop.</p>
+  <p class="muted small" id="headline"></p>
+  <div id="screen-box">
+    <form id="sf">
+      <input id="sq" maxlength="100" autocomplete="off" aria-label="Person to screen" placeholder="A person from the demo's 3,300 Wikipedia paragraphs" autofocus>
+      <button class="btn" id="sgo">Screen</button>
+    </form>
+    <div class="chips" id="sex" aria-label="Example people"></div>
+    <p id="sstatus" class="status" role="status" aria-live="polite"></p>
+    <div id="sres"></div>
+    <p class="muted small">Relations are read from what the extractor wrote ("child of", "married to"), and the role follows the edge direction. Against 2Wiki's gold triples that role was right for 92 of 93 linked fathers, 29 of 29 mothers and 30 of 30 spouses on the first sample (<code>bench/role-check-w2.md</code>). A link is confirmed when one cited paragraph names both people: across 300 randomly chosen people, 74% of direct links are (<code>bench/screen-stats.md</code>). The rest are often name variants or two people merged into one node, so they are flagged for a human to check.</p>
+  </div>
+</div></section>
+
+<section id="ask"><div class="wrap">
+  <h2>Ask a question that spans several documents</h2>
+  <p class="lede">The same graph answers open questions. Vector RAG and graph retrieval run side by side on the same passages, the same reader model and the same 1,000-token budget.</p>
+  <form id="f">
+    <input id="q" maxlength="300" autocomplete="off" aria-label="Your question" placeholder="Ask about the 3,300 Wikipedia paragraphs in this demo">
+    <button class="btn" id="go">Ask</button>
+  </form>
+  <div class="chips" id="examples" aria-label="Example questions"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div class="cols">
+    <div class="card" id="rag"><h3>Vector RAG</h3><div class="sub">Closest passages by meaning only</div><div class="empty">Ask a question to see the passages vector search picks.</div></div>
+    <div class="card graph" id="graph"><h3>Graph retrieval</h3><div class="sub" id="graphsub">Closest passages, then passages linked through shared entities</div><div class="empty">The same question, plus the links the graph followed.</div></div>
+  </div>
+  <p class="muted small">The cost shown is for both answers together.</p>
+</div></section>
+
+<section id="evidence"><div class="wrap">
+  <h2>Does it beat vector RAG?</h2>
+  <div class="verdict" id="verdict"></div>
+  <div class="tabs" role="group" aria-label="Benchmark"><button type="button" data-b="2wiki" aria-pressed="true">2WikiMultiHopQA</button><button type="button" data-b="musique" aria-pressed="false">MuSiQue</button></div>
+  <div class="two">
+    <div><h3>Answer F1</h3><div class="bars" id="bars-f1"></div></div>
+    <div><h3>All needed paragraphs retrieved</h3><div class="bars" id="bars-ag"></div></div>
+  </div>
+  <h3>Against the vector baseline (paired, 95% confidence interval)</h3>
+  <div class="scroll"><table id="paired"></table></div>
+  <h3 style="margin-top:22px">All measurements</h3>
+  <div class="scroll"><table id="arms"></table></div>
+  <div id="hops-wrap"><h3 style="margin-top:22px">By number of hops</h3><div class="scroll"><table id="hops"></table></div></div>
+  <p class="muted small" style="margin-top:14px" id="evnote"></p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How a question travels</h2>
+  <ol class="steps">
+    <li><b>Find seeds</b>The 5 passages closest to the question by meaning.</li>
+    <li><b>Read the links</b>The entities those passages mention are read from the graph in HydraDB.</li>
+    <li><b>Follow them</b>Other passages that mention the same entities are scored by how close they are to the question.</li>
+    <li><b>Answer</b>The best passages that fit in 1,000 tokens go to the same reader model as the baseline.</li>
+  </ol>
+  <p>Each added passage carries the entity that led to it, so you can see why it was included. That is the chain drawn in the demo above.</p>
+</div></section>
+
+<section id="fit"><div class="wrap">
+  <h2>Who it fits</h2>
+  <div class="grid3">
+    <div class="card plain"><h3>Compliance and KYC teams</h3><p>Enhanced due diligence on a politically exposed person means finding relatives and close associates across many documents. Each relative here comes with the relation and the source paragraph, so a reviewer checks a source instead of trusting a summary.</p></div>
+    <div class="card plain"><h3>Teams that must show their sources</h3><p>Every answer lists the passages used and the link that brought each one in, which suits review, audit and legal work.</p></div>
+    <div class="card plain"><h3>Teams already running vector RAG</h3><p>Same reader, same prompt size and the same cost per question. Retrieval adds about 150 ms on HydraDB, one query at a time.</p></div>
+  </div>
+  <h3 style="margin-top:26px">What it costs, measured</h3>
+  <div class="scroll"><table>
+    <tr><th>Item</th><th>Vector RAG</th><th>Graph retrieval</th></tr>
+    <tr><td>Reader cost per question</td><td>$0.00055</td><td>$0.00055</td></tr>
+    <tr><td>Retrieval time, median</td><td>10 ms</td><td>162 ms on HydraDB, 12 ms on plain dicts (one query at a time)</td></tr>
+    <tr><td>One-time graph build</td><td>none</td><td>$4.48 for 3,317 paragraphs (about $1.35 per 1,000)</td></tr>
+  </table></div>
+  <p class="muted small">Prices are our assumptions for the model calls, not the provider's rates. Wikipedia stands in for a firm's own files: we have not tested this on a customer's documents.</p>
+</div></section>
+
+<section id="reproduce"><div class="wrap">
+  <h2>Rerun every number</h2>
+  <p>The benchmark harness is in the repository. Model responses are cached, so a rerun is free and gives the same numbers.</p>
+<pre>pip install -e .[dev]
+make test
+python -m proveit data2wiki --n 500
+make eval-2wiki READER=azure:&lt;deployment&gt; EMBEDDER=azure:&lt;embedding deployment&gt;</pre>
+  <p class="muted small">The graph arm was tuned on 50 MuSiQue questions, frozen, and run once on each benchmark's held-out questions.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <b>Limits we know about</b>
+  <ul>
+    <li>On MuSiQue the graph does not beat vector RAG, and on 2Wiki's comparison questions ("who lived longer") it is slightly worse.</li>
+    <li>It finds the needed sources far more often; the reader still makes mistakes on two-step family reasoning, so answer F1 gains are smaller than the source gains.</li>
+    <li>Of 2Wiki's gold family links, about 66 to 78 percent are in the graph as an edge we can name a role for (<code>bench/coverage-w2.md</code>, <code>bench/role-check-w2.md</code>). Screening misses the rest.</li>
+    <li>Questions that need four hops stay hard for every method.</li>
+    <li>One reader model, two benchmarks, 500 and 150 questions. A few paragraphs and questions were refused by the model provider's content filter and are excluded.</li>
+  </ul>
+</div></footer>
+<script src="static/app.js"></script>
+</body>
+</html>

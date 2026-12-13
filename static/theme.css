@@ -1,0 +1,28 @@
+/* Taste lives here and only here. Dealt with design-taste-frontend: kind software, palette
+   graphite-safety-orange, type pairing funnel (Funnel Display / Funnel Sans / DM Mono), radius sharp.
+   style.css uses only these variables and never a literal colour, font or radius. */
+:root {
+  --bg: #18191b;
+  --surface: #222427;
+  --surface-2: #2b2d31;
+  --ink: #eff0f1;
+  --ink-2: #9c9ea3;
+  --line: #36383d;
+  --accent: #ff4a1f;        /* the graph side: added passages, chain, primary buttons */
+  --accent-ink: #18191b;
+  --good: #ff4a1f;          /* passages the graph added */
+  --good-bg: rgba(255, 74, 31, 0.14);
+  --bad: #ff8f7a;
+  --mark: #6b3a12;          /* answer highlight in passages */
+
+  --font-display: "Funnel Display", system-ui, sans-serif;
+  --font-body: "Funnel Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+
+  --radius: 3px;
+  --radius-sm: 2px;
+  --measure: 68ch;
+  --page: 1120px;
+}
