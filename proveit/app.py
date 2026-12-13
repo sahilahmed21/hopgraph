@@ -115,8 +115,13 @@ class RateLimit:
         return True
 
 
-def create_app(svc: Service, rate_per_min: int = 10) -> FastAPI:
+def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ...] = ()) -> FastAPI:
     app = FastAPI(title="Prove It demo", docs_url=None, redoc_url=None)
+    if cors_origins:  # the static site (GitHub Pages) calls this server for live questions; only that origin may
+        from fastapi.middleware.cors import CORSMiddleware
+
+        app.add_middleware(CORSMiddleware, allow_origins=list(cors_origins), allow_methods=["GET", "POST"],
+                           allow_headers=["content-type"])
     limiter = RateLimit(rate_per_min)
 
     @app.post("/api/ask")

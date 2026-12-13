@@ -84,7 +84,7 @@ def test_examples_and_health_and_page():
     assert c.get("/api/meta").json()["backend"] == "unknown"
     page = c.get("/")
     assert page.status_code == 200 and "text/html" in page.headers["content-type"]
-    assert "/static/app.js" in page.text and "/static/theme.css" in page.text
+    assert "\"static/app.js\"" in page.text and "\"static/theme.css\"" in page.text
     assert "/api/ask" in c.get("/static/app.js").text
     assert c.get("/static/theme.css").status_code == 200
 

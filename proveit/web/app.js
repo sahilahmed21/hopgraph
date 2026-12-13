@@ -10,6 +10,11 @@ const sign = (x) => (x > 0 ? '+' : '') + x.toFixed(3);
 
 let META = { backend: 'unknown' };
 let RESULTS = null;
+// Where answers come from. Served by `proveit serve`: the same origin (API = ''). Static export (GitHub Pages):
+// config.json holds recorded answers for the sample questions and the live server's URL, used only while it answers.
+let API = '';        // base URL for live questions; null when no live server is reachable
+let CFG = null;      // static export config, null when served live
+const withTimeout = (ms) => { const c = new AbortController(); setTimeout(() => c.abort(), ms); return c.signal; };
 
 // ---------- demo ----------
 function highlight(text, answer) {
@@ -99,11 +104,25 @@ function paint(id, title, sub, d, isGraph) {
   });
 }
 
+function show(j) {
+  paint('rag', 'Vector RAG', 'Closest passages by meaning only', j.rag, false);
+  paint('graph', 'Graph retrieval', $('graphsub').textContent, j.graph, true);
+}
+
 async function ask(question) {
   const st = $('status'), go = $('go');
+  const rec = CFG && CFG.answers[question.trim()];
+  if (rec && API === null) {
+    st.className = ''; st.textContent = 'Recorded answer from the live demo (' + CFG.exported_at + ', commit ' + CFG.git_sha + '). Cost when recorded: $' + rec.cost_usd;
+    show(rec); return;
+  }
+  if (API === null) {
+    st.className = 'err'; st.textContent = 'Live questions are offline right now: the demo server runs on the author\'s machine. The sample questions above replay real recorded answers.';
+    return;
+  }
   st.className = ''; st.textContent = 'Finding passages and answering (both sides run at once)…'; go.disabled = true;
   try {
-    const r = await fetch('/api/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ question }) });
+    const r = await fetch(API + '/api/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ question }) });
     if (!r.ok) {
       const j = await r.json().catch(() => ({}));
       st.className = 'err';
@@ -113,8 +132,7 @@ async function ask(question) {
     const j = await r.json();
     if (j.rag.error && j.graph.error) { st.className = 'err'; st.textContent = 'Both retrievers failed: ' + j.graph.error; return; }
     st.textContent = 'Cost of this question, both answers: $' + j.cost_usd + (j.cost_usd === 0 ? ' (served from cache)' : '');
-    paint('rag', 'Vector RAG', 'Closest passages by meaning only', j.rag, false);
-    paint('graph', 'Graph retrieval', $('graphsub').textContent, j.graph, true);
+    show(j);
   } catch (e) {
     st.className = 'err'; st.textContent = 'Could not reach the server. Check your connection and try again.';
   } finally { go.disabled = false; }
@@ -122,7 +140,7 @@ async function ask(question) {
 
 $('f').addEventListener('submit', (e) => { e.preventDefault(); ask($('q').value); });
 
-fetch('/api/examples').then((r) => r.json()).then((xs) => {
+function examples(xs) {
   const host = $('examples');
   let group = null, box = host;
   xs.forEach((x) => {
@@ -135,14 +153,31 @@ fetch('/api/examples').then((r) => r.json()).then((xs) => {
     b.onclick = () => { $('q').value = x.question; ask(x.question); };
     box.append(b);
   });
-});
+}
 
-fetch('/api/meta').then((r) => r.json()).then((m) => {
+function meta(m) {
   META = m;
   $('graphsub').textContent = m.backend === 'hydradb'
     ? 'Closest passages, then passages linked through shared entities read from HydraDB'
     : 'Closest passages, then passages linked through shared entities (local preview on plain dicts, same algorithm)';
   const sub = document.querySelector('#graph .sub'); if (sub) sub.textContent = $('graphsub').textContent;
+}
+
+// config.json exists only in the static export; on the live server it is a 404 and the page talks to its own origin.
+fetch('config.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then(async (cfg) => {
+  if (!cfg) {
+    fetch('/api/examples').then((r) => r.json()).then(examples);
+    fetch('/api/meta').then((r) => r.json()).then(meta);
+    return;
+  }
+  CFG = cfg; API = null;
+  examples(cfg.examples); meta(cfg.meta);
+  if (!cfg.live_api) return;
+  try {
+    const r = await fetch(cfg.live_api + '/api/meta', { signal: withTimeout(4000) });
+    if (r.ok) { API = cfg.live_api; meta(await r.json()); }
+  } catch (e) { /* live server off: replay only */ }
+  $('status').textContent = API === null ? 'Live server offline: sample questions replay recorded answers.' : 'Live server online: ask anything.';
 });
 
 // ---------- evidence ----------
@@ -181,7 +216,7 @@ function showBench(key) {
   $('evnote').textContent = b.questions + ' questions' + (b.paired !== b.questions ? ' (' + b.paired + ' paired; the rest hit a content filter)' : '') + ', one run. EM is exact match; all-gold counts a question only when every needed paragraph was retrieved.';
 }
 
-fetch('/static/results.json').then((r) => r.json()).then((j) => {
+fetch('static/results.json').then((r) => r.json()).then((j) => {
   RESULTS = j;
   const w = j.benchmarks['2wiki'], d = w.arms.find((a) => a.id === 'dense'), g = w.arms.find((a) => a.hero);
   $('headline').textContent = `On ${w.title}, the graph found every needed paragraph for ${(g.allgold * 100).toFixed(1)}% of questions, against ${(d.allgold * 100).toFixed(1)}% for vector RAG (${w.paired} questions).`;

@@ -107,9 +107,14 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--cap-usd", type=float, default=5.0, help="hard spend cap for the public demo")
     v.add_argument("--rate-per-min", type=int, default=10)
     v.add_argument("--behind-proxy", action="store_true", help="trust X-Forwarded-For (per-visitor rate limit behind Caddy); only when the app port is reachable by the proxy alone")
+    v.add_argument("--cors-origin", action="append", default=[], help="origin allowed to call the API, e.g. https://<user>.github.io (repeatable)")
     v.add_argument("--outcomes-run", help="eval run id in results/results.sqlite: sample questions are real graph-won / vector-won outcomes")
     v.add_argument("--results-db", default="results/results.sqlite")
     v.add_argument("--examples-split", default="tune", help="split the sample questions come from; falls back to all questions")
+    x = sub.add_parser("export-static", help="static site for GitHub Pages: the page plus recorded answers to the sample questions, read from a running `serve`")
+    x.add_argument("--from", dest="src", default="http://127.0.0.1:8077", help="running demo server to record from")
+    x.add_argument("--out", type=Path, default=Path("site"))
+    x.add_argument("--live-api", default=None, help="public URL of the live server the page should try; omit for replay only")
     w = sub.add_parser("data2wiki", help="freeze a fixed-seed 2WikiMultihopQA dev sample (all split=eval, no tuning on it)")
     w.add_argument("--raw", type=Path, default=Path("data2wiki/raw/dev.jsonl"))
     w.add_argument("--out", type=Path, default=Path("data2wiki"))
@@ -117,7 +122,11 @@ def main(argv: list[str] | None = None) -> int:
     w.add_argument("--seed", type=int, default=0)
     w.add_argument("--exclude", type=Path, nargs="*", default=[], help="questions.jsonl of earlier samples; their ids are not drawn")
     a = ap.parse_args(argv)
-    if a.cmd == "data2wiki":
+    if a.cmd == "export-static":
+        from .export import export_static
+
+        print(json.dumps(export_static(a.src, a.out, a.live_api), indent=2))
+    elif a.cmd == "data2wiki":
         from .data_2wiki import make_data as make_2wiki
 
         print(json.dumps(make_2wiki(a.raw, a.out, a.n, a.seed, a.exclude), indent=2))
@@ -378,7 +387,7 @@ async def _serve(a) -> None:
         graph = DSGE(dn, index, seeds=fz["seeds"], lam=fz["lam"], hub_cap=fz["hub_cap"])
         svc = Service(dn, graph, gw, reader=make_provider(a.reader, prices), corpus={c["pid"]: c for c in corpus},
                       examples=examples, budget=fz["budget"], backend=backend, chain=chain)
-        await uvicorn.Server(uvicorn.Config(create_app(svc, a.rate_per_min), host=a.host, port=a.port, log_level="info",
+        await uvicorn.Server(uvicorn.Config(create_app(svc, a.rate_per_min, tuple(a.cors_origin)), host=a.host, port=a.port, log_level="info",
                                         proxy_headers=a.behind_proxy, forwarded_allow_ips="*" if a.behind_proxy else None)).serve()
 
     if a.snapshot:
