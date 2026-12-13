@@ -70,6 +70,21 @@ Reading the table:
 - `proveit/app.py`: demo API and page, dense RAG and DSGE side by side with path and sources.
 - The earlier entity-seeded, graph-first design is kept as a measured failure (all-gold 0.120 vs dense 0.380 on tune); see `docs/RESEARCH.md`.
 
+## Use it in your RAG stack
+
+`proveit serve` exposes the graph retrieval as JSON, so you can keep your own reader model. `POST /api/retrieve` runs the frozen method (5 dense seeds, graph expansion on HydraDB, 1,000-token pack) and returns the passages and why each was picked. It makes no reader call; the only model call is the query embedding.
+
+```python
+import requests
+r = requests.post("http://127.0.0.1:8077/api/retrieve", json={"question": "Where was the father of Dionysius Vossius born?"}).json()
+context = "\n\n".join(p["text"] for p in r["passages"])          # feed this to your own model
+for p in r["passages"]:
+    print(p["title"], "<-", p["why"])                              # "graph: seed ... -person:gerardus-vossius-> ..." or "dense"
+print(r["chain"]["paths"][0])                                      # HydraDB algo.MSpaths: Dionysius Vossius -CHILD_OF-> Gerardus Vossius
+```
+
+`POST /api/screen` with `{"name": "Selim II"}` returns a person's relatives (1 and 2 hops): role, path, the cited paragraphs and whether one of them names both people. It reads HydraDB only and costs nothing. `scripts/serve_demo.sh` starts both exactly as deployed.
+
 ## Reproduce
 
 Needs Python 3.12 and HydraDB 0.5.0 (`docker compose -f deploy/docker-compose.yml up -d`, token in `deploy/token.txt`).
