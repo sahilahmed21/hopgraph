@@ -60,9 +60,11 @@ python -m proveit data2wiki --n 500   # 2Wiki dev sample (needs pip install -e .
 make eval READER=azure:<deployment> EMBEDDER=azure:<embedding deployment> RUN_ID=main
 ```
 
-`make eval` replays from `cache/` (no provider calls, a cache miss is an error); `FRESH=1 make eval ...` calls the providers. Provider env: `PROVEIT_AZURE_ENDPOINT`, `PROVEIT_AZURE_API_KEY`, `PROVEIT_AZURE_API_VERSION`, `PROVEIT_HYDRA_TOKEN`. `make tune` reruns the declared 12-setting grid on the tune split and rewrites `bench/frozen.json`. The cache and HydraDB volume are too large for git and will be published as release assets (not done yet).
+`make eval` replays from `cache/` (no provider calls, a cache miss is an error); `FRESH=1 make eval ...` calls the providers. Provider env: `PROVEIT_AZURE_ENDPOINT`, `PROVEIT_AZURE_API_KEY`, `PROVEIT_AZURE_API_VERSION`, `PROVEIT_HYDRA_TOKEN`. `make tune` reruns the declared 12-setting grid on the tune split and rewrites `bench/frozen.json`.
 
-Not yet verified: the full `make eval` on a clean Linux machine (developed on Windows, where `make` is not installed), and the Docker deployment (`deploy/docker-compose.prod.yml`).
+**Verified on a clean machine by CI** (`.github/workflows/ci.yml`, every push): it downloads release `replay-v1` (73 MB: the cache entries both reported runs use, and the Evidence snapshots), checks SHA256, rebuilds both benchmark samples from the public datasets and checks their hashes against the committed manifests, replays every arm except the HydraDB one offline, and fails if any EM, F1, recall or all-gold number differs from `bench/report-w2-eval-1-replay.md` or `bench/report-eval-final-2.md`. The HydraDB arm needs the database volume; its answers are identical to the plain-dict control's in both reports, because both indexes return the same rows.
+
+Not yet verified: the Docker deployment (`deploy/docker-compose.prod.yml`).
 
 ## Honest limits
 
