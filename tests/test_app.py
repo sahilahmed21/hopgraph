@@ -157,3 +157,12 @@ def test_outcome_examples_picks_first_by_id_and_counts(tmp_path):
     ex = outcome_examples(db, "r", qs, n=2)
     assert [e["id"] for e in ex] == ["q1", "q3", "q2"]
     assert ex[0]["total"] == 3 and ex[0]["group"].startswith("graph right") and ex[2]["total"] == 1
+
+
+def test_outcome_examples_missing_or_empty_db_falls_back(tmp_path):
+    from proveit.app import outcome_examples
+
+    assert outcome_examples(str(tmp_path / "nope.sqlite"), "r", []) == []
+    import sqlite3
+    sqlite3.connect(tmp_path / "empty.sqlite").close()
+    assert outcome_examples(str(tmp_path / "empty.sqlite"), "r", []) == []

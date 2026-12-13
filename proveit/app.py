@@ -37,7 +37,12 @@ def outcome_examples(db: str, run_id: str, questions: list[dict], n: int = 4, gr
     exact match and the baseline did not, and the first n where it was the other way round. `total` is the full count."""
     import sqlite3
 
-    rows = sqlite3.connect(db).execute("select qid, arm, em, error from answers where run_id=? and arm in (?,?)", (run_id, graph, base)).fetchall()
+    if not Path(db).exists():  # results are not in git: a fresh checkout falls back to plain sample questions
+        return []
+    try:
+        rows = sqlite3.connect(db).execute("select qid, arm, em, error from answers where run_id=? and arm in (?,?)", (run_id, graph, base)).fetchall()
+    except sqlite3.Error:
+        return []
     by: dict[str, dict] = {}
     for qid, arm, em, err in rows:
         by.setdefault(qid, {})[arm] = None if err else em
