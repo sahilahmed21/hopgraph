@@ -63,26 +63,37 @@ class Ask(BaseModel):
 
 class Service:
     def __init__(self, rag: Any, graph: Any, gateway: Any, *, reader: Any, corpus: dict[str, dict],
-                 examples: list[dict], budget: int = 1000, backend: str = "unknown"):
+                 examples: list[dict], budget: int = 1000, backend: str = "unknown", chain: Any = None):
         self.rag, self.graph, self.gw, self.reader = rag, graph, gateway, reader
         self.corpus, self.examples, self.budget, self.backend = corpus, examples, budget, backend
+        self.chain = chain  # ChainExplainer (HydraDB only): display-only evidence chain for the graph side
 
     async def _side(self, arm: Any, question: str) -> tuple[dict, float]:
+        chain = None
         try:
             ctx = await arm.retrieve(question, self.budget)
+            if self.chain is not None and arm is self.graph:  # runs alongside the reader call, never affects the answer
+                chain = asyncio.create_task(self.chain.explain(list(ctx.pids), question))
             system, user = build_prompt(ctx, question)
             r = await self.gw.chat_full(self.reader, system, user, temperature=0.0)
         except BudgetExceeded:
+            if chain:
+                chain.cancel()
             raise
         except Exception as e:  # noqa: BLE001 - one side failing must not hide the other side's answer
+            if chain:
+                chain.cancel()
             return {"error": f"{type(e).__name__}: {e}"[:300]}, 0.0
-        return {
+        out = {
             "answer": r["text"].strip(),
             "passages": [{"pid": p.pid, "title": self.corpus.get(p.pid, {}).get("title", ""), "text": p.text,
                           "why": p.why} for p in ctx.passages],
             "path": ctx.trace.get("path", []),
             "retrieval_ms": round(ctx.latency_ms, 1), "reader_ms": round(r["ms"], 1),
-        }, r["usd"]
+        }
+        if chain:
+            out["chain"] = await chain
+        return out, r["usd"]
 
     async def ask(self, question: str) -> dict:
         (rag, c1), (graph, c2) = await asyncio.gather(self._side(self.rag, question), self._side(self.graph, question))
@@ -129,7 +140,7 @@ def create_app(svc: Service, rate_per_min: int = 10) -> FastAPI:
 
     @app.get("/api/meta")
     async def meta():
-        return {"backend": svc.backend, "passages": len(svc.corpus)}
+        return {"backend": svc.backend, "passages": len(svc.corpus), "chain": svc.chain is not None}
 
     @app.get("/")
     async def page():

@@ -374,10 +374,10 @@ async def _serve(a) -> None:
     fz = json.loads(a.frozen.read_text(encoding="utf-8"))
     gw = Gateway(cache_dir=a.cache, ledger=Ledger(a.ledger), run_id="demo", mode="live", cap_usd=a.cap_usd, concurrency=4)
     dn = await Dense.build(corpus, gw, make_provider(a.embedder, prices))
-    async def run(index, backend: str) -> None:
+    async def run(index, backend: str, chain=None) -> None:
         graph = DSGE(dn, index, seeds=fz["seeds"], lam=fz["lam"], hub_cap=fz["hub_cap"])
         svc = Service(dn, graph, gw, reader=make_provider(a.reader, prices), corpus={c["pid"]: c for c in corpus},
-                      examples=examples, budget=fz["budget"], backend=backend)
+                      examples=examples, budget=fz["budget"], backend=backend, chain=chain)
         await uvicorn.Server(uvicorn.Config(create_app(svc, a.rate_per_min), host=a.host, port=a.port, log_level="info",
                                         proxy_headers=a.behind_proxy, forwarded_allow_ips="*" if a.behind_proxy else None)).serve()
 
@@ -388,7 +388,10 @@ async def _serve(a) -> None:
     if not a.hydra_uri:
         raise SystemExit("serve needs --hydra-uri or --snapshot")
     async with SelfGraph(store=HydraDBStore(a.hydra_uri, auth=os.environ["PROVEIT_HYDRA_TOKEN"]), namespace=a.namespace) as sg:
-        await run(HydraIndex(sg.run_cypher, a.namespace), "hydradb")
+        from .chain import ChainExplainer
+
+        index = HydraIndex(sg.run_cypher, a.namespace)
+        await run(index, "hydradb", ChainExplainer(sg.run_cypher, index, a.namespace))
 
 
 async def _tune(a) -> str:

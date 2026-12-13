@@ -58,6 +58,27 @@ function chain(d) {
   return svg;
 }
 
+// Relation paths HydraDB found between the entities the packed passages share (display only, never used for ranking).
+function relpaths(c) {
+  const box = el('div', 'rels');
+  const head = el('div', 'rels-h', 'How the passages connect: ' + c.paths.length + ' relation path' + (c.paths.length === 1 ? '' : 's') + ' from HydraDB (algo.MSpaths, ' + c.ms + ' ms)');
+  const list = el('ol', 'rel-list');
+  c.paths.slice(0, 5).forEach((p) => {
+    const li = el('li');
+    p.nodes.forEach((n, i) => {
+      if (i) {
+        const r = p.rels[i - 1], fwd = r.from === p.nodes[i - 1].sid;
+        li.append(el('span', 'rel', (fwd ? '' : '← ') + r.type.toLowerCase().replace(/_/g, ' ') + (fwd ? ' →' : '')));
+      }
+      li.append(el('span', 'ent', n.name));
+    });
+    list.append(li);
+  });
+  box.append(head, list);
+  if (c.paths.length > 5) box.append(el('div', 'rels-more', (c.paths.length - 5) + ' more not shown'));
+  return box;
+}
+
 function paint(id, title, sub, d, isGraph) {
   const c = $(id);
   c.replaceChildren(el('h3', '', title), el('div', 'sub', sub));
@@ -68,6 +89,7 @@ function paint(id, title, sub, d, isGraph) {
   if (isGraph && added.size) chips.append(el('span', 'chip add', added.size + ' added through the graph'));
   c.append(el('div', 'answer', d.answer), chips);
   if (d.passages.length) c.append(chain(d));
+  if (isGraph && d.chain && d.chain.paths.length) c.append(relpaths(d.chain));
   d.passages.forEach((p) => {
     const row = el('div', 'p');
     const h = el('b', '', p.title || p.pid);
