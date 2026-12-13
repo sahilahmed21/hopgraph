@@ -49,3 +49,8 @@ eval-2wiki:
 
 serve-2wiki:
 	$(MAKE) serve $(W2) SERVE_ARGS="--examples-split eval --results-db results/replay.sqlite --outcomes-run w2-eval-1-replay"
+
+# Retrieval latency under load: replay w2-eval-1 against HydraDB at 1, 4, 8 and 16 questions in flight (bench/load.md).
+load:
+	for c in 1 4 8 16; do $(PY) -m proveit eval --split eval --arms dense,dsge --reader $(READER) --embedder $(EMBEDDER) --budget 1000 --mode replay --run-id w2-load-c$$c --concurrency $$c --hydra-uri $(HYDRA_URI) --data data2wiki --namespace w2 --snapshot results/w2-snapshot.jsonl --results results/latency.sqlite --reference dense; done
+	$(PY) scripts/load_table.py results/latency.sqlite w2-load-c1 w2-load-c4 w2-load-c8 w2-load-c16

@@ -53,3 +53,9 @@ jobs:
           python -m proveit eval --split eval --data data2wiki-c --arms dense --reader $READER --embedder $EMBEDDER --budget 3000 --mode replay --run-id ci-w3k --reference dense --namespace w3 --snapshot results/w3-snapshot.jsonl
       - name: Compare with the committed reports
         run: python scripts/check_replay.py results/report-ci-w2.md bench/report-w2-eval-1-replay.md results/report-ci-mu.md bench/report-eval-final-2.md results/report-ci-w3.md bench/report-w3-eval-2.md results/report-ci-w3k.md bench/report-w3-dense3k-1.md
+      - name: Check the by-type slices and the gold-edge coverage
+        run: |
+          python scripts/by_type.py results/results.sqlite ci-w2 data2wiki/questions.jsonl dsge-dict | tail -n +2 | diff - <(tail -n +2 bench/by-type-w2.md)
+          python scripts/by_type.py results/results.sqlite ci-w3 data2wiki-c/questions.jsonl dsge-dict | tail -n +2 | diff - <(tail -n +2 bench/by-type-w3.md)
+          python scripts/coverage.py results/w2-snapshot.jsonl data2wiki/questions.jsonl data2wiki/raw/dev.parquet | diff - bench/coverage-w2.md
+          python scripts/coverage.py results/w3-snapshot.jsonl data2wiki-c/questions.jsonl data2wiki/raw/dev.parquet | diff - bench/coverage-w3.md

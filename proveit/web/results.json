@@ -65,7 +65,7 @@
         },
         {
           "id": "dsge-dict",
-          "label": "Graph on plain dicts (control)",
+          "label": "Same graph in memory (check)",
           "em": 0.52,
           "f1": 0.591,
           "recall": 0.827,
@@ -136,7 +136,7 @@
       "title": "MuSiQue",
       "questions": 150,
       "paired": 150,
-      "summary": "No significant gain. Graph F1 is level with the dense baseline (+0.014, CI crosses zero), and the plain-dict control matches HydraDB exactly.",
+      "summary": "No significant gain. Graph F1 is level with the dense baseline (+0.014, CI crosses zero), and the in-memory copy of the graph matches HydraDB exactly.",
       "arms": [
         {
           "id": "closed",
@@ -186,7 +186,7 @@
         },
         {
           "id": "dsge-dict",
-          "label": "Graph on plain dicts (control)",
+          "label": "Same graph in memory (check)",
           "em": 0.313,
           "f1": 0.442,
           "recall": 0.683,

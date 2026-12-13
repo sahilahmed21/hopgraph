@@ -13,7 +13,7 @@ Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer
 | dense (strong baseline) | 0.460 | 0.528 | 0.750 | 0.484 | 0.00055 |
 | hybrid | 0.448 | 0.506 | 0.742 | 0.466 | 0.00055 |
 | **DSGE on HydraDB** | **0.520** | **0.591** | **0.827** | **0.625** | 0.00055 |
-| DSGE on plain dicts (control) | 0.520 | 0.591 | 0.827 | 0.625 | 0.00055 |
+| DSGE, same graph in memory (check) | 0.520 | 0.591 | 0.827 | 0.625 | 0.00055 |
 
 496 paired questions (4 excluded: content-filter refusals). Paired vs dense: DSGE F1 +0.063 [+0.032, +0.095], all-gold +0.141 [+0.109, +0.173], EM only-DSGE-correct 49 vs only-dense 19 (McNemar p < 0.001). Hybrid is not better than dense. Questions with 4 gold paragraphs stay hard for every arm (all-gold 0.000 dense, 0.052 DSGE). Retrieval latency, one query at a time (`bench/report-w2-latency-c1.md`, a replay at `--concurrency 1`, same accuracy): p50 dense 9.8 ms, DSGE on dicts 12.4 ms, DSGE on HydraDB 162 ms (p90 249 ms, p99 441 ms). At concurrency 4 the HydraDB p50 was 190 ms on the w2 graph and 618 ms on the fresh w3 container, so HydraDB latency grows under concurrent load. Accuracy is from `bench/report-w2-eval-1-replay.md`: run `w2-eval-1` rescored from the cache, which `make eval` reproduces exactly. The live report `bench/report-w2-eval-1.md` (latency and cost) shows slightly higher F1 (0.600) because of a harness bug, since fixed: when two arms sent the same prompt at the same moment, each was scored on its own reply but the cache kept one, so 18 of 2,480 answers did not replay.
 
@@ -29,7 +29,7 @@ To check that the 2Wiki result is not a property of one sample, we wrote `bench/
 
 - DSGE vs dense at equal tokens: F1 **+0.071** [+0.039, +0.106], all-gold **+0.136** [+0.104, +0.170], EM 54 vs 27 (p = 0.004). This replicates the first sample.
 - DSGE at 1,000 tokens vs dense at 3,000: F1 **+0.036** [+0.005, +0.068]; all-gold +0.028 [-0.006, +0.062]. **Giving vector search three times the context, at about three times the reader cost, still does not reach the graph.**
-- The plain-dict control is identical to HydraDB on every question again.
+- The in-memory copy of the graph returns the same passages and answers as HydraDB on every question again, so HydraDB serves the graph correctly.
 - Reports: `bench/report-w3-eval-2.md`, `bench/report-w3-dense3k-1.md`, `bench/report-w3-h4.md`, `bench/mechanism-w3-eval-2.md`. One problem is recorded in the pre-registration (Amendment 2): the first HydraDB arm ran on an empty graph, because the local HydraDB volume had become read-only after a crash. It was rerun on a fresh volume from the same cached extraction.
 
 ## Why the graph helps on 2Wiki and not on MuSiQue
@@ -49,12 +49,12 @@ To check that the 2Wiki result is not a property of one sample, we wrote `bench/
 | dense (strong baseline) | 0.287 | 0.428 | 0.670 | 0.373 | 0.00051 |
 | hybrid (BM25 + dense, RRF) | 0.267 | 0.373 | 0.606 | 0.253 | 0.00051 |
 | **DSGE on HydraDB** | 0.313 | 0.442 | 0.683 | 0.413 | 0.00051 |
-| DSGE on plain dicts (control) | 0.313 | 0.442 | 0.683 | 0.413 | 0.00051 |
+| DSGE, same graph in memory (check) | 0.313 | 0.442 | 0.683 | 0.413 | 0.00051 |
 
 Paired against dense (95% bootstrap CI): DSGE F1 +0.014 [-0.028, +0.058]; DSGE all-gold +0.040 [-0.020, +0.100]; EM 7 vs 3 (p = 0.344). Hybrid is worse than dense (F1 -0.055, all-gold -0.120 [-0.187, -0.053]). Full table with McNemar tests and the per-hop split: `bench/report-eval-final-2.md` (same method as `eval-final-1`, rerun after the single-flight fix so it replays exactly; 2 new reader calls, $0.001).
 
 Reading the table:
-- The graph arm does not beat a strong dense baseline here. The plain-dict control gets the same accuracy as the graph on HydraDB, so on this benchmark the graph store adds provenance and a path, not accuracy.
+- The graph arm does not beat a strong dense baseline here. The in-memory copy of the graph matches HydraDB exactly, as on 2Wiki.
 - On the 4-hop questions all arms are near zero all-gold; extracted entities link only about a third of gold passage pairs (`docs/RESEARCH.md` section 11).
 - Tuning data (50 questions, 12 declared settings): DSGE all-gold 0.500 vs dense 0.380, F1 0.581 vs 0.516. Most of that did not carry over, which is the usual cost of choosing a setting on a small split. The setting was frozen in `bench/frozen.json` before the eval split was read and eval was run once.
 - Latency: the MuSiQue eval report's "retr p50" column mixes a live query-embedding call into whichever arm ran first (dense 1,286 ms), so do not compare arms from it. That was fixed afterwards (query embeddings are prepared before timing); the 2Wiki report has comparable numbers.
