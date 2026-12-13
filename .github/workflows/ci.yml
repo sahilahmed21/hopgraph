@@ -34,17 +34,22 @@ jobs:
       - run: pip install -e .[dev,data]
       - name: Download and verify the replay bundle
         run: |
-          gh release download replay-v1 --pattern '*.tgz' --pattern SHA256SUMS
+          gh release download replay-v2 --pattern '*.tgz' --pattern SHA256SUMS
           sha256sum -c SHA256SUMS
           tar -xzf replay-cache.tgz && tar -xzf snapshots.tgz
       - name: Rebuild the benchmark samples (fixed seeds) and check their hashes
         run: |
           python -m proveit data --n-tune 50 --n-eval 150 --seed 0
           python -m proveit data2wiki --n 500 --seed 0
+          python -m proveit data2wiki --out data2wiki-c --n 500 --seed 1 --exclude data2wiki/questions.jsonl
           python scripts/check_data.py
       - name: Replay 2WikiMultiHopQA (w2-eval-1)
         run: python -m proveit eval --split eval --data data2wiki --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-w2 --reference dense --namespace w2 --snapshot results/w2-snapshot.jsonl
       - name: Replay MuSiQue (eval-final-2)
         run: python -m proveit eval --split eval --data data --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-mu --reference dense --namespace full --snapshot results/snapshot.jsonl
+      - name: Replay the pre-registered 2Wiki confirmation (w3-eval-2, w3-dense3k-1)
+        run: |
+          python -m proveit eval --split eval --data data2wiki-c --arms dense,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-w3 --reference dense --namespace w3 --snapshot results/w3-snapshot.jsonl
+          python -m proveit eval --split eval --data data2wiki-c --arms dense --reader $READER --embedder $EMBEDDER --budget 3000 --mode replay --run-id ci-w3k --reference dense --namespace w3 --snapshot results/w3-snapshot.jsonl
       - name: Compare with the committed reports
-        run: python scripts/check_replay.py results/report-ci-w2.md bench/report-w2-eval-1-replay.md results/report-ci-mu.md bench/report-eval-final-2.md
+        run: python scripts/check_replay.py results/report-ci-w2.md bench/report-w2-eval-1-replay.md results/report-ci-mu.md bench/report-eval-final-2.md results/report-ci-w3.md bench/report-w3-eval-2.md results/report-ci-w3k.md bench/report-w3-dense3k-1.md

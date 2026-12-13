@@ -3,7 +3,8 @@ import json
 import sys
 
 pairs = [("data/manifest.json", json.load(open("bench/frozen.json", encoding="utf-8"))["data_manifest"]),
-         ("data2wiki/manifest.json", json.load(open("bench/data2wiki-manifest.json", encoding="utf-8")))]
+         ("data2wiki/manifest.json", json.load(open("bench/data2wiki-manifest.json", encoding="utf-8"))),
+         ("data2wiki-c/manifest.json", json.load(open("bench/data2wiki-c-manifest.json", encoding="utf-8")))]
 bad = 0
 for path, want in pairs:
     got = json.load(open(path, encoding="utf-8"))["sha256"]
