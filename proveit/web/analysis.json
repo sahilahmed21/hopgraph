@@ -1,0 +1,90 @@
+{
+ "lists": {
+  "rows": [
+   {
+    "project": "golang",
+    "pairs": 6,
+    "mean_changes": 54.7,
+    "bm25_top10": 0.169,
+    "bm25_room_for_all": 0.607
+   },
+   {
+    "project": "kubernetes",
+    "pairs": 4,
+    "mean_changes": 28.5,
+    "bm25_top10": 0.225,
+    "bm25_room_for_all": 0.59
+   },
+   {
+    "project": "nodejs",
+    "pairs": 9,
+    "mean_changes": 281.9,
+    "bm25_top10": 0.04,
+    "bm25_room_for_all": 0.718
+   },
+   {
+    "project": "pandas",
+    "pairs": 4,
+    "mean_changes": 78.0,
+    "bm25_top10": 0.101,
+    "bm25_room_for_all": 0.623
+   },
+   {
+    "project": "python",
+    "pairs": 7,
+    "mean_changes": 202.3,
+    "bm25_top10": 0.078,
+    "bm25_room_for_all": 0.802
+   },
+   {
+    "project": "pytorch",
+    "pairs": 5,
+    "mean_changes": 13.8,
+    "bm25_top10": 0.531,
+    "bm25_room_for_all": 0.579
+   },
+   {
+    "project": "ros2",
+    "pairs": 3,
+    "mean_changes": 15.3,
+    "bm25_top10": 0.497,
+    "bm25_room_for_all": 0.692
+   },
+   {
+    "project": "tensorrt-llm",
+    "pairs": 9,
+    "mean_changes": 16.1,
+    "bm25_top10": 0.609,
+    "bm25_room_for_all": 0.821
+   }
+  ],
+  "filter": 1.0,
+  "walk": 1.0
+ },
+ "scope": {
+  "graph": {
+   "questions": 243,
+   "wrong_scope_share": 0.099
+  },
+  "graph-dict": {
+   "questions": 243,
+   "wrong_scope_share": 0.099
+  },
+  "hybrid": {
+   "questions": 244,
+   "wrong_scope_share": 0.996
+  },
+  "naive": {
+   "questions": 244,
+   "wrong_scope_share": 1.0
+  },
+  "vfilter": {
+   "questions": 244,
+   "wrong_scope_share": 0.098
+  },
+  "vfilter-diff": {
+   "questions": 243,
+   "wrong_scope_share": 0.099
+  }
+ }
+}
