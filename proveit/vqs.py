@@ -309,9 +309,10 @@ def docver_id(family: str, version: str) -> str:
 
 
 def graph_sources(rows: list[dict]) -> tuple[list[tuple[str, dict]], dict[str, list[str]]]:
-    """What the graph stores. One source per document version (a version's chunks are listed by `expand`, a
-    structural fact of the corpus) and one per change record, whose version entities are the new and the old
-    version. HydraDB 0.5.0 scans the vertex set on every write, so per-chunk sources (29k) were out of reach."""
+    """What the graph stores. One source per document version (its chunks are listed by `expand`, a structural fact
+    of the corpus) and one per change set, the change records between two versions of a document, whose version
+    entities are the new and the old version. HydraDB 0.5.0 scans the vertex set on every write, so per-chunk and
+    per-record sources (29k, then 6k) were out of reach."""
     expand: dict[str, list[str]] = defaultdict(list)
     out: dict[str, dict] = {}
     for r in rows:
@@ -319,12 +320,10 @@ def graph_sources(rows: list[dict]) -> tuple[list[tuple[str, dict]], dict[str, l
                 {"id": eid_document(r["family"]), "type": "Document", "name": r["family"]}]
         vs = [r["version"]] + ([r["also"]] if r.get("also") else [])
         ents += [{"id": eid_version(r["project"], v), "type": "Version", "name": f"{r['project']} {v}"} for v in vs]
-        if r["pid"].startswith("chg"):
-            out[r["pid"]] = {"entities": ents}
-        else:
-            sid = docver_id(r["family"], r["version"])
-            expand[sid].append(r["pid"])
-            out[sid] = {"entities": ents}
+        sid = (docver_id(r["family"], r["version"] + "\n" + r["also"]) if r["pid"].startswith("chg")
+               else docver_id(r["family"], r["version"]))
+        expand[sid].append(r["pid"])
+        out[sid] = {"entities": ents}
     return sorted(out.items()), dict(expand)
 
 

@@ -85,3 +85,9 @@ Estimates: change records about $1.5, embeddings about $0.2, `dev` runs about $1
 2. Gate G1 required graph minus naive of at least +0.20 on dev. It fails as written. The naive baseline scores far above the 34-58% the paper reports for naive RAG on this benchmark, so the room for a gain is smaller than we assumed in the prereg.
 3. Decision (made by the project owner, who was shown the numbers): run the test split anyway. Reason: dev has 163 rows and its interval is wide; the test split is the official benchmark and the claim must come from it. Nothing about any arm, parser, prompt, budget or the split changes. The test run happens once. Whatever it shows is reported, including a tie or a loss against `naive`.
 4. The dev result is reported in the README next to the test result, with the gate miss stated.
+
+## Amendment 4 (Dec 14, commit time, before any graph-arm model call): change records are stored per change set
+
+1. The Amendment 2 load (5,880 sources) stalled at about 6,900 evidence rows: HydraDB 0.5.0 scans the whole vertex set on every write, the rate fell from 11 rows/s to about 0.2/s, and connections went defunct. It could not finish.
+2. The graph now stores one source per document version (882) and one per change set, i.e. the change records between two versions of one document (191), 1,073 sources and 3,410 entity links in all. A change set is expanded to its change-record ids by the corpus listing, exactly as a document-version source is expanded to its chunks. The scope rule, parser, retrieval, prompts, reader, judge, split and budget are unchanged, and `graph-dict` and the metadata arms use the same rule.
+3. No graph-arm answer exists yet. The non-graph arms of the test run (`vqs-test-1`) are unaffected.
