@@ -1,0 +1,78 @@
+{
+  "id": "eslint-v10",
+  "package": "ESLint",
+  "from": "9.39.5",
+  "to": "10.17.0",
+  "repo": "tgmarinho/t3-stack-turbo",
+  "base": "7164d66a69fe3eaad1768e784da6268c731f75f8",
+  "head": "ea98b77d8b2d8989079e0cbf77e4a83fc36292f6",
+  "url": "https://github.com/tgmarinho/t3-stack-turbo/pull/815/files",
+  "sources": {
+    "old": {
+      "label": "ESLint v9 configuration lookup",
+      "version": "9.39.5",
+      "url": "https://eslint.org/docs/v9.x/use/configure/configuration-files#configuration-file-resolution",
+      "excerpt": "When ESLint is run on the command line, it first checks the current working directory for eslint.config.js."
+    },
+    "lookup": {
+      "label": "ESLint 10 migration guide",
+      "version": "10.17.0",
+      "url": "https://eslint.org/docs/latest/use/migrate-to-10.0.0#config-lookup-from-file",
+      "excerpt": "This behavior made ESLint locate eslint.config.* by starting from the directory of each linted file and searching up towards the filesystem root. In ESLint v10.0.0, this behavior is now the default"
+    },
+    "next": {
+      "label": "apps/nextjs/eslint.config.js",
+      "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/7164d66a69fe3eaad1768e784da6268c731f75f8/apps/nextjs/eslint.config.js"
+    },
+    "api": {
+      "label": "packages/api/eslint.config.js",
+      "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/7164d66a69fe3eaad1768e784da6268c731f75f8/packages/api/eslint.config.js"
+    },
+    "engines": {
+      "label": "ESLint 10.17.0 package engines",
+      "version": "10.17.0",
+      "url": "https://github.com/eslint/eslint/blob/v10.17.0/package.json",
+      "excerpt": "^20.19.0 || ^22.13.0 || >=24"
+    },
+    "node": {
+      "label": "Pinned .nvmrc",
+      "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/7164d66a69fe3eaad1768e784da6268c731f75f8/.nvmrc",
+      "excerpt": "22.24.0"
+    },
+    "ci": {
+      "label": "Pinned CI lint step",
+      "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/7164d66a69fe3eaad1768e784da6268c731f75f8/.github/workflows/ci.yml",
+      "excerpt": "pnpm lint && pnpm lint:ws"
+    }
+  },
+  "findings": [
+    {
+      "id": "lookup",
+      "title": "Configuration lookup now starts at the linted file",
+      "claim": "ESLint 10 uses file-relative config lookup by default. In ESLint 9 this behavior was opt-in.",
+      "repoFact": "The app and API have separate ESLint configurations at the PR base.",
+      "check": "Compare the effective config for a representative file in each workspace on the base and PR revisions. Run the existing lint job before approving.",
+      "citation": "lookup",
+      "sources": [
+        "old",
+        "next",
+        "api",
+        "ci"
+      ],
+      "status": "Verify in this repo"
+    },
+    {
+      "id": "runtime",
+      "title": "The pinned Node version meets the target range",
+      "claim": "The repo pins Node 22.24.0. ESLint 10.17.0 supports the Node 22 line from 22.13.0.",
+      "repoFact": "The Node version pinned in the repository meets the target package requirement for Node 22.",
+      "check": "Verify that CI and the editor integration use a supported Node runtime.",
+      "citation": "engines",
+      "sources": [
+        "node",
+        "ci"
+      ],
+      "status": "Pin verified"
+    }
+  ]
+}

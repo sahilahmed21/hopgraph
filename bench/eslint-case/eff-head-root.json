@@ -1,0 +1,18 @@
+{
+ "runs": [
+  {
+   "cwd": ".",
+   "file": "apps/nextjs/src/app/page.tsx",
+   "eslintVersion": "10.17.0",
+   "configFile": "apps\\nextjs\\eslint.config.js",
+   "error": "Cannot find package '@eslint/js' imported from C:\\Users\\sahil\\AppData\\Local\\Temp\\claude\\313fe45c8b173d3b\\ed8c017d-a5c9-452d-905e-bd17d7aeb585\\scratchpad\\eslint-case\\head\\tooling\\eslint\\base.js"
+  },
+  {
+   "cwd": ".",
+   "file": "packages/api/src/router/post.ts",
+   "eslintVersion": "10.17.0",
+   "configFile": "packages\\api\\eslint.config.js",
+   "error": "Cannot find package '@eslint/js' imported from C:\\Users\\sahil\\AppData\\Local\\Temp\\claude\\313fe45c8b173d3b\\ed8c017d-a5c9-452d-905e-bd17d7aeb585\\scratchpad\\eslint-case\\head\\tooling\\eslint\\base.js"
+  }
+ ]
+}

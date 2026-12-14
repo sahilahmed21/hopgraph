@@ -21,6 +21,12 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
         const headers = {'access-control-allow-origin':'https://enabled.invalid','access-control-allow-headers':'content-type','access-control-allow-methods':'GET, POST, OPTIONS','access-control-expose-headers':'Retry-After, X-Request-ID'};
         if (route.request().method() === 'OPTIONS') return route.fulfill({status:204,headers});
         if (url.pathname === '/readyz') return route.fulfill({headers,json:{ready:true,backend:'hydradb'}});
+        if (url.pathname === '/api/upgrade-trace/lookup') return route.fulfill({headers,json:{
+          backend:'hydradb', review:'eslint-v10', finding:'lookup', start:'ESLint 10.17.0',
+          source:'https://eslint.org/docs/latest/use/migrate-to-10.0.0#config-lookup-from-file',
+          edges:[{type:'HAS_REVIEW_FINDING',to:'Configuration lookup now starts at the linted file'},
+            {type:'CITES_TARGET_RELEASE',to:'ESLint 10 migration guide'}],
+        }});
         postCount++;
         if (postCount === 3) return route.fulfill({status:503, headers:{...headers,'retry-after':'5','x-request-id':'smoke-ref'},json:{code:'busy'}});
         if (postCount === 4) return route.abort('failed');
@@ -35,6 +41,31 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     await page.goto('https://replay.invalid/');
     await page.context().grantPermissions(['clipboard-read', 'clipboard-write'], {origin:'https://replay.invalid'});
     await page.getByRole('heading', {name:'Check what changed before you upgrade.'}).waitFor();
+    const upgrade = page.locator('#eslint-review');
+    await upgrade.getByRole('heading', {name:'Configuration lookup now starts at the linted file'}).waitFor();
+    await upgrade.getByRole('button', {name:'Node runtime'}).click();
+    await upgrade.getByRole('heading', {name:'The pinned Node version meets the target range'}).waitFor();
+    assert.match(page.url(), /finding=runtime#eslint-review$/);
+    await page.reload();
+    await upgrade.getByRole('heading', {name:'The pinned Node version meets the target range'}).waitFor();
+    await upgrade.getByRole('checkbox', {name:'Include this finding in the PR comment'}).uncheck();
+    await upgrade.getByText('Preview Markdown', {exact:true}).click();
+    const preview = await upgrade.getByRole('textbox', {name:'PR comment Markdown'}).inputValue();
+    assert.ok(preview.includes('/migrate-to-10.0.0#config-lookup-from-file'));
+    assert.doesNotMatch(preview, /target package engines/);
+    await upgrade.getByRole('button', {name:'Copy PR comment'}).click();
+    await upgrade.getByText('PR comment copied.', {exact:true}).waitFor();
+    assert.equal((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n'), preview);
+    await upgrade.getByText('Check citation scope and graph path', {exact:true}).click();
+    await upgrade.getByRole('button', {name:'Check an ESLint 9 citation'}).click();
+    await upgrade.getByText(/Citation rejected for the target/).waitFor();
+    const generic = page.locator('#gen');
+    await generic.getByRole('button', {name:'Copy corpus summary'}).click();
+    await generic.getByText('Corpus summary copied.', {exact:true}).waitFor();
+    const corpusSummary = await page.evaluate(() => navigator.clipboard.readText());
+    const visibleRows = await generic.locator('#gen-list li').count();
+    assert.equal(corpusSummary.split('\n').filter(line => line.startsWith('- [')).length, visibleRows);
+    assert.match(corpusSummary, /Corpus source: https:\/\/huggingface\.co\//);
     const earlier = page.getByRole('button', {name:/v8\.0\.0 Single named curve/});
     const later = page.getByRole('button', {name:/v8\.6\.0 List documented/});
     assert.equal(await later.getAttribute('aria-pressed'), 'true');
@@ -78,6 +109,10 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     assert.equal(postCount,0);
     assert.ok(!requestUrls.some(url=>url.includes('/api/') || url.includes('/readyz')));
     await page.goto('https://enabled.invalid/');
+    await upgrade.getByText('Check citation scope and graph path', {exact:true}).click();
+    await upgrade.getByRole('button', {name:'Read live graph path'}).click();
+    await upgrade.getByText(/Live path read from HydraDB/).waitFor();
+    await upgrade.getByText('Cites: ESLint 10 migration guide', {exact:true}).waitFor();
     await page.getByText('Live retrieval is available.',{exact:true}).waitFor();
     async function submit(index) {
       const ask = page.locator('#ask');

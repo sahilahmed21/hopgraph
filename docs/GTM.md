@@ -1,118 +1,48 @@
-# Go-to-market audit and plan
+# Go-to-market: HopGraph upgrade review
 
-Audit date: 2026-12-13, updated 2026-12-14 (rows 1 and 5 refreshed), before the 2026-12-15 09:00 IST deadline. Every status below was checked in the repository on this date. Claims about market size, customers or willingness to pay are deliberately absent: we have no evidence for them, and section 5 says how to get some.
+Updated 2026-12-15, before the 09:00 IST deadline. Every status below was checked against the repository or the live site on this date. We have no customer, no pilot and no price test, and nothing here claims otherwise.
 
-## 1. Submission requirements: status
+## 1. Product and buyer
 
-The organizers asked for five things plus a form that has not been published yet.
+**Product.** HopGraph helps a reviewer decide whether a dependency upgrade is safe to approve. Paste a `requirements.txt`, `package.json`, `Dockerfile` or `go.mod` and, for each dependency in the corpus, it lists the removal, deprecation and breaking-change lines stored for the releases between your version and the newest one covered, with the release-notes link. Anything outside the corpus or its version range is marked *not covered*. A second view compares any two versions of a project, and a third answers a version-specific question with the sources it used, refusing a version the corpus does not have.
 
-| # | Requirement | Status | What is missing |
-|---|---|---|---|
-| 1 | Deployed site users can use | Done, with a caveat. https://sahilahmed21.github.io/hopgraph/ (GitHub Pages) calls the live server `https://collosal.tailc7e35b.ts.net:8443` (Tailscale Funnel to a home PC) and falls back to recorded results when it is offline. | The live server is one PC with one shared rate limit and a $2.50 spend cap; it went down once on 2026-12-14 when Docker crashed. Needs a watchdog and sleep disabled. The Docker/Caddy production files are still untested. |
-| 2 | Repo folder with the benchmark harness | Built, untested on a clean machine. | `make eval` has never run on Linux. The cache and HydraDB volume are not published. Nothing is committed to git. |
-| 3 | Technical walkthrough video, no AI voiceover, owner's face on screen | Not started. Only the owner can record it. | Script in section 7. |
-| 4 | Launch video for social media | Not started. Only the owner can record it. | Script in section 8. |
-| 5 | Open-sourced GitHub repo | Done. https://github.com/sahilahmed21/hopgraph is public, MIT licence, CI green on `replay` and `test`. | Secrets, caches and data are excluded. |
-| 6 | Submission form | Not yet published by the organizers. | Watch Discord. |
+**First buyer hypothesis.** A platform lead responsible for shared lint, build, or runtime tooling across multiple workspaces. Reach them when a Renovate or Dependabot PR needs manual checking. The engineer reviewing the PR is the user.
 
-Judging is equal weight between engineering and go-to-market. The submission is only complete when items 1 to 5 exist, so items 1, 2 and 5 are the critical path.
+**Worked upgrade.** The ESLint example connects the upstream v10 config lookup change to separate Next.js and API configs in one real Renovate PR. Its recorded review previews and copies the same selected findings and source links. When HydraDB is available, the trace panel reads the editor-reviewed release-to-finding-to-citation path. [Upgrade PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files)
 
-## 2. Claim audit: what the site and README say versus the data
+**What it complements.** Renovate and Dependabot open upgrade pull requests and link release notes; Context7 serves current library docs to coding agents. We have not benchmarked them. Our claim is narrower: a reviewer can see, per dependency, the matching lines between two exact versions with their sources, and an answer's passages are scoped to the version asked about.
 
-Each claim was compared with `bench/report-w2-eval-1.md` and `bench/report-eval-final-1.md`.
+## 2. Problem evidence (cited, not measured by us)
 
-| Claim | Verdict |
-|---|---|
-| 2Wiki F1 0.528 to 0.591, all-gold 0.484 to 0.625, p < 0.001 | Matches `bench/report-w2-eval-1-replay.md` (the exactly replayable rescoring; the live report said 0.600 before the single-flight fix). `tests/test_app.py` now fails if `proveit/web/results.json` drifts from the reports. |
-| "Setting frozen before the 2Wiki run" | True. `bench/frozen.json` was selected on 50 MuSiQue tune questions and 2Wiki ran once. There is exactly one 2Wiki result and no tuning on it. |
-| MuSiQue shows no significant gain | Stated on the site and in the README. Keep it. It is the strongest honesty signal we have. |
-| Cost per question is the same as vector RAG | True at the assumed prices ($0.00055 both). The prices are our assumptions, not Azure rates. The site says so. |
-| Retrieval adds about 150 ms | `bench/report-w2-latency-c1.md`: 162 ms median against 9.8 ms for dense, one query at a time. At concurrency 4 it was 190 ms (w2) and 618 ms (w3), so quote the single-query figure with that caveat. |
-| Four-hop questions "stay hard" | True for all-gold (0.000 dense, 0.052 graph). Do not claim a four-hop gain. Four-hop F1 is high for every arm, and BM25 is highest (0.783 against 0.721 for the graph and 0.679 for dense). The no-retrieval arm scores 0.429 on these questions, which suggests many four-hop answers are guessable (for example comparisons with two possible answers). This is our reading and has not been tested. |
-| "The gain comes from the entity links, not the database" | Supported by the plain-dict control (F1 0.591 for both, identical answers). It is also the biggest threat to the pitch: a judge can ask what HydraDB adds. The honest answer is the stored path and sources, a query interface over the graph, and persistence. Say this directly rather than hoping nobody asks. |
+A 2026 measurement study of ten LLMs on 1,000 Stack Overflow tasks (Wang et al., [arXiv 2605.06279](https://arxiv.org/abs/2605.06279)) found 2,998 of 26,691 inline library uses (11.23%) naming a version that was never published, and 36.70% to 55.70% of tasks specifying at least one version with a known CVE. It is about versions models pick, not about documentation assistants. It motivates the problem; it is not evidence that HopGraph fixes it.
 
-Problems found while auditing, with the fix:
+## 3. What a buyer pays today (public price, read 2026-12-14)
 
-1. **The README referenced a missing `LICENSE`.** Fixed: `LICENSE` added (MIT, copyright line uses the GitHub handle).
-2. **Rate limit would be global behind a proxy.** `RateLimit` keys on `request.client.host`. Behind Caddy that is the proxy's address, so all visitors would share 10 questions per minute. Fixed in code: `serve --behind-proxy` trusts `X-Forwarded-For`, and the production compose file starts the API with it and exposes only Caddy's ports. Untested until deployed.
-3. **Demo cost shows `$0` for cached questions.** The page now says "served from cache". The example questions are real outcomes from the frozen 2Wiki run: the first four question ids (sorted, no hand-picking) where the graph was right and vector wrong (54 in total), and the first four where vector was right and graph wrong (21 in total). They are cached and free. Users typing their own question trigger live calls, which is where the spend cap matters.
-4. **The Docker link between the API and HydraDB is untested.**
-5. **MuSiQue's licence is unconfirmed.** Secondary sources say CC BY 4.0. The README states it is unconfirmed. Do not redistribute the benchmark text in the repo.
-6. **Docker is not responding on the build machine** at the time of this audit (engine returns HTTP 500). HydraDB cannot be started until that is fixed.
+Mintlify lists Pro at $450 a month billed annually ($540 monthly) with 10,000 credits; an Assistant answer costs 25 credits and extra credits are $0.01 each, so one answer is $0.25 at the overage rate ([mintlify.com/pricing](https://mintlify.com/pricing)). Other vendors quote on request. Our measured reader cost is $0.00108 per question at assumed model prices: a cost to us, not a price. We have set no price.
 
-## 3. Who needs this
+## 4. What we measured, and what it does and does not show
 
-The finding that matters for positioning: the graph helps when the second document you need shares no words with the question. In our data that is the two-hop case (all-gold 0.600 to 0.762 on 400 questions), and it does not help on four-hop questions.
-
-Three audiences fit that, in order of how directly our evidence supports them. None of them has been interviewed.
-
-1. **Analysts who join facts across reports.** The demo questions are exactly this shape: "where was the father of X born". Evidence: the 2Wiki result.
-2. **Teams that must show their sources.** Every answer lists the passages used and the link that added each one. Evidence: the demo output. We have not shown that reviewers value this.
-3. **Teams already running vector RAG.** Same reader, same cost per question, one added retrieval step. Evidence: the measured cost table.
-
-Where we are weak: other teams are choosing domain benchmarks (legal MAUD, temporal finance ECT-QA, FinMultiHopQA) with an obvious buyer. Our benchmarks are general Wikipedia multi-hop sets. The honest framing is "the retrieval method is general; here is the measured proof on two public sets", not "a legal product".
-
-## 4. Unit economics (measured, at assumed prices)
-
-| Item | Value | Source |
+| Result | Number | Limit |
 |---|---|---|
-| Reader cost per question | $0.00055 for every arm | `bench/report-w2-eval-1.md` |
-| Graph build | $4.48 for 3,317 paragraphs, about $1.35 per 1,000 | ingest log, 2Wiki |
-| Extra retrieval time | about 150 ms on HydraDB, about 3 ms on plain dicts | p50, concurrency 1 |
-| Extracted graph size | 37,185 entities and 25,330 relations for 3,317 paragraphs | ingest log |
+| VersionQA-Software, version scope plus change records vs naive vector RAG | 0.826 vs 0.636, +0.190 [+0.112, +0.272], 706 rows, 508 groups | Model-written gold; same-family judge (93.3% agreement on a 120-answer re-mark); dev gate missed (+0.098) and waived in a dated amendment before the test split was read |
+| Same, vs a plain metadata filter with the same change records | 0.826 vs 0.826, same passages on 706 of 706 | **The graph does not beat the filter.** The gain is version scope plus change records |
+| Implicit "which version changed it" questions | 0.559 naive, 0.636 filter, 0.814 with change records | A post-hoc type slice |
+| Version listing | 0.140 naive, 0.907 filter, 0.869 graph | A plain filter beats the graph here |
+| 2WikiMultiHopQA (Wikipedia, not software) | all sources found 62.5% vs 48.4%, F1 +0.063; replicated on 500 fresh questions | Templated questions; MuSiQue no gain; MultiHop-RAG a loss |
 
-The graph build is a one-time cost per corpus and is the only extra cost compared with vector RAG. Incremental updates to a corpus have not been measured here, so do not claim them.
+Reports and the one-command replay are listed in `AGENTS.md`.
 
-## 5. Would they pay: what we can and cannot say
+## 5. What is live, honestly
 
-We cannot say. There is no customer conversation, pilot or price test behind any number in this repository. The pricing shapes that follow are hypotheses to test, not findings.
+- **Dependency review** runs in the browser over stored data. Keyword matching on release notes: it can miss a change described without those words and can include a line that only mentions one. 17 projects only.
+- **`/api/diff`** uses SelfGraph (`insert.text(replace_source=True)`, `source_diff`) on its embedded SQLite store. No model call.
+- **`/api/ask`** is version-scoped retrieval held in memory over 9,205 passages of six projects. It does not read HydraDB or SelfGraph. It returns the scope, how many change records and document passages were read, and a lexical check that the version numbers and names in the answer appear in those passages.
+- **Cost and uptime.** Free Render plan (sleeps when idle; a keep-awake workflow pings it), a per-boot spend cap, a per-client rate limit. The cap is not a provider-enforced limit.
 
-- Hypothesis A: a per-corpus build fee plus a per-query fee that tracks reader cost.
-- Hypothesis B: open-source library free, hosted graph store and support paid.
+## 6. What we have not done
 
-A cheap test inside the hackathon window: post the demo link with three example questions on X and in the hackathon Discord and ask one concrete question, "what documents would you point this at?". Even five replies from people with real corpora are better evidence than any estimate. Record the answers in this document with the date.
+No customer or design-partner conversation. No observed engineer using it. No price test. The submission form, launch video and X article are the owner's and are not verified here.
 
-## 6. Competition and positioning
+## 7. Pilot we would run
 
-What I verified: the previous-winner READMEs for Baton, Waypoint and DecisionGraph, read earlier in this project. I did not verify claims about other winners (Rewire, PageFault) or event dates found in a pasted analysis, so none are used here.
-
-Positioning that follows from our own evidence:
-
-- Lead with the measured result and the method (rerun every number, frozen setting, run once, control arm). This is the engineering half of the judging and the part other teams are least likely to match.
-- Show the losing benchmark openly. A single clear loss is the evidence that the winning number was not tuned, which matters because the organizers disqualify overtuning.
-- Show the plain-dict control as part of the story: "the gain comes from the extracted links; HydraDB stores and serves them with a path". Do not hide it.
-
-## 7. Technical walkthrough video (about 5 minutes, owner's face and voice)
-
-1. **Problem (30 s).** Vector search finds look-alikes, not the next document in a chain. Show one 2Wiki question where vector RAG answers wrongly and the graph answers correctly, with the chain on screen.
-2. **Method (60 s).** Diagram from the site: seeds, entities from HydraDB, expansion, 1,000-token packing, same reader.
-3. **Fairness (60 s).** Same text, same reader, same budget; dense baseline plus BM25 and hybrid; the setting frozen on MuSiQue; one run on 2Wiki.
-4. **Results (60 s).** 2Wiki table with confidence intervals; then MuSiQue, stated plainly as no significant gain; then the plain-dict control and what HydraDB adds.
-5. **Rerun (45 s).** Show `make eval-2wiki` finishing from cache and matching the table.
-6. **Limits and next (30 s).** Four-hop questions, one reader, content-filter exclusions, no customer data yet.
-
-## 8. Launch video (about 45 seconds, for social)
-
-Open on the live demo: type a two-hop question, show vector RAG failing and the graph answering with its chain. One sentence on the result ("found every needed paragraph for 62.5% of questions against 48.4%"). One sentence on how to check it ("every number reruns from the repo"). End on the link. No claims beyond what section 2 supports.
-
-## 9. X article outline (best-article prize)
-
-1. A real failing question and its evidence chain.
-2. Why look-alike search misses the second document.
-3. The method in one diagram.
-4. The result on two benchmarks, including the one we lost, and why that makes the other result more believable.
-5. What the control taught us: the links matter more than the database.
-6. How to rerun it.
-
-## 10. Remaining plan
-
-| Order | Task | Owner | Note |
-|---|---|---|---|
-| 1 | Choose host and deploy | Owner decides, assistant builds | Recommended: a small VPS. A laptop tunnel dies when the laptop sleeps. |
-| 2 | Fix Docker, restart HydraDB | Assistant, with owner's go-ahead | Required for the HydraDB-backed demo. |
-| 3 | Add `LICENSE`, commit, publish repo and release assets | Assistant prepares, owner approves | Exclude `deploy/token.txt`, `deploy/.env`, `.env`, `cache/` and `results/` from git. |
-| 4 | `make eval` on a clean Linux machine | Assistant | Biggest unverified claim in the README. |
-| 5 | Concurrency-1 latency pass | Assistant | Needed before quoting a latency figure. |
-| 6 | Post demo, collect replies | Owner | Section 5. |
-| 7 | SelfGraph issue and pull request | Owner approves each public action | The $50 prize needs work done inside the hackathon window. |
-| 8 | Record both videos, publish article, submit form | Owner | Only the owner can do these. |
+Bring one repo and up to three real dependency upgrades. Compare time to a usable comment, citation accuracy, and which proposed checks the team keeps. Track use on a second PR separately from pilot interest. [Public pilot issue draft](https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot)

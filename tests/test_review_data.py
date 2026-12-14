@@ -16,6 +16,8 @@ def test_review_records_resolve_and_versions_exist():
         for k in p.get("pairs", {}):
             a, b = k.split(">")
             assert p["versions"].index(a) < p["versions"].index(b), (name, k)
+    assert all(d["sources"][sid].startswith("https://huggingface.co/datasets/VersionRAG/")
+               for record in d["records"].values() for sid in record["s"])
 
 
 @pytest.mark.skipif(not L.exists(), reason="run scripts/make_library.py")

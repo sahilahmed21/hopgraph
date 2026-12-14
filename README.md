@@ -2,11 +2,13 @@
 
 [Review a dependency upgrade](https://sahilahmed21.github.io/hopgraph/#review) · [Browse documentation cases](https://sahilahmed21.github.io/hopgraph/#library) · [Reproduce](#reproduce)
 
-HopGraph helps platform engineers review what changed between dependency releases. Open the Node.js TLS review, compare the upstream documentation for v8.0.0 and v8.6.0, and copy a source-backed note into an upgrade PR. The walkthrough uses recorded evidence and works with the live backend offline.
+HopGraph helps engineers decide what to test before merging a dependency upgrade. The worked ESLint 9.39.5 → 10.17.0 review ties an upstream configuration change to two configs in a real Renovate PR. Inspect either finding, choose what to include, and copy a cited Markdown comment. The recorded review works with the backend offline.
 
-**Check it in five minutes:** open the [site](https://sahilahmed21.github.io/hopgraph/) and pick any project and two versions (the list is generated from the stored change records, no model); open a recorded question and compare vector RAG, a plain metadata filter and HopGraph side by side; then read [`AGENTS.md`](AGENTS.md) for each claim and how to check it. CI replays the VersionQA test run offline from a release bundle.
+Build the current workbench with the command in [Reproduce](#reproduce), including `--docs-case bench/case-docs-version.json` for the legacy Node.js replay. Open the built release at `?finding=lookup#eslint-review`. The worked review links to the [original Renovate PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files).
 
-**Hosting:** `render.yaml` and `deploy/render.Dockerfile` run HydraDB and the API in one container on Render's free plan (sleeps after 15 minutes idle; the store is rebuilt on every boot because HydraDB 0.5.0 cannot write to a reused store). The container serves the page, `/api/diff` and health only; live Q&A over the graph is not on this host. In a 512 MiB test it booted in 6 s and held 106 to 114 MiB through 30 diffs of 150 KB documents; loading about 20 Node.js version inserts into HydraDB under the same limit was killed for lack of memory, which is why uploads use the embedded store and not HydraDB.
+**Check it in five minutes:** open the [site](https://sahilahmed21.github.io/hopgraph/), paste a `requirements.txt`, `package.json`, `Dockerfile` or `go.mod` into [Review your dependency file](https://sahilahmed21.github.io/hopgraph/#deps) (runs in your browser; unknown packages and versions outside the corpus are marked *not covered*), pick any project and two versions (the list is generated from the stored change records, no model); open a recorded question and compare vector RAG, a plain metadata filter and HopGraph side by side; then read [`AGENTS.md`](AGENTS.md) for each claim and how to check it. CI replays the VersionQA test run offline from a release bundle.
+
+**Hosting:** `render.yaml` and `deploy/render.Dockerfile` run the API on Render's free plan (it sleeps after 15 minutes idle and a keep-awake workflow pings it). It serves the page, `POST /api/diff`, `POST /api/ask` and health. **Live Q&A is version-scoped retrieval held in memory over a slice of 9,205 passages (Node.js, Go, Kubernetes, PyTorch, ROS 2, TensorRT-LLM). It does not read HydraDB or SelfGraph.** It is the `graph-dict` arm of the benchmark, which ties a plain metadata filter. HydraDB 0.5.0 runs in the same container on a store rebuilt at every boot (it cannot write to a reused store), but no live request reads it; the benchmark's graph arm is where HydraDB is used. `/api/diff` is the live SelfGraph feature: `insert.text(replace_source=True)` and `source_diff` on SelfGraph's embedded SQLite store, no model call. In a 512 MiB test the container booted in about 16 s and held 262 MiB with the slice; loading about 20 Node.js version inserts into HydraDB under the same limit was killed for lack of memory, which is why uploads use the embedded store and not HydraDB.
 
 **Your own docs:** with HydraDB running (`HYDRA_URI`, `PROVEIT_HYDRA_TOKEN`), `make try OLD=dir NEW=dir` compares two folders of markdown with the same file names and prints the sections added, removed and changed, plus SelfGraph's `source_diff` counts. No model call.
 
@@ -21,17 +23,17 @@ HopGraph helps platform engineers review what changed between dependency release
 
 SelfGraph turns versioned docs and their changes into graph records in HydraDB. HopGraph uses those records to scope retrieval by project and version and surface supporting evidence. The recorded benchmark works at the version granularity of its corpus. The upgrade review checks exact release docs before making a recommendation.
 
-The first pilot is for platform or developer-experience teams that already maintain a docs assistant. Bring one approved corpus and recent wrong-version escalations. Compare missing sources, stale citations, and review time against your current search before deciding whether to pay for a rollout.
+The first pilot is for platform teams reviewing automated upgrades to shared tooling. Bring an upcoming public dependency PR and compare the cited review with your current process. We’ll look at reviewer time, citation accuracy, and which proposed checks your team keeps. [Request an upgrade pilot](https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot)
 
 **What we measured** (same text, same reader model, same 1,000-token context; every number replays offline with `make eval`):
 
 - On 2WikiMultiHopQA the graph finds every needed source for **62.5%** of questions against **48.4%** for dense vector search (+14.1 points, 95% CI +10.9 to +17.3), and its answer F1 is higher by +0.063 (CI +0.032 to +0.095). A fresh pre-registered sample of 500 new questions gave the same picture.
 - At **1,000 tokens the graph beats dense search given 3,000 tokens** (F1 +0.036), which costs about three times as much per question to read.
 - On MuSiQue it does **not** beat dense search (F1 +0.014, CI crosses 0). Graph retrieval is also about 16 times slower than dense (about 160 ms against 10 ms, one query at a time), and it slows down under concurrent load (`bench/load.md`).
-- **On VersionQA-Software (documentation across 882 versions of 17 projects, pre-registered; 706 of the 869 official test-split rows scored, after a seeded 163-row dev holdout), version scope plus change records beat vector RAG by +0.190 accuracy (0.826 vs 0.636, 95% CI +0.112 to +0.272).** Version-listing questions go from 0.14 to 0.87 and implicit "which version changed it" questions from 0.56 to 0.81. A plain metadata filter with the same change records ties the graph (0.826 each, same passages on 706 of 706 questions), so the gain is structure, not HydraDB; HydraDB retrieval is about 11 times slower (p50 1.8 s vs 0.16 s); content questions score slightly lower than plain vector search (0.87 vs 0.92). The development gate was missed (+0.098) and waived in a dated amendment before the test split was read. [Report](bench/report-vqs-test-1.md) · [Pre-registration and amendments](bench/prereg-vqs.md) · [Judge re-mark, 93.3% agreement](bench/remark-vqs.md)
+- **On VersionQA-Software (documentation across 882 versions of 17 projects, pre-registered; the official test split has 869 rows; a seeded 163-row dev holdout was set aside first, so 706 are scored), version scope plus change records beat vector RAG by +0.190 accuracy (0.826 vs 0.636, 95% CI +0.112 to +0.272).** Version-listing questions go from 0.14 to 0.87 and implicit "which version changed it" questions from 0.56 to 0.81. A plain metadata filter with the same change records ties the graph (0.826 each, same passages on 706 of 706 questions), so the gain comes from version scope plus change records, not from the graph or HydraDB; HydraDB retrieval is about 11 times slower (p50 1.8 s vs 0.16 s); content questions score slightly lower than plain vector search (0.87 vs 0.92). The development gate was missed (+0.098) and waived in a dated amendment before the test split was read. [Report](bench/report-vqs-test-1.md) · [Pre-registration and amendments](bench/prereg-vqs.md) · [Judge re-mark, 93.3% agreement](bench/remark-vqs.md)
 - On MultiHop-RAG, complete evidence was **1.8% with graph versus 5.1% with dense** on 488 paired questions. [Report](bench/report-mh-eval-2.md)
 
-**Does HydraDB matter?** HydraDB stores and serves the graph and returns the same rows as an in-memory copy (they agree on every question), so the accuracy gain comes from the graph data and the expansion algorithm, not from the database. What the database adds is one shared store that any process can query, with parity against the in-memory copy checked on every question. `POST /api/retrieve` (local `proveit serve`, not the public site) lets any RAG stack ask for graph-expanded passages. We do not claim the database makes answers better than the same graph in memory.
+**Does HydraDB matter?** HydraDB stores and serves the graph and returns the same rows as an in-memory copy (they agree on every question), so the accuracy gain comes from the graph data and the expansion algorithm, not from the database. What the database adds is one shared store that any process can query, with parity against the in-memory copy checked on every question. `POST /api/retrieve` lets any RAG stack ask for passages. On the public site it serves version-scoped retrieval over the VersionQA slice held in memory (no HydraDB read); the local `proveit serve` build runs the 2Wiki graph expansion on HydraDB. We do not claim the database makes answers better than the same graph in memory.
 
 Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer multi-hop questions better than vector RAG over the same text, with the same reader LLM and the same token budget?
 
@@ -108,7 +110,7 @@ Reading the table:
 
 ## Use it in your RAG stack
 
-`proveit serve` exposes the graph retrieval as JSON, so you can keep your own reader model. `POST /api/retrieve` runs the frozen method (5 dense seeds, graph expansion on HydraDB, 1,000-token pack) and returns the passages and why each was picked. It makes no reader call; the only model call is the query embedding.
+`proveit serve` exposes the graph retrieval as JSON, so you can keep your own reader model. Locally, `POST /api/retrieve` runs the frozen method (5 dense seeds, graph expansion on HydraDB, 1,000-token pack) and returns the passages and why each was picked. It makes no reader call; the only model call is the query embedding.
 
 ```python
 import requests
@@ -121,6 +123,8 @@ print(r["chain"]["paths"][0])                                      # HydraDB alg
 
 
 ## Reproduce
+
+**Fastest check, no key and no spend:** `make verify-vqs` (needs `gh`, Python 3.12 and `pip install -e .[dev]`). It downloads the `replay-vqs-v1` bundle (about 216 MB), verifies its SHA-256 and the dataset manifest, replays the VersionQA test run from recorded model calls for every arm except HydraDB, and fails if any arm's accuracy differs from `bench/report-vqs-test-1.md`. CI runs the same replay on every push.
 
 The public workbench uses a separate, provider-free build. With the completed canonical replay database and pinned 2Wiki data present, build into a new directory:
 
@@ -168,7 +172,7 @@ Not verified: the Docker deployment (`deploy/docker-compose.prod.yml`) and the H
 
 ## More
 
-- `docs/GTM.md`: submission status, claim audit, positioning and scripts.
+- `docs/GTM.md`: buyer, cited problem evidence, price anchor, what is live and what is not.
 - `docs/RESEARCH.md`, `docs/ARCHITECTURE.md`: experiments and design.
 - Demo: `proveit serve` (HydraDB) or `proveit serve --snapshot results/w2-snapshot.jsonl` (plain-dict graph, no database); the page source is `proveit/web/`, and `proveit/web/theme.css` holds every colour, font and radius.
 

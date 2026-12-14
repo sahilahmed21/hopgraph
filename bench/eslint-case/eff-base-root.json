@@ -1,0 +1,18 @@
+{
+ "runs": [
+  {
+   "cwd": ".",
+   "file": "apps/nextjs/src/app/page.tsx",
+   "eslintVersion": "9.39.5",
+   "configFile": null,
+   "error": "Could not find config file."
+  },
+  {
+   "cwd": ".",
+   "file": "packages/api/src/router/post.ts",
+   "eslintVersion": "9.39.5",
+   "configFile": null,
+   "error": "Could not find config file."
+  }
+ ]
+}

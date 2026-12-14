@@ -214,6 +214,9 @@ function paint(id, title, sub, d, isGraph) {
   chips.append(el('span', 'chip', 'retrieval ' + d.retrieval_ms + ' ms'), el('span', 'chip', 'reader ' + d.reader_ms + ' ms'), el('span', 'chip', d.passages.length + ' passages'));
   if (isGraph && added.size) chips.append(el('span', 'chip add', added.size + ' added through the graph'));
   if (d.refused) chips.append(el('span', 'chip add', 'refused: version not in corpus'));
+  if (d.scope && d.scope.projects.length) chips.append(el('span', 'chip', 'scope: ' + d.scope.projects.join(', ') + (d.scope.versions.length ? ' ' + d.scope.versions.join(', ') : ' (all versions)')));
+  if (d.scope && !d.refused) chips.append(el('span', 'chip', d.scope.change_records + ' change records · ' + d.scope.document_passages + ' document passages'));
+  if (d.support) chips.append(el('span', 'chip' + (d.support.missing.length ? ' add' : ''), d.support.missing.length ? 'not in the passages: ' + d.support.missing.join(', ') : 'all ' + d.support.checked + ' specific terms appear in the passages'));
   c.append(el('div', 'answer', d.answer), chips);
   if (d.passages.length) c.append(chain(d));
   if (isGraph && d.chain && d.chain.paths.length) c.append(relpaths(d.chain));
@@ -508,7 +511,7 @@ function initLib(lib) {
     const list = $('lib-list'); list.replaceChildren();
     lib.cases.filter((c) => !active || c.type === active).forEach((c) => {
       const li = el('li'); const b = el('button', '', short(c.question, 96)); b.type = 'button'; b.dataset.id = c.id;
-      b.append(el('span', 'tag ' + (c.outcome === 'graph right, vector wrong' ? 'win' : ''), c.outcome === 'graph right, vector wrong' ? 'graph wins' : c.outcome === 'both wrong' ? 'both miss' : 'both right'));
+      b.append(el('span', 'tag ' + (c.outcome === 'graph right, vector wrong' ? 'win' : ''), OUTCOME[c.outcome]));
       b.addEventListener('click', () => showLib(lib, c.id)); li.append(b); list.append(li);
     });
     const win = lib.cases.find((c) => c.outcome === 'graph right, vector wrong' && (!active || c.type === active));
@@ -524,38 +527,111 @@ function initLib(lib) {
 }
 
 // ---- Generated upgrade review (proveit/web/review.json, scripts/make_review.py): stored records between two versions ----
-fetch(appScript.dataset.reviewUrl).then((r) => { if (!r.ok) throw new Error('review data unavailable'); return r.json(); }).then((R) => {
+Promise.all([
+  fetch(appScript.dataset.reviewUrl).then((r) => { if (!r.ok) throw new Error('review data unavailable'); return r.json(); }),
+  fetch(appScript.dataset.depsUrl).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+]).then(([R, D]) => {
   const sel = { p: $('gen-project'), a: $('gen-from'), b: $('gen-to') }, names = Object.keys(R.projects).sort();
   const opts = (node, items, pick) => { node.replaceChildren(...items.map((v) => { const o = el('option', '', v); o.value = v; return o; })); node.value = pick; };
-  let current = '';
+  let rows = [], header = '', kind = '';
+  const count = () => $('gen-count') || $('gen-copy').insertAdjacentElement('afterend', Object.assign(el('span', 'muted small'), { id: 'gen-count' }));
+  const link = (project, v, r) => { const u = D && D.projects[project] && D.projects[project][v] && D.projects[project][v].u; return u || ''; };
+  // The note holds exactly the ticked rows, each with its source: the release-notes link where one is stored, else the document family.
+  const note = () => {
+    const picked = [...document.querySelectorAll('#gen-list input[type=checkbox]')].filter((c) => c.checked).map((c) => rows[+c.dataset.i]);
+    count().textContent = picked.length + ' of ' + Math.min(rows.length, 40) + ' selected';
+    $('gen-copy').disabled = !picked.length;
+    return picked.length ? header + '\n' + picked.map((x) => `- [${x.v}] ${x.t.replace(/\s+/g, ' ')} (source: ${x.src})`).join('\n') + `\nSource: VersionQA-Software corpus, ${picked.length} of ${rows.length} stored ${kind}s selected` : '';
+  };
   const draw = () => {
     const P = R.projects[sel.p.value], vs = P.versions, i = vs.indexOf(sel.a.value), j = vs.indexOf(sel.b.value), list = $('gen-list');
-    list.replaceChildren();
-    if (i < 0 || j <= i) { $('gen-summary').textContent = 'Pick an older version in "From" and a newer one in "To".'; current = ''; return; }
-    const rows = [];
+    list.replaceChildren(); rows = [];
+    if (i < 0 || j <= i) { $('gen-summary').textContent = 'Pick an older version in "From" and a newer one in "To".'; count().textContent = ''; $('gen-copy').disabled = true; return; }
     if (P.kind === 'docs') {
-      Object.keys(P.pairs).forEach((key) => { const [a, b] = key.split('>'); if (vs.indexOf(a) >= i && vs.indexOf(b) <= j) P.pairs[key].forEach((id) => rows.push([a + ' → ' + b, R.records[id]])); });
+      Object.keys(P.pairs).forEach((key) => { const [a, b] = key.split('>'); if (vs.indexOf(a) >= i && vs.indexOf(b) <= j) P.pairs[key].forEach((id) => rows.push({ v: a + ' → ' + b, t: R.records[id].t, f: R.records[id].f, src: R.records[id].f + ' (document diff ' + a + ' → ' + b + ')' })); });
     } else {
-      for (let k = i; k < j; k++) (P.notes[vs[k + 1]] || []).forEach((id) => rows.push([vs[k + 1], R.records[id]]));
+      for (let k = i; k < j; k++) (P.notes[vs[k + 1]] || []).forEach((id) => rows.push({ v: vs[k + 1], t: R.records[id].t, f: R.records[id].f, src: link(sel.p.value, vs[k + 1]) || R.records[id].f }));
     }
-    const what = P.kind === 'docs' ? 'change record' : 'release-note passage';
-    $('gen-summary').textContent = `${sel.p.value} ${vs[i]} → ${vs[j]}: ${rows.length} ${what}${rows.length === 1 ? '' : 's'} between versions in range` + (rows.length > 40 ? ' (first 40 shown)' : '') + (P.kind === 'changelog' ? '. This project is stored as release notes, so these are the notes of each release in range, not computed diffs.' : '.');
-    rows.slice(0, 40).forEach(([v, r]) => { const li = el('li'); li.append(el('span', 'badge graph', v), ' ', el('span', 'muted small', r.f + ' · '), r.t); list.append(li); });
-    current = `${sel.p.value} ${vs[i]} → ${vs[j]}\n` + rows.slice(0, 15).map(([v, r]) => `- [${v}] ${r.t.replace(/\s+/g, ' ')}`).join('\n') + `\nSource: VersionQA-Software corpus, ${rows.length} stored ${what}s`;
-    $('gen-status').textContent = '';
+    kind = P.kind === 'docs' ? 'change record' : 'release-note passage';
+    header = `${sel.p.value} ${vs[i]} → ${vs[j]}`;
+    $('gen-summary').textContent = `${sel.p.value} ${vs[i]} → ${vs[j]}: ${rows.length} ${kind}${rows.length === 1 ? '' : 's'} between versions in range` + (rows.length > 40 ? ' (first 40 shown)' : '') + (P.kind === 'changelog' ? '. This project is stored as release notes, so these are the notes of each release in range, not computed diffs.' : '.');
+    rows.slice(0, 40).forEach((x, n) => {
+      const li = el('li'), box = document.createElement('input');
+      box.type = 'checkbox'; box.dataset.i = String(n); box.checked = n < 5; box.setAttribute('aria-label', 'Include in the review note: ' + short(x.t.replace(/\s+/g, ' '), 60));
+      box.addEventListener('change', note);
+      li.append(box, ' ', el('span', 'badge graph', x.v), ' ', el('span', 'muted small', x.f + ' · '), x.t);
+      if (/^https?:/.test(x.src)) { const a = el('a', '', ' source'); a.href = x.src; a.rel = 'noopener'; li.append(a); }
+      list.append(li);
+    });
+    note(); $('gen-status').textContent = '';
   };
   const setProject = (p, a, b) => { const vs = R.projects[p].versions; opts(sel.a, vs, a ?? vs[0]); opts(sel.b, vs, b ?? vs[vs.length - 1]); draw(); };
   opts(sel.p, names, 'nodejs'); setProject('nodejs', '6.x', '8.x');
   sel.p.addEventListener('change', () => setProject(sel.p.value));
   sel.a.addEventListener('change', draw); sel.b.addEventListener('change', draw);
   $('gen-copy').addEventListener('click', async () => {
-    if (!current) return;
-    try { await navigator.clipboard.writeText(current); $('gen-status').textContent = 'Review note copied.'; } catch { $('gen-status').textContent = 'Copy is blocked in this browser.'; }
+    const text = note();
+    if (!text) { $('gen-status').textContent = 'Tick at least one row to copy.'; return; }
+    try { await navigator.clipboard.writeText(text); $('gen-status').textContent = 'Copied the ticked rows with their sources.'; } catch {
+      const box = $('gen-copy-fallback'); if (box) { box.hidden = false; box.value = text; box.select(); }
+      $('gen-status').textContent = 'Copy is blocked in this browser; the note is selected below.';
+    }
   });
 }).catch(() => { $('gen-summary').textContent = 'The generated review is unavailable. The recorded example below still works.'; });
 
 fetch(appScript.dataset.libraryUrl).then((r) => { if (!r.ok) throw new Error('library unavailable'); return r.json(); }).then(initLib)
   .catch(() => { $('lib-case').textContent = 'The recorded questions are unavailable. The benchmark section below is still available.'; });
+
+// ---------- dependency-file review (proveit/web/depcheck.js over review.json + deps.json, all in the browser) ----------
+{
+  const EX = {
+    requirements: 'numpy==1.26.4\npandas==1.5.3\nscipy~=1.10.1\ntensorflow==2.9.0\ntorch==2.0.1\nrequests==2.31.0\n',
+    package: '{\n  "name": "app",\n  "engines": { "node": ">=10.0.0" },\n  "dependencies": { "express": "^4.17.1", "lodash": "^4.17.20" }\n}\n',
+    docker: 'FROM node:10-alpine AS build\nFROM python:3.8-slim\nFROM postgres:13\n',
+  };
+  const kindLabel = { removed: 'removed', deprecated: 'deprecated', breaking: 'breaking' };
+  let data = null, last = [];
+  const load = () => (data ? Promise.resolve(data) : Promise.all([fetch(appScript.dataset.reviewUrl).then((r) => r.json()), fetch(appScript.dataset.depsUrl).then((r) => r.json())]).then(([R, D]) => (data = { R, D })));
+  const draw = (results) => {
+    const box = $('dep-res'); box.replaceChildren(); last = results;
+    results.forEach((x) => {
+      const card = el('article', 'dep-card');
+      const head = el('h3', '', x.dep.name + (x.dep.spec && x.dep.file === 'requirements.txt' ? ' ' + x.dep.spec : ''));
+      card.append(head, el('span', 'badge ' + (x.status === 'covered' ? 'graph' : 'rag'), x.status === 'covered' ? 'covered' : x.status === 'current' ? 'current' : 'not covered'));
+      if (x.status !== 'covered') { card.append(el('p', 'muted small', x.reason)); box.append(card); return; }
+      const c = x.counts;
+      card.append(el('p', '', `${x.dep.project} ${x.from} → ${x.to}: ${c.removed} removed, ${c.breaking} breaking, ${c.deprecated} deprecated keyword matches across ${x.changes} stored ${x.changes === 1 ? 'passage' : 'passages'}.`));
+      if (x.approx) card.append(el('p', 'muted small', x.approx));
+      const ul = el('ul', 'dep-list');
+      x.findings.forEach((f) => {
+        const li = el('li'); li.append(el('span', 'badge ' + (f.k === 'removed' ? 'rag' : 'graph'), kindLabel[f.k]), ' ', el('span', 'muted small', f.v + ' · '), f.s + ' ');
+        if (f.u) { const a = el('a', '', 'release notes'); a.href = f.u; a.rel = 'noopener'; li.append(a); } else li.append(el('span', 'muted small', '(' + f.src + ')'));
+        ul.append(li);
+      });
+      card.append(ul);
+      if (x.truncated) card.append(el('p', 'muted small', `${x.truncated} more matches not shown.`));
+      if (!x.findings.length) card.append(el('p', 'muted small', 'No removal, deprecation or breaking keyword matched in the stored text for these releases. That is not proof that nothing changed.'));
+      box.append(card);
+    });
+    $('dep-actions').hidden = !results.length;
+  };
+  $('dep-form').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const st = $('dep-status'); st.textContent = '';
+    try {
+      const { R, D } = await load();
+      const deps = DepCheck.parse($('dep-in').value);
+      if (!deps.length) { st.textContent = 'Nothing recognised. Paste a requirements.txt, package.json, Dockerfile or go.mod.'; $('dep-res').replaceChildren(); $('dep-actions').hidden = true; return; }
+      draw(deps.map((d) => DepCheck.review(d, R, D)));
+      const n = last.filter((x) => x.status === 'covered').length;
+      st.textContent = `${n} of ${deps.length} lines are covered by the corpus.`;
+    } catch (e) { st.textContent = e.message || 'Could not review this file.'; }
+  });
+  document.querySelectorAll('[data-dep-example]').forEach((b) => b.addEventListener('click', () => { $('dep-in').value = EX[b.dataset.depExample]; $('dep-form').requestSubmit(); }));
+  $('dep-copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(DepCheck.note(last)); $('dep-status').textContent = 'Review note copied.'; } catch { $('dep-status').textContent = 'Copy is blocked in this browser.'; }
+  });
+}
 
 // ---------- compare two pasted versions ----------
 // BEGIN compare

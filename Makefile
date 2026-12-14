@@ -63,6 +63,10 @@ eval-vqs:
 	$(PY) -m proveit.vqs_eval eval --split test --run-id vqs-replay --arms $(ARMS_VQS) --mode $(MODE) --hydra-uri $(VQS_URI) --results results/vqs-replay.sqlite --reader $(READER) --embedder $(EMBEDDER)
 	$(PY) -m proveit.vqs_eval report --run-id vqs-replay --results results/vqs-replay.sqlite --out results/report-vqs-replay.md
 
+# Reproduce the VersionQA test numbers from the published replay bundle (downloads about 216 MB, spends nothing).
+verify-vqs:
+	bash scripts/verify_vqs.sh
+
 # Review what changed between two folders of markdown docs (needs HydraDB: HYDRA_URI, PROVEIT_HYDRA_TOKEN).
 try:
 	PYTHONPATH=. python -m scripts.try_review $(OLD) $(NEW)

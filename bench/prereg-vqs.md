@@ -103,3 +103,5 @@ Report: `bench/report-vqs-test-1.md`. Dev report: `bench/report-vqs-dev-1.md`. G
 - **Losses:** Content Retrieval and Content Retrieval Complex are lower in the scoped arms than in naive (0.871/0.687 vs 0.919/0.739). Hybrid beats naive by a margin that includes 0.
 - **Latency:** graph retrieval p50 1,772 ms (p95 2,819) vs 162 ms for graph-dict; end-to-end p50 3,718 vs 2,081 ms.
 - **Run notes:** the graph-dict control rows first written under the Amendment 2 load were replaced by a rerun under the Amendment 4 code (old rows kept in a side table); one naive row failed with `database is locked` and was retried. 21 of 1,225 change-record batches were unparseable. No arm, prompt or split was changed after seeing results. Judge is the reader's model (same family), with a code check for yes/no gold; the 120-answer re-mark has not been run.
+
+**Update 2026-12-15 (no arm, prompt or split changed):** the run note above says the 120-answer re-mark had not been run. It has since been run: `bench/remark-vqs.md`, 112 of 120 answers agree (93.3%).

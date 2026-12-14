@@ -22,6 +22,7 @@ from pydantic import BaseModel, field_validator
 
 from .gateway import BudgetExceeded
 from . import versiondiff
+from . import support
 from .harness import build_prompt
 from .versiondiff import MAX_BYTES
 
@@ -154,6 +155,12 @@ class Service:
             "path": ctx.trace.get("path", []),
             "retrieval_ms": round(ctx.latency_ms, 1), "reader_ms": round(r["ms"], 1),
         }
+        if "projects" in ctx.trace:  # version-scoped retrieval: say what it was scoped to and what it read
+            out["scope"] = {**ctx.trace, "change_records": sum(1 for p in ctx.passages if p.pid.startswith("chg")),
+                            "document_passages": sum(1 for p in ctx.passages if not p.pid.startswith(("chg", "registry")))}
+        checked = support.check(out["answer"], [p.text for p in ctx.passages])
+        if checked:
+            out["support"] = checked
         if chain:
             out["chain"] = await chain
         return out, r["usd"]

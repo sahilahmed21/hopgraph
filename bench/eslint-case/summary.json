@@ -1,0 +1,98 @@
+{
+ "pr": "https://github.com/tgmarinho/t3-stack-turbo/pull/815",
+ "base_sha": "7164d66a69fe3eaad1768e784da6268c731f75f8",
+ "head_sha": "ea98b77d8b2d8989079e0cbf77e4a83fc36292f6",
+ "change": "pnpm-workspace.yaml catalog eslint ^9.39.5 -> ^10.17.0 (Renovate); lockfile drops @eslint/js@9.39.5",
+ "upstream": "https://eslint.org/docs/latest/use/migrate-to-10.0.0#config-lookup-from-file (tag v10.17.0, docs/src/use/migrate-to-10.0.0.md lines 100-114)",
+ "files": {
+  "app": "apps/nextjs/src/app/page.tsx",
+  "api": "packages/api/src/router/post.ts"
+ },
+ "effective_config": {
+  "base_9.39.5": {
+   "app": {
+    "rules": 186,
+    "on": 155,
+    "digest": "7ded84f450eccb91"
+   },
+   "api": {
+    "rules": 143,
+    "on": 115,
+    "digest": "1bc7143016752a9a"
+   }
+  },
+  "head_10.17.0_as_is": "FAILS to load: Cannot find package @eslint/js imported from tooling/eslint/base.js (apps/nextjs, packages/api, and repo root)",
+  "head_10.17.0_with_@eslint/js_^10.0.1": {
+   "app": {
+    "rules": 189,
+    "on": 158,
+    "digest": "571de406803fff68"
+   },
+   "api": {
+    "rules": 146,
+    "on": 118,
+    "digest": "2fab3da37241730e"
+   }
+  }
+ },
+ "config_diff_app_and_api_identical": {
+  "added_rules": [
+   "no-unassigned-vars",
+   "no-useless-assignment",
+   "preserve-caught-error"
+  ],
+  "changed_options": [
+   "no-constant-binary-expression (+checkRelationalComparisons:false)",
+   "no-shadow-restricted-names (reportGlobalThis false->true)",
+   "no-unused-vars (off, option defaults now explicit)"
+  ],
+  "removed_rules": []
+ },
+ "lint": {
+  "base": {
+   "apps/nextjs": {
+    "files": 10,
+    "errors": 6,
+    "warnings": 0,
+    "rules": [
+     "@typescript-eslint/no-unsafe-argument",
+     "@typescript-eslint/no-unsafe-assignment",
+     "@typescript-eslint/no-unsafe-call",
+     "@typescript-eslint/no-unsafe-member-access"
+    ]
+   },
+   "packages/api": {
+    "files": 5,
+    "errors": 0,
+    "warnings": 0,
+    "rules": []
+   }
+  },
+  "head_as_is": "exit 2 ERR_MODULE_NOT_FOUND @eslint/js, both workspaces",
+  "head_fixed": {
+   "apps/nextjs": {
+    "files": 10,
+    "errors": 6,
+    "warnings": 0,
+    "rules": [
+     "@typescript-eslint/no-unsafe-argument",
+     "@typescript-eslint/no-unsafe-assignment",
+     "@typescript-eslint/no-unsafe-call",
+     "@typescript-eslint/no-unsafe-member-access"
+    ]
+   },
+   "packages/api": {
+    "files": 5,
+    "errors": 0,
+    "warnings": 0,
+    "rules": []
+   }
+  }
+ },
+ "finding": "tooling/eslint/base.js imports @eslint/js but tooling/eslint/package.json never declares it. eslint@9.39.5 depended on it (hoisted by luck); eslint@10.17.0 does not. Fix: add \"@eslint/js\": \"^10.0.1\" to tooling/eslint/package.json.",
+ "method": "git worktrees at base/head SHAs, pnpm@10.34.10 install --ignore-scripts, scripts/eslint_effective.mjs per (cwd,file), eslint bin run from each workspace. Lint used --format json over each workspace dir, not the repo CI wrapper (pnpm lint / lint:ws); CI itself did not run on the PR.",
+ "caveats": [
+  "Lint run by direct eslint bin per workspace, not turbo.",
+  "Env/Windows host; no CI ran on the PR."
+ ]
+}

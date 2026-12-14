@@ -202,3 +202,19 @@ details.src summary{cursor:pointer;color:var(--ink-2)}details.src .t{color:var(-
 .cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cmp-grid.three{grid-template-columns:repeat(3,1fr);margin-top:18px}.cmp-grid label{display:grid;gap:6px;font-weight:600}.cmp-grid textarea{width:100%;font:13px/1.45 'DM Mono',monospace;padding:10px;border:1px solid var(--line);border-radius:var(--radius);background:transparent;color:var(--ink);resize:vertical}@media(max-width:760px){.cmp-grid,.cmp-grid.three{grid-template-columns:1fr}}
 #cmp-form{width:100%;max-width:none}#cmp-form .cmp-grid{width:100%}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);padding:0 18px}
 #cmp-form{display:block}#cmp-form p{margin:14px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}#cmp-form .btn{min-height:44px}
+
+#dep-form{display:block}#dep-form label{display:grid;gap:6px;font-weight:600}#dep-form textarea{width:100%;font:13px/1.45 'DM Mono',monospace;padding:10px;border:1px solid var(--line);border-radius:var(--radius);background:transparent;color:var(--ink);resize:vertical}#dep-form p{margin:14px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}#dep-form .btn{min-height:44px}
+.dep-card{border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin:12px 0}.dep-card h3{display:inline;margin:0 10px 0 0}.dep-list{padding-left:18px;margin:8px 0}.dep-list li{margin:6px 0}
+
+.upgrade-detail{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;margin:20px 0}
+.upgrade-detail h3{margin:0 0 8px}
+.upgrade-excerpts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.upgrade-excerpts figure{margin:0;padding:12px;border:1px solid var(--line);overflow-wrap:anywhere}
+.upgrade-excerpts figcaption{font-family:var(--font-mono);font-size:14px;color:var(--ink-2)}
+.upgrade-excerpts blockquote{margin:8px 0;font-size:15px}
+#upgrade-action a{overflow-wrap:anywhere}
+#upgrade-action label{display:flex;align-items:center;gap:8px;min-height:44px}
+#upgrade-workspace .chip,#upgrade-workspace summary{min-height:44px}
+#upgrade-workspace summary{cursor:pointer}
+#upgrade-note,#gen-copy-fallback{width:100%;padding:10px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font:14px/1.5 var(--font-mono)}
+@media(max-width:780px){.upgrade-detail,.upgrade-excerpts{grid-template-columns:minmax(0,1fr)}}

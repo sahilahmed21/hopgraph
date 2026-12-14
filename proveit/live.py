@@ -1,15 +1,23 @@
-"""Entrypoint for the free host (one container): the static page, POST /api/diff and health. Q&A over a graph needs a
-model and a loaded HydraDB slice; until those are configured /api/ask answers 503 and the page falls back to its recorded
-answers, so the host can never serve a half-working Q&A.
+"""Entrypoint for the free host (one container): the static page, POST /api/diff, POST /api/ask and health.
+Live Q&A needs a model key and the VersionQA slice (VQS_SLICE); it runs version-scoped retrieval from memory (see
+vqs_live.py), not on HydraDB. Without both, /api/ask answers 503 and the page falls back to its recorded answers.
+/readyz is true only when Q&A is configured, so "ready" means a question can be answered.
 
-    python -m proveit.live            # PORT (default 8000), DEMO_WEB_ORIGIN (CORS), HYDRA_URI + PROVEIT_HYDRA_TOKEN"""
+    python -m proveit.live            # PORT (default 8000), DEMO_WEB_ORIGIN (CORS), VQS_SLICE, PROVEIT_AZURE_*"""
+import logging
 import os
 import socket
 from pathlib import Path
 from typing import Awaitable, Callable
 from urllib.parse import urlparse
 
-from .app import Service, create_app
+from fastapi import Request
+from fastapi.responses import JSONResponse
+
+from .app import RateLimit, Service, create_app
+from .review_trace import ReviewTrace
+
+log = logging.getLogger(__name__)
 
 
 class _Off:
@@ -50,11 +58,32 @@ def vqs_service() -> Service | None:
                          reader=make_provider(reader_spec, prices, timeout=25), examples=examples)
 
 
-def build_app(hydra_ready: Callable[[], Awaitable[bool]] = _hydra_up):
+def build_app(hydra_ready: Callable[[], Awaitable[bool]] | None = None):
     svc = vqs_service() or Service(_Off(), _Off(), None, reader=None, corpus={}, examples=[], backend="none")
+    if hydra_ready is None:
+        async def hydra_ready() -> bool:  # noqa: F811 - readiness is "Q&A is loaded", not "a port is open"
+            return svc.backend == "vqs"
     origin = os.environ.get("DEMO_WEB_ORIGIN", "").strip()
     app = create_app(svc, rate_per_min=int(os.environ.get("RATE_PER_MIN", "10")), cors_origins=(origin,) if origin else (),
                      ready=hydra_ready)
+    uri = os.environ.get("HYDRA_URI")
+    token = os.environ.get("PROVEIT_HYDRA_TOKEN")
+    trace = ReviewTrace(uri, token) if uri and token else None
+    trace_rate = RateLimit(int(os.environ.get("RATE_PER_MIN", "10")))
+
+    @app.get("/api/upgrade-trace/{finding_id}")
+    async def upgrade_trace(finding_id: str, request: Request):
+        headers = {"Cache-Control": "no-store"}
+        if not trace_rate.allow(request.client.host if request.client else "?"):
+            return JSONResponse({"detail": "Trace request limit reached."}, status_code=429, headers=headers)
+        if trace is not None:
+            try:
+                return JSONResponse(await trace.read(finding_id), headers=headers)
+            except KeyError:
+                return JSONResponse({"detail": "Finding outside the live trace."}, status_code=404, headers=headers)
+            except Exception as error:  # Keep the recorded review usable during store errors.
+                log.warning("upgrade_trace_unavailable error_type=%s", type(error).__name__)
+        return JSONResponse({"detail": "Live graph trace unavailable."}, status_code=503, headers=headers)
 
     @app.middleware("http")
     async def client_ip_from_proxy(request, call_next):

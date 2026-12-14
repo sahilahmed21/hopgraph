@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HopGraph · Dependency upgrade review</title>
-<meta name="description" content="Compare versioned documentation and share the sources behind a dependency upgrade decision.">
+<meta name="description" content="Compare dependency releases, inspect the upstream documentation, and copy a cited review into your upgrade PR.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -15,13 +15,49 @@
 <a class="skip" href="#main">Skip to upgrade review</a>
 <nav aria-label="Main navigation"><div class="wrap">
   <a class="wordmark" href="#main">HopGraph</a>
-  <a href="#review">Upgrade review</a><a href="#compare">Your docs</a><a href="#library">Docs cases</a><a href="#fit">Pilot</a><a href="#versionqa">Benchmarks</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
+  <a href="#review">Upgrade review</a><a href="#deps">Your dependencies</a><a href="#compare">Your docs</a><a href="#ask">Ask live</a><a href="#fit">Pilot</a><a href="#versionqa">Methods</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
 </div></nav>
 
 <main id="main">
 <section class="hero" id="review"><div class="wrap">
   <h1>Check what changed before you upgrade.</h1>
-  <p class="lede">Compare dependency versions and cite the release docs behind your upgrade decision.</p>
+  <p class="lede">See what the release changes in your repo. Check the source and copy the verification steps into your PR.</p>
+  <article class="upgrade-review" id="eslint-review" aria-labelledby="eslint-review-title">
+    <div class="review-header">
+      <div><p class="review-project">tgmarinho/t3-stack-turbo</p><h2 id="eslint-review-title">ESLint 9.39.5 to 10.17.0</h2></div>
+      <a href="https://github.com/tgmarinho/t3-stack-turbo/pull/815/files">Open the upgrade PR</a>
+    </div>
+    <div class="review-result">
+      <p id="upgrade-loading" role="status">Loading the recorded review…</p>
+      <div id="upgrade-workspace" hidden>
+        <div class="review-actions" id="upgrade-findings" role="group" aria-label="Review findings"></div>
+        <div class="upgrade-detail">
+          <div id="upgrade-evidence"></div>
+          <div id="upgrade-action"></div>
+        </div>
+        <details>
+          <summary>Check citation scope and graph path</summary>
+          <div class="review-actions">
+            <button type="button" class="chip" id="upgrade-check">Check an ESLint 9 citation</button>
+            <button type="button" class="chip" id="upgrade-trace">Read live graph path</button>
+          </div>
+          <p role="status" id="upgrade-citation"></p>
+          <p role="status" id="upgrade-graph-status"></p>
+          <ol id="upgrade-path"></ol>
+        </details>
+        <div class="review-actions">
+          <button type="button" class="btn" id="upgrade-copy">Copy PR comment</button>
+          <a id="upgrade-share" href="#eslint-review">Link to this finding</a>
+        </div>
+        <p id="upgrade-copy-status" class="muted small" role="status"></p>
+        <details id="upgrade-preview">
+          <summary>Preview Markdown</summary>
+          <textarea id="upgrade-note" readonly aria-label="PR comment Markdown" rows="10"></textarea>
+        </details>
+      </div>
+      <noscript><p>Enable JavaScript to open the review or <a href="https://eslint.org/docs/latest/use/migrate-to-10.0.0#config-lookup-from-file">read the ESLint migration guide</a>.</p></noscript>
+    </div>
+  </article>
   <article class="upgrade-review" id="gen" aria-labelledby="gen-title">
     <div class="review-header">
       <div><p class="review-project">Pick a project and two versions</p><h2 id="gen-title">What changed between them?</h2></div>
@@ -35,8 +71,9 @@
     <div class="review-result">
       <p id="gen-summary" aria-live="polite"></p>
       <ol id="gen-list" class="gen-list"></ol>
-      <div class="review-actions"><button id="gen-copy" type="button" class="btn">Copy review note</button></div>
+      <div class="review-actions"><button id="gen-copy" type="button" class="btn" disabled>Copy corpus summary</button></div>
       <p id="gen-status" class="muted small" role="status"></p>
+      <textarea id="gen-copy-fallback" readonly aria-label="Corpus summary" hidden></textarea>
       <p class="muted small">Every entry is a stored change record or release note from the VersionQA-Software corpus, shown as stored. No model writes this list. Versions are the corpus's own labels, ordered oldest to newest.</p>
     </div>
   </article>
@@ -74,6 +111,22 @@
 </div></section>
 
 
+<section id="deps"><div class="wrap">
+  <h2>Review your dependency file</h2>
+  <p class="lede">Paste a <code>requirements.txt</code>, <code>package.json</code>, <code>Dockerfile</code> or <code>go.mod</code>. For each dependency in the corpus you get the removal, deprecation and breaking-change lines stored for the releases between your version and the newest covered one, with the release-note link. Anything outside the corpus is marked <em>not covered</em>, not guessed. It runs in your browser: nothing is uploaded and no model is called.</p>
+  <form id="dep-form">
+    <label>Your file<textarea id="dep-in" rows="9" spellcheck="false" placeholder="numpy==2.0.0&#10;pandas==1.5.3&#10;scipy~=1.10"></textarea></label>
+    <p><button class="btn" type="submit">Review dependencies</button>
+      <button class="btn ghost" type="button" data-dep-example="requirements">requirements.txt example</button>
+      <button class="btn ghost" type="button" data-dep-example="package">package.json example</button>
+      <button class="btn ghost" type="button" data-dep-example="docker">Dockerfile example</button>
+      <span id="dep-status" class="muted small" role="status" aria-live="polite"></span></p>
+  </form>
+  <div id="dep-res" aria-live="polite"></div>
+  <div class="review-actions" id="dep-actions" hidden><button id="dep-copy" type="button" class="btn">Copy review note</button></div>
+  <p class="muted small">What this is: a keyword scan of stored release notes (and, for projects stored as documentation, of change records written from the diff between versions). It can miss a change that is described without those words and can include a line that only mentions one. Use it to decide what to read, then read the linked notes. Covered: Node.js, Python, Go, PostgreSQL, MySQL, Java, NumPy, pandas, SciPy, TensorFlow, PyTorch, Kubernetes, Docker, Wireshark, ROS 2, TensorRT-LLM.</p>
+</div></section>
+
 <section id="compare"><div class="wrap">
   <h2>Compare your own two versions</h2>
   <p class="lede">Paste two versions of a markdown document. You get the sections added, removed and changed, with no model call. When the live server is awake it runs SelfGraph's own versioning (<code>insert.text</code> with <code>replace_source</code>) and shows its <code>source_diff</code> counts; when it is asleep the same list is computed in your browser.</p>
@@ -91,7 +144,7 @@
 
 <section id="library"><div class="wrap">
   <h2>Review a documentation answer</h2>
-  <p class="lede">116 questions drawn at random (20 per question type, fewer where a type has fewer distinct questions) from the 706 scored rows of the VersionQA-Software official test split (869 rows; 163 were held out first as a development set) (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. Each case shows vector RAG, a plain metadata filter and HopGraph side by side; the tags compare HopGraph with vector RAG. The list opens on the first question HopGraph wins.</p>
+  <p class="lede">116 questions drawn at random (20 per question type, fewer where a type has fewer distinct questions) from the 706 scored rows of the VersionQA-Software official test split (869 rows in the split; 163 were set aside first as a development set, so 706 are scored) (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. Each case shows vector RAG, a plain metadata filter and HopGraph side by side; the tags compare HopGraph with vector RAG. The list opens on the first question HopGraph wins.</p>
   <div class="chips" id="lib-types" role="group" aria-label="Question type"></div>
   <div class="lib">
     <ol class="lib-list" id="lib-list" aria-label="Questions"></ol>
@@ -126,8 +179,10 @@
 </div></section>
 
 <section id="fit"><div class="wrap">
-  <h2>Pilot HopGraph on one documentation corpus</h2>
-  <p class="lede">For platform and developer-experience leads who own a documentation assistant. Start with upgrades employees had to verify by hand.</p>
+  <h2>Bring an upgrade your team is reviewing</h2>
+  <p class="lede">For platform teams reviewing dependency updates. Start with one public PR and see which release changes your team needs to verify.</p>
+  <p><a class="btn" href="https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot&amp;body=Public%20upgrade%20PR%3A%20%0AWhat%20does%20your%20team%20need%20to%20verify%3F%20">Request an upgrade pilot</a></p>
+  <p class="muted small">This opens a public GitHub issue draft. Use a public PR link.</p>
   <ol class="steps">
     <li><b>One approved corpus</b>We load the docs of one product, every released version, into HydraDB with SelfGraph.</li>
     <li><b>Your recent questions</b>You give us the questions support or engineers had to check by hand.</li>
@@ -242,7 +297,7 @@
     <li><b>Follow them</b>Other passages that mention the same entities are scored by how close they are to the question.</li>
     <li><b>Answer</b>The best passages that fit in 1,000 tokens go to the same reader model as the baseline.</li>
   </ol>
-  <p>The recorded cases show which passages were available to each reader. Live graph responses can additionally show which entity raised a passage’s rank.</p>
+  <p>The recorded cases show which passages were available to each reader. Live answers show the project and version the question was scoped to, how many change records and document passages were read, and a check of whether the specific terms in the answer (version numbers, function names) appear in those passages. That check is lexical: it catches an invented name or number, not a wrong claim.</p>
 </div></section>
 
 <section id="evaluate"><div class="wrap">
@@ -270,12 +325,14 @@
   <ul>
     <li>On MuSiQue the graph does not beat vector RAG, and on 2Wiki's comparison questions ("who lived longer") it is slightly worse.</li>
     <li>It finds the needed sources far more often; the reader still makes mistakes on two-step family reasoning, so answer F1 gains are smaller than the source gains.</li>
-    <li>Of 2Wiki's gold family links, about 66 to 78 percent are in the graph as an edge we can name a role for (<code>bench/coverage-w2.md</code>, <code>bench/role-check-w2.md</code>). Screening misses the rest.</li>
+    <li>Of 2Wiki's gold family links, about 66 to 78 percent are in the graph as an edge we can name a role for (<code>bench/coverage-w2.md</code>, <code>bench/role-check-w2.md</code>). Relatives screening is a local HydraDB feature and is off on the public site; the rest of those links are missed.</li>
     <li>Questions that need four hops stay hard for every method.</li>
     <li>One reader model, two benchmarks, 500 and 150 questions. A few paragraphs and questions were refused by the model provider's content filter and are excluded.</li>
   </ul>
 </div></footer>
 <script id="demo-release" type="application/json">null</script>
-<script src="static/app.js" data-benchmark-url="static/results.json" data-library-url="static/library.json" data-review-url="static/review.json" data-analysis-url="static/analysis.json"></script>
+<script src="static/depcheck.js"></script>
+<script src="static/app.js" data-deps-url="static/deps.json" data-benchmark-url="static/results.json" data-library-url="static/library.json" data-review-url="static/review.json" data-analysis-url="static/analysis.json"></script>
+<script src="static/upgrade-review.js" data-review-url="static/eslint-review.json"></script>
 </body>
 </html>

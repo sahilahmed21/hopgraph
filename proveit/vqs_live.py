@@ -90,7 +90,9 @@ def refusal(question: str, reg: dict[str, list[str]]) -> dict | None:
     have = "; ".join(f"{p}: {len(reg[p])} versions, {reg[p][0]} to {reg[p][-1]}" for p in sorted(named))
     return {"answer": f"Not covered: {', '.join(bad)} is not a version in this corpus ({have}). "
                       "Refusing instead of guessing.",
-            "passages": [], "path": [], "retrieval_ms": 0.0, "reader_ms": 0.0, "refused": True}
+            "passages": [], "path": [], "retrieval_ms": 0.0, "reader_ms": 0.0, "refused": True,
+            "scope": {"projects": sorted(named), "versions": [], "scoped": True, "unknown_versions": bad,
+                      "change_records": 0, "document_passages": 0}}
 
 
 def build_service(rows: list[dict], vectors: np.ndarray, gw, *, embedder, reader, budget: int = 1000,

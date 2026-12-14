@@ -104,6 +104,26 @@ def test_ask_refuses_unknown_version_on_graph_side_without_a_model_call():
     assert out["rag"].get("answer")
 
 
+def test_graph_side_reports_its_scope_and_refusal_reports_why():
+    _, svc = make()
+    out = asyncio.run(svc.ask("Is fetch stable in Node.js 20.0.0?"))
+    scope = out["graph"]["scope"]
+    assert scope["projects"] == ["nodejs"] and scope["versions"] == ["20.0.0"] and scope["scoped"] is True
+    assert scope["document_passages"] >= 1 and scope["change_records"] >= 0
+    refused = asyncio.run(svc.ask("What changed in Node.js 99.1?"))["graph"]["scope"]
+    assert refused["unknown_versions"] == ["99.1"] and refused["projects"] == ["nodejs"]
+
+
+def test_answer_gets_a_support_check_against_its_passages():
+    class Inventing(FakeGw):
+        async def chat_full(self, reader, system, user, temperature=0.0):
+            return {"text": "It is stable since 99.9.9 via `fetch`.", "in_tok": 1, "out_tok": 1, "ms": 1.0, "usd": 0.0}
+
+    _, svc = make(Inventing())
+    side = asyncio.run(svc.ask("Is fetch stable in Node.js 22.0.0?"))["graph"]
+    assert side["support"]["missing"] == ["99.9.9"] and side["support"]["found"] == 1
+
+
 def test_meta_and_examples():
     _, svc = make()
     assert svc.backend == "vqs" and set(svc.corpus) == {r["pid"] for r in ROWS}
