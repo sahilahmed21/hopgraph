@@ -40,6 +40,7 @@ spend
 
 if ! docker ps --format '{{.Names}}' | grep -qx hydradb-mh; then
   docker rm -f hydradb-mh >/dev/null 2>&1 || true
+  rm -f results/mh-hydra.ingest.sqlite results/mh.done-hydra  # a stale load log would skip chunks the new container never got
   MSYS_NO_PATHCONV=1 docker run -d --name hydradb-mh --restart unless-stopped --user 0:0 -p 127.0.0.1:$PORT:7687 \
     -v hydra-mh:/data -v "$(pwd)/deploy/token.txt:/token.txt:ro" \
     -e CLOUD_PROVIDER=local -e LOCAL_PATH=/data -e GRAPH_NAMESPACE=local -e GRAPH_ID=default -e GRAPH_CELL_ID=cell-0 \
@@ -65,8 +66,8 @@ run_eval() {  # split run-id cap
     --budget 1000 --mode live --run-id "$2" --reference dense --cap-usd "$3" --hydra-uri bolt://127.0.0.1:$PORT --data data_mhrag \
     --namespace mh --snapshot results/mh-snapshot.jsonl --results "$LEDGER" --concurrency 4
 }
-run_eval tune mh-tune-1 0.8
+run_eval tune mh-tune-2 0.8
 spend
-run_eval eval mh-eval-1 1.8
+run_eval eval mh-eval-2 1.8
 spend
-echo "done: results/report-mh-tune-1.md results/report-mh-eval-1.md"
+echo "done: results/report-mh-tune-2.md results/report-mh-eval-2.md"

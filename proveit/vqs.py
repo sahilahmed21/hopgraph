@@ -121,6 +121,7 @@ def diff_hunks(rows: list[dict]) -> list[dict]:
     """One hunk per changed block between consecutive versions of every `docs/` family. Release-note families
     (`changelog/`) need none: each version's notes already state what is new."""
     texts = doc_texts(rows)
+    proj = {r["family"]: r["project"] for r in rows}
     fam: dict[str, list[str]] = defaultdict(list)
     for f, v in texts:
         if f.startswith("docs/"):
@@ -135,7 +136,7 @@ def diff_hunks(rows: list[dict]) -> list[dict]:
                     continue
                 old, new = "\n".join(a[i1:i2])[:HUNK_CHARS], "\n".join(b[j1:j2])[:HUNK_CHARS]
                 if len(old) + len(new) >= 20:
-                    out.append({"family": f, "project": f.split("/")[1].replace("nvidia_", ""), "v0": v0, "v1": v1,
+                    out.append({"family": f, "project": proj[f], "v0": v0, "v1": v1,
                                 "old": old, "new": new})
     return out
 
@@ -225,23 +226,23 @@ def meta_scope(rows: list[dict]) -> ScopeFn:
     return scope
 
 
-def graph_scope(index, reg: dict[str, list[str]], cap: int = 100000) -> ScopeFn:
-    """Scope read from entities: pids whose provenance points at the version entities named, else at the project."""
+def graph_scope(index, reg: dict[str, list[str]], expand: dict[str, list[str]], cap: int = 100000) -> ScopeFn:
+    """Scope read from entities: sources whose provenance points at the version entities named, else at the project.
+    A source is a change record (its own pid) or a document version (`expand` lists its chunk pids)."""
+    def pids_of(got: dict) -> set[str]:
+        if any(ps is None for ps in got.values()):
+            raise RuntimeError("entity has more sources than the cap")
+        return {p for ps in got.values() for s in ps for p in expand.get(s, [s])}
+
     async def scope(projects: set, versions: set) -> set[str] | None:
         if not projects:
             return None
         ve = [eid_version(p, v) for p in sorted(projects) for v in reg[p] if norm_version(v) in versions]
         if ve:
-            got = await index.passages(ve, cap)
-            if any(ps is None for ps in got.values()):
-                raise RuntimeError("entity has more passages than the cap")
-            pids = {p for ps in got.values() for p in ps}
+            pids = pids_of(await index.passages(ve, cap))
             if len(pids) >= 3:
                 return pids
-        got = await index.passages([eid_project(p) for p in sorted(projects)], cap)
-        if any(ps is None for ps in got.values()):
-            raise RuntimeError("entity has more passages than the cap")
-        return {p for ps in got.values() for p in ps}
+        return pids_of(await index.passages([eid_project(p) for p in sorted(projects)], cap))
     return scope
 
 
@@ -303,56 +304,61 @@ class Scoped:
 
 # ---- graph load -----------------------------------------------------------------------------------------------
 
-def graph_facts(r: dict) -> dict:
-    return {"entities": [
-        {"id": eid_project(r["project"]), "type": "Project", "name": r["project"]},
-        {"id": eid_document(r["family"]), "type": "Document", "name": r["family"]},
-        {"id": eid_version(r["project"], r["version"]), "type": "Version", "name": f"{r['project']} {r['version']}"}]}
+def docver_id(family: str, version: str) -> str:
+    return "dv" + hashlib.sha1(f"{family}\n{version}".encode("utf-8")).hexdigest()[:14]
+
+
+def graph_sources(rows: list[dict]) -> tuple[list[tuple[str, dict]], dict[str, list[str]]]:
+    """What the graph stores. One source per document version (a version's chunks are listed by `expand`, a
+    structural fact of the corpus) and one per change record, whose version entities are the new and the old
+    version. HydraDB 0.5.0 scans the vertex set on every write, so per-chunk sources (29k) were out of reach."""
+    expand: dict[str, list[str]] = defaultdict(list)
+    out: dict[str, dict] = {}
+    for r in rows:
+        ents = [{"id": eid_project(r["project"]), "type": "Project", "name": r["project"]},
+                {"id": eid_document(r["family"]), "type": "Document", "name": r["family"]}]
+        vs = [r["version"]] + ([r["also"]] if r.get("also") else [])
+        ents += [{"id": eid_version(r["project"], v), "type": "Version", "name": f"{r['project']} {v}"} for v in vs]
+        if r["pid"].startswith("chg"):
+            out[r["pid"]] = {"entities": ents}
+        else:
+            sid = docver_id(r["family"], r["version"])
+            expand[sid].append(r["pid"])
+            out[sid] = {"entities": ents}
+    return sorted(out.items()), dict(expand)
 
 
 def evidence_pairs(rows: list[dict]) -> list[tuple[str, str]]:
-    """(pid, entity id) rows the load writes: the same rows the HydraDB store must return (control `graph-dict`)."""
-    out = []
-    for r in rows:
-        f = graph_facts(r)
-        for e in f["entities"]:
-            out.append((r["pid"], e["id"]))
-    return out
+    """(source id, entity id) rows the load writes: the same rows the HydraDB store must return (control `graph-dict`)."""
+    return [(sid, e["id"]) for sid, f in graph_sources(rows)[0] for e in f["entities"]]
 
 
-def registry_facts(project: str, versions: list[str]) -> dict:
-    ents = [{"id": eid_project(project), "type": "Project", "name": project}]
-    ents += [{"id": eid_version(project, v), "type": "Version", "name": f"{project} {v}"} for v in versions]
-    rels = [{"from_entity": eid_project(project), "type": "HAS_RELEASE", "to_entity": eid_version(project, v),
-             "properties": {"order": i}} for i, v in enumerate(versions)]
-    return {"entities": ents, "relations": rels}
-
-
-async def load_graph(graph, rows: list[dict], reg: dict[str, list[str]], *, concurrency: int = 8) -> dict:
-    """Write the version graph. Chunks and change records are sources: their provenance points at project, document
-    and version entities. Project -HAS_RELEASE-> Version edges carry the release order."""
-    for p, vs in sorted(reg.items()):
-        await graph.insert.facts(registry_facts(p, vs), source_id=f"registry:{p}")
+async def load_graph(graph, rows: list[dict], *, concurrency: int = 8) -> dict:
+    """Write the version graph (see graph_sources). Release order lives in the corpus-derived registry text, not in
+    HAS_RELEASE edges: the first load wrote those at 0.3 entities/s and no arm reads them."""
+    srcs, _ = graph_sources(rows)
     sem = asyncio.Semaphore(concurrency)
     failed = []
 
-    async def one(r: dict) -> None:
+    async def one(sid: str, facts: dict) -> None:
         async with sem:
             try:
-                await graph.insert.facts(graph_facts(r), source_id=r["pid"])
+                await graph.insert.facts(facts, source_id=sid)
             except Exception as e:  # noqa: BLE001 - counted, the caller checks the totals
-                failed.append((r["pid"], f"{type(e).__name__}: {e}"[:200]))
+                failed.append((sid, f"{type(e).__name__}: {e}"[:200]))
 
-    await asyncio.gather(*[one(r) for r in rows])
-    return {"rows": len(rows), "failed": failed}
+    await asyncio.gather(*[one(sid, f) for sid, f in srcs])
+    return {"sources": len(srcs), "failed": failed}
 
 
 async def verify_graph(index, rows: list[dict]) -> dict:
-    """Count check: every project entity must return exactly the pids of that project's rows (a half-loaded or
+    """Count check: every project entity must return exactly the sources the corpus says it has (a half-loaded or
     stale store fails here, not silently inside the arms)."""
+    pairs = evidence_pairs(rows)
     want: dict[str, set[str]] = defaultdict(set)
-    for r in rows:
-        want[eid_project(r["project"])].add(r["pid"])
+    for sid, e in pairs:
+        if e.startswith("project:"):
+            want[e].add(sid)
     got = await index.passages(sorted(want), 10**6)
     bad = {e: (len(want[e]), len(got.get(e) or [])) for e in want if set(got.get(e) or []) != want[e]}
     return {"projects": len(want), "mismatched": bad}

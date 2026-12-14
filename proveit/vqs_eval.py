@@ -108,12 +108,25 @@ async def cmd_graph(a) -> None:
     reg = vqs.registry(rows)
     async with SelfGraph(store=HydraDBStore(a.hydra_uri, auth=os.environ["PROVEIT_HYDRA_TOKEN"]),
                          namespace=a.namespace) as g:
-        res = await vqs.load_graph(g, pool, reg)
+        res = await vqs.load_graph(g, pool)
         ver = await vqs.verify_graph(HydraIndex(g.run_cypher, a.namespace), pool)
-    out = {"rows": res["rows"], "failed": len(res["failed"]), "first_failed": res["failed"][:3], **ver}
+    out = {"sources": res["sources"], "failed": len(res["failed"]), "first_failed": res["failed"][:3], **ver}
     print(json.dumps(out)[:2000])
     if res["failed"] or ver["mismatched"]:
         raise SystemExit("graph load incomplete: not usable for the graph arms")
+
+
+async def warm_embeddings(gw, emb, rows: list[dict], width: int = 8) -> None:
+    """Fill the embedding cache with `width` API calls in flight (Dense.build alone sends them one at a time)."""
+    from .retrievers import passage_text
+    texts = [passage_text(r) for r in rows]
+    sem = asyncio.Semaphore(width)
+
+    async def one(i: int) -> None:
+        async with sem:
+            await gw.embed(emb, texts[i:i + emb.embed_batch])
+
+    await asyncio.gather(*[one(i) for i in range(0, len(texts), emb.embed_batch)])
 
 
 async def build_arms(a, gw, names: list[str], chunk_rows: list[dict], pool: list[dict]):
@@ -123,6 +136,7 @@ async def build_arms(a, gw, names: list[str], chunk_rows: list[dict], pool: list
     arms: dict = {}
     if "closed" in names:
         arms["closed"] = ClosedBook()
+    await warm_embeddings(gw, emb, pool)
     bm, dn = Bm25(chunk_rows), await Dense.build(chunk_rows, gw, emb)
     if "naive" in names:
         dn.name = "naive"
@@ -140,7 +154,7 @@ async def build_arms(a, gw, names: list[str], chunk_rows: list[dict], pool: list
         if "graph-dict" in names:
             from .dsge import DictIndex
             arms["graph-dict"] = vqs.Scoped("graph-dict", bm2, dn2, pool, reg,
-                                            vqs.graph_scope(DictIndex(vqs.evidence_pairs(pool)), reg))
+                                            vqs.graph_scope(DictIndex(vqs.evidence_pairs(pool)), reg, vqs.graph_sources(pool)[1]))
         if "graph" in names:
             from selfgraph import HydraDBStore, SelfGraph
 
@@ -151,7 +165,7 @@ async def build_arms(a, gw, names: list[str], chunk_rows: list[dict], pool: list
             bad = (await vqs.verify_graph(ix, pool))["mismatched"]
             if bad:
                 raise SystemExit(f"HydraDB store does not match the corpus ({len(bad)} projects): refusing to run")
-            arms["graph"] = vqs.Scoped("graph", bm2, dn2, pool, reg, vqs.graph_scope(ix, reg))
+            arms["graph"] = vqs.Scoped("graph", bm2, dn2, pool, reg, vqs.graph_scope(ix, reg, vqs.graph_sources(pool)[1]))
             arms["_sg"] = sg
     return arms
 

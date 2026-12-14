@@ -85,9 +85,12 @@ def test_graph_scope_matches_meta_scope_on_fake_index():
         async def passages(self, eids, cap):
             return {e: by.get(e, []) for e in eids}
 
-    g = vqs.graph_scope(Idx(), REG)
+    g = vqs.graph_scope(Idx(), REG, vqs.graph_sources(ROWS)[1])
     got = asyncio.run(g({"numpy"}, set()))
     assert got == {"a1", "a2", "a3"}
+    assert asyncio.run(g({"numpy"}, {"1.1"})) == got  # fewer than 3 pids in the version: falls back to the project
+    assert asyncio.run(vqs.meta_scope(ROWS)({"numpy"}, {"1.1"})) == got
+    assert len(vqs.graph_sources(ROWS)[0]) == 6
     assert asyncio.run(vqs.verify_graph(Idx(), ROWS))["mismatched"] == {}
 
 
