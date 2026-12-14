@@ -32,6 +32,8 @@ flowchart LR
   E --> F["Check: do the citations<br/>belong to the version asked?"]
 ```
 
+The benchmark graph arm reads HydraDB. The live site holds the same version-scoped data in memory, and only `/api/diff` runs SelfGraph live; see the detail block below.
+
 ## What we measured
 
 Same text, same reader model, same 1,000-token budget on both sides. Every number replays with `make eval`; the charts are drawn from the committed reports by `make charts`.
