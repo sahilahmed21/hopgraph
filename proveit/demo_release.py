@@ -142,7 +142,7 @@ def build_release(bundle: dict, out: Path, previous: Path | None = None, live_ap
                 source = previous / "static" / name
                 if source.is_file():
                     shutil.copy2(source, assets / name)
-        for name in ("theme.css", "style.css", "app.js", "results.json"):
+        for name in ("theme.css", "style.css", "app.js", "results.json", "library.json"):
             content = (WEB / name).read_bytes()
             stem, ext = name.rsplit(".", 1)
             fingerprinted = f"{stem}.{_sha(content)[:16]}.{ext}"
@@ -165,12 +165,12 @@ def main() -> None:
     parser.add_argument("--selection", type=Path, default=Path("config/demo-cases.json"))
     parser.add_argument("--manifest", type=Path, default=Path("bench/data2wiki-manifest.json"))
     parser.add_argument("--out", required=True, type=Path)
-    parser.add_argument("--docs-case", type=Path, default=Path("bench/case-docs-version.json"))
+    parser.add_argument("--docs-case", type=Path, help="optional extra recorded documentation case (bench/case-docs-version.json)")
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--live-api")
     args = parser.parse_args()
     bundle = load_recorded_cases(args.db, args.data, args.selection, args.manifest)
-    if args.docs_case.is_file():
+    if args.docs_case:
         docs = load_docs_case(args.docs_case)
         if docs["id"] in {c["id"] for c in bundle["cases"]}:
             raise ValueError("duplicate case id")

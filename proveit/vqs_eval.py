@@ -136,8 +136,11 @@ async def build_arms(a, gw, names: list[str], chunk_rows: list[dict], pool: list
     arms: dict = {}
     if "closed" in names:
         arms["closed"] = ClosedBook()
-    await warm_embeddings(gw, emb, pool)
-    bm, dn = Bm25(chunk_rows), await Dense.build(chunk_rows, gw, emb)
+    if gw.mode == "live":
+        await warm_embeddings(gw, emb, pool)
+    # one pass over the cache: the pool is the chunks followed by the change records, so the chunk index is its prefix
+    full = await Dense.build(pool, gw, emb)
+    bm, dn = Bm25(chunk_rows), Dense(chunk_rows, full.m[: len(chunk_rows)], gw, emb)
     if "naive" in names:
         dn.name = "naive"
         arms["naive"] = dn
@@ -148,7 +151,7 @@ async def build_arms(a, gw, names: list[str], chunk_rows: list[dict], pool: list
     if "vfilter" in names:
         arms["vfilter"] = vqs.Scoped("vfilter", bm, dn, chunk_rows, reg, vqs.meta_scope(chunk_rows))
     if {"vfilter-diff", "graph", "graph-dict"} & set(names):
-        bm2, dn2 = Bm25(pool), await Dense.build(pool, gw, emb)
+        bm2, dn2 = Bm25(pool), full
         if "vfilter-diff" in names:
             arms["vfilter-diff"] = vqs.Scoped("vfilter-diff", bm2, dn2, pool, reg, vqs.meta_scope(pool))
         if "graph-dict" in names:

@@ -48,6 +48,13 @@ jobs:
           test -d data_vqs/raw && python -m proveit data-vqs --repo data_vqs/raw --out data_vqs-ci --seed 0 --n-dev 150 > /dev/null && diff data_vqs-ci/manifest.json bench/vqs-manifest.json || echo 'VersionQA raw data not in CI: manifest checked locally'
       - name: Replay 2WikiMultiHopQA (w2-eval-1)
         run: python -m proveit eval --split eval --data data2wiki --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-w2 --reference dense --namespace w2 --snapshot results/w2-snapshot.jsonl
+      - name: Replay VersionQA-Software (vqs-test-1, every arm except the HydraDB one)
+        run: |
+          mkdir vqs && (cd vqs && gh release download replay-vqs-v1 --pattern '*.tgz' --pattern SHA256SUMS && sha256sum -c SHA256SUMS)
+          tar -xzf vqs/replay-vqs-data.tgz && mkdir vqs-cache && tar -xzf vqs/replay-vqs-cache.tgz -C vqs-cache
+          python -c "import hashlib,json;m=json.load(open('bench/vqs-manifest.json'))['sha256'];[hashlib.sha256(open('data_vqs/'+f,'rb').read()).hexdigest()==h or exit('hash mismatch '+f) for f,h in m.items()]"
+          python -m proveit.vqs_eval eval --split test --run-id ci-vqs --arms naive,hybrid,vfilter,vfilter-diff,graph-dict --mode replay --cache vqs-cache/cache --results results/ci-vqs.sqlite
+          python scripts/check_vqs_replay.py results/ci-vqs.sqlite ci-vqs bench/report-vqs-test-1.md
       - name: Replay MuSiQue (eval-final-2)
         run: python -m proveit eval --split eval --data data --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-mu --reference dense --namespace full --snapshot results/snapshot.jsonl
       - name: Replay the pre-registered 2Wiki confirmation (w3-eval-2, w3-dense3k-1)

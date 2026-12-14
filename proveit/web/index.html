@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HopGraph — Inspect the evidence behind a RAG answer</title>
-<meta name="description" content="Compare vector and graph retrieval on recorded questions. See which required sources each system found and inspect the benchmark.">
+<title>HopGraph — Know which version your docs assistant is answering from</title>
+<meta name="description" content="A docs assistant that scopes every question to the right release and shows the path and source behind each answer. Built on HydraDB and SelfGraph.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -12,16 +12,72 @@
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to evidence</a>
+<a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Main navigation"><div class="wrap">
   <a class="wordmark" href="#main">HopGraph</a>
-  <a href="#evidence">Benchmark</a><a href="#reproduce">Reproduce</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
+  <a href="#library">Questions</a><a href="#limits">Limits</a><a href="#fit">Pilot</a><a href="#evidence">Proof</a><a href="#reproduce">Reproduce</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
 </div></nav>
 
 <main id="main">
 <section class="hero"><div class="wrap">
-  <h1>See which source your RAG answer missed.</h1>
-  <p class="lede">Compare vector and graph retrieval on the same question, then inspect the sources each answer had available.</p>
+  <p class="eyebrow">For teams that ship a docs assistant</p>
+  <h1>Your docs assistant answers from the wrong version. See where it went wrong.</h1>
+  <p class="lede">HopGraph reads versioned documentation into a graph, scopes every question to the version it is about, and shows the path and the source behind each answer, next to what plain vector search would have said.</p>
+  <p class="cta"><a class="btn" href="#library">Open a real question</a> <a class="ghost" href="#evidence">See the numbers</a></p>
+  <ul class="facts">
+    <li><b>+19 points</b><span>more correct answers than vector RAG on 706 official test questions</span></li>
+    <li><b>14% → 87%</b><span>on "which versions exist" questions, where vector search cannot see the structure</span></li>
+    <li><b>Every answer</b><span>shows project, document, version and the exact passage it came from</span></li>
+  </ul>
+</div></section>
+
+<section id="library"><div class="wrap">
+  <h2>Real questions from the benchmark</h2>
+  <p class="lede">36 questions drawn at random from the official test split of VersionQA-Software (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. The list opens on the first question HopGraph wins; the tags show the rest.</p>
+  <div class="chips" id="lib-types" role="group" aria-label="Question type"></div>
+  <div class="lib">
+    <ol class="lib-list" id="lib-list" aria-label="Questions"></ol>
+    <article class="lib-case" id="lib-case" aria-live="polite"><p class="muted">Loading the recorded questions…</p></article>
+  </div>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <h2>Where it helps, and where it does not</h2>
+  <div class="two">
+    <div><h3>Helps</h3><ul class="plain">
+      <li>Questions that name a version: the graph keeps the answer inside it.</li>
+      <li>"Which version changed this?": change records between versions are retrieved as evidence (0.56 to 0.81).</li>
+      <li>"Which versions exist?": 0.14 for vector search, 0.87 for HopGraph.</li>
+    </ul></div>
+    <div><h3>Does not</h3><ul class="plain">
+      <li>A plain metadata filter with the same change records scores the same. The graph's value is the stored structure and its provenance, not extra accuracy.</li>
+      <li>Open content questions score a little lower than vector search (0.87 against 0.92).</li>
+      <li>Reading the graph from HydraDB takes about 1.8 s per question, against 0.16 s from memory.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="fit"><div class="wrap">
+  <h2>Who needs this, and what a pilot looks like</h2>
+  <p class="lede">Platform and developer-experience teams that already run a documentation assistant and cannot tell when it cites the wrong release.</p>
+  <ol class="steps">
+    <li><b>One approved corpus</b>We load the docs of one product, every released version, into HydraDB with SelfGraph.</li>
+    <li><b>Your recent questions</b>You give us the questions support or engineers had to check by hand.</li>
+    <li><b>Three numbers you can verify</b>Answers missing a required source, citations to the wrong version, and reviewer minutes per answer, before and after.</li>
+  </ol>
+  <p class="muted small">Building the version graph cost $1.35 per 1,000 paragraphs on 2Wiki and $0.70 for all change records of 882 documentation versions. We have not run a pilot with a customer yet.</p>
+  <h3 style="margin-top:26px">What it costs, measured</h3>
+  <div class="scroll"><table>
+    <tr><th>Item</th><th>Vector RAG</th><th>HopGraph</th></tr>
+    <tr><td>Reader cost per question</td><td>$0.00109</td><td>$0.00108</td></tr>
+    <tr><td>Retrieval time, median</td><td>128 ms</td><td>1.8 s on HydraDB, 0.16 s from memory</td></tr>
+    <tr><td>One-time build</td><td>embeddings only</td><td>about $0.70 of change records, 4 minutes to load</td></tr>
+  </table></div>
+</div></section>
+
+<section id="multihop"><div class="wrap">
+  <h2>The same graph across documents</h2>
+  <p class="lede">Multi-hop questions over Wikipedia pages: the graph finds the second document that vector search misses.</p>
   <p class="muted small" id="release-state" role="status"></p>
   <div id="workbench" class="workbench" hidden>
     <nav class="case-nav" id="case-nav" aria-label="Recorded cases"></nav>
@@ -68,7 +124,7 @@
 </div></section>
 
 <section id="evidence"><div class="wrap">
-  <h2>Benchmark results</h2>
+  <h2>Proof</h2>
   <p>On 496 paired 2WikiMultiHopQA questions, graph retrieval found every required source for 62.5% of questions compared with 48.4% for dense retrieval. Both used a 1,000-token context budget.</p>
   <div class="benchmark-notes">
     <p><b>2Wiki replication.</b> 60.7% compared with 47.1% complete evidence on 499 paired questions. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w3-eval-2.md">Read the replication report</a>.</p>
@@ -158,6 +214,6 @@
   </ul>
 </div></footer>
 <script id="demo-release" type="application/json">null</script>
-<script src="static/app.js" data-benchmark-url="static/results.json"></script>
+<script src="static/app.js" data-benchmark-url="static/results.json" data-library-url="static/library.json"></script>
 </body>
 </html>

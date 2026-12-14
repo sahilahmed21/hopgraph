@@ -481,3 +481,66 @@ fetch(RELEASE?.benchmark_url || appScript.dataset.benchmarkUrl).then((r) => {
 }).catch(() => {
   $('verdict').textContent = 'The interactive benchmark table is unavailable. The reports above are still available.';
 });
+
+// ---- Library of recorded documentation questions (proveit/web/library.json, scripts/make_library.py) ----
+const OUTCOME = {'both right': 'Both answered correctly', 'graph right, vector wrong': 'Only HopGraph was right',
+  'vector right, graph wrong': 'Only vector RAG was right', 'both wrong': 'Both missed it'};
+function srcList(side, scope) {
+  const ol = el('ol', 'lib-sources');
+  side.sources.forEach((p) => {
+    const hit = scope.versions.length && scope.versions.some((v) => p.version === v || p.version.startsWith(v + ' ') || p.version.endsWith(' to ' + v) || p.version.startsWith(v + ' to'));
+    const li = el('li', hit ? 'in-scope' : '');
+    li.append(el('span', 'badge ' + (hit ? 'graph' : 'dense'), p.version), ' ', el('b', '', p.project + ' › ' + p.document),
+      el('span', 'muted small', ' · ' + p.kind));
+    const d = el('details'); d.append(el('summary', '', 'Passage'), el('blockquote', '', p.text));
+    if (p.url) { const a = el('a', '', 'Open the document version'); a.href = p.url; d.append(a); }
+    li.append(d); ol.append(li);
+  });
+  return ol;
+}
+function showLib(lib, id) {
+  const c = lib.cases.find((x) => x.id === id) || lib.cases[0];
+  document.querySelectorAll('#lib-list button').forEach((b) => b.setAttribute('aria-current', String(b.dataset.id === c.id)));
+  const box = $('lib-case'); box.replaceChildren();
+  box.append(el('p', 'muted small', c.type), el('h3', 'lib-q', c.question));
+  const scope = el('p', 'scope');
+  scope.append('Scoped to: ', el('b', '', c.scope.projects.join(', ') || 'no project named'),
+    c.scope.versions.length ? ' › versions ' + c.scope.versions.join(', ') : ' (no version named)');
+  box.append(scope);
+  const grid = el('div', 'case-answers');
+  [['Vector RAG', c.vector], ['HopGraph', c.graph]].forEach(([label, side]) => {
+    const blk = el('div', 'case-answer');
+    blk.append(el('dt', '', label), el('dd', '', side.answer), el('dd', 'muted small', side.correct ? 'Judged correct' : 'Judged incorrect'));
+    grid.append(blk);
+  });
+  box.append(el('p', 'verdict-chip', OUTCOME[c.outcome]), grid);
+  const ref = el('details'); ref.append(el('summary', '', 'Reference answer'), el('p', '', c.reference)); box.append(ref);
+  const cols = el('div', 'cols');
+  [['Passages vector RAG read', c.vector], ['Passages HopGraph read', c.graph]].forEach(([label, side]) => {
+    const col = el('div'); col.append(el('h3', '', label), srcList(side, c.scope)); cols.append(col);
+  });
+  box.append(cols);
+}
+function initLib(lib) {
+  const types = [...new Set(lib.cases.map((c) => c.type))];
+  let active = null;
+  const draw = () => {
+    const list = $('lib-list'); list.replaceChildren();
+    lib.cases.filter((c) => !active || c.type === active).forEach((c) => {
+      const li = el('li'); const b = el('button', '', short(c.question, 96)); b.type = 'button'; b.dataset.id = c.id;
+      b.append(el('span', 'tag ' + (c.outcome === 'graph right, vector wrong' ? 'win' : ''), c.outcome === 'graph right, vector wrong' ? 'graph wins' : c.outcome === 'both wrong' ? 'both miss' : 'both right'));
+      b.addEventListener('click', () => showLib(lib, c.id)); li.append(b); list.append(li);
+    });
+    const win = lib.cases.find((c) => c.outcome === 'graph right, vector wrong' && (!active || c.type === active));
+    const first = win ? list.querySelector(`button[data-id="${win.id}"]`) : list.querySelector('button'); if (first) showLib(lib, first.dataset.id);
+  };
+  const chips = $('lib-types'); chips.replaceChildren();
+  [['All types', null], ...types.map((t) => [t, t])].forEach(([label, t]) => {
+    const b = el('button', 'chip', label); b.type = 'button'; b.setAttribute('aria-pressed', String(t === active));
+    b.addEventListener('click', () => { active = t; chips.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); draw(); });
+    chips.append(b);
+  });
+  draw();
+}
+fetch(appScript.dataset.libraryUrl).then((r) => { if (!r.ok) throw new Error('library unavailable'); return r.json(); }).then(initLib)
+  .catch(() => { $('lib-case').textContent = 'The recorded questions are unavailable. The benchmark section below is still available.'; });
