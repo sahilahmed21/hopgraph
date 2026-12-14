@@ -1,6 +1,6 @@
 # Pre-registration: VersionQA-Software
 
-Written Dec 14 2026, 15:20 IST, before any model call on this benchmark. Changes after this point are listed as dated amendments at the end, with the reason. The run happens once per split and its result is reported whatever it shows.
+Written Dec 14 2026 (commit 00eba0c, 15:09 IST), before any model call on this benchmark. Changes after this point are listed as dated amendments at the end, with the reason. The run happens once per split and its result is reported whatever it shows.
 
 ## Why this benchmark
 
@@ -65,9 +65,9 @@ Estimates: change records about $1.5, embeddings about $0.2, `dev` runs about $1
 - The version parser is rules over project and version names found in the corpus. A question it cannot place falls back to `hybrid` for the filtered arms.
 - The graph is expected to tie `vfilter-diff`. A tie is a result.
 
-## Amendment 1 (Dec 14, 15:35 IST, before any model call): H2 was vacuous; timestamp corrected
+## Amendment 1 (Dec 14, commit b0524ac, 15:11 IST, before any model call): H2 was vacuous
 
-1. The header above says 15:20 IST. The commit (`00eba0c`) was made at 15:09 IST; the earlier time was a mistake and the commit time is the true one.
+1. The first version of the header gave a wrong clock time (15:20); it is corrected to the commit time of `00eba0c`.
 2. `graph` and `vfilter-diff` use the same retrieval rule: scope to the project and version the question names, rank inside that scope, add the change records. The only difference is where the scope comes from: the graph reads it from HydraDB entities (project, document, version) and their provenance, `vfilter-diff` from a metadata table. With one rule over two stores, H2 (`graph` minus `vfilter-diff` on change questions above 0) can only come out as a tie, so it tests nothing. It is withdrawn.
 3. Replaced by: **H2'** the change layer, measured without a graph: `vfilter-diff` minus `vfilter` on the two change types, paired group bootstrap, confirmed if the CI lower bound is above 0. **H3'**: `graph` retrieves the same context as `graph-dict` and as `vfilter-diff` on at least 99% of questions, reported with the list of differences. This is the fidelity check that the HydraDB store holds the structure the rule needs.
 4. What this means for the claim, stated now: if H1 and H3' hold, the graph's accuracy advantage is over unstructured RAG (`naive`, `hybrid`), and equal to a hand-built metadata filter with change records. What the graph adds is that the version, document and change structure lives in HydraDB with provenance, so every answer can show its path (project, document, version, change record) and a new version can be added without rebuilding an index. Neither is an accuracy claim, and the README says so.
