@@ -286,3 +286,7 @@ a.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;text
 .gcard p{font-size:15px;color:var(--ink-2);max-width:none}
 @media(max-width:820px){.gtm{grid-template-columns:1fr}}
 #multihop:has(#workbench[hidden]){display:none}
+
+.clip{max-width:960px;margin:20px 0 14px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg)}
+.clip video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+body[data-view=evidence] #watch{display:none}

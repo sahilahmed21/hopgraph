@@ -38,6 +38,12 @@
     </div>
   </figure>
 </div></section>
+<section id="watch"><div class="wrap">
+  <p class="eyebrow">15 seconds</p>
+  <h2>The result in one clip</h2>
+  <div class="clip"><video id="clip" src="static/hopgraph-short.mp4" poster="static/hopgraph-short-poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Launch cut: VersionQA-Software, vector RAG 0.636, HopGraph 0.826, metadata filter alone 0.810"></video></div>
+  <p class="muted small">Plays muted when it scrolls into view; use the controls for sound or to pause. The 0.810 is the plain filter without change records; with the same change records it also scores 0.826.</p>
+</div></section>
 <section id="try"><div class="wrap">
   <p class="eyebrow">Try it</p>
   <h2>Click through the real review</h2>
@@ -377,6 +383,10 @@
     const t = document.getElementById(id); if (t) t.scrollIntoView(); else if (!id) scrollTo(0, 0);
   };
   addEventListener('hashchange', apply); apply();
+  const clip = document.getElementById('clip');
+  if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(([e]) => { if (e.isIntersecting) clip.play().catch(() => {}); else clip.pause(); }, { threshold: 0.5 }).observe(clip);
+  }
 })();
 </script>
 </body>
