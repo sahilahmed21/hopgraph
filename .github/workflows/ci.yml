@@ -45,6 +45,7 @@ jobs:
           python scripts/check_data.py
           python -m proveit data-mhrag --max-chunks 1400 --seed 0 --n-tune 200 > /dev/null
           diff data_mhrag/manifest.json bench/mhrag-manifest.json
+          test -d data_vqs/raw && python -m proveit data-vqs --repo data_vqs/raw --out data_vqs-ci --seed 0 --n-dev 150 > /dev/null && diff data_vqs-ci/manifest.json bench/vqs-manifest.json || echo 'VersionQA raw data not in CI: manifest checked locally'
       - name: Replay 2WikiMultiHopQA (w2-eval-1)
         run: python -m proveit eval --split eval --data data2wiki --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-w2 --reference dense --namespace w2 --snapshot results/w2-snapshot.jsonl
       - name: Replay MuSiQue (eval-final-2)

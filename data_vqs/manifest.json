@@ -1,0 +1,57 @@
+{
+  "chunks": 23947,
+  "dataset": "VersionRAG/VersionQA-Software",
+  "distinct_texts": 18109,
+  "distinct_texts_questions": 628,
+  "documents": 882,
+  "groups_per_split": {
+    "dev": 120,
+    "test": 508
+  },
+  "license": "questions and gold CC BY 4.0; corpus under per-file open-source licences (LICENSES.md)",
+  "n_dev": 150,
+  "projects": [
+    "docker_compose",
+    "docker_engine",
+    "golang",
+    "java_jdk",
+    "kubernetes",
+    "mysql",
+    "nodejs",
+    "numpy",
+    "pandas",
+    "postgresql",
+    "python",
+    "pytorch",
+    "ros2",
+    "scipy",
+    "tensorflow",
+    "tensorrt-llm",
+    "wireshark"
+  ],
+  "questions": {
+    "dev": {
+      "Change Retrieval (e)": 26,
+      "Change Retrieval (i)": 25,
+      "Content Retrieval": 26,
+      "Content Retrieval Complex": 24,
+      "Version Listing & Inquiry": 38,
+      "Version-Specific Content Retrieval": 24
+    },
+    "test": {
+      "Change Retrieval (e)": 123,
+      "Change Retrieval (i)": 118,
+      "Content Retrieval": 124,
+      "Content Retrieval Complex": 115,
+      "Version Listing & Inquiry": 107,
+      "Version-Specific Content Retrieval": 119
+    }
+  },
+  "revision": "6b76a11a2337597adf555c2d953a0432b0d17634",
+  "rows": 869,
+  "seed": 0,
+  "sha256": {
+    "corpus.jsonl": "b49c8d41047e5acf62817b800aaf149a18483667663ae9c6204197b44d755089",
+    "questions.jsonl": "b6b8b79503c0464b3c963c1dfb4b5a317c4d05b5860a987cbef5c299ee0e5f49"
+  }
+}

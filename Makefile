@@ -54,3 +54,11 @@ serve-2wiki:
 load:
 	for c in 1 4 8 16; do $(PY) -m proveit eval --split eval --arms dense,dsge --reader $(READER) --embedder $(EMBEDDER) --budget 1000 --mode replay --run-id w2-load-c$$c --concurrency $$c --hydra-uri $(HYDRA_URI) --data data2wiki --namespace w2 --snapshot results/w2-snapshot.jsonl --results results/latency.sqlite --reference dense; done
 	$(PY) scripts/load_table.py results/latency.sqlite w2-load-c1 w2-load-c4 w2-load-c8 w2-load-c16
+
+# VersionQA-Software (bench/prereg-vqs.md). Replays every reader and judge call from the cache at $0; FRESH=1 spends money.
+# The graph arm needs HydraDB on VQS_URI loaded with `scripts/run_vqs.sh graph`; without it use ARMS_VQS without `graph`.
+ARMS_VQS ?= naive,hybrid,vfilter,vfilter-diff,graph-dict
+VQS_URI ?= bolt://127.0.0.1:7693
+eval-vqs:
+	$(PY) -m proveit.vqs_eval eval --split test --run-id vqs-replay --arms $(ARMS_VQS) --mode $(MODE) --hydra-uri $(VQS_URI) --results results/vqs-replay.sqlite --reader $(READER) --embedder $(EMBEDDER)
+	$(PY) -m proveit.vqs_eval report --run-id vqs-replay --results results/vqs-replay.sqlite --out results/report-vqs-replay.md
