@@ -1,6 +1,20 @@
-# HopGraph: graph vs vector RAG on 2WikiMultiHopQA and MuSiQue, built on HydraDB and SelfGraph
+# HopGraph: screen the person, find the relatives, show the source for every hop
 
-Live demo (screen a person, see their relatives with the source for every hop): https://sahilahmed21.github.io/hopgraph/ . If the live server is offline the page falls back to recorded results.
+**Live demo:** https://sahilahmed21.github.io/hopgraph/ (screen a person and see their relatives with the paragraph behind every link; if the live server is offline the page shows recorded results).
+
+HopGraph builds a knowledge graph from text with SelfGraph, stores it in HydraDB, and answers multi-hop questions by walking the graph from the passages a dense search finds. Every answer comes with its path and its source paragraphs. The use case is relatives-and-close-associates screening for KYC/AML teams, where a missed hop is a missed risk and an unsourced link is useless to a reviewer.
+
+![Share of questions where every needed source reached the reader: BM25 37.7%, hybrid 46.6%, dense 48.4%, graph 62.5%](docs/img/source-completeness.svg)
+
+![Answer F1 and reader cost: dense at 1,000 tokens 0.527, dense at 3,000 tokens 0.564, graph at 1,000 tokens 0.598](docs/img/one-k-vs-three-k.svg)
+
+**What we measured** (same text, same reader model, same 1,000-token context; every number replays offline with `make eval`):
+
+- On 2WikiMultiHopQA the graph finds every needed source for **62.5%** of questions against **48.4%** for dense vector search (+14.1 points, 95% CI +10.9 to +17.3), and its answer F1 is higher by +0.063 (CI +0.032 to +0.095). A fresh pre-registered sample of 500 new questions gave the same picture.
+- At **1,000 tokens the graph beats dense search given 3,000 tokens** (F1 +0.036), which costs about three times as much per question to read.
+- On MuSiQue it does **not** beat dense search (F1 +0.014, CI crosses 0). Graph retrieval is also about 16 times slower than dense (about 160 ms against 10 ms, one query at a time), and it slows down under concurrent load (`bench/load.md`).
+
+**Does HydraDB matter?** HydraDB stores and serves the graph and returns the same rows as an in-memory copy (they agree on every question), so the accuracy gain comes from the graph data and the expansion algorithm, not from the database. What the database adds is a shared, queryable store: the screening page reads relatives and their source paragraphs straight from it in tens of milliseconds, and `POST /api/retrieve` lets any RAG stack ask for graph-expanded passages. We do not claim the database makes answers better than the same graph in memory.
 
 Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer multi-hop questions better than vector RAG over the same text, with the same reader LLM and the same token budget?
 

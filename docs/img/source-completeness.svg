@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="t">Share of questions where every needed source reached the reader, by retrieval method</title>
+  <desc id="d">2WikiMultiHopQA, 496 paired dev questions, 1,000-token context, same reader. BM25 37.7 percent, hybrid 46.6 percent, dense 48.4 percent, graph 62.5 percent.</desc>
+  <rect width="720" height="270" fill="#ffffff"/>
+  <text x="24" y="30" font-size="16" font-weight="600" fill="#1a1a1a">Every needed source reached the reader</text>
+  <text x="24" y="50" font-size="12" fill="#595959">2WikiMultiHopQA, 496 paired questions, 1,000-token context, same reader. Source: bench/report-w2-eval-1-replay.md</text>
+  <g font-size="13" fill="#1a1a1a">
+    <text x="24" y="95" >BM25</text>
+    <rect x="130" y="78" width="226" height="24" rx="3" fill="#a9b4c2"/><text x="364" y="95" font-weight="600">37.7%</text>
+    <text x="24" y="135">Hybrid</text>
+    <rect x="130" y="118" width="280" height="24" rx="3" fill="#a9b4c2"/><text x="418" y="135" font-weight="600">46.6%</text>
+    <text x="24" y="175">Dense (vector RAG)</text>
+    <rect x="130" y="158" width="290" height="24" rx="3" fill="#7d8da1"/><text x="428" y="175" font-weight="600">48.4%</text>
+    <text x="24" y="215">Graph (HopGraph)</text>
+    <rect x="130" y="198" width="375" height="24" rx="3" fill="#0b6e4f"/><text x="513" y="215" font-weight="600">62.5%</text>
+  </g>
+  <text x="24" y="252" font-size="12" fill="#595959">Graph minus dense: +14.1 points, 95% CI +10.9 to +17.3 (paired bootstrap).</text>
+</svg>
