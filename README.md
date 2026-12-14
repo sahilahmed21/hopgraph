@@ -6,12 +6,6 @@
 
 <a href="https://hopgraph.onrender.com"><img src="docs/img/hero.png" alt="HopGraph's pull-request comment for a Renovate ESLint 9 to 10 upgrade: the shared config imports @eslint/js, which ESLint 10 no longer installs" width="100%"></a>
 
-## Watch it (15 seconds)
-
-[![HopGraph launch cut: VersionQA-Software, 706 held-out test questions, vector RAG 0.636 to HopGraph 0.826, a plain metadata filter alone 0.810](docs/media/hopgraph-short-poster.jpg)](docs/media/hopgraph-short.mp4)
-
-[Play the video](docs/media/hopgraph-short.mp4) (`docs/media/hopgraph-short.mp4`, 4 MB). It shows the figures from the table below. Its "metadata filter alone: 0.810" is the filter without change records; with the same change records it scores 0.826, level with HopGraph.
-
 ## The worked case
 
 Renovate's [ESLint 9.39.5 to 10.17.0 PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files) on `t3-stack-turbo` breaks lint as opened. `tooling/eslint/base.js` imports `@eslint/js`, which `tooling/eslint/package.json` never declares. ESLint 9 pulled it in; ESLint 10 does not. Loading the config fails in `apps/nextjs` and `packages/api` (lint exits 2), and adding `@eslint/js ^10.0.1` restores both. The evidence is in [`bench/eslint-case/`](bench/eslint-case/). HopGraph surfaces the finding with its sources and copies it as a cited Markdown comment.
