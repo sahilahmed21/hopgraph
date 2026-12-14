@@ -40,7 +40,7 @@ spend
 
 if ! docker ps --format '{{.Names}}' | grep -qx hydradb-mh; then
   docker rm -f hydradb-mh >/dev/null 2>&1 || true
-  docker run -d --name hydradb-mh --restart unless-stopped --user 0:0 -p 127.0.0.1:$PORT:7687 \
+  MSYS_NO_PATHCONV=1 docker run -d --name hydradb-mh --restart unless-stopped --user 0:0 -p 127.0.0.1:$PORT:7687 \
     -v hydra-mh:/data -v "$(pwd)/deploy/token.txt:/token.txt:ro" \
     -e CLOUD_PROVIDER=local -e LOCAL_PATH=/data -e GRAPH_NAMESPACE=local -e GRAPH_ID=default -e GRAPH_CELL_ID=cell-0 \
     -e GRAPH_CELLS=cell-0 -e GRAPH_DATA_PATH=data -e GRAPH_ALLOW_PLAINTEXT=true -e GRAPH_AUTH_TOKEN_FILE=/token.txt \

@@ -51,3 +51,11 @@ Estimate: extraction about $2.8 (1,400 chunks at about $0.002; the 2Wiki extract
 - About half of the eval queries (247 of 488: comparison and temporal) are yes/no, so accuracy has a high floor; evidence metrics carry more signal.
 - The kept queries cluster on popular topics because articles overlap across queries.
 - A 68-article corpus, a single reader model and one run.
+
+## Amendment 1 (Dec 14, 13:40 IST, written before any rerun): incomplete HydraDB load
+
+What happened. Docker Desktop crashed during the first HydraDB load. I deleted the half-loaded container and its volume and started a fresh one, but the load log `results/mh-hydra.ingest.sqlite` survived the crash and still listed 1,128 chunks as loaded. The second load therefore skipped them ("attempted 272, skipped 1128") and the fresh HydraDB held only 272 of 1,400 chunks. `mh-tune-1` and `mh-eval-1` were run against that store.
+
+Effect. Only the `dsge` arm reads HydraDB, so its numbers in `mh-tune-1` and `mh-eval-1` are invalid. The other five arms, including the in-memory mirror `dsge-dict`, read the full 1,400-chunk store and are valid. The mismatch between `dsge` and `dsge-dict` (violating H3) is what exposed the fault.
+
+Action. Move the stale log aside, load a fresh container, check the loaded entity count against the SQLite store, and rerun both splits as `mh-tune-2` and `mh-eval-2` with the same frozen method, arms, data and caps. Reader calls for the other arms hit the call cache, so they cost nothing. This is a repair of an infrastructure fault, not a change to the method, and no result was used to choose it. The first runs' reports are kept in the repo as `bench/mhrag-run1-*` with the invalid `dsge` column marked, and the README reports both. If the load is not complete again, the run is reported as failed.
