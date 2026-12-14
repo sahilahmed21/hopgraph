@@ -226,7 +226,7 @@ def meta_scope(rows: list[dict]) -> ScopeFn:
     return scope
 
 
-def graph_scope(index, reg: dict[str, list[str]], expand: dict[str, list[str]], cap: int = 100000) -> ScopeFn:
+def graph_scope(index, reg: dict[str, list[str]], expand: dict[str, list[str]], cap: int = 20000) -> ScopeFn:
     """Scope read from entities: sources whose provenance points at the version entities named, else at the project.
     A source is a change record (its own pid) or a document version (`expand` lists its chunk pids)."""
     def pids_of(got: dict) -> set[str]:
@@ -358,6 +358,6 @@ async def verify_graph(index, rows: list[dict]) -> dict:
     for sid, e in pairs:
         if e.startswith("project:"):
             want[e].add(sid)
-    got = await index.passages(sorted(want), 10**6)
+    got = await index.passages(sorted(want), 20000)
     bad = {e: (len(want[e]), len(got.get(e) or [])) for e in want if set(got.get(e) or []) != want[e]}
     return {"projects": len(want), "mismatched": bad}
