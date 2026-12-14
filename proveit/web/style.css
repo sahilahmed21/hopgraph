@@ -30,7 +30,7 @@ nav b{margin-right:auto}nav a{color:var(--ink-2);text-decoration:none;font-size:
 .skip{position:absolute;left:20px;top:8px;transform:translateY(-160%);z-index:10;padding:8px 12px;background:var(--bg)}
 .skip:focus{transform:none}
 .wordmark{margin-right:auto;color:var(--ink);font-family:var(--font-display);font-weight:700;font-size:18px}
-.hero{padding:clamp(28px,5vw,62px) 0 34px}
+section.hero{padding:clamp(28px,5vw,62px) 0 34px}
 .hero .lede{margin-bottom:clamp(18px,3vw,32px)}
 
 .upgrade-review{max-width:960px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
@@ -221,7 +221,7 @@ details.src summary{cursor:pointer;color:var(--ink-2)}details.src .t{color:var(-
 
 /* design pass: hero, stats, bands, rhythm */
 .eyebrow{font-family:var(--font-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
-.hero{background:radial-gradient(900px 360px at 88% -10%,var(--good-bg),transparent 70%),radial-gradient(var(--line) 1px,transparent 1.2px) 0 0/28px 28px;padding:clamp(40px,7vw,88px) 0 48px}
+section.hero{background:radial-gradient(900px 360px at 88% -10%,var(--good-bg),transparent 70%),radial-gradient(var(--line) 1px,transparent 1.2px) 0 0/28px 28px;padding:clamp(40px,7vw,88px) 0 48px}
 .hero h1{font-size:clamp(38px,5.6vw,68px);font-weight:500;max-width:19ch;margin-bottom:22px}
 .hero .lede{font-size:clamp(18px,2vw,21px);max-width:52ch}
 .cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:0 0 clamp(28px,5vw,48px)}
@@ -253,7 +253,7 @@ body[data-view=evidence] #proof{padding-top:56px}
 nav a[href="#proof"]{color:var(--ink)}
 
 /* hero: the product's actual output beside the claim */
-.hero{padding:clamp(40px,6vw,84px) 0 clamp(44px,6vw,80px)}
+section.hero{padding:clamp(40px,6vw,84px) 0 clamp(44px,6vw,80px)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero h1{max-width:15ch;font-size:clamp(38px,5vw,64px);margin-bottom:22px}
 .hero code,.pr code{background:var(--surface-2);padding:1px 6px;border-radius:var(--radius-sm);font-size:.88em}
@@ -277,7 +277,7 @@ nav a[href="#proof"]{color:var(--ink)}
 #measured h2{max-width:22ch}
 #try .upgrade-review{margin-bottom:28px}
 
-.hero{min-height:calc(100svh - 52px);display:flex;align-items:center}.hero>.wrap{width:100%}
+section.hero{min-height:calc(100svh - 52px);display:flex;align-items:center}.hero>.wrap{width:100%}
 
 a.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;text-decoration:none;color:var(--accent-ink)}
 .gtm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:32px 0}
@@ -285,3 +285,4 @@ a.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;text
 .gcard h3{font-size:20px;font-weight:600;margin:0 0 10px}
 .gcard p{font-size:15px;color:var(--ink-2);max-width:none}
 @media(max-width:820px){.gtm{grid-template-columns:1fr}}
+#multihop:has(#workbench[hidden]){display:none}
