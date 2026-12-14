@@ -1,6 +1,6 @@
 """Entrypoint for the free host (one container): the static page, POST /api/diff, POST /api/ask and health.
-Live Q&A needs a model key and the VersionQA slice (VQS_SLICE); it runs version-scoped retrieval from memory (see
-vqs_live.py), not on HydraDB. Without both, /api/ask answers 503 and the page falls back to its recorded answers.
+Live Q&A needs a model key and the VersionQA slice (VQS_SLICE); it runs version-scoped retrieval whose scope is read from HydraDB once
+SelfGraph has loaded the version graph (see vqs_live.py). Without both, /api/ask answers 503 and the page falls back to its recorded answers.
 /readyz is true only when Q&A is configured, so "ready" means a question can be answered.
 
     python -m proveit.live            # PORT (default 8000), DEMO_WEB_ORIGIN (CORS), VQS_SLICE, PROVEIT_AZURE_*"""

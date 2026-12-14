@@ -81,7 +81,7 @@
       evidence.replaceChildren(element('h3', finding.title), element('p', finding.claim));
       const excerpts = element('div');
       excerpts.className = 'upgrade-excerpts';
-      for (const id of finding.id === 'lookup' ? ['old', finding.citation] : [finding.citation, 'node']) {
+      for (const id of finding.id === 'lookup' ? ['old', finding.citation] : finding.id === 'esjs' ? [finding.citation, 'basejs'] : [finding.citation, 'node']) {
         const item = source(id);
         const figure = element('figure');
         const caption = element('figcaption', item.version ? 'ESLint ' + item.version : 'Repo evidence');

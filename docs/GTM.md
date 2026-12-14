@@ -36,7 +36,7 @@ Reports and the one-command replay are listed in `AGENTS.md`.
 
 - **Dependency review** runs in the browser over stored data. Keyword matching on release notes: it can miss a change described without those words and can include a line that only mentions one. 17 projects only.
 - **`/api/diff`** uses SelfGraph (`insert.text(replace_source=True)`, `source_diff`) on its embedded SQLite store. No model call.
-- **`/api/ask`** is version-scoped retrieval held in memory over 9,205 passages of six projects. It does not read HydraDB or SelfGraph. It returns the scope, how many change records and document passages were read, and a lexical check that the version numbers and names in the answer appear in those passages.
+- **`/api/ask`** is version-scoped retrieval over 9,205 passages of six projects; the version scope is read from HydraDB, loaded by SelfGraph at boot, and the passages are held in memory. It returns the scope, how many change records and document passages were read, and a lexical check that the version numbers and names in the answer appear in those passages.
 - **Cost and uptime.** Free Render plan (sleeps when idle; a keep-awake workflow pings it), a per-boot spend cap, a per-client rate limit. The cap is not a provider-enforced limit.
 
 ## 6. What we have not done
