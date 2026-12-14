@@ -1,0 +1,650 @@
+{
+ "project": "nodejs",
+ "namespace": "sgv2",
+ "inserts": 44,
+ "compared": 39,
+ "agree": 39,
+ "graph_diff": {
+  "relations_added": 1790,
+  "relations_retired": 1309
+ },
+ "seconds": 109.7,
+ "event_time": "synthetic ordinal dates, 30 days apart",
+ "report": [
+  {
+   "family": "docs/nodejs/addons",
+   "version": "0.10.x",
+   "sections": 10,
+   "sg": {
+    "kept": 0,
+    "added": 20,
+    "retired": 0
+   }
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "0.12.x",
+   "sections": 10,
+   "sg": {
+    "kept": 11,
+    "added": 9,
+    "retired": 9
+   },
+   "code": {
+    "added": 9,
+    "retired": 9
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "4.x",
+   "sections": 16,
+   "sg": {
+    "kept": 8,
+    "added": 24,
+    "retired": 12
+   },
+   "code": {
+    "added": 24,
+    "retired": 12
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "5.x",
+   "sections": 16,
+   "sg": {
+    "kept": 25,
+    "added": 7,
+    "retired": 7
+   },
+   "code": {
+    "added": 7,
+    "retired": 7
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "6.x",
+   "sections": 17,
+   "sg": {
+    "kept": 20,
+    "added": 14,
+    "retired": 12
+   },
+   "code": {
+    "added": 14,
+    "retired": 12
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "7.x",
+   "sections": 16,
+   "sg": {
+    "kept": 28,
+    "added": 4,
+    "retired": 6
+   },
+   "code": {
+    "added": 4,
+    "retired": 6
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "8.x",
+   "sections": 17,
+   "sg": {
+    "kept": 19,
+    "added": 15,
+    "retired": 13
+   },
+   "code": {
+    "added": 15,
+    "retired": 13
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "9.x",
+   "sections": 17,
+   "sg": {
+    "kept": 31,
+    "added": 3,
+    "retired": 3
+   },
+   "code": {
+    "added": 3,
+    "retired": 3
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "10.x",
+   "sections": 18,
+   "sg": {
+    "kept": 21,
+    "added": 15,
+    "retired": 13
+   },
+   "code": {
+    "added": 15,
+    "retired": 13
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/addons",
+   "version": "11.x",
+   "sections": 19,
+   "sg": {
+    "kept": 33,
+    "added": 5,
+    "retired": 3
+   },
+   "code": {
+    "added": 5,
+    "retired": 3
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/async_hooks",
+   "version": "8.x",
+   "sections": 20,
+   "sg": {
+    "kept": 0,
+    "added": 40,
+    "retired": 0
+   }
+  },
+  {
+   "family": "docs/nodejs/async_hooks",
+   "version": "9.x",
+   "sections": 20,
+   "sg": {
+    "kept": 31,
+    "added": 9,
+    "retired": 9
+   },
+   "code": {
+    "added": 9,
+    "retired": 9
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/async_hooks",
+   "version": "10.x",
+   "sections": 20,
+   "sg": {
+    "kept": 15,
+    "added": 25,
+    "retired": 25
+   },
+   "code": {
+    "added": 25,
+    "retired": 25
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/async_hooks",
+   "version": "11.x",
+   "sections": 20,
+   "sg": {
+    "kept": 34,
+    "added": 6,
+    "retired": 6
+   },
+   "code": {
+    "added": 6,
+    "retired": 6
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "0.10.x",
+   "sections": 50,
+   "sg": {
+    "kept": 0,
+    "added": 100,
+    "retired": 0
+   }
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "0.12.x",
+   "sections": 70,
+   "sg": {
+    "kept": 89,
+    "added": 51,
+    "retired": 11
+   },
+   "code": {
+    "added": 51,
+    "retired": 11
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "4.x",
+   "sections": 77,
+   "sg": {
+    "kept": 65,
+    "added": 89,
+    "retired": 75
+   },
+   "code": {
+    "added": 89,
+    "retired": 75
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "5.x",
+   "sections": 77,
+   "sg": {
+    "kept": 84,
+    "added": 70,
+    "retired": 70
+   },
+   "code": {
+    "added": 70,
+    "retired": 70
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "6.x",
+   "sections": 88,
+   "sg": {
+    "kept": 82,
+    "added": 94,
+    "retired": 72
+   },
+   "code": {
+    "added": 94,
+    "retired": 72
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "7.x",
+   "sections": 88,
+   "sg": {
+    "kept": 144,
+    "added": 32,
+    "retired": 32
+   },
+   "code": {
+    "added": 32,
+    "retired": 32
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "8.x",
+   "sections": 88,
+   "sg": {
+    "kept": 65,
+    "added": 111,
+    "retired": 111
+   },
+   "code": {
+    "added": 111,
+    "retired": 111
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "9.x",
+   "sections": 92,
+   "sg": {
+    "kept": 126,
+    "added": 58,
+    "retired": 50
+   },
+   "code": {
+    "added": 58,
+    "retired": 50
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "10.x",
+   "sections": 100,
+   "sg": {
+    "kept": 81,
+    "added": 119,
+    "retired": 103
+   },
+   "code": {
+    "added": 119,
+    "retired": 103
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/crypto",
+   "version": "11.x",
+   "sections": 107,
+   "sg": {
+    "kept": 170,
+    "added": 44,
+    "retired": 30
+   },
+   "code": {
+    "added": 44,
+    "retired": 30
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "0.10.x",
+   "sections": 52,
+   "sg": {
+    "kept": 0,
+    "added": 104,
+    "retired": 0
+   }
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "0.12.x",
+   "sections": 56,
+   "sg": {
+    "kept": 81,
+    "added": 31,
+    "retired": 23
+   },
+   "code": {
+    "added": 31,
+    "retired": 23
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "4.x",
+   "sections": 62,
+   "sg": {
+    "kept": 57,
+    "added": 67,
+    "retired": 55
+   },
+   "code": {
+    "added": 67,
+    "retired": 55
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "5.x",
+   "sections": 61,
+   "sg": {
+    "kept": 115,
+    "added": 7,
+    "retired": 9
+   },
+   "code": {
+    "added": 7,
+    "retired": 9
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "6.x",
+   "sections": 46,
+   "sg": {
+    "kept": 20,
+    "added": 72,
+    "retired": 102
+   },
+   "code": {
+    "added": 72,
+    "retired": 102
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "7.x",
+   "sections": 44,
+   "sg": {
+    "kept": 67,
+    "added": 21,
+    "retired": 25
+   },
+   "code": {
+    "added": 21,
+    "retired": 25
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "8.x",
+   "sections": 49,
+   "sg": {
+    "kept": 58,
+    "added": 40,
+    "retired": 30
+   },
+   "code": {
+    "added": 40,
+    "retired": 30
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "9.x",
+   "sections": 49,
+   "sg": {
+    "kept": 76,
+    "added": 22,
+    "retired": 22
+   },
+   "code": {
+    "added": 22,
+    "retired": 22
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "10.x",
+   "sections": 56,
+   "sg": {
+    "kept": 56,
+    "added": 56,
+    "retired": 42
+   },
+   "code": {
+    "added": 56,
+    "retired": 42
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/stream",
+   "version": "11.x",
+   "sections": 51,
+   "sg": {
+    "kept": 87,
+    "added": 15,
+    "retired": 25
+   },
+   "code": {
+    "added": 15,
+    "retired": 25
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "0.10.x",
+   "sections": 34,
+   "sg": {
+    "kept": 0,
+    "added": 68,
+    "retired": 0
+   }
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "0.12.x",
+   "sections": 48,
+   "sg": {
+    "kept": 36,
+    "added": 60,
+    "retired": 32
+   },
+   "code": {
+    "added": 60,
+    "retired": 32
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "4.x",
+   "sections": 48,
+   "sg": {
+    "kept": 45,
+    "added": 51,
+    "retired": 51
+   },
+   "code": {
+    "added": 51,
+    "retired": 51
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "5.x",
+   "sections": 50,
+   "sg": {
+    "kept": 52,
+    "added": 48,
+    "retired": 44
+   },
+   "code": {
+    "added": 48,
+    "retired": 44
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "6.x",
+   "sections": 53,
+   "sg": {
+    "kept": 48,
+    "added": 58,
+    "retired": 52
+   },
+   "code": {
+    "added": 58,
+    "retired": 52
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "7.x",
+   "sections": 53,
+   "sg": {
+    "kept": 96,
+    "added": 10,
+    "retired": 10
+   },
+   "code": {
+    "added": 10,
+    "retired": 10
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "8.x",
+   "sections": 57,
+   "sg": {
+    "kept": 88,
+    "added": 26,
+    "retired": 18
+   },
+   "code": {
+    "added": 26,
+    "retired": 18
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "9.x",
+   "sections": 57,
+   "sg": {
+    "kept": 90,
+    "added": 24,
+    "retired": 24
+   },
+   "code": {
+    "added": 24,
+    "retired": 24
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "10.x",
+   "sections": 63,
+   "sg": {
+    "kept": 66,
+    "added": 60,
+    "retired": 48
+   },
+   "code": {
+    "added": 60,
+    "retired": 48
+   },
+   "agree": true
+  },
+  {
+   "family": "docs/nodejs/tls",
+   "version": "11.x",
+   "sections": 65,
+   "sg": {
+    "kept": 101,
+    "added": 29,
+    "retired": 25
+   },
+   "code": {
+    "added": 29,
+    "retired": 25
+   },
+   "agree": true
+  }
+ ]
+}

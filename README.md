@@ -1,8 +1,19 @@
 # HopGraph
 
-[Review a dependency upgrade](https://sahilahmed21.github.io/hopgraph/#review) ? [Browse documentation cases](https://sahilahmed21.github.io/hopgraph/#library) ? [Reproduce](#reproduce)
+[Review a dependency upgrade](https://sahilahmed21.github.io/hopgraph/#review) · [Browse documentation cases](https://sahilahmed21.github.io/hopgraph/#library) · [Reproduce](#reproduce)
 
 HopGraph helps platform engineers review what changed between dependency releases. Open the Node.js TLS review, compare the upstream documentation for v8.0.0 and v8.6.0, and copy a source-backed note into an upgrade PR. The walkthrough uses recorded evidence and works with the live backend offline.
+
+**Check it in five minutes:** open the [site](https://sahilahmed21.github.io/hopgraph/) and pick any project and two versions (the list is generated from the stored change records, no model); open a recorded question and compare vector RAG, a plain metadata filter and HopGraph side by side; then read [`AGENTS.md`](AGENTS.md) for each claim and how to check it. CI replays the VersionQA test run offline from a release bundle.
+
+**What we use from SelfGraph and HydraDB:**
+
+| Feature | Where | Status |
+|---|---|---|
+| `insert.facts` with Evidence rows into HydraDB | `proveit/vqs.py` (`load_graph`) | Used in the benchmark graph arm |
+| `insert.text(facts=..., replace_source=True)` and `source_diff` | `scripts/sg_versions.py`, `bench/sgv-spike.md` | Spike on Node.js docs: 39 of 39 version-to-version diffs match; not used by the benchmark |
+| `diff()` | same spike | Called once, returns added and retired relations |
+| Valid time (`as_of`), `check_answerable`, `check_citations` | not used | |
 
 SelfGraph turns versioned docs and their changes into graph records in HydraDB. HopGraph uses those records to scope retrieval by project and version and surface supporting evidence. The recorded benchmark works at the version granularity of its corpus. The upgrade review checks exact release docs before making a recommendation.
 

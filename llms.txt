@@ -1,0 +1,7 @@
+# HopGraph
+> Version-aware retrieval and source-backed upgrade review for documentation, on HydraDB and SelfGraph.
+
+- [Reviewer guide](AGENTS.md): claims, evidence, how to check each
+- [VersionQA test report](bench/report-vqs-test-1.md)
+- [Pre-registration and amendments](bench/prereg-vqs.md)
+- [Site](https://sahilahmed21.github.io/hopgraph/)
