@@ -55,7 +55,8 @@ services:
     command: >
       serve --reader ${READER} --embedder ${EMBEDDER}
       --hydra-uri bolt://127.0.0.1:7687 --data data2wiki --namespace w2 --ingest-log results/w2.ingest.sqlite
-      --examples-split eval --outcomes-run w2-eval-1 --host 127.0.0.1 --port 8000 --behind-proxy --cap-usd 5 --rate-per-min 10
+      --examples-split eval --outcomes-run w2-eval-1 --host 127.0.0.1 --port 8000 --behind-proxy
+      --cors-origin "${DEMO_WEB_ORIGIN:-}" --cap-usd "${DEMO_SPEND_THRESHOLD_USD:-2.5}" --rate-per-min 10
 
   caddy:
     image: caddy:2

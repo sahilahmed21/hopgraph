@@ -1,8 +1,10 @@
-# HopGraph: screen the person, find the relatives, show the source for every hop
+# HopGraph
 
-**Live demo:** https://sahilahmed21.github.io/hopgraph/ (screen a person and see their relatives with the paragraph behind every link; if the live server is offline the page shows recorded results).
+[Open the recorded demo](https://sahilahmed21.github.io/hopgraph/#case=rule-no-1) · [Benchmark](#results-2wikimultihopqa-500-dev-questions-1000-token-context-run-once-frozen-setting) · [Reproduce](#reproduce)
 
-HopGraph builds a knowledge graph from text with SelfGraph, stores it in HydraDB, and answers multi-hop questions by walking the graph from the passages a dense search finds. Every answer comes with its path and its source paragraphs. The use case is relatives-and-close-associates screening for KYC/AML teams, where a missed hop is a missed risk and an unsourced link is useless to a reviewer.
+HopGraph helps teams inspect the evidence behind a RAG answer. Both retrievers found the film *Rule No. 1*. Dense returned the film’s origin, Hong Kong. HopGraph also retrieved the director’s biography and answered Singaporean. The recorded workbench shows the two answers and which required sources each reader received. It works while the live backend is offline.
+
+HopGraph builds a graph with SelfGraph, stores it in HydraDB, and expands dense search through shared entities. Teams evaluating a documentation assistant can start with recent queries that required manual follow-up and compare source completeness, stale citations, and reviewer time. The public benchmarks use reference corpora rather than customer documents.
 
 ![Share of questions where every needed source reached the reader: BM25 37.7%, hybrid 46.6%, dense 48.4%, graph 62.5%](docs/img/source-completeness.svg)
 
@@ -13,6 +15,7 @@ HopGraph builds a knowledge graph from text with SelfGraph, stores it in HydraDB
 - On 2WikiMultiHopQA the graph finds every needed source for **62.5%** of questions against **48.4%** for dense vector search (+14.1 points, 95% CI +10.9 to +17.3), and its answer F1 is higher by +0.063 (CI +0.032 to +0.095). A fresh pre-registered sample of 500 new questions gave the same picture.
 - At **1,000 tokens the graph beats dense search given 3,000 tokens** (F1 +0.036), which costs about three times as much per question to read.
 - On MuSiQue it does **not** beat dense search (F1 +0.014, CI crosses 0). Graph retrieval is also about 16 times slower than dense (about 160 ms against 10 ms, one query at a time), and it slows down under concurrent load (`bench/load.md`).
+- On MultiHop-RAG, complete evidence was **1.8% with graph versus 5.1% with dense** on 488 paired questions. [Report](bench/report-mh-eval-2.md)
 
 **Does HydraDB matter?** HydraDB stores and serves the graph and returns the same rows as an in-memory copy (they agree on every question), so the accuracy gain comes from the graph data and the expansion algorithm, not from the database. What the database adds is a shared, queryable store: the screening page reads relatives and their source paragraphs straight from it in tens of milliseconds, and `POST /api/retrieve` lets any RAG stack ask for graph-expanded passages. We do not claim the database makes answers better than the same graph in memory.
 
@@ -103,6 +106,16 @@ print(r["chain"]["paths"][0])                                      # HydraDB alg
 
 ## Reproduce
 
+The public workbench uses a separate, provider-free build. With the completed canonical replay database and pinned 2Wiki data present, build into a new directory:
+
+```sh
+python -m proveit.demo_release --db results/replay.sqlite --out site/recorded-release
+```
+
+Pass `--previous` with the prior Pages checkout when staging a deployment. This retains the prior shell’s assets for browsers with a cached page. The build verifies the data and reviewed case outcomes before producing a publishable directory. Recorded source links open the original articles. Live model credentials, raw passages and provider caches stay out of the artifact.
+
+For a live deployment, expose `GET /readyz` through the intended public TLS proxy and verify it from the Pages origin. Pass `--live-api` when building only after verifying the graph survives a restart, CORS works on the browser’s origin, and a provider-enforced spending boundary is in place. The local ledger threshold counts known settled spend and can be crossed by in-flight work. The browser leaves the recorded cases available during live failures and does not retry a paid request automatically.
+
 Needs Python 3.12 and HydraDB 0.5.0 (`docker compose -f deploy/docker-compose.yml up -d`, token in `deploy/token.txt`).
 
 ```
@@ -134,7 +147,7 @@ Not verified: the Docker deployment (`deploy/docker-compose.prod.yml`) and the H
 - **Replay.** `make eval` replays cached model calls, so it needs the `replay-v2` release and spends nothing; `FRESH=1` needs your own provider keys and will not reproduce byte for byte, because LLM extraction is not deterministic.
 - **Content filter.** Two paragraphs per benchmark were refused during extraction and 4 questions during answering.
 - **Licence.** MuSiQue test labels are hidden, so we hold out part of the dev set. MuSiQue's licence is unconfirmed.
-- **Public demo.** The live page shares one rate limit across all visitors (30 requests a minute, $2.50 model-spend cap), behind a home server; a replay fallback covers outages.
+- **Public demo.** The recorded cases are included in the site artifact. A separately enabled live deployment uses request admission and a ledger spend threshold.
 - A graph arm can only help where extracted entities link the gold passages (about one third of pairs on MuSiQue).
 
 ## More

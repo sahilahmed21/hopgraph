@@ -2,5 +2,8 @@
 # (Caddy then gets a certificate itself); the default :80 serves plain HTTP for a first check by IP.
 {$SITE_ADDRESS::80} {
 	encode gzip
+	request_body {
+		max_size 16KB
+	}
 	reverse_proxy 127.0.0.1:8000
 }

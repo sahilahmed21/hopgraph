@@ -1,0 +1,36 @@
+{
+  "run_id": "w2-eval-1-replay",
+  "default_case_id": "rule-no-1",
+  "cases": [
+    {
+      "id": "rule-no-1",
+      "qid": "184c54960bdb11eba7f7acde48001122",
+      "label": "Graph finds the missing source",
+      "expected": [0, 1, 0, 1],
+      "default_source": "fe1e1b7db9482275",
+      "note": "Both systems found the film. Only the graph retrieved the director’s biography. The film is from Hong Kong. Kelvin Tong is Singaporean."
+    },
+    {
+      "id": "vossius",
+      "qid": "009177c60bdd11eba7f7acde48001122",
+      "label": "Same required sources, different answers",
+      "expected": [1, 1, 0, 1],
+      "default_source": "7c69b96d9f444914",
+      "note": "Both systems retrieved the required biographies. Dense answered with Dionysius’s birthplace. The question asks about his father, Gerardus."
+    },
+    {
+      "id": "film-directors",
+      "qid": "8fa2b4b908b611ebbd88ac1f6bf848b6",
+      "label": "Dense finds the missing source",
+      "expected": [1, 0, 1, 0],
+      "default_source": "e2639634ffdb34b6",
+      "note": "The dense baseline retrieved both films’ source passages and answered correctly. The graph omitted one required passage and gave the other film."
+    }
+  ],
+  "reports": {
+    "2wiki": "https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w2-eval-1-replay.md",
+    "replication": "https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w3-eval-2.md",
+    "musique": "https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-eval-final-2.md",
+    "multihop": "https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-mh-eval-2.md"
+  }
+}

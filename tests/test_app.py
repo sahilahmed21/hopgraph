@@ -1,5 +1,8 @@
 """Demo API (ARCHITECTURE 6.3): validation, side-by-side answer, per-side failure isolation, rate limit, budget cap,
 examples are tune-only, health. Fakes only: no network, no HydraDB, no LLM."""
+import asyncio
+
+import httpx
 import pytest
 from fastapi.testclient import TestClient
 
@@ -63,7 +66,64 @@ def test_question_length_validated(q):
 def test_graph_failure_does_not_hide_rag_answer():
     c, _ = client(graph=FakeArm("dsge", [], fail=RuntimeError("hydra down")))
     j = c.post("/api/ask", json={"question": "Who wrote it?"}).json()
-    assert j["rag"]["answer"] == "ANSWER" and "hydra down" in j["graph"]["error"] and "answer" not in j["graph"]
+    assert j["rag"]["answer"] == "ANSWER" and j["graph"] == {"error": "Graph answer unavailable."}
+
+
+def test_sequential_questions_both_complete():
+    c, svc = client()
+    for question in ("Where is the first source?", "Where is the second source?"):
+        response = c.post("/api/ask", json={"question": question})
+        assert response.status_code == 200
+        assert response.json()["question"] == question
+        assert response.headers["X-Request-ID"]
+    assert svc.gw.calls == 4
+
+
+def test_timeout_retains_admission_until_work_settles():
+    async def scenario():
+        _, svc = client()
+        release = asyncio.Event()
+        done = asyncio.Event()
+        calls = 0
+
+        async def ask(question):
+            nonlocal calls
+            calls += 1
+            if calls == 1:
+                await release.wait()
+                done.set()
+            return {"rag": {}, "graph": {}, "question": question}
+
+        svc.ask = ask
+        app = create_app(svc, max_inflight=1, ask_timeout=.03)
+        async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url="http://test") as c:
+            first = await c.post("/api/ask", json={"question": "first"})
+            busy = await c.post("/api/ask", json={"question": "second"})
+            assert (first.status_code, first.json()["code"]) == (504, "timeout")
+            assert (busy.status_code, busy.json()["code"]) == (503, "busy")
+            assert calls == 1
+            release.set()
+            await done.wait()
+            await asyncio.sleep(0)
+            assert (await c.post("/api/ask", json={"question": "second"})).status_code == 200
+            assert calls == 2
+
+    asyncio.run(scenario())
+
+
+def test_readiness_checks_dependency_without_calling_reader():
+    _, svc = client()
+    available = True
+
+    async def ready():
+        return available
+
+    with TestClient(create_app(svc, ready=ready)) as c:
+        assert c.get("/readyz").json()["ready"] is True
+        available = False
+        assert c.get("/readyz").status_code == 503
+        assert c.get("/healthz").status_code == 200
+        assert svc.gw.calls == 0
 
 
 def test_budget_exhausted_is_429():

@@ -12,6 +12,7 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
+from functools import partial
 
 from .core import ConfigError, Price, ProviderError
 
@@ -121,14 +122,15 @@ class AzureOpenAI:
         return {"vectors": vecs, "in_tok": d.get("usage", {}).get("prompt_tokens", 0)}
 
 
-def make_provider(spec: str, prices: dict[str, tuple[float, float]] | None = None):
+def make_provider(spec: str, prices: dict[str, tuple[float, float]] | None = None, *, timeout: float = 120):
     """spec is 'gemini:<model>' or 'azure:<deployment>'. prices maps spec -> ($/M in, $/M out)."""
     family, _, model = spec.partition(":")
     if not model:
         raise ConfigError(f"provider spec must look like 'gemini:<model>', got {spec!r}")
     p = Price(*prices[spec]) if prices and spec in prices else None
+    post = partial(http_post_json, timeout=timeout)
     if family == "gemini":
-        return Gemini(model, p)
+        return Gemini(model, p, post=post)
     if family == "azure":
-        return AzureOpenAI(model, p)
+        return AzureOpenAI(model, p, post=post)
     raise ConfigError(f"unknown provider family {family!r}")

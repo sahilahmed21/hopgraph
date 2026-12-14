@@ -7,13 +7,16 @@ The public endpoint spends the owner's model budget, so the gateway spend cap an
 from __future__ import annotations
 
 import asyncio
+import logging
 import time
 from collections import defaultdict, deque
+from contextlib import suppress
 from pathlib import Path
-from typing import Any
+from typing import Any, Awaitable, Callable
+from uuid import uuid4
 
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, field_validator
 
@@ -22,6 +25,7 @@ from .harness import build_prompt
 
 MIN_Q, MAX_Q = 3, 300
 WEB = Path(__file__).parent / "web"
+log = logging.getLogger("uvicorn.error").getChild("hopgraph")
 
 
 def pick_examples(questions: list[dict], split: str, n: int = 10) -> list[dict]:
@@ -117,11 +121,17 @@ class Service:
         except BudgetExceeded:
             if chain:
                 chain.cancel()
+                with suppress(asyncio.CancelledError):
+                    await chain
             raise
         except Exception as e:  # noqa: BLE001 - one side failing must not hide the other side's answer
             if chain:
                 chain.cancel()
-            return {"error": f"{type(e).__name__}: {e}"[:300]}, 0.0
+                with suppress(asyncio.CancelledError):
+                    await chain
+            name = "Graph" if arm is self.graph else "Vector"
+            log.warning("demo_arm_error arm=%s error_type=%s", name.lower(), type(e).__name__)
+            return {"error": f"{name} answer unavailable."}, 0.0
         out = {
             "answer": r["text"].strip(),
             "passages": [{"pid": p.pid, "title": self.corpus.get(p.pid, {}).get("title", ""), "text": p.text,
@@ -134,18 +144,31 @@ class Service:
         return out, r["usd"]
 
     async def ask(self, question: str) -> dict:
-        (rag, c1), (graph, c2) = await asyncio.gather(self._side(self.rag, question), self._side(self.graph, question))
+        sides = await asyncio.gather(self._side(self.rag, question), self._side(self.graph, question),
+                                     return_exceptions=True)
+        for side in sides:
+            if isinstance(side, BaseException):
+                raise side
+        (rag, c1), (graph, c2) = sides
         return {"question": question, "rag": rag, "graph": graph, "cost_usd": round(c1 + c2, 6)}
 
 
 class RateLimit:
-    def __init__(self, per_min: int):
+    def __init__(self, per_min: int, max_clients: int = 4096):
         self.per_min, self.hits = per_min, defaultdict(deque)
+        self.max_clients, self.next_cleanup = max_clients, 0.0
 
     def allow(self, key: str, now: float | None = None) -> bool:
         now = time.monotonic() if now is None else now
+        if now >= self.next_cleanup:
+            for client, hits in list(self.hits.items()):
+                if not hits or now - hits[-1] >= 60:
+                    del self.hits[client]
+            self.next_cleanup = now + 60
+        if key not in self.hits and len(self.hits) >= self.max_clients:
+            return False
         q = self.hits[key]
-        while q and now - q[0] > 60:
+        while q and now - q[0] >= 60:
             q.popleft()
         if len(q) >= self.per_min:
             return False
@@ -153,38 +176,65 @@ class RateLimit:
         return True
 
 
-def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ...] = ()) -> FastAPI:
+def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ...] = (), *,
+               ready: Callable[[], Awaitable[bool]] | None = None, max_inflight: int = 2,
+               ask_timeout: float = 45, retrieve_timeout: float = 30) -> FastAPI:
     app = FastAPI(title="Prove It demo", docs_url=None, redoc_url=None)
     if cors_origins:  # the static site (GitHub Pages) calls this server for live questions; only that origin may
         from fastapi.middleware.cors import CORSMiddleware
 
         app.add_middleware(CORSMiddleware, allow_origins=list(cors_origins), allow_methods=["GET", "POST"],
-                           allow_headers=["content-type"])
+                           allow_headers=["content-type"], expose_headers=["Retry-After", "X-Request-ID"])
     limiter = RateLimit(rate_per_min)
     screen_rate = rate_per_min * 4  # reads HydraDB only, no model call: cheaper than a question
     screen_limiter = RateLimit(screen_rate)
+    active: set[asyncio.Task] = set()
+
+    async def model_request(operation, handler, question, request, timeout):
+        request_id = uuid4().hex
+        headers = {"X-Request-ID": request_id, "Cache-Control": "no-store"}
+
+        def fail(status, code, detail, retry_after=None):
+            if retry_after:
+                headers["Retry-After"] = retry_after
+            log.info("demo_request id=%s operation=%s status=%d reason=%s", request_id, operation, status, code)
+            return JSONResponse({"code": code, "detail": detail}, status_code=status, headers=headers)
+
+        if not limiter.allow(request.client.host if request.client else "?"):
+            return fail(429, "rate_limit", "Question rate limit reached.", "60")
+        if len(active) >= max_inflight:
+            return fail(503, "busy", "The live service is busy.", "5")
+        start = time.monotonic()
+        task = asyncio.create_task(handler(question))
+        active.add(task)
+
+        def finished(done):
+            active.discard(done)
+            error = done.exception() if not done.cancelled() else None
+            outcome = type(error).__name__ if error else "cancelled" if done.cancelled() else "complete"
+            log.info("demo_request_finished id=%s operation=%s outcome=%s duration_ms=%d",
+                     request_id, operation, outcome, (time.monotonic() - start) * 1000)
+
+        task.add_done_callback(finished)
+        try:
+            result = await asyncio.wait_for(asyncio.shield(task), timeout=timeout)
+        except BudgetExceeded:
+            return fail(429, "budget_exhausted", "The live demo budget has been reached.")
+        except asyncio.TimeoutError:
+            return fail(504, "timeout", "The live request timed out. It may still be finishing.")
+        except Exception:
+            return fail(503, "dependency_unavailable", "Live retrieval is unavailable.")
+        if operation == "ask" and all("error" in result[arm] for arm in ("rag", "graph")):
+            return fail(503, "dependency_unavailable", "Both live answers are unavailable.")
+        return JSONResponse(result, headers=headers)
 
     @app.post("/api/ask")
     async def ask(body: Ask, request: Request):
-        if not limiter.allow(request.client.host if request.client else "?"):
-            raise HTTPException(429, f"rate limit: {rate_per_min} questions per minute")
-        try:
-            return await asyncio.wait_for(svc.ask(body.question), timeout=45)
-        except BudgetExceeded:
-            raise HTTPException(429, "demo budget used up; sample questions still work from cache")
-        except asyncio.TimeoutError:
-            raise HTTPException(504, "timed out")
+        return await model_request("ask", svc.ask, body.question, request, ask_timeout)
 
     @app.post("/api/retrieve")
     async def retrieve(body: Ask, request: Request):
-        if not limiter.allow(request.client.host if request.client else "?"):
-            raise HTTPException(429, f"rate limit: {rate_per_min} questions per minute")
-        try:
-            return await asyncio.wait_for(svc.retrieve(body.question), timeout=30)
-        except BudgetExceeded:
-            raise HTTPException(429, "demo budget used up")
-        except asyncio.TimeoutError:
-            raise HTTPException(504, "timed out")
+        return await model_request("retrieve", svc.retrieve, body.question, request, retrieve_timeout)
 
     @app.post("/api/screen")
     async def screen(body: Screen, request: Request):
@@ -205,6 +255,16 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
     @app.get("/healthz")
     async def healthz():
         return {"ok": True}
+
+    @app.get("/readyz")
+    async def readyz():
+        try:
+            available = ready is not None and await asyncio.wait_for(ready(), timeout=2)
+        except Exception as error:
+            log.warning("demo_readiness_error error_type=%s", type(error).__name__)
+            available = False
+        return JSONResponse({"ready": bool(available), "backend": svc.backend},
+                            status_code=200 if available else 503, headers={"Cache-Control": "no-store"})
 
     @app.get("/api/meta")
     async def meta():
