@@ -151,13 +151,15 @@ class Gateway:
     def __init__(self, *, cache_dir: str | Path, ledger: Ledger, run_id: str, mode: Mode = "live",
                  cap_usd: float | None = None, concurrency: int = 4, max_retries: int = 8,
                  backoff_base: float = 2.0, backoff_max: float = 60.0,
-                 sleep: Callable[[float], Any] = asyncio.sleep, rng: Callable[[], float] = random.random):
+                 sleep: Callable[[float], Any] = asyncio.sleep, rng: Callable[[], float] = random.random,
+                 record_error_detail: bool = True):
         self.cache, self.ledger, self.run_id, self.mode = Cache(cache_dir), ledger, run_id, mode
         self.cap_usd, self.concurrency, self.max_retries = cap_usd, concurrency, max_retries
         self.backoff_base, self.backoff_max, self._sleep, self._rng = backoff_base, backoff_max, sleep, rng
         self._sems: dict[str, asyncio.Semaphore] = {}
         self._inflight: dict[str, asyncio.Future] = {}
         self._spent = ledger.paid_usd(run_id)  # resume keeps the cap honest
+        self.record_error_detail = record_error_detail
 
     # -- public API ---------------------------------------------------------------------------
     async def generate(self, provider: Provider, system: str, user: str, output: type[T],
@@ -278,7 +280,7 @@ class Gateway:
                     self.ledger.record(run_id=self.run_id, cache_key=key, provider=provider.name,
                                        model=provider.model, kind=kind, in_tok=0, out_tok=0, usd=0.0,
                                        ms=(time.perf_counter() - t0) * 1000, cached=0, status="error",
-                                       error=str(e)[:1500])
+                                       error=str(e)[:1500] if self.record_error_detail else f"provider error ({e.status})")
                     raise
                 delay = e.retry_after if e.retry_after is not None else min(
                     self.backoff_max, self.backoff_base * 2 ** attempt) * (0.5 + self._rng())

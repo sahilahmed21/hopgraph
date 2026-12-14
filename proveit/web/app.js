@@ -7,6 +7,8 @@ const short = (s, n) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 const f3 = (x) => x.toFixed(3);
 const sign = (x) => (x > 0 ? '+' : '') + x.toFixed(3);
+const appScript = document.currentScript;
+const RELEASE = JSON.parse($('demo-release').textContent);
 
 let META = { backend: 'unknown' };
 let RESULTS = null;
@@ -15,6 +17,80 @@ let RESULTS = null;
 let API = '';        // base URL for live questions; null when no live server is reachable
 let CFG = null;      // static export config, null when served live
 const withTimeout = (ms) => { const c = new AbortController(); setTimeout(() => c.abort(), ms); return c.signal; };
+
+const caseURL = (id, source) => '#' + new URLSearchParams(source ? {case: id, source} : {case: id});
+
+function renderCase() {
+  const state = new URLSearchParams(location.hash.slice(1));
+  const requested = state.get('case');
+  const selected = RELEASE.cases.find((item) => item.id === requested);
+  const item = selected || RELEASE.cases.find((entry) => entry.id === RELEASE.default_case_id);
+  const requestedSource = selected ? state.get('source') : null;
+  const sourceID = requestedSource || item.default_source;
+  const source = Object.hasOwn(item.sources, sourceID) ? item.sources[sourceID] : null;
+  $('release-state').textContent = requested && !selected ? 'That case is unavailable. Showing the featured case.' : '';
+  if (requestedSource && !source) $('release-state').textContent = 'That source is unavailable in this case.';
+  $('case-nav').replaceChildren(...RELEASE.cases.map((entry) => {
+    const link = el('a', '', entry.label);
+    link.href = caseURL(entry.id);
+    if (entry === item) link.setAttribute('aria-current', 'true');
+    return link;
+  }));
+  $('case-run').textContent = `Recorded · ${RELEASE.dataset} ${RELEASE.split} · ${RELEASE.budget_tokens.toLocaleString()} tokens`;
+  $('case-question').textContent = item.question;
+  $('case-note').textContent = item.note;
+  const methods = [['dense', 'Vector RAG'], ['dsge', 'HopGraph']];
+  const coverage = (arm, pid) => item.arms[arm].pids.includes(pid);
+  $('case-answers').replaceChildren(...methods.map(([arm, label]) => {
+    const block = el('div', 'case-answer');
+    const count = item.gold_pids.filter((pid) => coverage(arm, pid)).length;
+    block.append(el('dt', '', label), el('dd', '', item.arms[arm].answer),
+      el('dd', 'muted small', `${count} of ${item.gold_pids.length} required sources`));
+    return block;
+  }));
+  const sourceLabel = (arm, label, pid) => label + (coverage(arm, pid) ? ' retrieved' : ' missed');
+  $('case-sources').replaceChildren(...item.gold_pids.map((pid) => {
+    const link = el('a', 'source-row');
+    link.href = caseURL(item.id, pid);
+    if (pid === sourceID) link.setAttribute('aria-current', 'true');
+    link.append(el('strong', '', item.sources[pid].title),
+      el('span', '', methods.map(([arm, label]) => sourceLabel(arm, label, pid)).join(' · ')));
+    return link;
+  }));
+  $('case-source').hidden = !source;
+  if (source) {
+    $('source-title').textContent = source.title;
+    $('source-membership').textContent = methods.map(([arm, label]) => sourceLabel(arm, label, sourceID)).join(' · ');
+    $('source-url').href = source.url;
+  }
+  $('case-passage-lists').replaceChildren(...methods.map(([arm, label]) => {
+    const block = el('div');
+    const list = el('ol');
+    for (const pid of item.arms[arm].pids) {
+      const li = el('li');
+      const link = el('a', '', item.sources[pid].title);
+      link.href = caseURL(item.id, pid);
+      li.append(link); list.append(li);
+    }
+    block.append(el('h3', '', label), list);
+    return block;
+  }));
+  $('case-context').open = false;
+  $('workbench').hidden = false;
+}
+
+if (RELEASE) {
+  renderCase();
+  addEventListener('hashchange', () => {
+    renderCase();
+    const state = new URLSearchParams(location.hash.slice(1));
+    if (state.has('source') && !$('case-source').hidden) $('source-title').focus();
+    else if (state.has('case')) {
+      $('case-question').tabIndex = -1;
+      $('case-question').focus();
+    }
+  });
+}
 
 // ---------- demo ----------
 function highlight(text, answer) {
@@ -104,38 +180,92 @@ function paint(id, title, sub, d, isGraph) {
   });
 }
 
-function show(j) {
-  paint('rag', 'Vector RAG', 'Closest passages by meaning only', j.rag, false);
-  paint('graph', 'Graph retrieval', $('graphsub').textContent, j.graph, true);
+function graphSubtitle() {
+  return META.backend === 'dict'
+    ? 'Closest passages, then passages linked through shared entities (in-memory graph)'
+    : 'Closest passages, then passages linked through shared entities read from HydraDB';
 }
 
+function show(j) {
+  paint('rag', 'Vector RAG', 'Closest passages by meaning only', j.rag, false);
+  paint('graph', 'Graph retrieval', graphSubtitle(), j.graph, true);
+}
+
+let activeAsk = false;
 async function ask(question) {
   const st = $('status'), go = $('go');
+  if (activeAsk) return;
   const rec = CFG && CFG.answers[question.trim()];
-  if (rec && API === null) {
-    st.className = ''; st.textContent = 'Recorded answer from the live demo (' + CFG.exported_at + ', commit ' + CFG.git_sha + '). Cost when recorded: $' + rec.cost_usd;
-    show(rec); return;
-  }
-  if (API === null) {
-    st.className = 'err'; st.textContent = 'Live questions are offline right now: the demo server runs on the author\'s machine. The sample questions above replay real recorded answers.';
+  if (rec) {
+    st.className = '';
+    st.textContent = 'Recorded answer from the live demo (' + CFG.exported_at + ', commit ' + CFG.git_sha + ').';
+    show(rec);
     return;
   }
-  st.className = ''; st.textContent = 'Finding passages and answering (both sides run at once)…'; go.disabled = true;
+  if (API === null) {
+    st.className = 'err';
+    st.textContent = 'Live retrieval is unavailable. Recorded cases are still available.';
+    return;
+  }
+  const request = new AbortController();
+  activeAsk = true;
+  const timer = setTimeout(() => request.abort(), 50000);
+  st.className = '';
+  st.textContent = 'Finding passages and answering?';
+  go.disabled = true;
   try {
-    const r = await fetch(API + '/api/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ question }) });
-    if (!r.ok) {
-      const j = await r.json().catch(() => ({}));
+    let response;
+    try {
+      response = await fetch(API + '/api/ask', {
+        method: 'POST', headers: {'content-type': 'application/json'},
+        body: JSON.stringify({question}), signal: request.signal,
+      });
+    } catch (error) {
       st.className = 'err';
-      st.textContent = typeof j.detail === 'string' ? j.detail : 'Could not answer (error ' + r.status + '). Try again in a moment.';
+      st.textContent = error.name === 'AbortError'
+        ? 'The live request timed out and may still be finishing.'
+        : 'The live connection failed. Recorded cases are still available.';
       return;
     }
-    const j = await r.json();
-    if (j.rag.error && j.graph.error) { st.className = 'err'; st.textContent = 'Both retrievers failed: ' + j.graph.error; return; }
-    st.textContent = 'Cost of this question, both answers: $' + j.cost_usd + (j.cost_usd === 0 ? ' (served from cache)' : '');
-    show(j);
-  } catch (e) {
-    st.className = 'err'; st.textContent = 'Could not reach the server. Check your connection and try again.';
-  } finally { go.disabled = false; }
+    const result = await response.json().catch(() => null);
+    if (!response.ok) {
+      const retry = Number(response.headers.get('Retry-After'));
+      const reference = response.headers.get('X-Request-ID');
+      const messages = {
+        budget_exhausted: 'The live demo budget has been reached.',
+        rate_limit: 'The question rate limit was reached.',
+        busy: 'The live service is busy.',
+        timeout: 'The live request timed out and may still be finishing.',
+        dependency_unavailable: 'Live retrieval is unavailable.',
+      };
+      st.className = 'err';
+      st.textContent = (messages[result?.code] || (response.status === 422 ? 'Enter a question of 3 to 300 characters.' :
+        response.status === 429 ? 'The live service is limiting requests.' : 'Live request failed (HTTP ' + response.status + ').')) +
+        (retry > 0 ? ' Try again in ' + retry + ' seconds.' : '') + (reference ? ' Reference ' + reference + '.' : '');
+      return;
+    }
+    const validSide = (side) => side && (typeof side.error === 'string' ||
+      (typeof side.answer === 'string' && Array.isArray(side.passages) && Array.isArray(side.path)));
+    if (!validSide(result?.rag) || !validSide(result?.graph)) {
+      st.className = 'err';
+      st.textContent = 'The live service returned an unreadable response.';
+      return;
+    }
+    try {
+      show(result);
+      st.textContent = result.rag.error || result.graph.error
+        ? 'One live answer is unavailable. The other result is shown below.'
+        : 'Both live answers returned. Estimated model cost $' + result.cost_usd + '.';
+    } catch (error) {
+      console.error('Live result render failed', error.name);
+      st.className = 'err';
+      st.textContent = 'The response arrived, but its evidence could not be displayed.';
+    }
+  } finally {
+    clearTimeout(timer);
+    activeAsk = false;
+    go.disabled = false;
+  }
 }
 
 $('f').addEventListener('submit', (e) => { e.preventDefault(); ask($('q').value); });
@@ -184,7 +314,7 @@ function showScreen(j) {
 async function screen(name) {
   const st = $('sstatus'), go = $('sgo');
   const rec = CFG && CFG.screens && CFG.screens[skey(name)];
-  if (rec && API === null) {
+  if (rec) {
     st.className = 'status'; st.textContent = 'Recorded result from the live demo (' + CFG.exported_at + ', commit ' + CFG.git_sha + ').';
     showScreen(rec); return;
   }
@@ -232,16 +362,44 @@ function examples(xs) {
 
 function meta(m) {
   META = m;
-  $('graphsub').textContent = m.backend === 'hydradb'
-    ? 'Closest passages, then passages linked through shared entities read from HydraDB'
-    : 'Closest passages, then passages linked through shared entities (local preview on plain dicts, same algorithm)';
-  const sub = document.querySelector('#graph .sub'); if (sub) sub.textContent = $('graphsub').textContent;
+  const sub = document.querySelector('#graph .sub');
+  if (sub) sub.textContent = graphSubtitle();
   $('screen-box').hidden = !m.screen;
   screenChips(m.screen_examples || []);
 }
 
 // config.json exists only in the static export; on the live server it is a 404 and the page talks to its own origin.
-fetch('config.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then(async (cfg) => {
+async function startDemo() {
+  if (RELEASE) {
+    API = null;
+    $('try').hidden = true;
+    $('ask').hidden = !RELEASE.live_api;
+    if (RELEASE.live_api) {
+      const check = $('check-live');
+      check.hidden = false;
+      const checkReadiness = async () => {
+        check.disabled = true;
+        $('go').disabled = true;
+        $('live-readiness').textContent = 'Checking live availability?';
+        API = null;
+        try {
+          const response = await fetch(RELEASE.live_api + '/readyz', {signal: withTimeout(4000), cache: 'no-store'});
+          const info = await response.json();
+          if (response.ok && info.ready === true) {
+            API = RELEASE.live_api;
+            META.backend = info.backend;
+          }
+        } catch (error) { console.info('Live readiness check failed', error.name); }
+        $('live-readiness').textContent = API === null ? 'Live retrieval is unavailable. Recorded cases are available above.' : 'Live retrieval is available.';
+        check.disabled = false;
+        $('go').disabled = API === null;
+      };
+      check.addEventListener('click', () => { if (!activeAsk) checkReadiness(); });
+      await checkReadiness();
+    }
+    return;
+  }
+  const cfg = await fetch('config.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
   if (!cfg) {
     fetch('/api/examples').then((r) => r.json()).then(examples);
     fetch('/api/meta').then((r) => r.json()).then(meta);
@@ -255,7 +413,8 @@ fetch('config.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).the
     if (r.ok) { API = cfg.live_api; meta(await r.json()); }
   } catch (e) { /* live server off: replay only */ }
   $('status').textContent = API === null ? 'Live server offline: sample questions replay recorded answers.' : 'Live server online: ask anything.';
-});
+}
+startDemo();
 
 // ---------- evidence ----------
 function bars(host, arms, key) {
@@ -293,10 +452,15 @@ function showBench(key) {
   $('evnote').textContent = b.questions + ' questions' + (b.paired !== b.questions ? ' (' + b.paired + ' paired; the rest hit a content filter)' : '') + ', one run. EM is exact match; all-gold counts a question only when every needed paragraph was retrieved.';
 }
 
-fetch('static/results.json').then((r) => r.json()).then((j) => {
+fetch(RELEASE?.benchmark_url || appScript.dataset.benchmarkUrl).then((r) => {
+  if (!r.ok) throw new Error('benchmark asset unavailable');
+  return r.json();
+}).then((j) => {
   RESULTS = j;
   const w = j.benchmarks['2wiki'], d = w.arms.find((a) => a.id === 'dense'), g = w.arms.find((a) => a.hero);
   $('headline').textContent = `On ${w.title}, the graph retrieved every source a question needs for ${(g.allgold * 100).toFixed(1)}% of questions, against ${(d.allgold * 100).toFixed(1)}% for vector RAG (${w.paired} questions).`;
   showBench('2wiki');
   document.querySelectorAll('.tabs button').forEach((t) => t.addEventListener('click', () => showBench(t.dataset.b)));
+}).catch(() => {
+  $('verdict').textContent = 'The interactive benchmark table is unavailable. The reports above are still available.';
 });

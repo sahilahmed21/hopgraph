@@ -104,7 +104,7 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--ledger", type=Path, default=Path("results/demo-ledger.sqlite"))
     v.add_argument("--frozen", type=Path, default=Path("bench/frozen.json"))
     v.add_argument("--ingest-log", type=Path, default=Path("results/graph-gate.ingest.sqlite"))
-    v.add_argument("--cap-usd", type=float, default=5.0, help="hard spend cap for the public demo")
+    v.add_argument("--cap-usd", type=float, default=5.0, help="stop admitting provider calls after this settled spend threshold")
     v.add_argument("--rate-per-min", type=int, default=10)
     v.add_argument("--screen-example", action="append", default=[], help="person name shown as a clickable example on the screening panel (repeat)")
     v.add_argument("--behind-proxy", action="store_true", help="trust X-Forwarded-For (per-visitor rate limit behind Caddy); only when the app port is reachable by the proxy alone")
@@ -401,15 +401,23 @@ async def _serve(a) -> None:
         from .app import outcome_examples
         examples = outcome_examples(a.results_db, a.outcomes_run, qs) or examples
     fz = json.loads(a.frozen.read_text(encoding="utf-8"))
-    gw = Gateway(cache_dir=a.cache, ledger=Ledger(a.ledger), run_id="demo", mode="live", cap_usd=a.cap_usd, concurrency=4)
-    dn = await Dense.build(corpus, gw, make_provider(a.embedder, prices))
+    gw = Gateway(cache_dir=a.cache, ledger=Ledger(a.ledger), run_id="demo", mode="live", cap_usd=a.cap_usd,
+                 concurrency=4, max_retries=0, record_error_detail=False)
+    dn = await Dense.build(corpus, gw, make_provider(a.embedder, prices, timeout=20))
     async def run(index, backend: str, chain=None, screener=None) -> None:
         graph = DSGE(dn, index, seeds=fz["seeds"], lam=fz["lam"], hub_cap=fz["hub_cap"])
-        svc = Service(dn, graph, gw, reader=make_provider(a.reader, prices), corpus={c["pid"]: c for c in corpus},
+        by_pid = {c["pid"]: c for c in corpus}
+        svc = Service(dn, graph, gw, reader=make_provider(a.reader, prices, timeout=25), corpus=by_pid,
                       examples=examples, budget=fz["budget"], backend=backend, chain=chain, screener=screener,
                       screen_examples=[n for n in a.screen_example if screener and screener.find(n)])
-        await uvicorn.Server(uvicorn.Config(create_app(svc, a.rate_per_min, tuple(a.cors_origin)), host=a.host, port=a.port, log_level="info",
-                                        proxy_headers=a.behind_proxy, forwarded_allow_ips="*" if a.behind_proxy else None)).serve()
+
+        async def ready() -> bool:
+            pids = list(by_pid)[:5]
+            return bool(pids and any((await index.mentions(pids)).values()))
+
+        app = create_app(svc, a.rate_per_min, tuple(a.cors_origin), ready=ready)
+        await uvicorn.Server(uvicorn.Config(app, host=a.host, port=a.port, log_level="info",
+                                            proxy_headers=a.behind_proxy, forwarded_allow_ips="127.0.0.1,::1")).serve()
 
     if a.snapshot:
         from .dsge import DictIndex, evidence_rows
