@@ -1,0 +1,16 @@
+# Pings the free Render service so the first visitor does not wait for a cold start. Does nothing until the repository
+# variable RENDER_DEMO_URL (for example https://hopgraph.onrender.com) is set.
+name: keep-awake
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    if: ${{ vars.RENDER_DEMO_URL != '' }}
+    steps:
+      - run: curl -fsS --max-time 60 "$URL/healthz"
+        env:
+          URL: ${{ vars.RENDER_DEMO_URL }}

@@ -1,0 +1,16 @@
+# Render Blueprint: one free web service, HydraDB and the API in a single container (deploy/render.Dockerfile).
+# New Blueprint > pick this repo. The free plan sleeps after 15 minutes without traffic and wakes in under a minute;
+# its disk is wiped on every restart, which is fine because nothing here is stored.
+services:
+  - type: web
+    name: hopgraph
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/render.Dockerfile
+    dockerContext: .
+    healthCheckPath: /readyz
+    envVars:
+      - key: DEMO_WEB_ORIGIN
+        value: https://sahilahmed21.github.io
+      - key: RATE_PER_MIN
+        value: "10"
