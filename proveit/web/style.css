@@ -306,3 +306,13 @@ td{padding:11px 10px}
 tbody tr:hover td,.scroll tr:hover td{background:color-mix(in srgb,var(--surface-2) 55%,transparent)}
 section .muted.small{font-size:14px;line-height:1.55;max-width:72ch}
 section h3{margin-top:34px}
+
+/* dark scrollbars everywhere; case list follows the detail panel instead of leaving a gap */
+html{color-scheme:dark;scrollbar-color:var(--line) var(--bg)}
+*{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--line);border-radius:99px;border:2px solid var(--surface)}
+::-webkit-scrollbar-thumb:hover{background:var(--ink-2)}
+.lib-list{position:sticky;top:68px;max-height:calc(100vh - 92px)}
+@media(max-width:820px){.lib-list{position:static;max-height:320px}}
