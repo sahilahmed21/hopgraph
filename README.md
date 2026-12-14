@@ -79,7 +79,9 @@ Build the current workbench with the command in [Reproduce](#reproduce), includi
 | `insert.facts` with Evidence rows into HydraDB | `proveit/vqs.py` (`load_graph`) | Used in the benchmark graph arm |
 | `insert.text(facts=..., replace_source=True)` and `source_diff` | `proveit/versiondiff.py`, `POST /api/diff`, `scripts/sg_versions.py`, `bench/sgv-spike.md` | In the product: the "Compare your own two versions" panel runs it on SelfGraph's embedded SQLite store, no model call. Spike on Node.js docs: 39 of 39 version-to-version diffs match. Not used by the benchmark |
 | `diff()` | same spike | Called once, returns added and retired relations |
-| Valid time (`as_of`), `check_answerable`, `check_citations` | not used | |
+| `insert.facts` into HydraDB at boot, then scope reads | `proveit/vqs_live.py` (`attach_hydra`, `SwitchIndex`) | In the live Q&A: every answer's scope is read from HydraDB once the load is verified (`scope.store`) |
+| `check_citations` | `proveit/app.py` | In the live Q&A: the reader is asked to cite passage numbers, and SelfGraph checks each cited sentence against its passages, with no model call. It flags terms the cited passage does not hold, including a project name that only the scope states |
+| Valid time (`as_of`), `check_answerable` | not used | `check_answerable` judges term coverage of a graph of entities; ours holds only project, document and version entities, so it would misjudge content questions |
 
 SelfGraph turns versioned docs and their changes into graph records in HydraDB. HopGraph uses those records to scope retrieval by project and version and surface supporting evidence. The recorded benchmark works at the version granularity of its corpus. The upgrade review checks exact release docs before making a recommendation.
 
