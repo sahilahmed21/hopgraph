@@ -74,7 +74,7 @@ def build_app(hydra_ready: Callable[[], Awaitable[bool]] | None = None):
 
         async def load_scope_graph():
             app.state.scope_load = asyncio.create_task(attach_hydra(svc.scope_switch, svc.scope_rows, uri, token, svc.scope_store))
-        app.add_event_handler("startup", load_scope_graph)
+        app.router.on_startup.append(load_scope_graph)
     trace = ReviewTrace(uri, token) if uri and token else None
     trace_rate = RateLimit(int(os.environ.get("RATE_PER_MIN", "10")))
 

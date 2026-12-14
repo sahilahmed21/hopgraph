@@ -1,5 +1,63 @@
 # HopGraph
 
+**Check what changed before you upgrade.** HopGraph compares two releases of a dependency, cites the exact documentation passage, and writes the pull-request comment. It runs on [HydraDB](https://github.com/hydra-db/hydradb) with [SelfGraph](https://github.com/hydra-db/selfgraph) turning versioned documentation into the graph.
+
+[**Open the live demo**](https://hopgraph.onrender.com) · [Review a dependency file](https://hopgraph.onrender.com/#deps) · [Ask the docs](https://hopgraph.onrender.com/#ask) · [Evidence](https://hopgraph.onrender.com/#proof) · [Reproduce](#reproduce)
+
+<a href="https://hopgraph.onrender.com"><img src="docs/img/hero.png" alt="HopGraph's pull-request comment for a Renovate ESLint 9 to 10 upgrade: the shared config imports @eslint/js, which ESLint 10 no longer installs" width="100%"></a>
+
+## The worked case
+
+Renovate's [ESLint 9.39.5 to 10.17.0 PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files) on `t3-stack-turbo` breaks lint as opened. `tooling/eslint/base.js` imports `@eslint/js`, which `tooling/eslint/package.json` never declares. ESLint 9 pulled it in; ESLint 10 does not. Loading the config fails in `apps/nextjs` and `packages/api` (lint exits 2), and adding `@eslint/js ^10.0.1` restores both. The evidence is in [`bench/eslint-case/`](bench/eslint-case/). HopGraph surfaces the finding with its sources and copies it as a cited Markdown comment.
+
+## Try it
+
+| Do this | Where | What you see |
+|---|---|---|
+| Click through the real review | [`/#try`](https://hopgraph.onrender.com/#try) | Three findings from the ESLint PR, each with its source, a citation check, and a copyable PR comment |
+| Review your own dependency file | [`/#deps`](https://hopgraph.onrender.com/#deps) | Paste `requirements.txt`, `package.json`, `Dockerfile` or `go.mod`; runs in your browser; unknown packages are marked *not covered* |
+| Compare two versions of a doc | [`/#compare`](https://hopgraph.onrender.com/#compare) | Sections added, removed and changed, from SelfGraph's `source_diff`. No model call |
+| Ask the docs | [`/#ask`](https://hopgraph.onrender.com/#ask) | Vector RAG next to version-scoped retrieval; it refuses versions the corpus does not hold |
+| Check the numbers | [`/#proof`](https://hopgraph.onrender.com/#proof) | Every benchmark table, chart and limit, with a rerun command |
+
+## How it works
+
+```mermaid
+flowchart LR
+  A["Versioned docs<br/>882 versions, 17 projects"] --> B["SelfGraph<br/>insert.text, source_diff"]
+  B --> C[("HydraDB<br/>version graph")]
+  C --> D["Version-scoped retrieval"]
+  D --> E["Cited answer or<br/>PR comment"]
+  Q["Question or<br/>dependency file"] --> D
+  E --> F["Check: do the citations<br/>belong to the version asked?"]
+```
+
+## What we measured
+
+Same text, same reader model, same 1,000-token budget on both sides. Every number replays with `make eval`; the charts are drawn from the committed reports by `make charts`.
+
+![Where the graph helps, ties and loses](docs/img/headline.svg)
+
+![VersionQA-Software accuracy by question type](docs/img/vqs-by-type.svg)
+
+| Benchmark | Vector RAG | HopGraph | Result |
+|---|---|---|---|
+| 2WikiMultiHopQA, every needed source found (500 dev) | 48.4% | 62.5% | +14.1 points, 95% CI +10.9 to +17.3; F1 +0.063 |
+| VersionQA-Software, accuracy (706 test) | 0.636 | 0.826 | +0.190, 95% CI +0.112 to +0.272. **A plain metadata filter also scores 0.826** |
+| MuSiQue, F1 (150 dev) | 0.428 | 0.442 | No gain (+0.014, CI crosses 0) |
+| MultiHop-RAG, every needed source found (488) | 5.1% | 1.8% | The graph loses on news |
+
+| Cost and latency, per question | Vector RAG | HopGraph |
+|---|---|---|
+| Reader cost on VersionQA | $0.00109 | $0.00108 |
+| Retrieval, p50 | 128 ms | 1.8 s on HydraDB, 0.16 s from memory |
+| One-time build | embeddings only | about $0.70 of change records, 4 minutes to load |
+
+**Read this honestly.** On VersionQA the gain comes from version scope plus change records, not from the graph or HydraDB: a plain filter with the same change records gives the same passages on 706 of 706 questions, and it beats the graph on version listing (0.907 vs 0.869). The development gate was missed (+0.098) and waived in a dated amendment before the test split was read ([pre-registration](bench/prereg-vqs.md)). There is no customer or design partner yet; the [go-to-market note](docs/GTM.md) says what is and is not known.
+
+<details>
+<summary><b>Full detail: hosting, what we use from SelfGraph and HydraDB, every measured number</b></summary>
+
 [Review a dependency upgrade](https://sahilahmed21.github.io/hopgraph/#review) · [Browse documentation cases](https://sahilahmed21.github.io/hopgraph/#library) · [Reproduce](#reproduce)
 
 HopGraph helps engineers decide what to test before merging a dependency upgrade. The worked ESLint 9.39.5 → 10.17.0 review ties an upstream configuration change to two configs in a real Renovate PR. Inspect either finding, choose what to include, and copy a cited Markdown comment. The recorded review works with the backend offline.
@@ -38,6 +96,8 @@ The first pilot is for platform teams reviewing automated upgrades to shared too
 Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer multi-hop questions better than vector RAG over the same text, with the same reader LLM and the same token budget?
 
 **Short answer for the multi-hop questions (the VersionQA result is above), measured on two benchmarks with one frozen setting, and replicated on a fresh pre-registered sample:** the graph arm (dense-seeded graph expansion, DSGE) beats a strong dense baseline clearly on **2WikiMultiHopQA** (F1 +0.063, 95% CI [+0.032, +0.095]; all-gold evidence +0.141, CI [+0.109, +0.173]; 496 paired questions) and **does not** beat it on **MuSiQue** (F1 +0.014, CI [-0.028, +0.058]; 150 questions). A plain-dict control running the same algorithm on the same extracted facts gets the same accuracy, so the gain comes from the entity-linking data; HydraDB adds the database read, the path and sources, and about 150 ms per question (p50, one query at a time). The DSGE setting was chosen on 50 MuSiQue tune questions and never tuned on 2Wiki.
+
+</details>
 
 ## Results: 2WikiMultiHopQA (500 dev questions, 1,000-token context, run once, frozen setting)
 
@@ -123,6 +183,8 @@ print(r["chain"]["paths"][0])                                      # HydraDB alg
 
 
 ## Reproduce
+
+**Redraw the charts:** `make charts` rebuilds `docs/img/*.svg` from the committed reports (no model call).
 
 **Fastest check, no key and no spend:** `make verify-vqs` (needs `gh`, Python 3.12 and `pip install -e .[dev]`). It downloads the `replay-vqs-v1` bundle (about 216 MB), verifies its SHA-256 and the dataset manifest, replays the VersionQA test run from recorded model calls for every arm except HydraDB, and fails if any arm's accuracy differs from `bench/report-vqs-test-1.md`. CI runs the same replay on every push.
 

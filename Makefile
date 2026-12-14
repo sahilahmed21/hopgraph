@@ -4,7 +4,7 @@ N_TUNE ?= 50
 N_EVAL ?=
 SEED ?= 0
 
-.PHONY: test data tune serve eval-2wiki serve-2wiki
+.PHONY: charts test data tune serve eval-2wiki serve-2wiki
 
 test:
 	$(PY) -m pytest -q
@@ -62,6 +62,10 @@ VQS_URI ?= bolt://127.0.0.1:7693
 eval-vqs:
 	$(PY) -m proveit.vqs_eval eval --split test --run-id vqs-replay --arms $(ARMS_VQS) --mode $(MODE) --hydra-uri $(VQS_URI) --results results/vqs-replay.sqlite --reader $(READER) --embedder $(EMBEDDER)
 	$(PY) -m proveit.vqs_eval report --run-id vqs-replay --results results/vqs-replay.sqlite --out results/report-vqs-replay.md
+
+# Redraw the README charts from the committed reports (no model call).
+charts:
+	python scripts/make_charts.py
 
 # Reproduce the VersionQA test numbers from the published replay bundle (downloads about 216 MB, spends nothing).
 verify-vqs:
