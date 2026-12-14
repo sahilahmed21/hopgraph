@@ -74,3 +74,20 @@ def test_rejects_modified_corpus(release_inputs):
     source.write_bytes(source.read_bytes() + b"\n")
     with pytest.raises(ValueError, match="does not match"):
         load_recorded_cases(*release_inputs)
+
+
+def test_docs_case_is_consistent(tmp_path):
+    import json
+    from pathlib import Path
+
+    from proveit.demo_release import load_docs_case
+    path = Path("bench/case-docs-version.json")
+    case = load_docs_case(path)
+    assert set(case["gold_pids"]) <= set(case["arms"]["dsge"]["pids"])
+    assert not set(case["gold_pids"]) & set(case["arms"]["dense"]["pids"])
+    bad = json.loads(path.read_text(encoding="utf-8"))
+    bad["gold_pids"] = [bad["arms"]["dense"]["pids"][0]]
+    bad["default_source"] = bad["gold_pids"][0]
+    (tmp_path / "bad.json").write_text(json.dumps(bad), encoding="utf-8")
+    with pytest.raises(ValueError):
+        load_docs_case(tmp_path / "bad.json")

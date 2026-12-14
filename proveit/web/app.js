@@ -36,7 +36,7 @@ function renderCase() {
     if (entry === item) link.setAttribute('aria-current', 'true');
     return link;
   }));
-  $('case-run').textContent = `Recorded · ${RELEASE.dataset} ${RELEASE.split} · ${RELEASE.budget_tokens.toLocaleString()} tokens`;
+  $('case-run').textContent = item.run_label || `Recorded · ${RELEASE.dataset} ${RELEASE.split} · ${RELEASE.budget_tokens.toLocaleString()} tokens`;
   $('case-question').textContent = item.question;
   $('case-note').textContent = item.note;
   const methods = [['dense', 'Vector RAG'], ['dsge', 'HopGraph']];
@@ -62,6 +62,9 @@ function renderCase() {
     $('source-title').textContent = source.title;
     $('source-membership').textContent = methods.map(([arm, label]) => sourceLabel(arm, label, sourceID)).join(' · ');
     $('source-url').href = source.url;
+    $('source-url').textContent = item.run_label ? 'Read the document version in the dataset' : 'Read source on Wikipedia';
+    $('source-excerpt').hidden = !source.excerpt;
+    $('source-excerpt').textContent = source.excerpt || '';
   }
   $('case-passage-lists').replaceChildren(...methods.map(([arm, label]) => {
     const block = el('div');

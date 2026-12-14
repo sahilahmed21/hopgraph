@@ -103,6 +103,19 @@ def load_recorded_cases(database: Path, data: Path, selection: Path, pin: Path) 
     }
 
 
+def load_docs_case(path: Path) -> dict:
+    """The VersionQA documentation case (scripts/make_docs_case.py): same shape as a 2Wiki case, checked for consistency."""
+    case = json.loads(path.read_bytes())
+    d, g = case["arms"]["dense"]["pids"], case["arms"]["dsge"]["pids"]
+    needed = set(case["gold_pids"]) | set(d) | set(g)
+    if (not case["gold_pids"] or not set(case["gold_pids"]) <= set(g) or set(case["gold_pids"]) & set(d)
+            or not needed <= case["sources"].keys() or case["default_source"] not in case["gold_pids"]
+            or not re.fullmatch(r"[a-z0-9-]+", case["id"]) or not case["arms"]["dense"]["answer"]
+            or not all(s["url"].startswith("https://") for s in case["sources"].values())):
+        raise ValueError("the documentation case is inconsistent")
+    return case
+
+
 def build_release(bundle: dict, out: Path, previous: Path | None = None, live_api: str | None = None) -> str:
     if out.exists():
         raise ValueError(f"{out} already exists; build into a new staging directory")
@@ -152,10 +165,16 @@ def main() -> None:
     parser.add_argument("--selection", type=Path, default=Path("config/demo-cases.json"))
     parser.add_argument("--manifest", type=Path, default=Path("bench/data2wiki-manifest.json"))
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--docs-case", type=Path, default=Path("bench/case-docs-version.json"))
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--live-api")
     args = parser.parse_args()
     bundle = load_recorded_cases(args.db, args.data, args.selection, args.manifest)
+    if args.docs_case.is_file():
+        docs = load_docs_case(args.docs_case)
+        if docs["id"] in {c["id"] for c in bundle["cases"]}:
+            raise ValueError("duplicate case id")
+        bundle["cases"].append(docs)
     release_id = build_release(bundle, args.out, args.previous, args.live_api)
     print(_json({"release_id": release_id, "cases": len(bundle["cases"]), "out": str(args.out)}))
 
