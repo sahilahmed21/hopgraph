@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import re
 import time
 from collections import defaultdict, deque
 from contextlib import suppress
@@ -19,6 +20,8 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, field_validator
+
+from selfgraph.citations import check_citations
 
 from .gateway import BudgetExceeded
 from . import versiondiff
@@ -97,10 +100,15 @@ class Screen(BaseModel):
         return v
 
 
+_ABSTAINS = re.compile(r"\bpassages?\b.{0,40}\b(do|does|did) not\b", re.I)  # an honest "not in the passages" has nothing to cite
+
+
 class Service:
     def __init__(self, rag: Any, graph: Any, gateway: Any, *, reader: Any, corpus: dict[str, dict],
                  examples: list[dict], budget: int = 1000, backend: str = "unknown", chain: Any = None, screener: Any = None,
-                 screen_examples: list[str] | None = None, guard: Any = None):
+                 screen_examples: list[str] | None = None, guard: Any = None, prompt: Any = None):
+        self.cite = prompt is not None
+        self.prompt = prompt or build_prompt  # (ctx, question) -> (system, user); the live service asks for [n] citations
         self.guard = guard  # question -> refusal side dict for the graph side (no model call), or None
         self.rag, self.graph, self.gw, self.reader = rag, graph, gateway, reader
         self.corpus, self.examples, self.budget, self.backend = corpus, examples, budget, backend
@@ -132,7 +140,7 @@ class Service:
             ctx = await arm.retrieve(question, self.budget)
             if self.chain is not None and arm is self.graph:  # runs alongside the reader call, never affects the answer
                 chain = asyncio.create_task(self.chain.explain(list(ctx.pids), question))
-            system, user = build_prompt(ctx, question)
+            system, user = self.prompt(ctx, question)
             r = await self.gw.chat_full(self.reader, system, user, temperature=0.0)
         except BudgetExceeded:
             if chain:
@@ -161,6 +169,10 @@ class Service:
         checked = support.check(out["answer"], [p.text for p in ctx.passages])
         if checked:
             out["support"] = checked
+        if self.cite and ctx.passages and not _ABSTAINS.search(out["answer"]):  # SelfGraph's own citation check (no model): [n] markers against the numbered passages
+            rep = check_citations(out["answer"], [{"n": i, "text": p.text} for i, p in enumerate(ctx.passages, 1)])
+            out["citations"] = {"ok": rep.ok, "unknown": rep.unknown, "uncited": len(rep.uncited),
+                                "unsupported": [{"sentence": u.sentence, "missing": u.missing} for u in rep.unsupported]}
         if chain:
             out["chain"] = await chain
         return out, r["usd"]

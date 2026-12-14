@@ -218,6 +218,9 @@ function paint(id, title, sub, d, isGraph) {
   if (d.scope && d.scope.reads && d.scope.reads.length) chips.append(el('span', 'chip add', 'scope read from ' + d.scope.store + ': ' + d.scope.reads.map((r) => r.entity + ' (' + (r.sources === null ? 'over cap' : r.sources + ' sources') + ')').join(', ') + ' in ' + Math.max(...d.scope.reads.map((r) => r.ms)) + ' ms'));
   if (d.scope && !d.refused) chips.append(el('span', 'chip', d.scope.change_records + ' change records · ' + d.scope.document_passages + ' document passages'));
   if (d.support) chips.append(el('span', 'chip' + (d.support.missing.length ? ' add' : ''), d.support.missing.length ? 'not in the passages: ' + d.support.missing.join(', ') : 'all ' + d.support.checked + ' specific terms appear in the passages'));
+  if (d.citations) chips.append(el('span', 'chip' + (d.citations.ok ? '' : ' add'), d.citations.ok ? 'SelfGraph check_citations: every claim cites a passage that holds its terms' :
+    'SelfGraph check_citations: ' + [d.citations.unknown.length ? 'cites passage ' + d.citations.unknown.join(', ') + ' that was not given' : '', d.citations.uncited ? d.citations.uncited + ' sentence(s) without a citation' : '',
+      d.citations.unsupported.length ? d.citations.unsupported.map((u) => 'not in the cited passage: ' + u.missing.join(', ')).join('; ') : ''].filter(Boolean).join('; ')));
   c.append(el('div', 'answer', d.answer), chips);
   if (d.passages.length) c.append(chain(d));
   if (isGraph && d.chain && d.chain.paths.length) c.append(relpaths(d.chain));

@@ -226,3 +226,26 @@ def test_outcome_examples_missing_or_empty_db_falls_back(tmp_path):
     import sqlite3
     sqlite3.connect(tmp_path / "empty.sqlite").close()
     assert outcome_examples(str(tmp_path / "empty.sqlite"), "r", []) == []
+
+
+def test_live_prompt_answers_get_selfgraph_citation_check():
+    from proveit.vqs_live import live_prompt
+
+    class Gw(FakeGateway):
+        def __init__(self, text):
+            super().__init__()
+            self.text = text
+
+        async def chat_full(self, reader, system, user, temperature=0.0):
+            return {"text": self.text, "in_tok": 1, "out_tok": 1, "ms": 1.0, "usd": 0.0}
+
+    def ask(text):
+        svc = Service(FakeArm("dense", ["p1"]), FakeArm("dsge", ["p1"]), Gw(text), reader="r", corpus=CORPUS,
+                      examples=[], prompt=live_prompt)
+        return asyncio.run(svc.ask("Q?"))["graph"]
+
+    assert ask("It is text. [1]")["citations"]["ok"] is True
+    assert ask("It is text.")["citations"]["uncited"] == 1
+    assert "citations" not in ask("The passages do not contain the answer.")  # an honest abstention has nothing to cite
+    assert "citations" not in asyncio.run(Service(FakeArm("dense", ["p1"]), FakeArm("dsge", ["p1"]), Gw("x"), reader="r",
+                                                  corpus=CORPUS, examples=[]).ask("Q?"))["graph"]  # frozen benchmark prompt: no check

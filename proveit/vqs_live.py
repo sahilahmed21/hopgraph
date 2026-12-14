@@ -27,6 +27,16 @@ from .app import Service
 from .retrievers import Bm25, Dense
 
 log = logging.getLogger(__name__)
+SYSTEM_LIVE = ("Answer the question using only the numbered passages. Answer in one or two short sentences, and put the "
+               "numbers of the passages you used after each claim, like [1] or [1, 3]. If the passages do not contain "
+               "the answer, say that they do not.")
+
+
+def live_prompt(ctx, question):
+    body = "\n\n".join(f"[{i}] {p.text}" for i, p in enumerate(ctx.passages, 1))
+    return SYSTEM_LIVE, f"Passages:\n{body}\n\nQuestion: {question}\nAnswer:"
+
+
 _READS: contextvars.ContextVar[list | None] = contextvars.ContextVar("scope_reads", default=None)
 HYDRA_READ_TIMEOUT = 5.0
 
@@ -183,6 +193,6 @@ def build_service(rows: list[dict], vectors: np.ndarray, gw, *, embedder, reader
     graph = LiveScoped("graph-dict", Bm25(pool), full, pool, reg,
                        vqs.graph_scope(switch, reg, vqs.graph_sources(pool)[1]))
     svc = Service(naive, graph, gw, reader=reader, corpus={r["pid"]: r for r in pool}, examples=examples or [],
-                  budget=budget, backend="vqs", guard=lambda q: refusal(q, reg))
+                  budget=budget, backend="vqs", guard=lambda q: refusal(q, reg), prompt=live_prompt)
     svc.scope_switch, svc.scope_rows, svc.scope_store = switch, pool, {"state": "memory"}
     return svc
