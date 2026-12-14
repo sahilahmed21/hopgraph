@@ -20,3 +20,6 @@ site/
 # MultiHop-RAG subset: raw download and frozen text are rebuilt by `proveit data-mhrag`; manifest.json holds the hashes
 data_mhrag/raw/
 data_mhrag/*.jsonl
+
+# drafts for the owner (outreach, scripts, article); not part of the repo
+drafts/
