@@ -6,6 +6,8 @@ HopGraph helps platform engineers review what changed between dependency release
 
 **Check it in five minutes:** open the [site](https://sahilahmed21.github.io/hopgraph/) and pick any project and two versions (the list is generated from the stored change records, no model); open a recorded question and compare vector RAG, a plain metadata filter and HopGraph side by side; then read [`AGENTS.md`](AGENTS.md) for each claim and how to check it. CI replays the VersionQA test run offline from a release bundle.
 
+**Your own docs:** with HydraDB running (`HYDRA_URI`, `PROVEIT_HYDRA_TOKEN`), `make try OLD=dir NEW=dir` compares two folders of markdown with the same file names and prints the sections added, removed and changed, plus SelfGraph's `source_diff` counts. No model call.
+
 **What we use from SelfGraph and HydraDB:**
 
 | Feature | Where | Status |
