@@ -190,3 +190,4 @@ details.src summary{cursor:pointer;color:var(--ink-2)}details.src .t{color:var(-
 .lib-sources blockquote{margin:6px 0;padding:8px 10px;background:var(--bg);border:1px solid var(--line);color:var(--ink-2);white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
 .plain{margin:0;padding-left:18px}.plain li{margin-bottom:6px}
 @media(max-width:820px){.lib{grid-template-columns:1fr}.lib-list{max-height:320px}.facts{grid-template-columns:1fr}}
+#lib-case .case-answer dd:first-of-type{font-family:inherit;font-size:16px;line-height:1.45}

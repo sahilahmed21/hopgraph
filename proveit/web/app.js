@@ -500,7 +500,7 @@ function showBench(key) {
 function showVqs(v) {
   if (!v) { $('versionqa').hidden = true; return; }
   const f = (x) => x.toFixed(3);
-  $('vqs-sub').textContent = `${v.rows} questions from the official test split (${v.groups} distinct groups), run once. Accuracy is judged against the gold answer.`;
+  $('vqs-sub').textContent = `${v.rows} questions scored from the official test split (869 rows; 163 held out as dev; ${v.groups} distinct groups), run once. Accuracy is judged against the gold answer.`;
   $('vqs-verdict').textContent = v.summary;
   table($('vqs-arms'), ['Arm', 'Accuracy', 'Per distinct question', '$ / question', 'Retrieval p50 / p95 ms', 'End to end p50 ms'],
     v.arms.map((a) => [a.label, f(a.acc), f(a.per_text), a.usd.toFixed(5), a.retr_p50 + ' / ' + a.retr_p95, String(a.e2e_p50)]), v.arms.findIndex((a) => a.hero));
@@ -540,6 +540,33 @@ function srcList(side, scope) {
   });
   return ol;
 }
+// Scope path for a recorded case: question -> project -> version -> the passages HopGraph read (from the case data, no model call).
+function inScope(p, scope) {
+  return scope.versions.some((v) => p.version === v || p.version.startsWith(v + ' ') || p.version.endsWith(' to ' + v) || p.version.startsWith(v + ' to'));
+}
+function scopePath(c) {
+  const proj = c.scope.projects[0] || 'no project named', vers = c.scope.versions.length ? c.scope.versions : ['all versions'];
+  const read = c.graph.sources.slice(0, 6), more = c.graph.sources.length - read.length;
+  const rows = Math.max(vers.length, read.length, 1), H = 40 + rows * 40;
+  const svg = sv('svg', { viewBox: '0 0 640 ' + H, class: 'graphsvg', role: 'img', 'aria-label': 'Path from the question to the passages HopGraph read' });
+  const ink2 = css('--ink-2'), good = css('--good'), surface = css('--surface'), ink = css('--ink');
+  const box = (x, y, w, label, color, dash) => {
+    svg.append(sv('rect', { x: x - w / 2, y: y - 14, width: w, height: 28, rx: 7, fill: surface, stroke: color, 'stroke-dasharray': dash || '' }));
+    svg.append(sv('text', { x, y: y + 4, fill: ink, 'font-size': 11, 'text-anchor': 'middle' }, short(label, Math.floor(w / 6.4))));
+  };
+  const link = (a, b) => svg.append(sv('path', { d: `M${a[0]},${a[1]} C${(a[0] + b[0]) / 2},${a[1]} ${(a[0] + b[0]) / 2},${b[1]} ${b[0]},${b[1]}`, fill: 'none', stroke: good, 'stroke-width': 1.5, class: 'link' }));
+  [['question names', 70], ['project › version', 215], ['passages HopGraph read', 520]].forEach(([t, x]) => svg.append(sv('text', { x, y: 16, fill: ink2, 'font-size': 11, 'text-anchor': 'middle' }, t)));
+  const mid = 40 + (rows * 40) / 2 - 4;
+  box(70, mid, 110, proj, ink2);
+  vers.forEach((v, i) => {
+    const y = 40 + i * 40 + 4;
+    box(215, y, 130, v, good); link([125, mid], [150, y]);
+    read.forEach((p, j) => { if (c.scope.versions.length && inScope(p, c.scope) && (p.version === v || p.version.includes(v))) link([280, y], [420, 40 + j * 40 + 4]); });
+  });
+  read.forEach((p, j) => box(520, 40 + j * 40 + 4, 200, p.version + ' · ' + p.kind, inScope(p, c.scope) ? good : ink2, inScope(p, c.scope) ? '' : '4 3'));
+  if (more > 0) svg.append(sv('text', { x: 520, y: H - 6, fill: ink2, 'font-size': 10, 'text-anchor': 'middle' }, '+' + more + ' more passages'));
+  return svg;
+}
 function showLib(lib, id) {
   const c = lib.cases.find((x) => x.id === id) || lib.cases[0];
   document.querySelectorAll('#lib-list button').forEach((b) => b.setAttribute('aria-current', String(b.dataset.id === c.id)));
@@ -548,7 +575,9 @@ function showLib(lib, id) {
   const scope = el('p', 'scope');
   scope.append('Scoped to: ', el('b', '', c.scope.projects.join(', ') || 'no project named'),
     c.scope.versions.length ? ' › versions ' + c.scope.versions.join(', ') : ' (no version named)');
-  box.append(scope);
+  box.append(scope, scopePath(c));
+  const vin = c.vector.sources.filter((p) => inScope(p, c.scope)).length, gin = c.graph.sources.filter((p) => inScope(p, c.scope)).length;
+  if (c.scope.versions.length) box.append(el('p', 'muted small', `Passages from the named version: HopGraph ${gin} of ${c.graph.sources.length}, vector RAG ${vin} of ${c.vector.sources.length}. Solid green boxes are from the named version; dashed boxes are other versions or change records.`));
   const grid = el('div', 'case-answers');
   [['Vector RAG', c.vector], ['HopGraph', c.graph]].forEach(([label, side]) => {
     const blk = el('div', 'case-answer');
