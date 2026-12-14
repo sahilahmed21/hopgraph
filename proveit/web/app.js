@@ -612,7 +612,7 @@ function diffVersions(oldText, newText) {
     try {
       const r = await fetch(base() + '/api/diff', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ old: o, new: n }), signal: withTimeout(8000) });
       if (r.ok) result = await r.json();
-      else if (r.status !== 404) { const j = await r.json().catch(() => ({})); why = typeof j.detail === 'string' ? j.detail : 'the server answered ' + r.status; }
+      else if ([413, 422, 429, 503].includes(r.status)) { const j = await r.json().catch(() => ({})); why = typeof j.detail === 'string' ? j.detail : 'the server answered ' + r.status; }
     } catch (err) { console.info('Live diff unavailable', err.name); }
     try { render(result || diffVersions(o, n), result ? 'live' : 'browser'); }
     catch (err) { st.textContent = 'Could not compare: ' + err.message; return; }
