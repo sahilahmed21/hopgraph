@@ -14,3 +14,17 @@ services:
         value: https://sahilahmed21.github.io
       - key: RATE_PER_MIN
         value: "10"
+      - key: VQS_SLICE_URL
+        value: https://github.com/sahilahmed21/hopgraph/releases/download/slice-vqs-v1/vqs-slice.npz
+      - key: VQS_SLICE_SHA256
+        value: 715f3c89b66c15bd40ff251839fc9390d0e3459903f4ca77a5384a243ffec30f
+      - key: VQS_CAP_USD   # hard stop for model spend per boot; a restart resets it, so keep the Azure side capped too
+        value: "2.0"
+      - key: PROVEIT_PRICES
+        value: '{"azure:gpt-5.4-mini-assistant-dev":[0.5,2.0],"azure:text-embedding-3-small":[0.02,0.0]}'
+      - key: PROVEIT_AZURE_ENDPOINT
+        sync: false
+      - key: PROVEIT_AZURE_API_KEY
+        sync: false
+      - key: PROVEIT_AZURE_API_VERSION
+        sync: false

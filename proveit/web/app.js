@@ -213,19 +213,21 @@ function paint(id, title, sub, d, isGraph) {
   const chips = el('div', 'chips');
   chips.append(el('span', 'chip', 'retrieval ' + d.retrieval_ms + ' ms'), el('span', 'chip', 'reader ' + d.reader_ms + ' ms'), el('span', 'chip', d.passages.length + ' passages'));
   if (isGraph && added.size) chips.append(el('span', 'chip add', added.size + ' added through the graph'));
+  if (d.refused) chips.append(el('span', 'chip add', 'refused: version not in corpus'));
   c.append(el('div', 'answer', d.answer), chips);
   if (d.passages.length) c.append(chain(d));
   if (isGraph && d.chain && d.chain.paths.length) c.append(relpaths(d.chain));
   d.passages.forEach((p) => {
     const row = el('div', 'p');
     const h = el('b', '', p.title || p.pid);
-    h.append(el('span', 'badge ' + (added.has(p.pid) ? 'graph' : 'dense'), added.has(p.pid) ? 'graph' : 'similarity'));
+    h.append(el('span', 'badge ' + (added.has(p.pid) ? 'graph' : 'dense'), added.has(p.pid) ? 'graph' : (isGraph && META.backend === 'vqs' ? 'scoped' : 'similarity')));
     const t = el('div', 't'); t.append(highlight(p.text, d.answer));
     row.append(h, t); c.append(row);
   });
 }
 
 function graphSubtitle() {
+  if (META.backend === 'vqs') return 'Scoped to the project and version the question names, read from graph entities (in memory); refuses versions the corpus lacks';
   return META.backend === 'dict'
     ? 'Closest passages, then passages linked through shared entities (in-memory graph)'
     : 'Closest passages, then passages linked through shared entities read from HydraDB';

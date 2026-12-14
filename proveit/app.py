@@ -99,7 +99,8 @@ class Screen(BaseModel):
 class Service:
     def __init__(self, rag: Any, graph: Any, gateway: Any, *, reader: Any, corpus: dict[str, dict],
                  examples: list[dict], budget: int = 1000, backend: str = "unknown", chain: Any = None, screener: Any = None,
-                 screen_examples: list[str] | None = None):
+                 screen_examples: list[str] | None = None, guard: Any = None):
+        self.guard = guard  # question -> refusal side dict for the graph side (no model call), or None
         self.rag, self.graph, self.gw, self.reader = rag, graph, gateway, reader
         self.corpus, self.examples, self.budget, self.backend = corpus, examples, budget, backend
         self.chain = chain  # ChainExplainer (HydraDB only): display-only evidence chain for the graph side
@@ -158,8 +159,12 @@ class Service:
         return out, r["usd"]
 
     async def ask(self, question: str) -> dict:
-        sides = await asyncio.gather(self._side(self.rag, question), self._side(self.graph, question),
-                                     return_exceptions=True)
+        refused = self.guard(question) if self.guard else None
+
+        async def graph_side():
+            return (refused, 0.0) if refused else await self._side(self.graph, question)
+
+        sides = await asyncio.gather(self._side(self.rag, question), graph_side(), return_exceptions=True)
         for side in sides:
             if isinstance(side, BaseException):
                 raise side

@@ -5,6 +5,7 @@ answers, so the host can never serve a half-working Q&A.
     python -m proveit.live            # PORT (default 8000), DEMO_WEB_ORIGIN (CORS), HYDRA_URI + PROVEIT_HYDRA_TOKEN"""
 import os
 import socket
+from pathlib import Path
 from typing import Awaitable, Callable
 from urllib.parse import urlparse
 
@@ -25,8 +26,32 @@ async def _hydra_up() -> bool:
         return False
 
 
+def vqs_service() -> Service | None:
+    """Live Q&A over the VersionQA slice, only if the slice file and the model key are both present."""
+    path = os.environ.get("VQS_SLICE", "")
+    if not path or not os.environ.get("PROVEIT_AZURE_API_KEY") or not Path(path).exists():
+        return None
+    import json
+    import tempfile
+
+    from .gateway import Gateway, Ledger, make_provider
+    from .vqs_live import build_service, load_examples, load_slice
+
+    prices = json.loads(os.environ.get("PROVEIT_PRICES", "{}"))
+    reader_spec = os.environ.get("PROVEIT_READER", "azure:gpt-5.4-mini-assistant-dev")
+    embed_spec = os.environ.get("PROVEIT_EMBEDDER", "azure:text-embedding-3-small")
+    work = Path(tempfile.mkdtemp(prefix="hopgraph-"))
+    gw = Gateway(cache_dir=work / "cache", ledger=Ledger(work / "ledger.sqlite"), run_id="live", mode="live",
+                 cap_usd=float(os.environ.get("VQS_CAP_USD", "2.0")), concurrency=4, max_retries=0,
+                 record_error_detail=False)
+    rows, vec = load_slice(path)
+    examples = load_examples(path)
+    return build_service(rows, vec, gw, embedder=make_provider(embed_spec, prices, timeout=20),
+                         reader=make_provider(reader_spec, prices, timeout=25), examples=examples)
+
+
 def build_app(hydra_ready: Callable[[], Awaitable[bool]] = _hydra_up):
-    svc = Service(_Off(), _Off(), None, reader=None, corpus={}, examples=[], backend="none")
+    svc = vqs_service() or Service(_Off(), _Off(), None, reader=None, corpus={}, examples=[], backend="none")
     origin = os.environ.get("DEMO_WEB_ORIGIN", "").strip()
     app = create_app(svc, rate_per_min=int(os.environ.get("RATE_PER_MIN", "10")), cors_origins=(origin,) if origin else (),
                      ready=hydra_ready)

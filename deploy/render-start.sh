@@ -21,4 +21,9 @@ for _ in $(seq 1 60); do
   sleep 1
 done
 curl -sf http://127.0.0.1:9090/readyz >/dev/null || { echo "HydraDB not ready after 60 s" >&2; exit 1; }
+if [ -n "${VQS_SLICE_URL:-}" ]; then
+  # live Q&A slice: fetched over https and kept only if its sha256 matches; on any failure the host still serves the page and /api/diff
+  python -c "import os; from proveit.vqs_live import fetch_slice; fetch_slice(os.environ['VQS_SLICE_URL'], os.environ['VQS_SLICE_SHA256'], '/tmp/vqs-slice.npz')" \
+    && export VQS_SLICE=/tmp/vqs-slice.npz || echo "slice not loaded: Q&A stays off" >&2
+fi
 exec "$@"
