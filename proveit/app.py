@@ -191,7 +191,7 @@ class RateLimit:
 
 
 def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ...] = (), *,
-               ready: Callable[[], Awaitable[bool]] | None = None, max_inflight: int = 2,
+               ready: Callable[[], Awaitable[bool]] | None = None, max_inflight: int = 2, max_diffs: int = 2,
                ask_timeout: float = 45, retrieve_timeout: float = 30) -> FastAPI:
     app = FastAPI(title="Prove It demo", docs_url=None, redoc_url=None)
     if cors_origins:  # the static site (GitHub Pages) calls this server for live questions; only that origin may
@@ -202,6 +202,7 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
     limiter = RateLimit(rate_per_min)
     screen_rate = rate_per_min * 4  # reads HydraDB only, no model call: cheaper than a question
     screen_limiter = RateLimit(screen_rate)
+    diffs_running = 0
     diff_limiter = RateLimit(rate_per_min * 4)  # no model call and no HydraDB: only CPU on a bounded input
     active: set[asyncio.Task] = set()
 
@@ -265,7 +266,14 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
             raise HTTPException(429, "rate limit: too many comparisons")
         if max(len(body.old.encode()), len(body.new.encode())) > MAX_BYTES:
             raise HTTPException(413, f"each document must be at most {MAX_BYTES} bytes")
-        return await versiondiff.compare(body.old, body.new)
+        nonlocal diffs_running
+        if diffs_running >= max_diffs:
+            raise HTTPException(503, "busy: try again in a few seconds", headers={"Retry-After": "5"})
+        diffs_running += 1
+        try:
+            return await versiondiff.compare(body.old, body.new)
+        finally:
+            diffs_running -= 1
 
     @app.get("/api/screen/suggest")
     async def suggest(q: str = ""):

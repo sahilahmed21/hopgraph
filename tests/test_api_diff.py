@@ -41,3 +41,33 @@ def test_diff_is_rate_limited_per_client():
     c = client(limit=1)  # diff allows 4x the model limit, like screening
     codes = [c.post("/api/diff", json={"old": OLD, "new": NEW}).status_code for _ in range(6)]
     assert codes[:4] == [200] * 4 and 429 in codes[4:]
+
+
+def test_diff_refuses_when_too_many_comparisons_are_already_running(monkeypatch):
+    import asyncio
+
+    from proveit import versiondiff
+
+    gate = asyncio.Event()
+
+    async def slow(old, new):
+        await gate.wait()
+        return {"added": [], "removed": [], "changed": [], "source_diff": {}, "store": "x"}
+
+    monkeypatch.setattr(versiondiff, "compare", slow)
+    import httpx
+
+    from proveit.app import create_app
+
+    svc = Service(FakeArm("dense", ["p1"]), FakeArm("dsge", ["p1"]), FakeGateway(), reader="r", corpus=CORPUS, examples=EXAMPLES, budget=1000)
+    app = create_app(svc, rate_per_min=100, max_diffs=1)
+
+    async def go():
+        async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url="http://t") as c:
+            first = asyncio.create_task(c.post("/api/diff", json={"old": OLD, "new": NEW}))
+            await asyncio.sleep(0.05)
+            second = await c.post("/api/diff", json={"old": OLD, "new": NEW})
+            gate.set()
+            return (await first).status_code, second.status_code
+
+    assert asyncio.run(go()) == (200, 503)

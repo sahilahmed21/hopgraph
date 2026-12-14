@@ -35,4 +35,5 @@ def build_app(hydra_ready: Callable[[], Awaitable[bool]] = _hydra_up):
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run(build_app(), host="0.0.0.0", port=int(os.environ.get("PORT", "8000")), log_level="warning")
+    uvicorn.run(build_app(), host="0.0.0.0", port=int(os.environ.get("PORT", "8000")), log_level="warning",
+                proxy_headers=True, forwarded_allow_ips="*")  # behind Render's proxy: per-visitor limits need the real client IP
