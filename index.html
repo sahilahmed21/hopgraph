@@ -3,43 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HopGraph: screen the person, find the relatives, show the source</title>
-<meta name="description" content="Relatives screening and multi-hop questions on a HydraDB graph. Every relative comes with the relation and the source paragraph. Measured against vector RAG on 2WikiMultiHopQA; every number reruns.">
+<title>HopGraph — Inspect the evidence behind a RAG answer</title>
+<meta name="description" content="Compare vector and graph retrieval on recorded questions. See which required sources each system found and inspect the benchmark.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="static/theme.css">
-<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/theme.7143b716e3d86003.css">
+<link rel="stylesheet" href="static/style.2cb866ad373930e8.css">
 </head>
 <body>
-<nav><div class="wrap">
-  <b>HopGraph</b>
-  <a href="#try">Screen</a><a href="#ask">Ask</a><a href="#evidence">Results</a><a href="#how">How it works</a><a href="#fit">Who it fits</a><a href="#reproduce">Reproduce</a>
+<a class="skip" href="#main">Skip to evidence</a>
+<nav aria-label="Main navigation"><div class="wrap">
+  <a class="wordmark" href="#main">HopGraph</a>
+  <a href="#evidence">Benchmark</a><a href="#reproduce">Reproduce</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
 </div></nav>
 
-<main>
-<section id="try"><div class="wrap">
-  <h1>Screen the person. Find the relatives. Show the source for every hop.</h1>
-  <p class="lede">A check on a politically exposed person also covers their family and close associates (FATF Recommendation 12). Vector search finds the person's page and misses the relative's page, because the two look nothing alike. HopGraph follows the links through a graph in HydraDB and cites the paragraph behind every hop.</p>
-  <p class="muted small" id="headline"></p>
-  <div id="screen-box">
-    <form id="sf">
-      <input id="sq" maxlength="100" autocomplete="off" aria-label="Person to screen" placeholder="A person from the demo's 3,300 Wikipedia paragraphs" autofocus>
-      <button class="btn" id="sgo">Screen</button>
-    </form>
-    <div class="chips" id="sex" aria-label="Example people"></div>
-    <p id="sstatus" class="status" role="status" aria-live="polite"></p>
-    <div id="sres"></div>
-    <p class="muted small">Relations are read from what the extractor wrote ("child of", "married to"), and the role follows the edge direction. Against 2Wiki's gold triples that role was right for 92 of 93 linked fathers, 29 of 29 mothers and 30 of 30 spouses on the first sample (<code>bench/role-check-w2.md</code>). A link is confirmed when one cited paragraph names both people: across 300 randomly chosen people, 74% of direct links are (<code>bench/screen-stats.md</code>). The rest are often name variants or two people merged into one node, so they are flagged for a human to check.</p>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <h1>See which source your RAG answer missed.</h1>
+  <p class="lede">Compare vector and graph retrieval on the same question, then inspect the sources each answer had available.</p>
+  <p class="muted small" id="release-state" role="status"></p>
+  <div id="workbench" class="workbench" hidden>
+    <nav class="case-nav" id="case-nav" aria-label="Recorded cases"></nav>
+    <div class="case-body">
+      <p id="case-run" class="muted small"></p>
+      <h2 id="case-question"></h2>
+      <dl id="case-answers" class="case-answers"></dl>
+      <div class="case-evidence">
+        <div>
+          <h3>Required sources</h3>
+          <div id="case-sources"></div>
+        </div>
+        <article class="source-panel" id="case-source" aria-labelledby="source-title">
+          <h3 id="source-title" tabindex="-1"></h3>
+          <p id="source-membership"></p>
+          <a id="source-url" href="#">Read source on Wikipedia</a>
+        </article>
+      </div>
+      <p class="case-note" id="case-note"></p>
+      <details id="case-context"><summary>Show both retrieval lists</summary><div id="case-passage-lists" class="cols"></div></details>
+    </div>
   </div>
+  <p class="muted small" id="headline"></p>
+  <noscript><p>The workbench needs JavaScript to open the recorded cases. <a href="#evidence">Read the benchmark summary</a>.</p></noscript>
 </div></section>
 
 <section id="ask"><div class="wrap">
-  <h2>Ask a question that spans several documents</h2>
-  <p class="lede">The same graph answers open questions. Vector RAG and graph retrieval run side by side on the same passages, the same reader model and the same 1,000-token budget.</p>
+  <h2>Ask live</h2>
+  <p class="lede">Run both retrieval methods on a new question about the demo corpus.</p>
+  <p id="live-readiness" role="status"></p>
+  <button id="check-live" type="button" class="chip" hidden>Check availability</button>
   <form id="f">
-    <input id="q" maxlength="300" autocomplete="off" aria-label="Your question" placeholder="Ask about the 3,300 Wikipedia paragraphs in this demo">
-    <button class="btn" id="go">Ask</button>
+    <input id="q" minlength="3" maxlength="300" required autocomplete="off" aria-label="Your question" placeholder="Ask about the demo corpus">
+    <button class="btn" id="go">Ask live</button>
   </form>
   <div class="chips" id="examples" aria-label="Example questions"></div>
   <p id="status" role="status" aria-live="polite"></p>
@@ -51,7 +67,13 @@
 </div></section>
 
 <section id="evidence"><div class="wrap">
-  <h2>Does it beat vector RAG?</h2>
+  <h2>Benchmark results</h2>
+  <p>On 496 paired 2WikiMultiHopQA questions, graph retrieval found every required source for 62.5% of questions compared with 48.4% for dense retrieval. Both used a 1,000-token context budget.</p>
+  <div class="benchmark-notes">
+    <p><b>2Wiki replication.</b> 60.7% compared with 47.1% complete evidence on 499 paired questions. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w3-eval-2.md">Read the replication report</a>.</p>
+    <p><b>MuSiQue and MultiHop-RAG.</b> The MuSiQue F1 interval crossed zero. On 488 paired MultiHop-RAG questions, dense found every source on 5.1% and graph on 1.8%. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-mh-eval-2.md">Read the MultiHop-RAG report</a>.</p>
+    <p><b>Storage control.</b> HydraDB and the in-memory graph returned the same benchmark scores. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w2-eval-1-replay.md">Read the 2Wiki report</a>.</p>
+  </div>
   <div class="verdict" id="verdict"></div>
   <div class="tabs" role="group" aria-label="Benchmark"><button type="button" data-b="2wiki" aria-pressed="true">2WikiMultiHopQA</button><button type="button" data-b="musique" aria-pressed="false">MuSiQue</button></div>
   <div class="two">
@@ -74,16 +96,12 @@
     <li><b>Follow them</b>Other passages that mention the same entities are scored by how close they are to the question.</li>
     <li><b>Answer</b>The best passages that fit in 1,000 tokens go to the same reader model as the baseline.</li>
   </ol>
-  <p>Each added passage carries the entity that led to it, so you can see why it was included. That is the chain drawn in the demo above.</p>
+  <p>The recorded cases show which passages were available to each reader. Live graph responses can additionally show which entity raised a passage’s rank.</p>
 </div></section>
 
 <section id="fit"><div class="wrap">
-  <h2>Who it fits</h2>
-  <div class="grid3">
-    <div class="card plain"><h3>Compliance and KYC teams</h3><p>Enhanced due diligence on a politically exposed person means finding relatives and close associates across many documents. Each relative here comes with the relation and the source paragraph, so a reviewer checks a source instead of trusting a summary.</p></div>
-    <div class="card plain"><h3>Teams that must show their sources</h3><p>Every answer lists the passages used and the link that brought each one in, which suits review, audit and legal work.</p></div>
-    <div class="card plain"><h3>Teams already running vector RAG</h3><p>Same reader, same prompt size and the same cost per question. Retrieval adds about 150 ms on HydraDB, one query at a time.</p></div>
-  </div>
+  <h2>Evaluate a documentation assistant</h2>
+  <p class="lede">Start with recent questions your team had to check manually. Compare which passages each retriever found and how long it takes a reviewer to verify the answer.</p>
   <h3 style="margin-top:26px">What it costs, measured</h3>
   <div class="scroll"><table>
     <tr><th>Item</th><th>Vector RAG</th><th>Graph retrieval</th></tr>
@@ -94,14 +112,25 @@
   <p class="muted small">Prices are our assumptions for the model calls, not the provider's rates. Wikipedia stands in for a firm's own files: we have not tested this on a customer's documents.</p>
 </div></section>
 
+<section id="try"><div class="wrap">
+  <h2>Explore relationship sources</h2>
+  <p class="lede">Look up related people and inspect the Wikipedia passages that mention them.</p>
+  <div id="screen-box">
+    <form id="sf">
+      <input id="sq" maxlength="100" autocomplete="off" aria-label="Person to screen" placeholder="A person in the demo corpus">
+      <button class="btn" id="sgo">Screen</button>
+    </form>
+    <div class="chips" id="sex" aria-label="Example people"></div>
+    <p id="sstatus" class="status" role="status" aria-live="polite"></p>
+    <div id="sres"></div>
+    <p class="muted small">Relations are read from what the extractor wrote ("child of", "married to"), and the role follows the edge direction. Against 2Wiki's gold triples that role was right for 92 of 93 linked fathers, 29 of 29 mothers and 30 of 30 spouses on the first sample (<code>bench/role-check-w2.md</code>). A link is confirmed when one cited paragraph names both people: across 300 randomly chosen people, 74% of direct links are (<code>bench/screen-stats.md</code>). The rest are often name variants or two people merged into one node, so they are flagged for a human to check.</p>
+  </div>
+</div></section>
+
 <section id="reproduce"><div class="wrap">
-  <h2>Rerun every number</h2>
-  <p>The benchmark harness is in the repository. Model responses are cached, so a rerun is free and gives the same numbers.</p>
-<pre>pip install -e .[dev]
-make test
-python -m proveit data2wiki --n 500
-make eval-2wiki READER=azure:&lt;deployment&gt; EMBEDDER=azure:&lt;embedding deployment&gt;</pre>
-  <p class="muted small">The graph arm was tuned on 50 MuSiQue questions, frozen, and run once on each benchmark's held-out questions.</p>
+  <h2>Reproduce the evaluation</h2>
+  <p>Use the checksummed release to replay cached model responses, or follow the fresh-run instructions for HydraDB.</p>
+  <a href="https://github.com/sahilahmed21/hopgraph#reproduce">Open the reproduction instructions</a>
 </div></section>
 </main>
 
@@ -115,6 +144,7 @@ make eval-2wiki READER=azure:&lt;deployment&gt; EMBEDDER=azure:&lt;embedding dep
     <li>One reader model, two benchmarks, 500 and 150 questions. A few paragraphs and questions were refused by the model provider's content filter and are excluded.</li>
   </ul>
 </div></footer>
-<script src="static/app.js"></script>
+<script id="demo-release" type="application/json">{"benchmark_url":"static/results.a5ac7de9fdaf05ef.json","budget_tokens":1000,"cases":[{"arms":{"dense":{"answer":"Hong Kong","exact_match":false,"pids":["c6c2d0cab24e7c7b","e66c4bb0722cd584","31e35f19bfb515e6","4c4ffa890bf04596","82dd461e9cfd5ddf","60cea2c577c417d9","f5b7b3b96bf29540","b11d077ec3341385","e91c0b4d34a1a263"]},"dsge":{"answer":"Singaporean","exact_match":true,"pids":["c6c2d0cab24e7c7b","7b69a3f8890313d3","2071b2dad906cdc3","0aafb25ee0d6b03d","62f8101be5038500","6710c363b030053a","03c3efdcec40a56a","fe1e1b7db9482275","f524ab5a1ff447fa","8e59bfbfbee34edf"]}},"default_source":"fe1e1b7db9482275","gold_pids":["c6c2d0cab24e7c7b","fe1e1b7db9482275"],"id":"rule-no-1","label":"Graph finds the missing source","note":"Both systems found the film. Only the graph retrieved the director’s biography. The film is from Hong Kong. Kelvin Tong is Singaporean.","qid":"184c54960bdb11eba7f7acde48001122","question":"What nationality is the director of film Rule No. 1?","sources":{"03c3efdcec40a56a":{"title":"XX/XY","url":"https://en.wikipedia.org/wiki/XX%2FXY"},"0aafb25ee0d6b03d":{"title":"New World (1995 film)","url":"https://en.wikipedia.org/wiki/New_World_%281995_film%29"},"2071b2dad906cdc3":{"title":"Bryan Forbes","url":"https://en.wikipedia.org/wiki/Bryan_Forbes"},"31e35f19bfb515e6":{"title":"The Man from Nowhere (1961 film)","url":"https://en.wikipedia.org/wiki/The_Man_from_Nowhere_%281961_film%29"},"4c4ffa890bf04596":{"title":"Ian Barry (director)","url":"https://en.wikipedia.org/wiki/Ian_Barry_%28director%29"},"60cea2c577c417d9":{"title":"David M. Rosenthal (director)","url":"https://en.wikipedia.org/wiki/David_M._Rosenthal_%28director%29"},"62f8101be5038500":{"title":"Volker Schlöndorff","url":"https://en.wikipedia.org/wiki/Volker_Schl%C3%B6ndorff"},"6710c363b030053a":{"title":"Oskar Roehler","url":"https://en.wikipedia.org/wiki/Oskar_Roehler"},"7b69a3f8890313d3":{"title":"Miloš Forman","url":"https://en.wikipedia.org/wiki/Milo%C5%A1_Forman"},"82dd461e9cfd5ddf":{"title":"Richard Franklin (director)","url":"https://en.wikipedia.org/wiki/Richard_Franklin_%28director%29"},"8e59bfbfbee34edf":{"title":"Mahla","url":"https://en.wikipedia.org/wiki/Mahla"},"b11d077ec3341385":{"title":"Justin Edgar","url":"https://en.wikipedia.org/wiki/Justin_Edgar"},"c6c2d0cab24e7c7b":{"title":"Rule No. 1","url":"https://en.wikipedia.org/wiki/Rule_No._1"},"e66c4bb0722cd584":{"title":"Roman Polanski","url":"https://en.wikipedia.org/wiki/Roman_Polanski"},"e91c0b4d34a1a263":{"title":"Johnny on the Run","url":"https://en.wikipedia.org/wiki/Johnny_on_the_Run"},"f524ab5a1ff447fa":{"title":"Z'har","url":"https://en.wikipedia.org/wiki/Z%27har"},"f5b7b3b96bf29540":{"title":"Code Blue (film)","url":"https://en.wikipedia.org/wiki/Code_Blue_%28film%29"},"fe1e1b7db9482275":{"title":"Kelvin Tong","url":"https://en.wikipedia.org/wiki/Kelvin_Tong"}}},{"arms":{"dense":{"answer":"Dordrecht","exact_match":false,"pids":["7b97ae77b4ddd6b0","7c69b96d9f444914","33d1f5611db8dbc6","815426759f574906","cc9657aa2279018c","6a8c080999bea678","106c4960f1ce3d1e","1255ad86f72f7604","3ee12bd9d35a80f4","3e688a8a3648334b"]},"dsge":{"answer":"Heidelberg","exact_match":true,"pids":["7b97ae77b4ddd6b0","7c69b96d9f444914","14e80594bbce7eee","33d1f5611db8dbc6","ef5a27462d752b40","a884e6c2cb4632ed","815426759f574906","1255ad86f72f7604","5f1bcf54af980691"]}},"default_source":"7c69b96d9f444914","gold_pids":["7b97ae77b4ddd6b0","7c69b96d9f444914"],"id":"vossius","label":"Same required sources, different answers","note":"Both systems retrieved the required biographies. Dense answered with Dionysius’s birthplace. The question asks about his father, Gerardus.","qid":"009177c60bdd11eba7f7acde48001122","question":"Where was the father of Dionysius Vossius born?","sources":{"106c4960f1ce3d1e":{"title":"Nero Claudius Drusus","url":"https://en.wikipedia.org/wiki/Nero_Claudius_Drusus"},"1255ad86f72f7604":{"title":"Gino Vos","url":"https://en.wikipedia.org/wiki/Gino_Vos"},"14e80594bbce7eee":{"title":"Francesca Morosini","url":"https://en.wikipedia.org/wiki/Francesca_Morosini"},"33d1f5611db8dbc6":{"title":"Pierre de Vos","url":"https://en.wikipedia.org/wiki/Pierre_de_Vos"},"3e688a8a3648334b":{"title":"Obata Toramori","url":"https://en.wikipedia.org/wiki/Obata_Toramori"},"3ee12bd9d35a80f4":{"title":"Niels de Vos","url":"https://en.wikipedia.org/wiki/Niels_de_Vos"},"5f1bcf54af980691":{"title":"Abdul-Vahed Niyazov","url":"https://en.wikipedia.org/wiki/Abdul-Vahed_Niyazov"},"6a8c080999bea678":{"title":"Vincenzo Carducci","url":"https://en.wikipedia.org/wiki/Vincenzo_Carducci"},"7b97ae77b4ddd6b0":{"title":"Dionysius Vossius","url":"https://en.wikipedia.org/wiki/Dionysius_Vossius"},"7c69b96d9f444914":{"title":"Gerardus Vossius","url":"https://en.wikipedia.org/wiki/Gerardus_Vossius"},"815426759f574906":{"title":"Adam de Vos","url":"https://en.wikipedia.org/wiki/Adam_de_Vos"},"a884e6c2cb4632ed":{"title":"William II Crispo","url":"https://en.wikipedia.org/wiki/William_II_Crispo"},"cc9657aa2279018c":{"title":"Francesco I Crispo","url":"https://en.wikipedia.org/wiki/Francesco_I_Crispo"},"ef5a27462d752b40":{"title":"Basiliscus","url":"https://en.wikipedia.org/wiki/Basiliscus"}}},{"arms":{"dense":{"answer":"Comme un aimant","exact_match":true,"pids":["4ea4ac7205da4df3","e2639634ffdb34b6","81d3bfd14a3fe8c8","e0fc08af41b184ad","3c7d02dc6c9ef5d6"]},"dsge":{"answer":"Claire's Camera","exact_match":false,"pids":["4ea4ac7205da4df3","1158e8cdeece56b7","0e6c3e430000d812","d0eef9eafc83773d","0d8be31136920f1a","18e065bbaea7373f","4c12cf95033b489b","054b3c7ea000882a","3c7d02dc6c9ef5d6"]}},"default_source":"e2639634ffdb34b6","gold_pids":["4ea4ac7205da4df3","e2639634ffdb34b6"],"id":"film-directors","label":"Dense finds the missing source","note":"The dense baseline retrieved both films’ source passages and answered correctly. The graph omitted one required passage and gave the other film.","qid":"8fa2b4b908b611ebbd88ac1f6bf848b6","question":"Which film has more directors, Claire'S Camera or Comme Un Aimant?","sources":{"054b3c7ea000882a":{"title":"L'Art (délicat) de la séduction","url":"https://en.wikipedia.org/wiki/L%27Art_%28d%C3%A9licat%29_de_la_s%C3%A9duction"},"0d8be31136920f1a":{"title":"Priceless (2006 film)","url":"https://en.wikipedia.org/wiki/Priceless_%282006_film%29"},"0e6c3e430000d812":{"title":"A Shot in the Dark (1964 film)","url":"https://en.wikipedia.org/wiki/A_Shot_in_the_Dark_%281964_film%29"},"1158e8cdeece56b7":{"title":"Up, Down, Fragile","url":"https://en.wikipedia.org/wiki/Up%2C_Down%2C_Fragile"},"18e065bbaea7373f":{"title":"Alain Corneau","url":"https://en.wikipedia.org/wiki/Alain_Corneau"},"3c7d02dc6c9ef5d6":{"title":"Claude Weisz","url":"https://en.wikipedia.org/wiki/Claude_Weisz"},"4c12cf95033b489b":{"title":"Noroît (film)","url":"https://en.wikipedia.org/wiki/Noro%C3%AEt_%28film%29"},"4ea4ac7205da4df3":{"title":"Claire's Camera","url":"https://en.wikipedia.org/wiki/Claire%27s_Camera"},"81d3bfd14a3fe8c8":{"title":"Jacques Rivette","url":"https://en.wikipedia.org/wiki/Jacques_Rivette"},"d0eef9eafc83773d":{"title":"Duelle","url":"https://en.wikipedia.org/wiki/Duelle"},"e0fc08af41b184ad":{"title":"Like a Pot of Strawberries","url":"https://en.wikipedia.org/wiki/Like_a_Pot_of_Strawberries"},"e2639634ffdb34b6":{"title":"Comme un aimant","url":"https://en.wikipedia.org/wiki/Comme_un_aimant"}}}],"data_hash":"7915df72d5bc3ec7ff8bef619792387412043a7c6ab09a42083a3a67dbcf95c8","dataset":"2WikiMultihopQA","default_case_id":"rule-no-1","live_api":null,"release_id":"3af9999fc8e1d63a","reports":{"2wiki":"https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w2-eval-1-replay.md","multihop":"https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-mh-eval-2.md","musique":"https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-eval-final-2.md","replication":"https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w3-eval-2.md"},"run_commit":"4836ecb803a743086d3f9680c11e9635abaf6783","run_id":"w2-eval-1-replay","schema_version":1,"split":"dev"}</script>
+<script src="static/app.bcd4cc6c2ea0f45d.js" data-benchmark-url="static/results.a5ac7de9fdaf05ef.json"></script>
 </body>
 </html>
