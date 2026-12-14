@@ -42,11 +42,7 @@ def source(pid):
 pids = dict.fromkeys(gold + A[qid]["naive"][3] + A[qid]["graph"][3])
 case = {
     "id": "node-tls-ecdhcurve", "qid": qid, "label": "Which Node.js version changed it?", "question": q["question"],
-    "note": (f"VersionQA-Software test split. Gold: {q['answer'][:260]} Vector RAG retrieved the option text from versions 4.x to 11.x "
-             "but no passage that compares 7.x with 8.x, and answered with the wrong pair. The graph scoped the question to the "
-             "Node.js tls document and its change records. The required sources are the retrieved change records for 7.x to 8.x "
-             "(a reviewer's reading; the benchmark has no source labels). Picked by rule, not by hand: first of 71 test change "
-             "questions that vector RAG got wrong and the graph got right."),
+    "note": 'The benchmark uses major-version snapshots. The graph retrieved Node.js TLS change records for 7.x to 8.x; the vector baseline answered 10.x. Reviewers selected these change records because the benchmark has no gold passage labels. For an upgrade decision, use the upstream release excerpts above: v8.0.0 documents a single curve and v8.6.0 documents a list. The benchmark answer does not establish the first patch release.',
     "gold_pids": gold, "default_source": gold[0], "run_label": "Recorded · VersionQA-Software test · 1,500 tokens",
     "arms": {"dense": {"answer": A[qid]["naive"][2], "pids": A[qid]["naive"][3], "exact_match": False},
              "dsge": {"answer": A[qid]["graph"][2], "pids": A[qid]["graph"][3], "exact_match": False}},

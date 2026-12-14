@@ -18,6 +18,45 @@ let API = '';        // base URL for live questions; null when no live server is
 let CFG = null;      // static export config, null when served live
 const withTimeout = (ms) => { const c = new AbortController(); setTimeout(() => c.abort(), ms); return c.signal; };
 
+
+const reviewVersions = {
+  '8.0.0': {
+    decision: 'The v8.0.0 docs describe a single curve. Verify list behavior on this exact release before approving the change.',
+    source: 'review-source-earlier',
+  },
+  '8.6.0': {
+    decision: 'The v8.6.0 docs explicitly describe a list. Cite this release in your upgrade review and test the configuration on the version you deploy.',
+    source: 'review-source-later',
+  },
+};
+const reviewButtons = document.querySelectorAll('[data-review-version]');
+function updateReview(version) {
+  reviewButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.reviewVersion === version)));
+  $('review-version').textContent = 'v' + version;
+  $('review-decision').textContent = reviewVersions[version].decision;
+  $('review-copy-status').textContent = '';
+  $('review-copy-fallback').hidden = true;
+}
+reviewButtons.forEach((button) => button.addEventListener('click', () => updateReview(button.dataset.reviewVersion)));
+$('copy-review').addEventListener('click', async () => {
+  const version = $('review-version').textContent.slice(1);
+  const review = reviewVersions[version];
+  const note = 'Node.js TLS ecdhCurve ? v' + version + '\n' + review.decision + '\nSource: ' + $(review.source).href;
+  try {
+    await navigator.clipboard.writeText(note);
+    $('review-copy-status').textContent = 'Review note copied.';
+  } catch {
+    const field = $('review-copy-fallback');
+    field.value = note;
+    field.hidden = false;
+    field.select();
+    $('review-copy-status').textContent = 'Select and copy the review note below.';
+  }
+});
+if (RELEASE?.cases.some((item) => item.id === 'node-tls-ecdhcurve')) {
+  $('review-retrieval-link').hidden = false;
+}
+
 const caseURL = (id, source) => '#' + new URLSearchParams(source ? {case: id, source} : {case: id});
 
 function renderCase() {
@@ -39,13 +78,15 @@ function renderCase() {
   $('case-run').textContent = item.run_label || `Recorded · ${RELEASE.dataset} ${RELEASE.split} · ${RELEASE.budget_tokens.toLocaleString()} tokens`;
   $('case-question').textContent = item.question;
   $('case-note').textContent = item.note;
+  const reviewerSelected = Boolean(item.run_label);
+  $('case-source-heading').textContent = reviewerSelected ? 'Reviewer-selected change records' : 'Required sources';
   const methods = [['dense', 'Vector RAG'], ['dsge', 'HopGraph']];
   const coverage = (arm, pid) => item.arms[arm].pids.includes(pid);
   $('case-answers').replaceChildren(...methods.map(([arm, label]) => {
     const block = el('div', 'case-answer');
     const count = item.gold_pids.filter((pid) => coverage(arm, pid)).length;
     block.append(el('dt', '', label), el('dd', '', item.arms[arm].answer),
-      el('dd', 'muted small', `${count} of ${item.gold_pids.length} required sources`));
+      el('dd', 'muted small', `${count} of ${item.gold_pids.length} ${reviewerSelected ? 'reviewed change records' : 'required sources'}`));
     return block;
   }));
   const sourceLabel = (arm, label, pid) => label + (coverage(arm, pid) ? ' retrieved' : ' missed');
@@ -60,6 +101,7 @@ function renderCase() {
   $('case-source').hidden = !source;
   if (source) {
     $('source-title').textContent = source.title;
+    if (item.run_label && sourceID.startsWith('chg')) $('source-title').append(' (generated summary)');
     $('source-membership').textContent = methods.map(([arm, label]) => sourceLabel(arm, label, sourceID)).join(' · ');
     $('source-url').href = source.url;
     $('source-url').textContent = item.run_label ? 'Read the document version in the dataset' : 'Read source on Wikipedia';

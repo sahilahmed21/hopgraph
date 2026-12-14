@@ -33,6 +33,27 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
       return route.fulfill({path:filename,contentType:mime[path.extname(filename)]});
     });
     await page.goto('https://replay.invalid/');
+    await page.context().grantPermissions(['clipboard-read', 'clipboard-write'], {origin:'https://replay.invalid'});
+    await page.getByRole('heading', {name:'Check what changed before you upgrade.'}).waitFor();
+    const earlier = page.getByRole('button', {name:/v8\.0\.0 Single named curve/});
+    const later = page.getByRole('button', {name:/v8\.6\.0 List documented/});
+    assert.equal(await later.getAttribute('aria-pressed'), 'true');
+    await earlier.click();
+    assert.equal(await earlier.getAttribute('aria-pressed'), 'true');
+    await page.getByText('The v8.0.0 docs describe a single curve.', {exact:false}).waitFor();
+    await page.getByRole('button', {name:'Copy review note'}).click();
+    await page.getByText('Review note copied.', {exact:true}).waitFor();
+    const note = await page.evaluate(() => navigator.clipboard.readText());
+    assert.match(note, /v8\.0\.0\/doc\/api\/tls\.md#L970/);
+    await later.click();
+    assert.equal(await later.getAttribute('aria-pressed'), 'true');
+    const reviewLink = page.getByRole('link', {name:'Inspect the recorded answer'});
+    if (await reviewLink.isVisible()) {
+      await reviewLink.click();
+      await page.getByRole('heading', {name:'Reviewer-selected change records'}).waitFor();
+      await page.getByText('(generated summary)', {exact:false}).waitFor();
+      await page.goto('https://replay.invalid/');
+    }
     await page.getByRole('heading',{name:/What nationality/}).waitFor();
     assert.equal(await page.locator('#source-title').textContent(),'Kelvin Tong');
     await page.getByRole('link',{name:'Same required sources, different answers'}).click();
@@ -73,6 +94,6 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     await submit(6); await page.getByText('Graph answer 6',{exact:true}).waitFor();
     assert.equal(postCount,6);
     assert.deepEqual(errors,[]);
-    console.log('PASS: all three offline cases, keyboard source selection, deep-link reload, benchmark switch, five viewports, two consecutive live answers, busy/transport/malformed payload and recovery.');
+    console.log('PASS: release selection, copied source-backed note, recorded answer provenance, three multi-hop cases, keyboard source selection, deep-link reload, benchmark switch, five viewports, two consecutive live answers, busy/transport/malformed payload and recovery.');
   } finally { await browser.close(); }
 })().catch(error=>{console.error(error);process.exitCode=1});

@@ -32,6 +32,30 @@ nav b{margin-right:auto}nav a{color:var(--ink-2);text-decoration:none;font-size:
 .wordmark{margin-right:auto;color:var(--ink);font-family:var(--font-display);font-weight:700;font-size:18px}
 .hero{padding:clamp(28px,5vw,62px) 0 34px}
 .hero .lede{margin-bottom:clamp(18px,3vw,32px)}
+
+.upgrade-review{max-width:960px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.review-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:clamp(16px,3vw,26px)}
+.review-header h2{font-size:clamp(22px,3vw,34px);margin:0}
+.review-project{font-weight:650;margin:0 0 5px}
+.review-project span,.review-mode{color:var(--ink-2);font-size:14px;font-weight:400}
+.review-project span{margin-left:8px}
+.review-mode{white-space:nowrap}
+.review-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.review-source{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:clamp(12px,2.2vw,22px);background:var(--surface)}
+.review-version{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);color:var(--ink);font-family:var(--font-mono);font-size:14px;min-height:44px;padding:8px 10px;text-align:left}
+.review-version span{font-family:var(--font-body);color:var(--ink-2);margin-left:6px}
+.review-version[aria-pressed=true]{border-color:var(--accent)}
+.review-source blockquote{border-left:2px solid var(--line);margin:12px 0;padding-left:12px;font-size:16px}
+.review-source a{margin-top:auto;display:inline-flex;align-items:center;min-height:44px}
+.review-result{padding:clamp(16px,3vw,26px)}
+.review-path{color:var(--ink-2);font-size:14px}
+.review-path strong{color:var(--ink)}
+.review-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.review-actions .btn{min-height:44px}
+#review-copy-status:empty{margin:0}
+#review-copy-fallback{display:block;width:100%;min-height:100px;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:8px}
+#review-copy-fallback[hidden]{display:none}
+@media(max-width:560px){.review-sources{grid-template-columns:1fr}.review-header{flex-direction:column-reverse;gap:4px}}
 .workbench{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
 .case-nav{position:static;z-index:auto;display:flex;flex-wrap:wrap;background:none;backdrop-filter:none}
 .case-nav a{min-height:44px;padding:10px 16px;border-bottom:2px solid transparent}

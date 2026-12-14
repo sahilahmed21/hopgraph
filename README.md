@@ -1,14 +1,12 @@
 # HopGraph
 
-[Open the recorded demo](https://sahilahmed21.github.io/hopgraph/#case=rule-no-1) · [Benchmark](#results-2wikimultihopqa-500-dev-questions-1000-token-context-run-once-frozen-setting) · [Reproduce](#reproduce)
+[Review a dependency upgrade](https://sahilahmed21.github.io/hopgraph/#review) ? [Browse documentation cases](https://sahilahmed21.github.io/hopgraph/#library) ? [Reproduce](#reproduce)
 
-HopGraph helps teams inspect the evidence behind a RAG answer. Both retrievers found the film *Rule No. 1*. Dense returned the film’s origin, Hong Kong. HopGraph also retrieved the director’s biography and answered Singaporean. The recorded workbench shows the two answers and which required sources each reader received. It works while the live backend is offline.
+HopGraph helps platform engineers review what changed between dependency releases. Open the Node.js TLS review, compare the upstream documentation for v8.0.0 and v8.6.0, and copy a source-backed note into an upgrade PR. The walkthrough uses recorded evidence and works with the live backend offline.
 
-HopGraph builds a graph with SelfGraph, stores it in HydraDB, and expands dense search through shared entities. Teams evaluating a documentation assistant can start with recent queries that required manual follow-up and compare source completeness, stale citations, and reviewer time. The public benchmarks use reference corpora rather than customer documents.
+SelfGraph turns versioned docs and their changes into graph records in HydraDB. HopGraph uses those records to scope retrieval by project and version and surface supporting evidence. The recorded benchmark works at the version granularity of its corpus. The upgrade review checks exact release docs before making a recommendation.
 
-![Share of questions where every needed source reached the reader: BM25 37.7%, hybrid 46.6%, dense 48.4%, graph 62.5%](docs/img/source-completeness.svg)
-
-![Answer F1 and reader cost: dense at 1,000 tokens 0.527, dense at 3,000 tokens 0.564, graph at 1,000 tokens 0.598](docs/img/one-k-vs-three-k.svg)
+The first pilot is for platform or developer-experience teams that already maintain a docs assistant. Bring one approved corpus and recent wrong-version escalations. Compare missing sources, stale citations, and review time against your current search before deciding whether to pay for a rollout.
 
 **What we measured** (same text, same reader model, same 1,000-token context; every number replays offline with `make eval`):
 
@@ -25,6 +23,9 @@ Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer
 **Short answer for the multi-hop questions (the VersionQA result is above), measured on two benchmarks with one frozen setting, and replicated on a fresh pre-registered sample:** the graph arm (dense-seeded graph expansion, DSGE) beats a strong dense baseline clearly on **2WikiMultiHopQA** (F1 +0.063, 95% CI [+0.032, +0.095]; all-gold evidence +0.141, CI [+0.109, +0.173]; 496 paired questions) and **does not** beat it on **MuSiQue** (F1 +0.014, CI [-0.028, +0.058]; 150 questions). A plain-dict control running the same algorithm on the same extracted facts gets the same accuracy, so the gain comes from the entity-linking data; HydraDB adds the database read, the path and sources, and about 150 ms per question (p50, one query at a time). The DSGE setting was chosen on 50 MuSiQue tune questions and never tuned on 2Wiki.
 
 ## Results: 2WikiMultiHopQA (500 dev questions, 1,000-token context, run once, frozen setting)
+
+![Share of questions where every needed source reached the reader: BM25 37.7%, hybrid 46.6%, dense 48.4%, graph 62.5%](docs/img/source-completeness.svg)
+![Answer F1 and reader cost: dense at 1,000 tokens 0.527, dense at 3,000 tokens 0.564, graph at 1,000 tokens 0.598](docs/img/one-k-vs-three-k.svg)
 
 | arm | EM | F1 | evidence recall | all-gold | $/question |
 |---|---|---|---|---|---|

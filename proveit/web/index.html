@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HopGraph — Know which version your docs assistant is answering from</title>
-<meta name="description" content="A docs assistant that scopes every question to the right release and shows the path and source behind each answer. Built on HydraDB and SelfGraph.">
+<title>HopGraph ? Dependency upgrade review</title>
+<meta name="description" content="Compare versioned documentation and share the sources behind a dependency upgrade decision.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -12,27 +12,52 @@
 <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to upgrade review</a>
 <nav aria-label="Main navigation"><div class="wrap">
   <a class="wordmark" href="#main">HopGraph</a>
-  <a href="#library">Questions</a><a href="#limits">Limits</a><a href="#fit">Pilot</a><a href="#evidence">Proof</a><a href="#reproduce">Reproduce</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
+  <a href="#review">Upgrade review</a><a href="#library">Docs cases</a><a href="#fit">Pilot</a><a href="#versionqa">Benchmarks</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
 </div></nav>
 
 <main id="main">
-<section class="hero"><div class="wrap">
-  <p class="eyebrow">For teams that ship a docs assistant</p>
-  <h1>Your docs assistant answers from the wrong version. See where it went wrong.</h1>
-  <p class="lede">HopGraph reads versioned documentation into a graph, scopes every question to the version it is about, and shows the path and the source behind each answer, next to what plain vector search would have said.</p>
-  <p class="cta"><a class="btn" href="#library">Open a real question</a> <a class="ghost" href="#evidence">See the numbers</a></p>
-  <ul class="facts">
-    <li><b>+19 points</b><span>more correct answers than vector RAG on 706 official test questions</span></li>
-    <li><b>14% → 87%</b><span>on "which versions exist" questions, where vector search cannot see the structure</span></li>
-    <li><b>Every answer</b><span>shows project, document, version and the exact passage it came from</span></li>
-  </ul>
+<section class="hero" id="review"><div class="wrap">
+  <h1>Check what changed before you upgrade.</h1>
+  <p class="lede">Compare dependency versions and cite the release docs behind your upgrade decision.</p>
+  <article class="upgrade-review" aria-labelledby="upgrade-question">
+    <div class="review-header">
+      <div>
+        <p class="review-project">Node.js <span>TLS documentation</span></p>
+        <h2 id="upgrade-question">Which release documents a list of TLS curves?</h2>
+      </div>
+      <span class="review-mode">Recorded review</span>
+    </div>
+    <div class="review-sources" role="group" aria-label="Select a release to review">
+      <article class="review-source">
+        <button class="review-version" type="button" data-review-version="8.0.0" aria-pressed="false">v8.0.0 <span>Single named curve</span></button>
+        <blockquote>?A string describing a named curve to use for ECDH key agreement?</blockquote>
+        <a id="review-source-earlier" href="https://github.com/nodejs/node/blob/v8.0.0/doc/api/tls.md#L970-L974">Open v8.0.0 source</a>
+      </article>
+      <article class="review-source">
+        <button class="review-version" type="button" data-review-version="8.6.0" aria-pressed="true">v8.6.0 <span>List documented</span></button>
+        <blockquote>?A string describing a named curve or a colon separated list of curve NIDs or names?</blockquote>
+        <a id="review-source-later" href="https://github.com/nodejs/node/blob/v8.6.0/doc/api/tls.md#L987-L992">Open v8.6.0 source</a>
+      </article>
+    </div>
+    <div class="review-result">
+      <p class="review-path">Node.js <span aria-hidden="true">/</span> TLS <span aria-hidden="true">/</span> <code>ecdhCurve</code> <span aria-hidden="true">/</span> <strong id="review-version">v8.6.0</strong></p>
+      <p id="review-decision" aria-live="polite">The v8.6.0 docs explicitly describe a list. Cite this release in your upgrade review and test the configuration on the version you deploy.</p>
+      <div class="review-actions">
+        <button id="copy-review" type="button" class="btn">Copy review note</button>
+        <a id="review-retrieval-link" href="#case=node-tls-ecdhcurve" hidden>Inspect the recorded answer</a>
+      </div>
+      <p id="review-copy-status" class="muted small" role="status"></p>
+      <textarea id="review-copy-fallback" readonly aria-label="Review note" hidden></textarea>
+    </div>
+  </article>
 </div></section>
 
+
 <section id="library"><div class="wrap">
-  <h2>Real questions from the benchmark</h2>
+  <h2>Review a documentation answer</h2>
   <p class="lede">36 questions drawn at random from the official test split of VersionQA-Software (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. The list opens on the first question HopGraph wins; the tags show the rest.</p>
   <div class="chips" id="lib-types" role="group" aria-label="Question type"></div>
   <div class="lib">
@@ -45,7 +70,7 @@
   <h2>Where it helps, and where it does not</h2>
   <div class="two">
     <div><h3>Helps</h3><ul class="plain">
-      <li>Questions that name a version: the graph keeps the answer inside it.</li>
+      <li>When HopGraph recognizes a named release, it narrows retrieval to that version and the relevant change records.</li>
       <li>"Which version changed this?": change records between versions are retrieved as evidence (0.56 to 0.81).</li>
       <li>"Which versions exist?": 0.14 for vector search, 0.87 for HopGraph.</li>
     </ul></div>
@@ -58,12 +83,12 @@
 </div></section>
 
 <section id="fit"><div class="wrap">
-  <h2>Who needs this, and what a pilot looks like</h2>
-  <p class="lede">Platform and developer-experience teams that already run a documentation assistant and cannot tell when it cites the wrong release.</p>
+  <h2>Pilot HopGraph on one documentation corpus</h2>
+  <p class="lede">For platform and developer-experience leads who own a documentation assistant. Start with upgrades employees had to verify by hand.</p>
   <ol class="steps">
     <li><b>One approved corpus</b>We load the docs of one product, every released version, into HydraDB with SelfGraph.</li>
     <li><b>Your recent questions</b>You give us the questions support or engineers had to check by hand.</li>
-    <li><b>Three numbers you can verify</b>Answers missing a required source, citations to the wrong version, and reviewer minutes per answer, before and after.</li>
+    <li><b>Decide whether to adopt it</b>Compare wrong-release citations, missing sources, and reviewer minutes against your current search. The result informs a paid pilot decision.</li>
   </ol>
   <p class="muted small">Building the version graph cost $1.35 per 1,000 paragraphs on 2Wiki and $0.70 for all change records of 882 documentation versions. We have not run a pilot with a customer yet.</p>
   <h3 style="margin-top:26px">What it costs, measured</h3>
@@ -77,7 +102,7 @@
 
 <section id="multihop"><div class="wrap">
   <h2>The same graph across documents</h2>
-  <p class="lede">Multi-hop questions over Wikipedia pages: the graph finds the second document that vector search misses.</p>
+  <p class="lede">Inspect cases where graph expansion recovers a missing Wikipedia source and cases where dense retrieval does better.</p>
   <p class="muted small" id="release-state" role="status"></p>
   <div id="workbench" class="workbench" hidden>
     <nav class="case-nav" id="case-nav" aria-label="Recorded cases"></nav>
@@ -87,7 +112,7 @@
       <dl id="case-answers" class="case-answers"></dl>
       <div class="case-evidence">
         <div>
-          <h3>Required sources</h3>
+          <h3 id="case-source-heading">Required sources</h3>
           <div id="case-sources"></div>
         </div>
         <article class="source-panel" id="case-source" aria-labelledby="source-title">
