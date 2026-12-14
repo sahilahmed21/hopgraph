@@ -23,3 +23,5 @@ data_mhrag/*.jsonl
 
 # drafts for the owner (outreach, scripts, article); not part of the repo
 drafts/
+data_vqs/raw/
+data_vqs/*.jsonl

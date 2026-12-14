@@ -1,0 +1,66 @@
+# Pre-registration: VersionQA-Software
+
+Written Dec 14 2026, 15:20 IST, before any model call on this benchmark. Changes after this point are listed as dated amendments at the end, with the reason. The run happens once per split and its result is reported whatever it shows.
+
+## Why this benchmark
+
+The hackathon brief asks for a graph that can say "which fact stopped being true". VersionQA-Software (VersionRAG/VersionQA-Software, EACL 2027 Findings) is a public benchmark of questions over versioned software documentation and changelogs, with an official `test` split of 869 rows, gold answers and a pinned revision (`6b76a11a2337597adf555c2d953a0432b0d17634`). Documents: 882 versions of 65 document families from 17 projects (about 4.8M tokens). Questions: six types, three of them version-sensitive.
+
+Published context (VersionRAG paper, Table 1 and text): naive RAG 34 to 58% overall, a graph-free metadata filter 85.5% against 86.1% for the graph without its change layer (mini reader), the full system 84 to 94%. So most of the gain over naive RAG is version awareness, which does not need a graph. The graph's own claim is the change layer on explicit and implicit change questions. We test exactly that.
+
+## Data and split
+
+- `proveit data-vqs --n-dev 150 --seed 0`; hashes in `data_vqs/manifest.json`, copied to `bench/vqs-manifest.json` before any run.
+- 869 rows, **628 distinct question texts**; the Version Listing type has 145 rows but only 19 distinct texts. Repeated texts share a `group` id and stay in one split.
+- The dataset ships only a `test` split. We hold out a seeded, type-stratified `dev` slice (about 150 rows, whole groups) for choosing settings; the rest is `test`. The organizer allowed seeded splits for benchmarks without a development split. Settings are chosen on `dev` only.
+- Gold answers are model-written and corpus-checked. The authors' audit of 120 golds found 2 wrong (1.7% overall, 3.3% on software). Differences narrower than that are not read as established.
+
+## Systems
+
+Same chunks, same header (project, document, version) on every chunk, same reader prompt, same reader, same context budget (1,500 tokens counted as characters/4) for every arm.
+
+| arm | what it does |
+|---|---|
+| `closed` | no retrieval (reference) |
+| `naive` | dense retrieval over every version's chunks, no version awareness |
+| `hybrid` | BM25 and dense, reciprocal rank fusion, no version awareness |
+| `vfilter` | `hybrid` restricted to the project (and version) the question names, parsed by fixed rules; identical text in several versions is collapsed and labelled with all its versions. The strongest non-graph baseline without change text |
+| `vfilter-diff` | `vfilter` plus a change record (a short statement of what changed between two consecutive versions, written once from the diff) indexed as ordinary text. The strongest non-graph baseline: it gets the change layer without a graph |
+| `graph` | SelfGraph on HydraDB. Projects, document families, versions and chunks as nodes; version order, membership and change records as edges, read back by Cypher to scope the search and to list versions. Same change records as `vfilter-diff` |
+| `graph-dict` | the same graph read from an in-memory copy of the exact rows (control; it must match `graph`) |
+
+The question parser uses only the question text and the corpus's project and version names. It never sees the question type, the gold answer or the answers of any run.
+
+Change records come from one LLM call per batch of diff hunks of consecutive versions of the same document family, with the extraction prompt frozen before the dev run. Release-note families need no diff: each version's notes are its own change text.
+
+## Reader, embedder, judge
+
+- Reader and change-record writer: `azure:gpt-5.4-mini-assistant-dev`. Embedder: `azure:text-embedding-3-small`.
+- Judge: the same deployment with a frozen binary prompt that sees the question, gold and answer, not the arm. Yes/No questions are also checked by code. **Limit:** the judge is the reader's model, so a systematic judge bias cannot be ruled out; no second-family judge is available to us. A stratified random sample of 120 answers is marked again by a second pass with the prompt order reversed and the agreement is reported.
+
+## Gate (dev only, before the test run)
+
+Run `naive`, `vfilter`, `vfilter-diff` and `graph` on `dev`. Go to the test run only if the harness is sound (no errors, `graph` equals `graph-dict`) and `graph` beats `naive` on `dev` accuracy by at least 0.20. If the gate fails, the test run is not made, the dev result is reported as a negative result, and spend stops. The gate does not look at the comparison with `vfilter-diff`, so passing it does not depend on the result that decides the headline.
+
+## Hypotheses and decision rule (test split)
+
+All CIs are paired bootstrap, 10,000 resamples, **resampling whole `group`s** (repeats are not independent). Primary unit: accuracy per row on all `test` rows. Also reported: accuracy per distinct question text.
+
+- H1: `graph` accuracy minus `naive` accuracy is above 0. Confirmed if the CI lower bound is above 0.
+- H2 (the one that matters): `graph` minus `vfilter-diff` on the change types (Change Retrieval explicit and implicit) is above 0. Confirmed only if the CI lower bound is above 0. If the interval contains 0, the README says the graph did not beat a non-graph system with the same change text.
+- H3: `graph` and `graph-dict` retrieve identical context on every question.
+- Descriptive, no direction predicted: all arms per type; overall; accuracy per distinct text; cost per question; retrieval and end-to-end latency p50 and p95; the one-time build cost of the graph and of the change records.
+
+Questions with reader or judge errors are dropped from pairing in every arm and counted.
+
+## Budget (new spend for this benchmark; total new spend for everything today is capped at $10)
+
+Estimates: change records about $1.5, embeddings about $0.2, `dev` runs about $1.2, `test` run about $5.5 with the judge. Hard caps per stage: change records 2.5, dev 1.5, test 6.5. `scripts/spend.py` sums the ledger; the runner stops at the stage cap and at a total of $9. A stage that hits its cap is reported as incomplete, not rescued with more money.
+
+## Known limits, stated now
+
+- Only 628 distinct question texts back the 869 rows; Version Listing is 19 distinct texts. We report both counts.
+- 45 repeated texts carry more than one gold phrasing.
+- Model-written gold; one reader; one judge model; one run; seeded dev/test split of an official test split.
+- The version parser is rules over project and version names found in the corpus. A question it cannot place falls back to `hybrid` for the filtered arms.
+- The graph is expected to tie `vfilter-diff`. A tie is a result.
