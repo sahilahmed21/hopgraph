@@ -7,7 +7,7 @@ import sys
 import time
 from pathlib import Path
 
-from scripts.sg_versions import facts_for, sections
+from proveit.versiondiff import facts_for, sections
 
 
 async def main(old: Path, new: Path, uri: str) -> None:

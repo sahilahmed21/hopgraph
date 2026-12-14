@@ -2,10 +2,8 @@
 back source_diff, with no model call. Facts are built by code: one Section per heading, one Content per section body hash.
 Versions are inserted strictly in order; event_time is a synthetic ordinal date (the corpus has no release dates)."""
 import asyncio
-import hashlib
 import json
 import os
-import re
 import sys
 import time
 from datetime import date, timedelta
@@ -13,33 +11,7 @@ from pathlib import Path
 
 from proveit import vqs
 from proveit.ingest import load_jsonl
-
-HEAD = re.compile(r"^(#{1,4})\s+(.+?)\s*(?:\[#\]\(.*)?$")
-
-
-def sections(text: str) -> dict[str, str]:
-    out, cur = {}, None
-    for line in text.split("\n"):
-        m = HEAD.match(line)
-        if m:
-            cur = re.sub(r"[^a-z0-9]+", "-", m.group(2).lower()).strip("-")[:60] or "x"
-            while cur in out:
-                cur += "-"
-            out[cur] = ""
-        elif cur is not None:
-            out[cur] += line + "\n"
-    return out
-
-
-def facts_for(family: str, secs: dict[str, str]) -> dict:
-    doc = "doc:" + re.sub(r"[^a-z0-9]+", "-", family.lower())
-    ents, rels = [{"id": doc, "type": "doc", "name": family}], []
-    for s, body in secs.items():
-        sid, cid = f"sect:{doc[4:]}/{s}", "content:" + hashlib.sha1(" ".join(body.split()).encode()).hexdigest()[:12]
-        ents += [{"id": sid, "type": "sect", "name": s}, {"id": cid, "type": "content", "name": cid[8:]}]
-        rels += [{"from_entity": doc, "type": "HAS_SECTION", "to_entity": sid}, {"from_entity": sid, "type": "HAS_CONTENT", "to_entity": cid}]
-    return {"entities": list({e["id"]: e for e in ents}.values()), "relations": rels}
-
+from proveit.versiondiff import facts_for, sections
 
 async def main(project: str, uri: str, ns: str, limit: int) -> None:
     from selfgraph import HydraDBStore, SelfGraph

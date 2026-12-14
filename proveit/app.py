@@ -21,7 +21,9 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, field_validator
 
 from .gateway import BudgetExceeded
+from . import versiondiff
 from .harness import build_prompt
+from .versiondiff import MAX_BYTES
 
 MIN_Q, MAX_Q = 3, 300
 WEB = Path(__file__).parent / "web"
@@ -67,6 +69,18 @@ class Ask(BaseModel):
         v = v.strip()
         if not MIN_Q <= len(v) <= MAX_Q:
             raise ValueError(f"question must be {MIN_Q} to {MAX_Q} characters")
+        return v
+
+
+class Diff(BaseModel):
+    old: str
+    new: str
+
+    @field_validator("old", "new")
+    @classmethod
+    def _present(cls, v: str) -> str:
+        if not v.strip():
+            raise ValueError("document is empty")
         return v
 
 
@@ -188,6 +202,7 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
     limiter = RateLimit(rate_per_min)
     screen_rate = rate_per_min * 4  # reads HydraDB only, no model call: cheaper than a question
     screen_limiter = RateLimit(screen_rate)
+    diff_limiter = RateLimit(rate_per_min * 4)  # no model call and no HydraDB: only CPU on a bounded input
     active: set[asyncio.Task] = set()
 
     async def model_request(operation, handler, question, request, timeout):
@@ -243,6 +258,14 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
         if not screen_limiter.allow(request.client.host if request.client else "?"):
             raise HTTPException(429, f"rate limit: {screen_rate} screens per minute")
         return await svc.screen(body.name)
+
+    @app.post("/api/diff")
+    async def diff(body: Diff, request: Request):
+        if not diff_limiter.allow(request.client.host if request.client else "?"):
+            raise HTTPException(429, "rate limit: too many comparisons")
+        if max(len(body.old.encode()), len(body.new.encode())) > MAX_BYTES:
+            raise HTTPException(413, f"each document must be at most {MAX_BYTES} bytes")
+        return await versiondiff.compare(body.old, body.new)
 
     @app.get("/api/screen/suggest")
     async def suggest(q: str = ""):
