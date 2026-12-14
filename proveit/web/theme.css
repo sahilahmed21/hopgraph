@@ -23,6 +23,6 @@
 
   --radius: 3px;
   --radius-sm: 2px;
-  --measure: 68ch;
-  --page: 1120px;
+  --measure: 74ch;
+  --page: clamp(1120px, 76vw, 1320px);
 }

@@ -354,13 +354,13 @@
 
 <section id="limits"><div class="wrap">
   <h2>Where it helps, and where it does not</h2>
-  <div class="two">
-    <div><h3>Helps</h3><ul class="plain">
+  <div class="two verdicts">
+    <div class="verdict yes"><p class="eyebrow">Helps</p><h3>Where it earns its place</h3><ul class="plain">
       <li>When HopGraph recognizes a named release, it narrows retrieval to that version and the relevant change records.</li>
       <li>"Which version changed this?": change records between versions are retrieved as evidence (0.56 to 0.81).</li>
       <li>"Which versions exist?": 0.14 for vector search, 0.87 for HopGraph.</li>
     </ul></div>
-    <div><h3>Does not</h3><ul class="plain">
+    <div class="verdict no"><p class="eyebrow">Does not</p><h3>Where it does not</h3><ul class="plain">
       <li>A plain metadata filter with the same change records scores the same. The graph's value is the stored structure and its provenance, not extra accuracy.</li>
       <li>Open content questions score a little lower than vector search (0.87 against 0.92).</li>
       <li>Reading the graph from HydraDB takes about 1.8 s per question, against 0.16 s from memory.</li>
@@ -371,8 +371,18 @@
 
 <section id="reproduce"><div class="wrap">
   <h2>Reproduce the evaluation</h2>
-  <p>Use the checksummed release to replay cached model responses, or follow the fresh-run instructions for HydraDB.</p>
-  <a href="https://github.com/sahilahmed21/hopgraph#reproduce">Open the reproduction instructions</a>
+  <p class="lede">Replay the cached model responses from a checksummed release, or run fresh against your own keys and HydraDB.</p>
+  <div class="cmd">
+    <pre><code><span class="c"># replay the VersionQA test run offline: no key, no spend, about 216 MB download</span>
+make verify-vqs
+
+<span class="c"># fresh run: needs model keys and HydraDB</span>
+make eval READER=azure:&lt;deployment&gt; EMBEDDER=azure:&lt;embedding deployment&gt;
+
+<span class="c"># redraw the charts from the committed reports</span>
+make charts</code></pre>
+  </div>
+  <p><a class="btn" href="https://github.com/sahilahmed21/hopgraph#reproduce">Open the reproduction instructions</a></p>
 </div></section>
 </main>
 
