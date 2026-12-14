@@ -16,3 +16,7 @@ data2wiki/raw/
 data2wiki/*.jsonl
 data2wiki-c/*.jsonl
 site/
+
+# MultiHop-RAG subset: raw download and frozen text are rebuilt by `proveit data-mhrag`; manifest.json holds the hashes
+data_mhrag/raw/
+data_mhrag/*.jsonl

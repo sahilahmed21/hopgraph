@@ -1,0 +1,36 @@
+{
+  "dataset": "MultiHop-RAG (yixuantt/MultiHopRAG)",
+  "license": "ODC-By",
+  "max_chunks": 1400,
+  "n_eval": 488,
+  "n_paragraphs": 1400,
+  "n_questions": 688,
+  "n_tune": 200,
+  "raw_sha256": {
+    "MultiHopRAG.json": "03cfb4926461f868684903aadc8024447bdda5bb3f6804741424cce338515bff",
+    "corpus.json": "20b61b5ab84de84a927420c5d265b7ec8d859ae49980699958a787ade9e4d28f"
+  },
+  "seed": 0,
+  "selection": {
+    "articles": 68,
+    "eligible": 2255,
+    "kept": 688,
+    "null_dropped": 301,
+    "unknown_article_dropped": 0,
+    "unmatched_dropped": 0
+  },
+  "sha256": {
+    "corpus.jsonl": "09a225c72c5c5f0e236aaadb5ec0ab056e7b7fa708408042d87eec59a742e134",
+    "questions.jsonl": "38783cc1af4c8838dc49860b9479b1e30c062222a8fced71fbc770ed25f461aa"
+  },
+  "types_eval": {
+    "comparison_query": 131,
+    "inference_query": 241,
+    "temporal_query": 116
+  },
+  "types_tune": {
+    "comparison_query": 53,
+    "inference_query": 99,
+    "temporal_query": 48
+  }
+}

@@ -122,6 +122,12 @@ def main(argv: list[str] | None = None) -> int:
     w.add_argument("--n", type=int, default=500)
     w.add_argument("--seed", type=int, default=0)
     w.add_argument("--exclude", type=Path, nargs="*", default=[], help="questions.jsonl of earlier samples; their ids are not drawn")
+    m = sub.add_parser("data-mhrag", help="freeze the seeded, chunk-capped MultiHop-RAG subset with a tune/eval split (bench/prereg-mhrag.md)")
+    m.add_argument("--raw", type=Path, default=Path("data_mhrag/raw"))
+    m.add_argument("--out", type=Path, default=Path("data_mhrag"))
+    m.add_argument("--seed", type=int, default=0)
+    m.add_argument("--max-chunks", type=int, required=True, help="extraction budget: most chunks the kept articles may have")
+    m.add_argument("--n-tune", type=int, default=200)
     a = ap.parse_args(argv)
     if a.cmd == "export-static":
         from .export import export_static
@@ -131,6 +137,10 @@ def main(argv: list[str] | None = None) -> int:
         from .data_2wiki import make_data as make_2wiki
 
         print(json.dumps(make_2wiki(a.raw, a.out, a.n, a.seed, a.exclude), indent=2))
+    elif a.cmd == "data-mhrag":
+        from .data_mhrag import make_data as make_mhrag
+
+        print(json.dumps(make_mhrag(a.raw, a.out, seed=a.seed, max_chunks=a.max_chunks, n_tune=a.n_tune), indent=2))
     elif a.cmd == "serve":
         asyncio.run(_serve(a))
     elif a.cmd == "tune":
