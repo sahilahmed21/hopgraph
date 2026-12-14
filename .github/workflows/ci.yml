@@ -43,6 +43,8 @@ jobs:
           python -m proveit data2wiki --n 500 --seed 0
           python -m proveit data2wiki --out data2wiki-c --n 500 --seed 1 --exclude data2wiki/questions.jsonl
           python scripts/check_data.py
+          python -m proveit data-mhrag --max-chunks 1400 --seed 0 --n-tune 200 > /dev/null
+          diff data_mhrag/manifest.json bench/mhrag-manifest.json
       - name: Replay 2WikiMultiHopQA (w2-eval-1)
         run: python -m proveit eval --split eval --data data2wiki --arms closed,bm25,dense,hybrid,dsge-dict --reader $READER --embedder $EMBEDDER --budget 1000 --mode replay --run-id ci-w2 --reference dense --namespace w2 --snapshot results/w2-snapshot.jsonl
       - name: Replay MuSiQue (eval-final-2)
