@@ -452,6 +452,19 @@ function showBench(key) {
   $('evnote').textContent = b.questions + ' questions' + (b.paired !== b.questions ? ' (' + b.paired + ' paired; the rest hit a content filter)' : '') + ', one run. EM is exact match; all-gold counts a question only when every needed paragraph was retrieved.';
 }
 
+function showVqs(v) {
+  if (!v) { $('versionqa').hidden = true; return; }
+  const f = (x) => x.toFixed(3);
+  $('vqs-sub').textContent = `${v.rows} questions from the official test split (${v.groups} distinct groups), run once. Accuracy is judged against the gold answer.`;
+  $('vqs-verdict').textContent = v.summary;
+  table($('vqs-arms'), ['Arm', 'Accuracy', 'Per distinct question', '$ / question', 'Retrieval p50 / p95 ms', 'End to end p50 ms'],
+    v.arms.map((a) => [a.label, f(a.acc), f(a.per_text), a.usd.toFixed(5), a.retr_p50 + ' / ' + a.retr_p95, String(a.e2e_p50)]), v.arms.findIndex((a) => a.hero));
+  table($('vqs-paired'), ['Comparison', 'Difference', 'Rows / groups'], v.paired.map((p) => [p.label, ci(p.d), p.rows + ' / ' + p.groups]));
+  const ids = ['naive', 'hybrid', 'vfilter', 'vfilter-diff', 'graph', 'graph-dict'];
+  table($('vqs-types'), ['Question type', 'n'].concat(v.arms.map((a) => a.label)), v.types.map((t) => [t.type, String(t.n)].concat(ids.map((i) => f(t[i])))));
+  $('vqs-report').href = v.report;
+}
+
 fetch(RELEASE?.benchmark_url || appScript.dataset.benchmarkUrl).then((r) => {
   if (!r.ok) throw new Error('benchmark asset unavailable');
   return r.json();
@@ -460,6 +473,7 @@ fetch(RELEASE?.benchmark_url || appScript.dataset.benchmarkUrl).then((r) => {
   const w = j.benchmarks['2wiki'], d = w.arms.find((a) => a.id === 'dense'), g = w.arms.find((a) => a.hero);
   $('headline').textContent = `On ${w.title}, the graph retrieved every source a question needs for ${(g.allgold * 100).toFixed(1)}% of questions, against ${(d.allgold * 100).toFixed(1)}% for vector RAG (${w.paired} questions).`;
   showBench('2wiki');
+  showVqs(j.versionqa);
   document.querySelectorAll('.tabs button').forEach((t) => t.addEventListener('click', () => showBench(t.dataset.b)));
 }).catch(() => {
   $('verdict').textContent = 'The interactive benchmark table is unavailable. The reports above are still available.';
