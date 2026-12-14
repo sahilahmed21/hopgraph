@@ -199,6 +199,12 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
 
         app.add_middleware(CORSMiddleware, allow_origins=list(cors_origins), allow_methods=["GET", "POST"],
                            allow_headers=["content-type"], expose_headers=["Retry-After", "X-Request-ID"])
+    @app.middleware("http")
+    async def small_diff_bodies(request: Request, call_next):
+        if request.url.path == "/api/diff" and int(request.headers.get("content-length") or 0) > 4 * MAX_BYTES:
+            return JSONResponse({"detail": "request body too large"}, status_code=413)
+        return await call_next(request)
+
     limiter = RateLimit(rate_per_min)
     screen_rate = rate_per_min * 4  # reads HydraDB only, no model call: cheaper than a question
     screen_limiter = RateLimit(screen_rate)
@@ -266,12 +272,15 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
             raise HTTPException(429, "rate limit: too many comparisons")
         if max(len(body.old.encode()), len(body.new.encode())) > MAX_BYTES:
             raise HTTPException(413, f"each document must be at most {MAX_BYTES} bytes")
+        # sections() is plain CPU work, so it runs off the event loop inside compare's caller below
         nonlocal diffs_running
         if diffs_running >= max_diffs:
             raise HTTPException(503, "busy: try again in a few seconds", headers={"Retry-After": "5"})
         diffs_running += 1
         try:
             return await versiondiff.compare(body.old, body.new)
+        except ValueError as e:
+            raise HTTPException(422, str(e))
         finally:
             diffs_running -= 1
 

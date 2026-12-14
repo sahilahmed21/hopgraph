@@ -40,3 +40,15 @@ def test_rejects_oversized_input():
 def test_rejects_empty_input():
     with pytest.raises(ValueError):
         compare_sync("   ", NEW)
+
+
+def test_many_duplicate_headings_are_fast_or_refused_not_quadratic():
+    import time
+
+    t = time.time()
+    with pytest.raises(ValueError):
+        compare_sync("# a\n" * 20000, NEW)
+    assert time.time() - t < 3
+    t = time.time()
+    assert len(sections("# a\n" * 4000)) == 4000
+    assert time.time() - t < 3

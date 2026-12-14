@@ -559,12 +559,14 @@ fetch(appScript.dataset.libraryUrl).then((r) => { if (!r.ok) throw new Error('li
 // BEGIN compare
 const HEAD_RX = /^(#{1,4})\s+(.+?)\s*(?:\[#\]\(.*)?$/;
 function sectionsOf(text) {
-  const out = {}; let cur = null;
+  const out = Object.create(null), seen = Object.create(null); let cur = null;
   for (const line of text.split('\n')) {
     const m = HEAD_RX.exec(line);
     if (m) {
-      cur = m[2].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'x';
-      while (cur in out) cur += '-';
+      const base = m[2].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'x';
+      const n = seen[base] || 0; seen[base] = n + 1;
+      cur = base + '-'.repeat(n);
+      if (Object.keys(out).length >= 5000) throw new Error('more than 5000 sections');
       out[cur] = '';
     } else if (cur !== null) out[cur] += line + '\n';
   }
@@ -598,21 +600,23 @@ function diffVersions(oldText, newText) {
       ? 'Computed on the live server with SelfGraph\'s source_diff: ' + sd.added + ' relations added, ' + sd.retired + ' retired, ' + sd.kept + ' kept. No model call.'
       : 'Computed in your browser. The live server is asleep or offline, so SelfGraph\'s source_diff counts are not shown; the section list is the same.';
   };
-  const base = () => (RELEASE && RELEASE.live_api) || (CFG && CFG.live_api) || '';
+  const base = () => (RELEASE && RELEASE.live_api) || (CFG && CFG.live_api) || '';  // '' = this origin, which is the live host when it serves the page
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const o = $('cmp-old').value, n = $('cmp-new').value, st = $('cmp-status');
     if (!o.trim() || !n.trim()) { st.textContent = 'Paste both versions.'; return; }
-    if (o.length > MAX || n.length > MAX) { st.textContent = 'Each version can be at most 200,000 characters.'; return; }
+    const bytes = (x) => new TextEncoder().encode(x).length;
+    if (bytes(o) > MAX || bytes(n) > MAX) { st.textContent = 'Each version can be at most 200,000 bytes.'; return; }
     st.textContent = 'Comparing…';
-    let result = null;
-    if (base()) {
-      try {
-        const r = await fetch(base() + '/api/diff', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ old: o, new: n }), signal: withTimeout(8000) });
-        if (r.ok) result = await r.json();
-      } catch (err) { console.info('Live diff unavailable', err.name); }
-    }
-    render(result || diffVersions(o, n), result ? 'live' : 'browser');
+    let result = null, why = '';
+    try {
+      const r = await fetch(base() + '/api/diff', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ old: o, new: n }), signal: withTimeout(8000) });
+      if (r.ok) result = await r.json();
+      else if (r.status !== 404) { const j = await r.json().catch(() => ({})); why = typeof j.detail === 'string' ? j.detail : 'the server answered ' + r.status; }
+    } catch (err) { console.info('Live diff unavailable', err.name); }
+    try { render(result || diffVersions(o, n), result ? 'live' : 'browser'); }
+    catch (err) { st.textContent = 'Could not compare: ' + err.message; return; }
+    if (why) $('cmp-note').textContent = 'The live server refused this comparison (' + why + '), so the list below was computed in your browser.';
     st.textContent = 'Done.';
   });
   $('cmp-example').addEventListener('click', () => {

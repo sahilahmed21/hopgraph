@@ -28,12 +28,21 @@ async def _hydra_up() -> bool:
 def build_app(hydra_ready: Callable[[], Awaitable[bool]] = _hydra_up):
     svc = Service(_Off(), _Off(), None, reader=None, corpus={}, examples=[], backend="none")
     origin = os.environ.get("DEMO_WEB_ORIGIN", "").strip()
-    return create_app(svc, rate_per_min=int(os.environ.get("RATE_PER_MIN", "10")), cors_origins=(origin,) if origin else (),
-                      ready=hydra_ready)
+    app = create_app(svc, rate_per_min=int(os.environ.get("RATE_PER_MIN", "10")), cors_origins=(origin,) if origin else (),
+                     ready=hydra_ready)
+
+    @app.middleware("http")
+    async def client_ip_from_proxy(request, call_next):
+        # The proxy appends the address it saw to the right of X-Forwarded-For; anything to the left is client-supplied.
+        forwarded = request.headers.get("x-forwarded-for", "").split(",")[-1].strip()
+        if forwarded:
+            request.scope["client"] = (forwarded, 0)
+        return await call_next(request)
+
+    return app
 
 
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run(build_app(), host="0.0.0.0", port=int(os.environ.get("PORT", "8000")), log_level="warning",
-                proxy_headers=True, forwarded_allow_ips="*")  # behind Render's proxy: per-visitor limits need the real client IP
+    uvicorn.run(build_app(), host="0.0.0.0", port=int(os.environ.get("PORT", "8000")), log_level="warning")

@@ -75,6 +75,6 @@ md += ["", "A metadata filter on project and version pair, and a graph walk over
        "Test questions that name a project and a version, scored on the passages each arm put in context (any one wrong-scope passage counts). Loose by design.", "",
        "| Arm | Questions | Context holds a wrong-scope passage |", "|---|---|---|"]
 md += [f"| {a} | {v['questions']} | {v['wrong_scope_share']:.1%} |" for a, v in scope.items()]
-md += ["", "The graph and filter arms are not at zero. For the graph arm all 24 cases are Change Retrieval (e) questions that name one project and one version. That is consistent with those arms adding the earlier version's passage to show a change, but I have not confirmed it passage by passage.", ""]
+md += ["", "The graph and filter arms are not at zero. Most are Change Retrieval (e) questions that name one project and one version (checked once by hand on 14 Dec: 24 of 24 for the graph arm). That is consistent with those arms adding the earlier version's passage to show a change, but I have not confirmed it passage by passage.", ""]
 Path("bench/analysis-vqs.md").write_text("\n".join(md), encoding="utf-8")
 print("\n".join(md))

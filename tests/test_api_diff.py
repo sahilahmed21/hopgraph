@@ -71,3 +71,13 @@ def test_diff_refuses_when_too_many_comparisons_are_already_running(monkeypatch)
             return (await first).status_code, second.status_code
 
     assert asyncio.run(go()) == (200, 503)
+
+
+def test_diff_too_many_sections_is_a_client_error_not_a_crash():
+    r = client().post("/api/diff", json={"old": "# a\n" * 6000, "new": NEW})
+    assert r.status_code == 422
+
+
+def test_diff_rejects_a_huge_body_before_parsing_it():
+    r = client().post("/api/diff", content=b'{"old":"' + b"x" * 2_000_000 + b'","new":"y"}', headers={"content-type": "application/json"})
+    assert r.status_code == 413

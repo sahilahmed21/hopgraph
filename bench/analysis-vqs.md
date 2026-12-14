@@ -33,4 +33,4 @@ Test questions that name a project and a version, scored on the passages each ar
 | vfilter | 244 | 9.8% |
 | vfilter-diff | 243 | 9.9% |
 
-The graph and filter arms are not at zero. For the graph arm all 24 cases are Change Retrieval (e) questions that name one project and one version. That is consistent with those arms adding the earlier version's passage to show a change, but I have not confirmed it passage by passage.
+The graph and filter arms are not at zero. Most are Change Retrieval (e) questions that name one project and one version (checked once by hand on 14 Dec: 24 of 24 for the graph arm). That is consistent with those arms adding the earlier version's passage to show a change, but I have not confirmed it passage by passage.

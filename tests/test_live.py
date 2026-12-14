@@ -36,3 +36,10 @@ def test_cors_origin_comes_from_the_environment(monkeypatch):
     assert r.headers.get("access-control-allow-origin") == "https://example.github.io"
     monkeypatch.delenv("DEMO_WEB_ORIGIN")
     assert os.environ.get("DEMO_WEB_ORIGIN") is None
+
+
+def test_rate_limit_keys_on_the_proxy_appended_client_ip_not_a_spoofed_one():
+    c = TestClient(build_app(hydra_ready=lambda: _ok(True)))
+    body = {"old": "# A\nx\n", "new": "# A\ny\n"}
+    codes = [c.post("/api/diff", json=body, headers={"x-forwarded-for": f"{i}.{i}.{i}.{i}, 9.9.9.9"}).status_code for i in range(50)]
+    assert 429 in codes  # every request ends in the same real client 9.9.9.9, so fake leftmost entries do not help

@@ -15,6 +15,7 @@ SAMPLES = [
     ("# T\nintro\n## A\nalpha one\n## B\nbeta one\n", "# T\nintro\n## B\nbeta two\n## C\ngamma\n"),
     ("# X\na\n## Y\nb\n## Y\nc\n", "# X\na\n## Y\nb\n## Y\nd\n"),
     ("## A [#](x)\nfoo\n", "## A\nfoo bar\n"),
+    ("## constructor\na\n## toString\nb\n", "## constructor\nc\n## valueOf\nd\n"),
 ]
 
 

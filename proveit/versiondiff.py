@@ -10,17 +10,21 @@ import tempfile
 from pathlib import Path
 
 MAX_BYTES = 200_000
+MAX_SECTIONS = 5000
 HEAD = re.compile(r"^(#{1,4})\s+(.+?)\s*(?:\[#\]\(.*)?$")
 
 
 def sections(text: str) -> dict[str, str]:
-    out, cur = {}, None
+    out, cur, seen = {}, None, {}
     for line in text.split("\n"):
         m = HEAD.match(line)
         if m:
-            cur = re.sub(r"[^a-z0-9]+", "-", m.group(2).lower()).strip("-")[:60] or "x"
-            while cur in out:
-                cur += "-"
+            base = re.sub(r"[^a-z0-9]+", "-", m.group(2).lower()).strip("-")[:60] or "x"
+            n = seen.get(base, 0)  # a repeated heading gets one more "-" each time, counted instead of probed
+            seen[base] = n + 1
+            cur = base + "-" * n
+            if len(out) >= MAX_SECTIONS:
+                raise ValueError(f"more than {MAX_SECTIONS} sections")
             out[cur] = ""
         elif cur is not None:
             out[cur] += line + "\n"
