@@ -6,6 +6,8 @@ HopGraph helps platform engineers review what changed between dependency release
 
 **Check it in five minutes:** open the [site](https://sahilahmed21.github.io/hopgraph/) and pick any project and two versions (the list is generated from the stored change records, no model); open a recorded question and compare vector RAG, a plain metadata filter and HopGraph side by side; then read [`AGENTS.md`](AGENTS.md) for each claim and how to check it. CI replays the VersionQA test run offline from a release bundle.
 
+**Hosting:** `render.yaml` and `deploy/render.Dockerfile` run HydraDB and the API in one container on Render's free plan (sleeps after 15 minutes idle; the store is rebuilt on every boot because HydraDB 0.5.0 cannot write to a reused store). The container serves the page, `/api/diff` and health only; live Q&A over the graph is not on this host. In a 512 MiB test it booted in 6 s and held 106 to 114 MiB through 30 diffs of 150 KB documents; loading about 20 Node.js version inserts into HydraDB under the same limit was killed for lack of memory, which is why uploads use the embedded store and not HydraDB.
+
 **Your own docs:** with HydraDB running (`HYDRA_URI`, `PROVEIT_HYDRA_TOKEN`), `make try OLD=dir NEW=dir` compares two folders of markdown with the same file names and prints the sections added, removed and changed, plus SelfGraph's `source_diff` counts. No model call.
 
 **What we use from SelfGraph and HydraDB:**
@@ -13,7 +15,7 @@ HopGraph helps platform engineers review what changed between dependency release
 | Feature | Where | Status |
 |---|---|---|
 | `insert.facts` with Evidence rows into HydraDB | `proveit/vqs.py` (`load_graph`) | Used in the benchmark graph arm |
-| `insert.text(facts=..., replace_source=True)` and `source_diff` | `scripts/sg_versions.py`, `bench/sgv-spike.md` | Spike on Node.js docs: 39 of 39 version-to-version diffs match; not used by the benchmark |
+| `insert.text(facts=..., replace_source=True)` and `source_diff` | `proveit/versiondiff.py`, `POST /api/diff`, `scripts/sg_versions.py`, `bench/sgv-spike.md` | In the product: the "Compare your own two versions" panel runs it on SelfGraph's embedded SQLite store, no model call. Spike on Node.js docs: 39 of 39 version-to-version diffs match. Not used by the benchmark |
 | `diff()` | same spike | Called once, returns added and retired relations |
 | Valid time (`as_of`), `check_answerable`, `check_citations` | not used | |
 
