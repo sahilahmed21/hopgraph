@@ -22,13 +22,31 @@
 <section class="hero" id="review"><div class="wrap">
   <h1>Check what changed before you upgrade.</h1>
   <p class="lede">Compare dependency versions and cite the release docs behind your upgrade decision.</p>
+  <article class="upgrade-review" id="gen" aria-labelledby="gen-title">
+    <div class="review-header">
+      <div><p class="review-project">Pick a project and two versions</p><h2 id="gen-title">What changed between them?</h2></div>
+      <span class="review-mode">Generated from the corpus</span>
+    </div>
+    <div class="gen-controls">
+      <label>Project <select id="gen-project"></select></label>
+      <label>From <select id="gen-from"></select></label>
+      <label>To <select id="gen-to"></select></label>
+    </div>
+    <div class="review-result">
+      <p id="gen-summary" aria-live="polite"></p>
+      <ol id="gen-list" class="gen-list"></ol>
+      <div class="review-actions"><button id="gen-copy" type="button" class="btn">Copy review note</button></div>
+      <p id="gen-status" class="muted small" role="status"></p>
+      <p class="muted small">Every entry is a stored change record or release note from the VersionQA-Software corpus, shown as stored. No model writes this list. Versions are the corpus's own labels, ordered oldest to newest.</p>
+    </div>
+  </article>
   <article class="upgrade-review" aria-labelledby="upgrade-question">
     <div class="review-header">
       <div>
         <p class="review-project">Node.js <span>TLS documentation</span></p>
         <h2 id="upgrade-question">Which release documents a list of TLS curves?</h2>
       </div>
-      <span class="review-mode">Recorded review</span>
+      <span class="review-mode">Hand-checked example from upstream docs</span>
     </div>
     <div class="review-sources" role="group" aria-label="Select a release to review">
       <article class="review-source">
@@ -58,7 +76,7 @@
 
 <section id="library"><div class="wrap">
   <h2>Review a documentation answer</h2>
-  <p class="lede">36 questions drawn at random from the 706 scored rows of the VersionQA-Software official test split (869 rows; 163 were held out first as a development set) (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. The list opens on the first question HopGraph wins; the tags show the rest.</p>
+  <p class="lede">116 questions drawn at random (20 per question type, fewer where a type has fewer distinct questions) from the 706 scored rows of the VersionQA-Software official test split (869 rows; 163 were held out first as a development set) (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. Each case shows vector RAG, a plain metadata filter and HopGraph side by side; the tags compare HopGraph with vector RAG. The list opens on the first question HopGraph wins.</p>
   <div class="chips" id="lib-types" role="group" aria-label="Question type"></div>
   <div class="lib">
     <ol class="lib-list" id="lib-list" aria-label="Questions"></ol>
@@ -239,6 +257,6 @@
   </ul>
 </div></footer>
 <script id="demo-release" type="application/json">null</script>
-<script src="static/app.js" data-benchmark-url="static/results.json" data-library-url="static/library.json"></script>
+<script src="static/app.js" data-benchmark-url="static/results.json" data-library-url="static/library.json" data-review-url="static/review.json"></script>
 </body>
 </html>

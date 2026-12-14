@@ -579,7 +579,7 @@ function showLib(lib, id) {
   const vin = c.vector.sources.filter((p) => inScope(p, c.scope)).length, gin = c.graph.sources.filter((p) => inScope(p, c.scope)).length;
   if (c.scope.versions.length) box.append(el('p', 'muted small', `Passages from the named version: HopGraph ${gin} of ${c.graph.sources.length}, vector RAG ${vin} of ${c.vector.sources.length}. Solid green boxes are from the named version; dashed boxes are other versions or change records.`));
   const grid = el('div', 'case-answers');
-  [['Vector RAG', c.vector], ['HopGraph', c.graph]].forEach(([label, side]) => {
+  [['Vector RAG', c.vector], ['Metadata filter', c.filter], ['HopGraph', c.graph]].forEach(([label, side]) => {
     const blk = el('div', 'case-answer');
     blk.append(el('dt', '', label), el('dd', '', side.answer), el('dd', 'muted small', side.correct ? 'Judged correct' : 'Judged incorrect'));
     grid.append(blk);
@@ -587,7 +587,7 @@ function showLib(lib, id) {
   box.append(el('p', 'verdict-chip', OUTCOME[c.outcome]), grid);
   const ref = el('details'); ref.append(el('summary', '', 'Reference answer'), el('p', '', c.reference)); box.append(ref);
   const cols = el('div', 'cols');
-  [['Passages vector RAG read', c.vector], ['Passages HopGraph read', c.graph]].forEach(([label, side]) => {
+  [['Passages vector RAG read', c.vector], ['Passages the filter read', c.filter], ['Passages HopGraph read', c.graph]].forEach(([label, side]) => {
     const col = el('div'); col.append(el('h3', '', label), srcList(side, c.scope)); cols.append(col);
   });
   box.append(cols);
@@ -613,5 +613,37 @@ function initLib(lib) {
   });
   draw();
 }
+
+// ---- Generated upgrade review (proveit/web/review.json, scripts/make_review.py): stored records between two versions ----
+fetch(appScript.dataset.reviewUrl).then((r) => { if (!r.ok) throw new Error('review data unavailable'); return r.json(); }).then((R) => {
+  const sel = { p: $('gen-project'), a: $('gen-from'), b: $('gen-to') }, names = Object.keys(R.projects).sort();
+  const opts = (node, items, pick) => { node.replaceChildren(...items.map((v) => { const o = el('option', '', v); o.value = v; return o; })); node.value = pick; };
+  let current = '';
+  const draw = () => {
+    const P = R.projects[sel.p.value], vs = P.versions, i = vs.indexOf(sel.a.value), j = vs.indexOf(sel.b.value), list = $('gen-list');
+    list.replaceChildren();
+    if (i < 0 || j <= i) { $('gen-summary').textContent = 'Pick an older version in "From" and a newer one in "To".'; current = ''; return; }
+    const rows = [];
+    if (P.kind === 'docs') {
+      Object.keys(P.pairs).forEach((key) => { const [a, b] = key.split('>'); if (vs.indexOf(a) >= i && vs.indexOf(b) <= j) P.pairs[key].forEach((id) => rows.push([a + ' → ' + b, R.records[id]])); });
+    } else {
+      for (let k = i; k < j; k++) (P.notes[vs[k + 1]] || []).forEach((id) => rows.push([vs[k + 1], R.records[id]]));
+    }
+    const what = P.kind === 'docs' ? 'change record' : 'release-note passage';
+    $('gen-summary').textContent = `${sel.p.value} ${vs[i]} → ${vs[j]}: ${rows.length} ${what}${rows.length === 1 ? '' : 's'} between versions in range` + (rows.length > 40 ? ' (first 40 shown)' : '') + (P.kind === 'changelog' ? '. This project is stored as release notes, so these are the notes of each release in range, not computed diffs.' : '.');
+    rows.slice(0, 40).forEach(([v, r]) => { const li = el('li'); li.append(el('span', 'badge graph', v), ' ', el('span', 'muted small', r.f + ' · '), r.t); list.append(li); });
+    current = `${sel.p.value} ${vs[i]} → ${vs[j]}\n` + rows.slice(0, 15).map(([v, r]) => `- [${v}] ${r.t.replace(/\s+/g, ' ')}`).join('\n') + `\nSource: VersionQA-Software corpus, ${rows.length} stored ${what}s`;
+    $('gen-status').textContent = '';
+  };
+  const setProject = (p, a, b) => { const vs = R.projects[p].versions; opts(sel.a, vs, a ?? vs[0]); opts(sel.b, vs, b ?? vs[vs.length - 1]); draw(); };
+  opts(sel.p, names, 'nodejs'); setProject('nodejs', '6.x', '8.x');
+  sel.p.addEventListener('change', () => setProject(sel.p.value));
+  sel.a.addEventListener('change', draw); sel.b.addEventListener('change', draw);
+  $('gen-copy').addEventListener('click', async () => {
+    if (!current) return;
+    try { await navigator.clipboard.writeText(current); $('gen-status').textContent = 'Review note copied.'; } catch { $('gen-status').textContent = 'Copy is blocked in this browser.'; }
+  });
+}).catch(() => { $('gen-summary').textContent = 'The generated review is unavailable. The recorded example below still works.'; });
+
 fetch(appScript.dataset.libraryUrl).then((r) => { if (!r.ok) throw new Error('library unavailable'); return r.json(); }).then(initLib)
   .catch(() => { $('lib-case').textContent = 'The recorded questions are unavailable. The benchmark section below is still available.'; });
