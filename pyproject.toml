@@ -16,7 +16,7 @@ dev = ["pytest==9.2.0", "httpx==0.29.0"]
 data = ["pyarrow==26.0.1"]  # only to convert the 2Wiki parquet once (`proveit data2wiki`)
 
 [tool.setuptools]
-packages = ["proveit", "proveit.gateway"]
+packages = ["proveit", "proveit.gateway", "proveit.upgrade"]
 
 [tool.setuptools.package-data]
 proveit = ["web/*"]

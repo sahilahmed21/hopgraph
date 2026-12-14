@@ -1,0 +1,109 @@
+"""Case graph: facts about one repo at two times, queried by the rules.
+
+Entities: package:NAME, packageversion:NAME@VER, file:PATH, runtime:node.
+Relations: IMPORTS(file->package), DECLARES(package, source=manifest), RESOLVES_TO(package->packageversion, side),
+PEER_REQUIRES(packageversion->package {range}), REQUIRES_ENGINE(packageversion->runtime {range}), PINS_RUNTIME(runtime {version}).
+
+`Graph` is the query contract the rules use. DictGraph is the control backend; HydraGraph (hydra_graph.py) implements the same
+contract over SelfGraph/HydraDB, and `parity` proves the two answer every query identically on a case."""
+from __future__ import annotations
+
+from typing import Protocol
+
+from . import facts
+
+
+def rows(snap: dict, registry: dict[str, dict]) -> list[tuple]:
+    """Flatten a Snapshot plus registry data into (relation, subject, object, attrs) rows. Pure and deterministic.
+    `registry` maps package -> {version: {peer, engines, deps, bin}}; only packages that are resolved are used."""
+    out: list[tuple] = []
+    base, head = snap["base"], snap["head"]
+    for f, pkg in base["imports"]:
+        out.append(("IMPORTS", f, pkg, {}))
+    for side, manifests, locks in (("base", base["manifests"], base["locks"]),
+                                   ("head", head["manifests"] or base["manifests"], head["locks"] or base["locks"])):
+        for n in sorted(facts.declared(manifests)):
+            out.append(("DECLARES", side, n, {}))
+        merged: dict[str, set] = {}
+        for lk in locks.values():
+            for k, vs in lk["resolved"].items():
+                merged.setdefault(k, set()).update(vs)
+        for k in sorted(merged):
+            for v in sorted(merged[k]):
+                out.append(("RESOLVES_TO", side, f"{k}@{v}", {}))
+    for v, node in sorted(base["pins"].items()):
+        out.append(("PINS_RUNTIME", v, node, {}))
+    seen = {o for r, _, o, _ in out if r == "RESOLVES_TO"}
+    for pv in sorted(seen):
+        name, _, ver = pv.rpartition("@")
+        meta = (registry.get(name) or {}).get(ver)
+        if not meta:
+            continue
+        for p, rng in sorted(meta["peer"].items()):
+            out.append(("PEER_REQUIRES", pv, p, {"range": rng}))
+        if meta["engines"].get("node"):
+            out.append(("REQUIRES_ENGINE", pv, "node", {"range": meta["engines"]["node"]}))
+    return out
+
+
+class Graph(Protocol):
+    def importers(self, pkg: str) -> list[str]: ...
+    def declared(self, side: str) -> set[str]: ...
+    def resolved(self, side: str) -> dict[str, set[str]]: ...
+    def peers(self, pkg: str, ver: str) -> dict[str, str]: ...
+    def engine(self, pkg: str, ver: str) -> str | None: ...
+    def pin(self) -> str | None: ...
+
+
+class DictGraph:
+    def __init__(self, rs: list[tuple]):
+        self._imp: dict[str, list[str]] = {}
+        self._decl: dict[str, set[str]] = {"base": set(), "head": set()}
+        self._res: dict[str, dict[str, set[str]]] = {"base": {}, "head": {}}
+        self._peer: dict[tuple, dict[str, str]] = {}
+        self._eng: dict[tuple, str] = {}
+        self._pin: str | None = None
+        for rel, s, o, a in rs:
+            if rel == "IMPORTS":
+                self._imp.setdefault(o, []).append(s)
+            elif rel == "DECLARES":
+                self._decl[s].add(o)
+            elif rel == "RESOLVES_TO":
+                n, _, v = o.rpartition("@")
+                self._res[s].setdefault(n, set()).add(v)
+            elif rel == "PEER_REQUIRES":
+                n, _, v = s.rpartition("@")
+                self._peer.setdefault((n, v), {})[o] = a["range"]
+            elif rel == "REQUIRES_ENGINE":
+                n, _, v = s.rpartition("@")
+                self._eng[(n, v)] = a["range"]
+            elif rel == "PINS_RUNTIME":
+                self._pin = s
+
+    def importers(self, pkg): return sorted(self._imp.get(pkg, []))
+    def declared(self, side): return set(self._decl[side])
+    def resolved(self, side): return {k: set(v) for k, v in self._res[side].items()}
+    def peers(self, pkg, ver): return dict(self._peer.get((pkg, ver), {}))
+    def engine(self, pkg, ver): return self._eng.get((pkg, ver))
+    def pin(self): return self._pin
+
+
+def parity(a: Graph, b: Graph, probes: list[tuple[str, str]]) -> list[str]:
+    """Diff two backends over every query the rules can make; [] means identical."""
+    bad = []
+    for side in ("base", "head"):
+        if a.declared(side) != b.declared(side):
+            bad.append(f"declared/{side}")
+        if a.resolved(side) != b.resolved(side):
+            bad.append(f"resolved/{side}")
+    if a.pin() != b.pin():
+        bad.append("pin")
+    for p, v in probes:
+        if a.peers(p, v) != b.peers(p, v):
+            bad.append(f"peers/{p}@{v}")
+        if a.engine(p, v) != b.engine(p, v):
+            bad.append(f"engine/{p}@{v}")
+    for pkg in a.resolved("base"):
+        if a.importers(pkg) != b.importers(pkg):
+            bad.append(f"importers/{pkg}")
+    return bad

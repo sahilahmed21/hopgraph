@@ -25,3 +25,11 @@ data_mhrag/*.jsonl
 drafts/
 data_vqs/raw/
 data_vqs/*.jsonl
+
+# upgrade benchmark: HTTP cache and snapshots are rebuilt by the collector; empty or abandoned runs
+bench/upgrade/data/**/http-cache/
+bench/upgrade/data/**/snapshots/
+bench/upgrade/data/accept/
+bench/upgrade/data/eslint10/
+bench/upgrade/data/eslint10-v1/
+bench/upgrade/data/eslint10-v2/
