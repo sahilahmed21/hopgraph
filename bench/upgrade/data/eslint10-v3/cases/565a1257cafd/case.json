@@ -1,0 +1,195 @@
+{
+ "id": "565a1257cafd",
+ "repo": "datacrew-space/app-baseline",
+ "number": 77,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-08T23:44:18Z",
+ "head_sha": "d1af58ec98167f10745bf0e44ef9efb7a6aefc8a",
+ "base_sha": "d6e3987b7dee19a723c96d82a2494c9fadd65d6d",
+ "files": [
+  "scaffold/app/package-lock.json",
+  "scaffold/app/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 147914550908,
+   "name": "auto-merge / reconcile",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147914443526,
+   "name": "review / push",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147914443362,
+   "name": "review / respond",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147914442310,
+   "name": "review / report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147914380366,
+   "name": "ci-ok",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913550295,
+   "name": "review / datacrew-ci-review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913491488,
+   "name": "python / classify",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913490338,
+   "name": "python / lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913490282,
+   "name": "python / test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913489465,
+   "name": "design-tooling",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913489422,
+   "name": "starter",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913489365,
+   "name": "browser-checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913489322,
+   "name": "ui-kit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913487093,
+   "name": "review / gate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913430455,
+   "name": "runner / select",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147913430361,
+   "name": "runner / select",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 147457361628,
+   "name": "ci-ok",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456112990,
+   "name": "python / classify",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456111750,
+   "name": "python / test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456111695,
+   "name": "python / lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456110108,
+   "name": "design-tooling",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456110094,
+   "name": "starter",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456110059,
+   "name": "ui-kit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456110044,
+   "name": "browser-checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147456014119,
+   "name": "runner / select",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

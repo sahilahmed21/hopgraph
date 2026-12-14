@@ -1,0 +1,48 @@
+{
+ "id": "4a399d0e49f3",
+ "repo": "platformatic/memcached",
+ "number": 46,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-26T03:53:45Z",
+ "head_sha": "81de2cdaa8d959380e7ed1a8177313e90b5f4b13",
+ "base_sha": "1ad796e35869f5c2c46498dd27c9cc2579c8d8e0",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 151049724065,
+   "name": "test (24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151049723920,
+   "name": "test (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151049506133,
+   "name": "test (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151049505773,
+   "name": "test (24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

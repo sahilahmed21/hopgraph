@@ -1,0 +1,26 @@
+{
+ "id": "6d9743ec3598",
+ "repo": "anikku-app/anikku-app.github.io",
+ "number": 79,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-26T05:47:39Z",
+ "head_sha": "d542e575f6093acaf4c4b7de4f3bc2e03530fd28",
+ "base_sha": "e08c0fe596af8e3b26749f7d9122cb889e47b68a",
+ "files": [
+  "website/package.json",
+  "website/pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 151370626974,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

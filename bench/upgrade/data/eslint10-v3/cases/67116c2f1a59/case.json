@@ -1,0 +1,529 @@
+{
+ "id": "67116c2f1a59",
+ "repo": "GW2Treasures/gw2.me",
+ "number": 2266,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-06T23:36:25Z",
+ "head_sha": "7b044e6afe1f1935b6115e36a4145f6211929927",
+ "base_sha": "da76f66f326abe5b537564f74f2f05d2f996d4d7",
+ "files": [
+  "apps/demo/package.json",
+  "apps/extension/package.json",
+  "apps/web/package.json",
+  "packages/client/package.json",
+  "packages/demo-setup/package.json",
+  "packages/emails/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 151815553782,
+   "name": "Publish / Docker / ${{ matrix.target }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151815552769,
+   "name": "Publish / npm / ${{ matrix.target }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151815500758,
+   "name": "Success",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151814460684,
+   "name": "Test / kubernetes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151814460644,
+   "name": "Test / docker compose",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151813869747,
+   "name": "Docker / web / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151813555092,
+   "name": "Docker / demo / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151811936252,
+   "name": "Docker / database-migration / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151811011250,
+   "name": "Docker / database-migration / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810957485,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151810943446,
+   "name": "Docker / demo / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810934880,
+   "name": "Docker / web / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569823,
+   "name": "Docker / demo / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569667,
+   "name": "Docker / web / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569560,
+   "name": "Docker / database-migration / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569487,
+   "name": "Docker / demo / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569436,
+   "name": "Test / Unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569286,
+   "name": "Docker / web / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569252,
+   "name": "Docker / database-migration / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569164,
+   "name": "Build / Node 24",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810569085,
+   "name": "Build / Node 26",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810568299,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810510566,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810510089,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810508912,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151812793540,
+   "name": "Publish / Docker / demo",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151812793413,
+   "name": "Publish / Docker / web",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151812793412,
+   "name": "Publish / Docker / database-migration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151812793104,
+   "name": "Publish / npm / client",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151812678443,
+   "name": "Success",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151811746201,
+   "name": "Test / docker compose",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151811745849,
+   "name": "Test / kubernetes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151811348126,
+   "name": "Docker / web / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151810177456,
+   "name": "Docker / demo / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151808622893,
+   "name": "Docker / database-migration / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807864366,
+   "name": "Docker / web / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807731148,
+   "name": "Docker / demo / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807726925,
+   "name": "Docker / database-migration / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807263106,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807255723,
+   "name": "Docker / web / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807254329,
+   "name": "Build / Node 24",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807254178,
+   "name": "Docker / web / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807253993,
+   "name": "Docker / demo / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807253927,
+   "name": "Docker / demo / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807253900,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807253889,
+   "name": "Build / Node 26",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807253855,
+   "name": "Docker / database-migration / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807253761,
+   "name": "Docker / database-migration / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807253178,
+   "name": "Test / Unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807250579,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151807250008,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151806833184,
+   "name": "Publish / Docker / ${{ matrix.target }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151806828710,
+   "name": "Publish / npm / client",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151806773870,
+   "name": "Success",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151805854497,
+   "name": "Test / docker compose",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151805853781,
+   "name": "Test / kubernetes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151805396061,
+   "name": "Docker / web / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151805215473,
+   "name": "Docker / demo / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151803441868,
+   "name": "Docker / database-migration / finalize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802293183,
+   "name": "Docker / web / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802195241,
+   "name": "Docker / demo / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802142927,
+   "name": "Docker / database-migration / build (0, ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801693930,
+   "name": "Test / Unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801693636,
+   "name": "Build / Node 26",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801693434,
+   "name": "Docker / demo / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801693413,
+   "name": "Docker / database-migration / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801693295,
+   "name": "Docker / web / registry-identities / setup-registry-identities",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801692985,
+   "name": "Docker / web / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801692965,
+   "name": "Docker / demo / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801692942,
+   "name": "Build / Node 24",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801692707,
+   "name": "Docker / database-migration / prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801692206,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

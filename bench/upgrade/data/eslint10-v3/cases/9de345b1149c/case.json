@@ -1,0 +1,173 @@
+{
+ "id": "9de345b1149c",
+ "repo": "finos/fluxnova-website",
+ "number": 19,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:05:42Z",
+ "head_sha": "62e94108bd93410c2b6a510ed16317623edf03b2",
+ "base_sha": "97b2889d21b3551c7b352b5916086ba2d739ab13",
+ "files": [
+  "website/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 126150650149,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 126150347709,
+   "name": "Redirect rules - finos-fluxnova",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 126150344525,
+   "name": "Header rules - finos-fluxnova",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 126150338416,
+   "name": "Pages changed - finos-fluxnova",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 126150260682,
+   "name": "Build Docusaurus",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126150238626,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126150238359,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 147810936098,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147810935564,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142989081317,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142989080302,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139673726494,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139673726204,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134365081679,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134365080991,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 130126288869,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 130126288500,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126202707288,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126202706904,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126147864179,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126147863806,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126147855762,
+   "name": "Build Docusaurus",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

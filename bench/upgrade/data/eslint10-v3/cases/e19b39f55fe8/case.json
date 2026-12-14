@@ -1,0 +1,48 @@
+{
+ "id": "e19b39f55fe8",
+ "repo": "cerbos-gtm/cerbos-epdp-react-native",
+ "number": 62,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-09T01:41:59Z",
+ "head_sha": "eb010bbdba6628c95f733693e2ebb66e6731fe0b",
+ "base_sha": "bc7af8acb7a6efdb2abef41b350a12f79025e62d",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 142091605765,
+   "name": "Typecheck, lint, test, bundle",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 146893476313,
+   "name": "Update embedded PDP packages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142090116213,
+   "name": "Update embedded PDP packages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141694346525,
+   "name": "Typecheck, lint, test, bundle",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

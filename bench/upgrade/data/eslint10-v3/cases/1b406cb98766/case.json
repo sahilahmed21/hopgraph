@@ -1,0 +1,17 @@
+{
+ "id": "1b406cb98766",
+ "repo": "bcgov/nr-nmp",
+ "number": 737,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-10T20:32:15Z",
+ "head_sha": "a140dde49999d515614139f0025aeb7de475b0c9",
+ "base_sha": "1678f6b30ec4f1712eb5c43a58fb1f73c81514aa",
+ "files": [
+  "frontend/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,104 @@
+{
+ "id": "4f4ee7841e37",
+ "repo": "elifesciences/enhanced-preprints-e2e",
+ "number": 3720,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-17T14:12:49Z",
+ "head_sha": "34df0c8d1b760fbc3e433ada3a68325b92c1b53a",
+ "base_sha": "f5602d308df0ccb2cbc8d94ab129a6ec9b73cb9e",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 122284159260,
+   "name": "approve-images",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 122283851644,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 122334230838,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122329838035,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122325421742,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122319569146,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122312707413,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122301178308,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122296219559,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122288006675,
+   "name": "trigger-renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122286765689,
+   "name": "approve-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122283060900,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

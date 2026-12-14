@@ -1,0 +1,33 @@
+{
+ "id": "6f9327eed31b",
+ "repo": "platformatic/fastify-cerbos",
+ "number": 100,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T21:33:15Z",
+ "head_sha": "ed69438fcc23d71de55e4bfa54cc796c78a832ec",
+ "base_sha": "a4f57a7008a3c7988e9b64d21b1798af3bd1a5f2",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 100824793422,
+   "name": "tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 100574401996,
+   "name": "tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

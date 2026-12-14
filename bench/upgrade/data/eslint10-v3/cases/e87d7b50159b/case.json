@@ -1,0 +1,17 @@
+{
+ "id": "e87d7b50159b",
+ "repo": "Yuuji-Hasegawa/myAstro",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T17:49:04Z",
+ "head_sha": "5679f49a7f54a77a57a979da51b16e90b2c9bc24",
+ "base_sha": "056b2e64b2b78d6f417d531e9ae04a2df62488c6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

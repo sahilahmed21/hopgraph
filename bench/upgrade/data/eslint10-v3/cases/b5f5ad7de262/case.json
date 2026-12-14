@@ -1,0 +1,18 @@
+{
+ "id": "b5f5ad7de262",
+ "repo": "elliotwutingfeng/DayBreak",
+ "number": 248,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:56:18Z",
+ "head_sha": "364f97433ab2431d2725e380bf4364756c51d891",
+ "base_sha": "541b75258cfb6d46544802c6921b23089eb04ebc",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,18 @@
+{
+ "id": "4d43a880debf",
+ "repo": "Justineo/clone-element",
+ "number": 9,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-30T03:46:36Z",
+ "head_sha": "2d0987ee1431d1cf9256435e2ac776e159be9064",
+ "base_sha": "d0529520331445a4379428c5cae9454274ea9c6e",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

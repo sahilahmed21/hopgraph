@@ -1,0 +1,90 @@
+{
+ "id": "bcfa77fdd58d",
+ "repo": "Jujulego/wordsearch",
+ "number": 44,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-06-09T02:28:33Z",
+ "head_sha": "28b9b82ae65a52d40325e048a73bd3a99ff5048a",
+ "base_sha": "a251daf1e8fa2f3b3940efa2d73d9f87157e5c2c",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 129747285481,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 129745494908,
+   "name": "ESLint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 129745402866,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 129745172833,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 129745170387,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129745157715,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129745157405,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 129743925596,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129743925191,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129743918170,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

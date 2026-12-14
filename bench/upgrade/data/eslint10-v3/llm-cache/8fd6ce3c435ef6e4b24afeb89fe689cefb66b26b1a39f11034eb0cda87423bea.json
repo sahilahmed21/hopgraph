@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint is bumped to ^10.0.0, and the repo has no Node engine pin. ESLint v10 drops support for Node <20.19 (and v21/v23), so CI can fail if the workflow/editor/runtime uses an older Node version. The lockfile was updated, so this is not a lockfile issue."}

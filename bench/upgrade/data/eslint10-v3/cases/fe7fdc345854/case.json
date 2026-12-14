@@ -1,0 +1,26 @@
+{
+ "id": "fe7fdc345854",
+ "repo": "X-oss-byte/ai-alt-text-generator",
+ "number": 22,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-05T23:36:56Z",
+ "head_sha": "5bccccbd93f4c1a4c222723d40607c0c19b5df28",
+ "base_sha": "07845d61d9a70493e912249574e0e1f73e28f334",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150796384952,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

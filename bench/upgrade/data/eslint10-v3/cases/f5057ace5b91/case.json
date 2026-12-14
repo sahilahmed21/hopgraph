@@ -1,0 +1,75 @@
+{
+ "id": "f5057ace5b91",
+ "repo": "TresSims/cardboard-companion",
+ "number": 47,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-02T01:39:18Z",
+ "head_sha": "9414dcac642672294e85e5ac326415a96618b6b9",
+ "base_sha": "5328648797067ad5cd1f41843cefca6c9f63459d",
+ "files": [
+  "ui/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 119562965701,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 119562419148,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119562292224,
+   "name": "version",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119562292026,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 119562660571,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 119562454780,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119562206748,
+   "name": "version",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119562206493,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

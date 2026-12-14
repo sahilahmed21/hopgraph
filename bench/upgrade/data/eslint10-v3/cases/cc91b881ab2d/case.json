@@ -1,0 +1,18 @@
+{
+ "id": "cc91b881ab2d",
+ "repo": "nuxtaid/nuxt-mongoose-auth",
+ "number": 7,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-19T04:01:01Z",
+ "head_sha": "96a10ea438b5a7ec4aa9231329e33e1901994638",
+ "base_sha": "c948863fb366324ff72c76659fc5b774550ebd63",
+ "files": [
+  "bun.lockb",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

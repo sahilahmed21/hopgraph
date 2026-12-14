@@ -1,0 +1,17 @@
+{
+ "id": "fc844abb5595",
+ "repo": "hezkiawan/sandbox-nextjs",
+ "number": 13,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-15T06:46:25Z",
+ "head_sha": "055b0698bc4aab838db65ef6d847650c8cc439da",
+ "base_sha": "e0178f8b7201758fe7774aa77f8513aabff9e90f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

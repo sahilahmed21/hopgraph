@@ -1,0 +1,89 @@
+{
+ "id": "4b82dd22d694",
+ "repo": "TheDanniCraft/TerminalWebsite",
+ "number": 275,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T01:45:07Z",
+ "head_sha": "a6dc4a09d0b60b679ff9eeecb9d90a7bb5443e60",
+ "base_sha": "ab957b18864ee9783654fd4f247823917f0e801e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 132907685713,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 132907565224,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132907554452,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132907554275,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 132909950764,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132907867367,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132907781068,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132907715483,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132907354474,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132907354264,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

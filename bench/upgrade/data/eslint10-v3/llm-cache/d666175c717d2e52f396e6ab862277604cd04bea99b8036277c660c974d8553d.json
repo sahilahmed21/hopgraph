@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins eslint ^10.0.0, so this PR is not introducing a v9->v10 upgrade risk. No lockfile change, no engine mismatch, and no facts indicate use of removed ESLint APIs, old config format, or unsupported Node/jiti versions that would make CI fail."}

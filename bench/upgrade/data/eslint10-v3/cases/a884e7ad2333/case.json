@@ -1,0 +1,76 @@
+{
+ "id": "a884e7ad2333",
+ "repo": "Morin3/e-justice",
+ "number": 12,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-18T22:42:28Z",
+ "head_sha": "9cc3b74bef6e96dec8a166044149af6c431a9986",
+ "base_sha": "eb707851b8f2cdf7eca30cc55423c03935926911",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152019266674,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 152018849924,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  },
+  {
+   "id": 152018841580,
+   "name": "Mergify Merge Protections",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151133082997,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150001986651,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149555406988,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 135352238749,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 135347158129,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

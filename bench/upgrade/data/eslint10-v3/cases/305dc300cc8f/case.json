@@ -1,0 +1,111 @@
+{
+ "id": "305dc300cc8f",
+ "repo": "kellyselden/collapse-prototypes",
+ "number": 191,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-09T15:46:32Z",
+ "head_sha": "90c56e0fb46df7aef3465c81196f113a072c4250",
+ "base_sha": "d68430033ad283f5a977cdd5136858d65fac8c9f",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150506248549,
+   "name": "ember-cli-update",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150506248211,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150506199742,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151241614607,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151241607481,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151241607326,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148909694229,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 146197767552,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142583938985,
+   "name": "ember-cli-update",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 142583733840,
+   "name": "test (ubuntu-latest, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142583718715,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142583716762,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142583588882,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

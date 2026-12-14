@@ -1,0 +1,125 @@
+{
+ "id": "343d187a5f57",
+ "repo": "cohstats/coh3-stats",
+ "number": 1063,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-26T00:46:39Z",
+ "head_sha": "66519498ac1969d47f2ef8d43a5cd609d1e96051",
+ "base_sha": "d5698283483b953aee6f3563f6b271fec118f416",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 148765958200,
+   "name": "codecov/project",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 148762716520,
+   "name": "Deploy Web Preview",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148762715885,
+   "name": "E2E Tests (mobile)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148762715813,
+   "name": "E2E Tests (desktop)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148762715679,
+   "name": "Build and run prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148762715144,
+   "name": "E2E Data Mapping Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148762704563,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151117405044,
+   "name": "Cleanup Old Images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146619827174,
+   "name": "Deploy Web Dev",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146619826381,
+   "name": "E2E Tests (mobile)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146619826322,
+   "name": "E2E Tests (desktop)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146619826238,
+   "name": "Build and run prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146619825832,
+   "name": "E2E Data Mapping Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146619825146,
+   "name": "update_release_draft",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146619824785,
+   "name": "verify-locales",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ffc3a60b5668",
+ "repo": "mrstefangrimm/Phaso",
+ "number": 97,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-08T12:46:59Z",
+ "head_sha": "79156b3019f1207a29bb372c29795a4745932dbf",
+ "base_sha": "d0aca8bcca24c5bcb164fb8407a8b95d4b59b2fe",
+ "files": [
+  "Virms/Src/Web/ClientApp/package-lock.json",
+  "Virms/Src/Web/ClientApp/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151762467788,
+   "name": "android",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151762466181,
+   "name": "dotnet_windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151762465599,
+   "name": "dotnet_build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151762464717,
+   "name": "build (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151724584464,
+   "name": "android",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151724584352,
+   "name": "dotnet_build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151724583970,
+   "name": "build (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151724583967,
+   "name": "dotnet_windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

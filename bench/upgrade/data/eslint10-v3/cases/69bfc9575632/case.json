@@ -1,0 +1,90 @@
+{
+ "id": "69bfc9575632",
+ "repo": "js-soft/ts-documentdb-access",
+ "number": 69,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-09T15:06:43Z",
+ "head_sha": "f4a476b3e2b124ccbc3b32636bc5b55e550bcc33",
+ "base_sha": "4e357478b081370fee2563a0499421e6b927cd37",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148410456402,
+   "name": "Validate the Pull Request's labels",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148410397405,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148410384575,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 148410013672,
+   "name": "Validate the Pull Request's labels",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148409997875,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148409997248,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148409953498,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 148408962884,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148408800082,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148408799337,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

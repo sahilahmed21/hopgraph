@@ -1,0 +1,17 @@
+{
+ "id": "3fac0be7a030",
+ "repo": "juan-martinez-herrero/automatic-podcast-ai",
+ "number": 6,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-07T19:35:51Z",
+ "head_sha": "b357ab2d7a964e0f4bc81c6dd1dfdc6fec3ea1bb",
+ "base_sha": "d1e6b137daa1c7a9f3c613f6b97757fbcdc95591",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

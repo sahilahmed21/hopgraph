@@ -1,0 +1,347 @@
+{
+ "id": "5a1e52ad5425",
+ "repo": "BoomchainLabs/agu-protocol",
+ "number": 8,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:06:04Z",
+ "head_sha": "32f500323a74eb81ac49496a0b42d743ae9984a6",
+ "base_sha": "cf6785c49d720b19e2661e1e7ced173a7da81b49",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 150914412705,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148324788134,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 147956632056,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 137845105124,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 136253005356,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 136224997191,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125080439170,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124904897554,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 117189228791,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 116397180929,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114375761430,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103697477820,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103652059590,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103587654776,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103001851233,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 101370433116,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 100634094796,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 96328181918,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 95187222600,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93969492358,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93901084834,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 92710587841,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90808319164,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90782584980,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90782419484,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90782402825,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90782061204,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90781991518,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90586502713,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90570899365,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90268971329,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90259795420,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90026946218,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 89676308823,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 85544967630,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 83347344910,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 78367092230,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 75945182800,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 75593337320,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 75498723459,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 75489484721,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 71036520006,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70333608761,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 68659465261,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 68115123475,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 68033013529,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 67982834367,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "a9d1bbe7f6b2",
+ "repo": "kzhrk/wareki-utils",
+ "number": 23,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-06T15:52:06Z",
+ "head_sha": "c22eaea68160da04a730249db6512d361531b7af",
+ "base_sha": "900db8bc92067d2d3de4243141ae490d41e2f3aa",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

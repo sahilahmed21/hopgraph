@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo uses eslint-config-next@15.5.28, whose peer range is eslint ^7.23.0 || ^8.0.0 || ^9.0.0, so upgrading to eslint 10.16.0 is outside its supported peer range and is the most likely CI failure. Node 24.21.0 satisfies ESLint 10's engine requirement, and the other listed ESLint-related packages shown here already allow v10."}

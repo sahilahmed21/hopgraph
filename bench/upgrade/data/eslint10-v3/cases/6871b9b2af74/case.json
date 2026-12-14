@@ -1,0 +1,167 @@
+{
+ "id": "6871b9b2af74",
+ "repo": "SlashNephy/arm-supplementary",
+ "number": 980,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-10T00:36:17Z",
+ "head_sha": "f1b5f610aa553d7737e21dda670d481d54aabec8",
+ "base_sha": "0409be3fa758db727c3aa4b3afe27de99b6983f2",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 121346321711,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121346321034,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121346320808,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 121944609119,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121944608997,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121944608810,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121872436731,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121872436660,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121872436202,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121741018133,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121741018028,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121741017640,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121549390844,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121549390808,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121549390678,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121413918307,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121413918201,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121413918041,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121346122422,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121346122035,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121346121830,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

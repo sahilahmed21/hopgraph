@@ -1,0 +1,208 @@
+{
+ "id": "613645ad0024",
+ "repo": "lousy-agents/coach",
+ "number": 1142,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-02T03:00:44Z",
+ "head_sha": "49aaad96b6eea1a7ac6149300702aef43f554bf7",
+ "base_sha": "f312949a95c2b791c11822175a21ccde7c490045",
+ "files": [
+  "cmd/coach/testdata/scaffolds/create-next-app-16.4.6-app-router/project/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 143193596699,
+   "name": "status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186878048,
+   "name": "smoke (coach_linux_x86_64.tar.gz, ubuntu-24.04) / smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640710,
+   "name": "ts-project-backend-node26",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640705,
+   "name": "ts-project-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640681,
+   "name": "wasm-build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640671,
+   "name": "js-verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640661,
+   "name": "platform-smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640647,
+   "name": "distro-git",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640641,
+   "name": "verify-policy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640613,
+   "name": "distro-git-policy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640521,
+   "name": "vulncheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640483,
+   "name": "projectmodel-sidecar",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186640117,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143185979073,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 143185977250,
+   "name": "snapshot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 143193800541,
+   "name": "status",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186076151,
+   "name": "distro-git-policy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186076050,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186076004,
+   "name": "projectmodel-sidecar",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075944,
+   "name": "ts-project-backend-node26",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075860,
+   "name": "verify-policy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075755,
+   "name": "vulncheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075729,
+   "name": "js-verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075715,
+   "name": "platform-smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075713,
+   "name": "distro-git",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075653,
+   "name": "ts-project-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143186075242,
+   "name": "wasm-build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "caf035602412",
+ "repo": "mrlynn/cursteroids",
+ "number": 14,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-21T03:59:16Z",
+ "head_sha": "04cb1a9e029cb2c1cde7ca8150728b15c3d2ba3e",
+ "base_sha": "b94a6b97c6a0c986809f8e26c1982367eea02da4",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

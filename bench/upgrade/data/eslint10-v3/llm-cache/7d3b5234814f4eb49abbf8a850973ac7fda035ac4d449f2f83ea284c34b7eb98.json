@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19. The repository facts show package.json engines is still >=12 and CI uses frozen install, so the upgraded eslint@10.14.0 is likely to fail in CI if it runs on the older pinned/runtime Node version. No lockfile or missing-module issue is indicated by the given facts."}

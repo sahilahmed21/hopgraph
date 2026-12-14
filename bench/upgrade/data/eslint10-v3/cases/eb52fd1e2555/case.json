@@ -1,0 +1,17 @@
+{
+ "id": "eb52fd1e2555",
+ "repo": "lucascurti/morrocoy-theme",
+ "number": 21,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:57:01Z",
+ "head_sha": "4990d1b3dac9a3f88d7ebe96440956402f17a48c",
+ "base_sha": "4382d45bb255af2c757340c4fc5e188c471f8be7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "32291fa3886b",
+ "repo": "kzhrk/kzhrk.github.io",
+ "number": 5,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-12T18:25:45Z",
+ "head_sha": "a9fe9accbf6cb8d5c64cfd34d23af205b28006d6",
+ "base_sha": "f1215f3005750c47200e16437258e0259a25d0cf",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

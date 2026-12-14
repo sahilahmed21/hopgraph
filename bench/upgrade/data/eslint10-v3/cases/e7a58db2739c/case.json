@@ -1,0 +1,17 @@
+{
+ "id": "e7a58db2739c",
+ "repo": "dorji-tshering/dorji-dev",
+ "number": 21,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-27T02:01:55Z",
+ "head_sha": "9a450d262158a9136cb93f48bfba6822fdd0b698",
+ "base_sha": "5c63628dde096ea6a0a7476b43c6e717d01c1c61",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

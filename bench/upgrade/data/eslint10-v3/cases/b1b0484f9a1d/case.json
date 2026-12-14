@@ -1,0 +1,40 @@
+{
+ "id": "b1b0484f9a1d",
+ "repo": "bryopsida/node-ts-starter",
+ "number": 704,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:53:08Z",
+ "head_sha": "adc68e9fd9bde619e46baf9b00d3d7dbe2920f7d",
+ "base_sha": "fa85290efaaa8f8bf51bdfe20f7e136b79a82510",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152059031252,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 152058980916,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 152058253368,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ]
+}

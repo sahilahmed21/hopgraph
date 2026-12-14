@@ -1,0 +1,25 @@
+{
+ "id": "08e3d66e42e2",
+ "repo": "bagussatoto/GusBio",
+ "number": 496,
+ "title": "fix(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-14T04:49:47Z",
+ "head_sha": "3565dce3e384545f9f5fd526b194b9e1340a8513",
+ "base_sha": "122caf28e1b563f79c995faee8a566af33cce422",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150261935576,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

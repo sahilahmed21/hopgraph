@@ -1,0 +1,33 @@
+{
+ "id": "a3a125e5d0f4",
+ "repo": "rareview/rareview-starter-theme",
+ "number": 69,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-06-04T03:51:44Z",
+ "head_sha": "a36579fb310bb8993daed9e93fffc5d9be1cc50a",
+ "base_sha": "ac532e2f59df71e4a96d58b12b90f205730acdc4",
+ "files": [
+  "wp-content/themes/rv-starter/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 87530840228,
+   "name": "Lint PHP, JavaScript, and CSS files",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85415925716,
+   "name": "trigger-workflow",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo\u2019s package.json engines still require Node >=14.0.0, but ESLint 10.17.0 requires Node ^20.19.0 || ^22.13.0 || >=24. CI will likely fail when installing/running under an older pinned Node version."}

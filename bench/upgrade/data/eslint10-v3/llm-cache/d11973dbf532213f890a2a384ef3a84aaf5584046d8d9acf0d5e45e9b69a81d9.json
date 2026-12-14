@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo is upgrading eslint from 8.57.1 to 10.16.0, and ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts do not show a Node engine pin or CI node version, but this is the most likely CI failure class for an ESLint major bump. No peer or missing-module issue is indicated by the provided facts."}

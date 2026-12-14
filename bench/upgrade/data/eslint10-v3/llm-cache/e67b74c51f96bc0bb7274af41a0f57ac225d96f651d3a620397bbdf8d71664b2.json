@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins eslint to 10.14.0, which satisfies the documented Node engine range (^20.19.0 || ^22.13.0 || >=24). No lockfile or manifest facts indicate a peer/config/plugin incompatibility from the upgrade, and the only undeclared import is unrelated to eslint."}

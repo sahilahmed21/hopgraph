@@ -1,0 +1,39 @@
+{
+ "id": "5bf2dac690c7",
+ "repo": "barikedoo/nest-app-be",
+ "number": 52,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-18T01:46:38Z",
+ "head_sha": "a7b9b6c4ee361fe03a943a8e05cc32ff7bc3ec8e",
+ "base_sha": "2390f3fc18532d6562ec6e367d30cfb714f2bf7f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 67345939778,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 67345939762,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 67345862862,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

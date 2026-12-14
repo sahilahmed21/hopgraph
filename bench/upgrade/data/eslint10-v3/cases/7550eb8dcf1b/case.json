@@ -1,0 +1,138 @@
+{
+ "id": "7550eb8dcf1b",
+ "repo": "guitar0-net/web",
+ "number": 229,
+ "title": "chore(deps): Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-12T05:42:23Z",
+ "head_sha": "40527551ce08565a7919069dade4e7f40b733519",
+ "base_sha": "053b28b1efaa1bd08c80e0bdf21158cd748e20c9",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 103542248757,
+   "name": "Docker Build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542248246,
+   "name": "Next.js build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542226097,
+   "name": "Security checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542226052,
+   "name": "API contract check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542226048,
+   "name": "ESLint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542226026,
+   "name": "Vitest + Coverage",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542226011,
+   "name": "Playwright E2E",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542225912,
+   "name": "TypeScript type checking",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542225531,
+   "name": "Label PR",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542223143,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 103542562533,
+   "name": "Trigger production deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542562496,
+   "name": "Trigger staging deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542511458,
+   "name": "Security Scan",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542289657,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542164363,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542144537,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103542142389,
+   "name": "Build and Push",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

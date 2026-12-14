@@ -1,0 +1,18 @@
+{
+ "id": "c4de8859f0a7",
+ "repo": "Ketryon/template-backend",
+ "number": 14,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-12T10:25:52Z",
+ "head_sha": "4daca32d3e0c3b941ab38ff232d884048aba89ff",
+ "base_sha": "3e6b77e29010cbc589a0e6fd335c761249ebe975",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

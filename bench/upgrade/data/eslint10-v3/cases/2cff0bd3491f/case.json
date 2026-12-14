@@ -1,0 +1,97 @@
+{
+ "id": "2cff0bd3491f",
+ "repo": "IgorKowalczyk/majo.exe",
+ "number": 2034,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:37:10Z",
+ "head_sha": "e4fd47d1d61c4d30896599e89c2abe647c0ace53",
+ "base_sha": "c3fc26b26754c55d82597cdcf5aa1e1a6fdc82e7",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150874663475,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 150874368548,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150874114788,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150874114555,
+   "name": "Format check (lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150874114513,
+   "name": "ESLint (lts/*)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150874097502,
+   "name": "Format check (lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150874097449,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150874097309,
+   "name": "ESLint (lts/*)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 91957386113,
+   "name": "ESLint (lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 91957383741,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 91957383278,
+   "name": "Format check (lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

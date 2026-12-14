@@ -1,0 +1,68 @@
+{
+ "id": "c2cc7c7dc8e5",
+ "repo": "Gisat/app-esaWorldCerealProcesses",
+ "number": 282,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-12-12T08:02:53Z",
+ "head_sha": "04ea7f285eeef7751212ca632bd438cf9f4e39c5",
+ "base_sha": "a127fb09379b71f5438851eb91b9cfa4034282f7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150555949180,
+   "name": "review / pr_agent",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150555676994,
+   "name": "checks / test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150555676419,
+   "name": "checks / lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150555676370,
+   "name": "checks / docker-build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150555676267,
+   "name": "checks / format-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150555676129,
+   "name": "wait-for-checks / wait",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150560316082,
+   "name": "sync / sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

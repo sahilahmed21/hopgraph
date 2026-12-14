@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "MISSING_MODULE", "why": "The repo upgrades to eslint@10.0.0 and has an eslint.config.js that imports @eslint/js, but @eslint/js is not declared in any manifest. That makes CI likely fail during install or lint startup with a missing module error. No lockfile update is shown, so the dependency graph is also not reconciled."}

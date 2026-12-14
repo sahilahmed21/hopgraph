@@ -1,0 +1,18 @@
+{
+ "id": "3af745181e4e",
+ "repo": "oxylbot/shard-orchestrator",
+ "number": 80,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-08T04:36:47Z",
+ "head_sha": "28c070648178b5ee87c694391fbf17ac671db4d4",
+ "base_sha": "f438e9592ef42e4690eaffd512d0ce8b3ac2d2d8",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,75 @@
+{
+ "id": "4dcc0e88f66d",
+ "repo": "ecto0310/kanekae.site",
+ "number": 444,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-08T02:58:22Z",
+ "head_sha": "648736c2f80de0888f50eb25e9342460ac76f6bd",
+ "base_sha": "60660d2f9cc7adde3606a4d5fe2e392ee9307d13",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152021912236,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 152018734310,
+   "name": "ESLint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152018734100,
+   "name": "Format",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152018733391,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 152019580490,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 152018204102,
+   "name": "ESLint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152018203952,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152018203780,
+   "name": "Format",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

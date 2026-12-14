@@ -1,0 +1,271 @@
+{
+ "id": "0abe03cc82f1",
+ "repo": "PiersAG/house-starter",
+ "number": 167,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-09T01:00:04Z",
+ "head_sha": "3ee17b6ff95cbf933ce5ec6785ccfb266dce246e",
+ "base_sha": "f18273c7ef83f13a18d2e5dff9ec9082a6101e73",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150185897415,
+   "name": "All CI checks passed",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629712,
+   "name": "capability comms = on",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629697,
+   "name": "capability payments = on",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629614,
+   "name": "capability booking = off",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629613,
+   "name": "Load test (k6, 100 users)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629592,
+   "name": "Correctness gate (accessibility, awkward input, browsers)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629588,
+   "name": "background_jobs = off",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629568,
+   "name": "capability booking = on",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629523,
+   "name": "toolchain-guard / toolchain-guard",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629485,
+   "name": "subscription_active = on",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629482,
+   "name": "background_jobs = on",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629467,
+   "name": "capability comms = off",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629452,
+   "name": "error_tracking = off",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629392,
+   "name": "capability payments = off",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629382,
+   "name": "Active scan (OWASP ZAP, signed in)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629373,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629307,
+   "name": "subscription_active = off",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150184629002,
+   "name": "error_tracking = on",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150188085404,
+   "name": "All CI checks passed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122982,
+   "name": "capability payments = on",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122872,
+   "name": "Correctness gate (accessibility, awkward input, browsers)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122729,
+   "name": "error_tracking = on",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122692,
+   "name": "capability payments = off",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122674,
+   "name": "toolchain-guard / toolchain-guard",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122602,
+   "name": "capability booking = on",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122600,
+   "name": "capability comms = off",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122588,
+   "name": "capability booking = off",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122565,
+   "name": "subscription_active = on",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122560,
+   "name": "Load test (k6, 100 users)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122547,
+   "name": "capability comms = on",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122539,
+   "name": "background_jobs = on",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122501,
+   "name": "background_jobs = off",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122489,
+   "name": "error_tracking = off",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122363,
+   "name": "subscription_active = off",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183122307,
+   "name": "Active scan (OWASP ZAP, signed in)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150183121849,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

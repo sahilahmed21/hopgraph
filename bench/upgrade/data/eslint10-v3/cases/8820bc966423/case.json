@@ -1,0 +1,18 @@
+{
+ "id": "8820bc966423",
+ "repo": "X-oss-byte/turborepo-react-native",
+ "number": 30,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T20:34:45Z",
+ "head_sha": "b7d9189e4b86682bbcfdc562061da8cde198ada9",
+ "base_sha": "98fce1005d906472178b70e10b0e431ce2a6fbfa",
+ "files": [
+  "apps/web/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

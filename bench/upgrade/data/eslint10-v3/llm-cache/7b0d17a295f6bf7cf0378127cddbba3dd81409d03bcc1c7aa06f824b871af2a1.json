@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint@10 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repository facts show no Node pin/engines to guarantee CI is on a supported runtime. If CI is still on an older Node (common in existing setups), install/lint will fail before/while running ESLint. No peer-dependency conflict is indicated for the listed packages."}

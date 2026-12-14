@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "ENGINE", "why": "The repo already targets eslint ^10.0.0, and the only clear breaking note relevant here is Node support: ESLint v10 requires Node >=20.19.0, >=22.13.0, or >=24. The repository facts do not show a Node pin or CI Node version that would conflict. No peer dependency or lockfile issue is indicated."}

@@ -1,0 +1,39 @@
+{
+ "id": "7b647fbf26bc",
+ "repo": "batazor/react-dnd-dashboard",
+ "number": 461,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-04T13:11:52Z",
+ "head_sha": "f721171156905a6babd2b54e78f67421d4d62881",
+ "base_sha": "00da4f1ecd4afd43904863ccfe31aaa56850d0ca",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150444128608,
+   "name": "WIP",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "wip"
+  },
+  {
+   "id": 150444125142,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  },
+  {
+   "id": 150444124609,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

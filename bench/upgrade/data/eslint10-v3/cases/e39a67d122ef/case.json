@@ -1,0 +1,40 @@
+{
+ "id": "e39a67d122ef",
+ "repo": "bryopsida/object-store-router",
+ "number": 880,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:43:12Z",
+ "head_sha": "360a28c4f79a97b74640cf0e5a5c59e02e3ab5a1",
+ "base_sha": "29ff64946ced20745d766a8a99bd961a189c5d5f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151915285732,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 151915226763,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151914462269,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node to 18, but ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24. CI uses frozen install, so upgrading eslint to ^10.0.0 will fail on the current runtime before or during CI execution. The installed peer deps shown are also still on eslint 8.x ranges, but the direct hard failure is the Node engine mismatch."}

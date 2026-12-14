@@ -1,0 +1,33 @@
+{
+ "id": "f7b711f4a34d",
+ "repo": "foxundermoon/feishu-action",
+ "number": 93,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T07:45:29Z",
+ "head_sha": "c4b3cf6292f79ade024e5fe377711f7cd0ff093d",
+ "base_sha": "4476d26280c074f7481cc892d0a0d971eeb2c664",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150422679126,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150422678635,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

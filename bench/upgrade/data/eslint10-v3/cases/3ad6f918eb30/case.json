@@ -1,0 +1,48 @@
+{
+ "id": "3ad6f918eb30",
+ "repo": "kubernetichq/www.kubernetic.com",
+ "number": 23,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-11T10:03:04Z",
+ "head_sha": "623bc7e8b2d774f4f0d0ca6fa31f59d85a923fd0",
+ "base_sha": "7dbb02910602830d476522e14d8e0618072f2950",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150359625829,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150359403063,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150359395858,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150359180326,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

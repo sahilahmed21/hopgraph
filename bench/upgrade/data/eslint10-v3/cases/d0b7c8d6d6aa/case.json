@@ -1,0 +1,41 @@
+{
+ "id": "d0b7c8d6d6aa",
+ "repo": "d-zero-dev/kamado",
+ "number": 473,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-12T17:01:52Z",
+ "head_sha": "7144d254bbe0f0d8f41ef121e4d3070157a943c8",
+ "base_sha": "976c4280ab1df0362350fff59869344863940299",
+ "files": [
+  "packages/@kamado-io/oxlint/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 131352842695,
+   "name": "test (macOS-latest, 26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131352834881,
+   "name": "auto-approve",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 131345115907,
+   "name": "test (macOS-latest, 26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

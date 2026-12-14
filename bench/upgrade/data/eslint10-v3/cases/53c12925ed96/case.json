@@ -1,0 +1,32 @@
+{
+ "id": "53c12925ed96",
+ "repo": "bennett0/dapg",
+ "number": 9,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-15T11:04:59Z",
+ "head_sha": "0c7650c92d5085b5ed1178fc00a8d8165b0ae719",
+ "base_sha": "3b4c63076d385c0919f0e79db1522ce53cc2bac1",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150709845410,
+   "name": "aem-psi-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "aem-code-sync"
+  },
+  {
+   "id": 150709835727,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

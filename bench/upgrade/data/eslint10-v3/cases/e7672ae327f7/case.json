@@ -1,0 +1,32 @@
+{
+ "id": "e7672ae327f7",
+ "repo": "AriPerkkio/renovate-ignorepaths-issue-repro",
+ "number": 24,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-08T03:42:21Z",
+ "head_sha": "af959908c89cc1c4bf7b4b4da7ccd5f08fb54599",
+ "base_sha": "9f0abca4b7f3aa2bb7dabebe5b47683596ca7711",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150736039068,
+   "name": "examples",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150736011360,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

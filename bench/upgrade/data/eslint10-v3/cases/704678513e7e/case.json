@@ -1,0 +1,48 @@
+{
+ "id": "704678513e7e",
+ "repo": "kellyselden/eslint-config-sane-node",
+ "number": 33,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-08T21:45:16Z",
+ "head_sha": "2bd806f83846e70da72c839f71d1f7b9e7f9b301",
+ "base_sha": "5d826c1ad9e4d44844d87a33ea4afca95a63fd03",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151266838449,
+   "name": "ember-cli-update",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151266775131,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151266645829,
+   "name": "ember-cli-update",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151266579889,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

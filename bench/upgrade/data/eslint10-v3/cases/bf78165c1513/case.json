@@ -1,0 +1,75 @@
+{
+ "id": "bf78165c1513",
+ "repo": "jellydn/i18n-react-app",
+ "number": 123,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-26T01:15:29Z",
+ "head_sha": "d601744a2d1d0cba71d1c6a28808155fd973316c",
+ "base_sha": "42953481b734298590ece17cbb441c7e091bf5d9",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 142138733834,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 142138007040,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 142137719623,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 142137717970,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 142137689068,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 142137685367,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 142137674772,
+   "name": "gitStream.cm",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "gitstream-cm"
+  },
+  {
+   "id": 142137660374,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": []
+}

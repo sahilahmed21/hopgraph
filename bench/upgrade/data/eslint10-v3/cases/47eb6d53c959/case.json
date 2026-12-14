@@ -1,0 +1,139 @@
+{
+ "id": "47eb6d53c959",
+ "repo": "repobuddy/eslint-plugin-harmony",
+ "number": 970,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-04T19:13:43Z",
+ "head_sha": "39191327215dabbfb9f0fbf48fb4cbabb5c090f8",
+ "base_sha": "3841a3660be4b550b4d0abbccf5385da5e5b8bad",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 151081303390,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151081231666,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 151081176992,
+   "name": "code / all-checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151081066034,
+   "name": "code / verify (ubuntu-latest, lts/*)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151081065798,
+   "name": "code / verify (ubuntu-latest, lts/-1)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151081064556,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151081055435,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151322645521,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080857619,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080832464,
+   "name": "code / all-checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080689257,
+   "name": "code / verify (ubuntu-latest, lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080689197,
+   "name": "publish-gate / gate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080688954,
+   "name": "code / verify (ubuntu-latest, lts/-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080688081,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080517314,
+   "name": "code / all-checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080336613,
+   "name": "code / verify (ubuntu-latest, lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151080336327,
+   "name": "code / verify (ubuntu-latest, lts/-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

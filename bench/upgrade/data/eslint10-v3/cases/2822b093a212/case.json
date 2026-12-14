@@ -1,0 +1,17 @@
+{
+ "id": "2822b093a212",
+ "repo": "dorji-tshering/chit-chat",
+ "number": 84,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-04T03:59:33Z",
+ "head_sha": "ec48ec42598ef45c265cfc44c723c0aefd82d1eb",
+ "base_sha": "2e661c364756c7ee09973fc1b5a66a40a34313d4",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

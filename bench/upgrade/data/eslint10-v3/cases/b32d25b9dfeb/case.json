@@ -1,0 +1,159 @@
+{
+ "id": "b32d25b9dfeb",
+ "repo": "netlify/netlify-plugin-lighthouse",
+ "number": 658,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-11T03:50:25Z",
+ "head_sha": "67ea8729a0d3eef23d0a89590968e1e610911944",
+ "base_sha": "39ea4964a739d5f5ee15a0cb0faac9ebc8659c60",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 149727550502,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 149726750362,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 149726557405,
+   "name": "Redirect rules - plugin-lighthouse",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 149726554352,
+   "name": "Header rules - plugin-lighthouse",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 149726551260,
+   "name": "test (21.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 149726551181,
+   "name": "test (18.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 149726550923,
+   "name": "test (20.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149726550839,
+   "name": "Pages changed - plugin-lighthouse",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 149726549823,
+   "name": "label-pr",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149726541730,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149726541696,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 148345091408,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148345090793,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146905225954,
+   "name": "Adjust Configuration",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 146904648042,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146904647786,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146904394180,
+   "name": "release-please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146904386748,
+   "name": "test (20.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146904386604,
+   "name": "test (21.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146904385895,
+   "name": "test (18.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

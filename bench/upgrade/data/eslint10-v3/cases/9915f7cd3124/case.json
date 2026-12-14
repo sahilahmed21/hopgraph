@@ -1,0 +1,103 @@
+{
+ "id": "9915f7cd3124",
+ "repo": "cloudfour/cloudfour.com-patterns",
+ "number": 2455,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-08-27T21:13:10Z",
+ "head_sha": "94c8473dc04f55eff8db31ae1e2d412bcf8d229b",
+ "base_sha": "e8d018479d02783e0edf0e325d0a8e2adc4701eb",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 98674476592,
+   "name": "Redirect rules",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 98674474747,
+   "name": "Header rules",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 98674472716,
+   "name": "Pages changed",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 98674460796,
+   "name": "build-storybook",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 98674460741,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 98674460710,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 98674460392,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 98674177482,
+   "name": "build-storybook",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98674177409,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98674177393,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98674177177,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98674177057,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

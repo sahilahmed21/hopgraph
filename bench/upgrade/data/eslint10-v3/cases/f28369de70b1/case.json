@@ -1,0 +1,35 @@
+{
+ "id": "f28369de70b1",
+ "repo": "Recodive/Recodive",
+ "number": 158,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-01T21:44:13Z",
+ "head_sha": "53cc64b3159f98b00886976764deefaaccfc8a2e",
+ "base_sha": "0db21a2f076a08f5f7406ad790839f1f09b23066",
+ "files": [
+  "package.json",
+  "packages/eslint-config/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 152088105990,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151167387340,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

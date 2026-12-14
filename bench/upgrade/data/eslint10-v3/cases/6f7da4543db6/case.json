@@ -1,0 +1,32 @@
+{
+ "id": "6f7da4543db6",
+ "repo": "mhmh261/quasarframework-4mywcz11",
+ "number": 32,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-14T19:39:15Z",
+ "head_sha": "fac252894e3ba725344eebd71f4bfed4c3f2ab1b",
+ "base_sha": "532df66010713e75c3216354d3e4d3f53f04af32",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 116063494360,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 116063466089,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": []
+}

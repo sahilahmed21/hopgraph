@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < 20.19. The repository is pinned to Node 16, so CI/linting will fail on engine compatibility before or during install/runtime."}

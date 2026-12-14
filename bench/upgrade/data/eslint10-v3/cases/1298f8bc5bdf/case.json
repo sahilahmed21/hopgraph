@@ -1,0 +1,18 @@
+{
+ "id": "1298f8bc5bdf",
+ "repo": "narrowstacks/stenobar-raycast",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-14T04:10:36Z",
+ "head_sha": "963272a0305da1229bb6db5a628d23bee4eb0606",
+ "base_sha": "420f4d18df076b5864f3b540310ce62cb28e5c44",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "16c062a6043e",
+ "repo": "raiomarco/vocontabil",
+ "number": 8,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-04T15:17:26Z",
+ "head_sha": "138f07e4e785d49a5748485340e3b0a0f2611d53",
+ "base_sha": "88066545b4504e4b2ca8513c0839490652149f68",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150770870813,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

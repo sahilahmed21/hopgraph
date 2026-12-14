@@ -1,0 +1,22 @@
+{
+ "id": "31f538650315",
+ "repo": "KoichiKiyokawa/bun-sandbox",
+ "number": 26,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-31T00:38:24Z",
+ "head_sha": "3cf72f199338a22805040ab04e65282fc49b396f",
+ "base_sha": "90220ea17f761da9d74e61f892af6e24e6405efe",
+ "files": [
+  "bun-remix/bun.lockb",
+  "bun-remix/package.json",
+  "nestjs/bun.lockb",
+  "nestjs/package.json",
+  "nextjs/bun.lockb",
+  "nextjs/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

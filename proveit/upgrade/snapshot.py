@@ -6,6 +6,8 @@ The Snapshot holds extracted facts, not file text, so it is small and determinis
 from __future__ import annotations
 
 import io
+import json
+import re
 import tarfile
 
 from . import facts
@@ -15,6 +17,7 @@ TARBALL_MAX = 60_000_000
 SKIP_DIRS = ("node_modules/", ".git/", "dist/", "build/", ".next/", "vendor/", "coverage/", ".yarn/", ".pnpm-store/")
 MAX_SRC_BYTES = 300_000
 MAX_SRC_FILES = 4000
+CI_PEER_FLAG_SCRIPT = facts.CI_PEER_FLAG
 LOCKS = ("package-lock.json", "npm-shrinkwrap.json", "pnpm-lock.yaml", "yarn.lock")
 
 
@@ -24,7 +27,8 @@ def _skip(path: str) -> bool:
 
 def read_base(tarball: bytes) -> dict:
     """Facts from a repository tarball: manifests, root lockfiles, pins and bare imports of JS/TS source."""
-    manifests, locks, imports, pinfiles, scanned = [], {}, [], {}, 0
+    manifests, locks, imports, pinfiles, scanned, npmrc = [], {}, [], {}, 0, {}
+    workflows: dict[str, str] = {}
     truncated = False
     with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tf:
         for m in tf:
@@ -34,7 +38,7 @@ def read_base(tarball: bytes) -> dict:
             if _skip(path):
                 continue
             base = path.rsplit("/", 1)[-1]
-            want = (base == "package.json" or (base in LOCKS and "/" not in path) or base in (".nvmrc", ".node-version", ".tool-versions")
+            want = (base == "package.json" or base in LOCKS or base in (".nvmrc", ".node-version", ".tool-versions", ".npmrc")
                     or (path.startswith(".github/workflows/") and path.endswith((".yml", ".yaml")))
                     or (path.endswith(facts.SRC_EXT) and m.size <= MAX_SRC_BYTES))
             if not want:
@@ -55,15 +59,19 @@ def read_base(tarball: bytes) -> dict:
                     locks[path] = lk
             elif path.endswith(facts.SRC_EXT):
                 imports += facts.imports(path, text)
+            elif base == ".npmrc":
+                if "/" not in path:
+                    npmrc = facts.npmrc(text)
             else:
                 pinfiles[path] = text
+                workflows[path] = text
     manifests.sort(key=lambda m: m["path"])
     for m in manifests:
         if m["engines"].get("node"):
             pinfiles.setdefault(f"{m['path']}#engines", "")
     return {"manifests": manifests, "locks": locks, "imports": sorted(imports), "pins": facts.pins(pinfiles),
             "engines_node": {m["path"]: m["engines"]["node"] for m in manifests if m["engines"].get("node")},
-            "files_scanned": scanned, "truncated": truncated}
+            "schema": 2, "npmrc": npmrc, "ci_frozen": facts.ci_frozen(workflows) or any(facts.CI_FROZEN.search(json.dumps(m.get("scripts", {}))) for m in manifests), "ci_peer_flag": facts.ci_flags(workflows) or any(CI_PEER_FLAG_SCRIPT.search(json.dumps(m.get("scripts", {}))) for m in manifests), "files_scanned": scanned, "truncated": truncated}
 
 
 def read_head(http: Http, repo: str, sha: str, changed: list[str]) -> dict:

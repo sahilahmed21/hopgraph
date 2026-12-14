@@ -1,0 +1,55 @@
+{
+ "id": "9c23e1a4eb15",
+ "repo": "emon5122/LinkVault",
+ "number": 22,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-07-23T11:18:58Z",
+ "head_sha": "4b3d4fbe936c410eef20b6e1336bcc1b078ee870",
+ "base_sha": "c515546be0f2e8ac030d1b328b447aac9a258b54",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 114031264159,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sourcery-ai"
+  },
+  {
+   "id": 114031251813,
+   "name": "Typecheck \u00b7 Lint \u00b7 Test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 89229728593,
+   "name": "release-please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89229724057,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89229717848,
+   "name": "Typecheck \u00b7 Lint \u00b7 Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

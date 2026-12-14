@@ -1,0 +1,34 @@
+{
+ "id": "811d7906d536",
+ "repo": "raiomarco/discord-bot-rastreadorEncomendasSequoia",
+ "number": 14,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-04T15:04:57Z",
+ "head_sha": "43c3adef12a50ca45111bc3462f3ec24380adc5d",
+ "base_sha": "c8d71f78e20aab09afb1c447a6c5d02481af4279",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150792027343,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 146971498696,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

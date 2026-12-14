@@ -1,0 +1,41 @@
+{
+ "id": "bcf73ecb2762",
+ "repo": "Commencis/cli",
+ "number": 236,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-06-08T05:06:37Z",
+ "head_sha": "84c9b09ca02c2ec1aa51569d881a467035bf11b0",
+ "base_sha": "64a4f471c8864db97f1971b2563fd1682678efe4",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 125830032230,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125830031787,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 115208169395,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

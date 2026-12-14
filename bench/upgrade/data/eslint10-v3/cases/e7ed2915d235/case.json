@@ -1,0 +1,26 @@
+{
+ "id": "e7ed2915d235",
+ "repo": "cazanelena/renovate-demo",
+ "number": 9,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T06:38:32Z",
+ "head_sha": "6f2800480fcfe4acb2ae4e227316dde566e96c7e",
+ "base_sha": "9e9466f85351b197448f7b9c31dacbc2d2685a2e",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150785299185,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

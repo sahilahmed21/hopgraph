@@ -1,0 +1,26 @@
+{
+ "id": "d094942a2e75",
+ "repo": "patriksimms/psimms-astro",
+ "number": 13,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-09T10:59:20Z",
+ "head_sha": "7f6227a8b40df5bb950db84dba3b764cefe8a8cd",
+ "base_sha": "cb054a80a17c0ea5919d03064ea4d1cb61b9e478",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150717312533,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  }
+ ],
+ "base_checks": []
+}

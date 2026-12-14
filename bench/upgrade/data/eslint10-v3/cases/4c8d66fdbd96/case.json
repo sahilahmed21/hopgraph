@@ -1,0 +1,18 @@
+{
+ "id": "4c8d66fdbd96",
+ "repo": "platformatic/principe",
+ "number": 13,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-16T20:59:47Z",
+ "head_sha": "442fc8e7d4d7389e4216ef0e16998e333347e8f3",
+ "base_sha": "4a81651a1e43589ec36c262ac4079fb1ed5a5e2f",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

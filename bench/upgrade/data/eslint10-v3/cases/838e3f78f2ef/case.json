@@ -1,0 +1,18 @@
+{
+ "id": "838e3f78f2ef",
+ "repo": "ordermentum/myob-javascript-sdk",
+ "number": 229,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-06T22:46:26Z",
+ "head_sha": "1aaf506854a552ce006c10954b41c3fd373701f3",
+ "base_sha": "2cf61baa7071825f98a62d917fa742f4c57bd96c",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "239e5ae916c0",
+ "repo": "KhoeLe/khoele-portfolio",
+ "number": 57,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:37:07Z",
+ "head_sha": "a7c77ecc385f18a294d95fb2fb5142576bd34ae8",
+ "base_sha": "512fbd1e60c104551c2157d9abf901f24cf279d5",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

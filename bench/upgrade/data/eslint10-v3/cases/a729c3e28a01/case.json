@@ -1,0 +1,195 @@
+{
+ "id": "a729c3e28a01",
+ "repo": "fjcloudaiconsulting/ziftbook",
+ "number": 170,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-03T06:33:05Z",
+ "head_sha": "ff0eab59519accac19acfd5f8c0f6e12f4128b71",
+ "base_sha": "fce1740e1a1a3a7b713ed7931c223fda26b42af7",
+ "files": [
+  "frontend/package.json",
+  "frontend/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 111206235876,
+   "name": "smoke",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111206235659,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111206235392,
+   "name": "Release PR and tag",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111206234640,
+   "name": "Backend Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205942698,
+   "name": "Frontend Checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803831,
+   "name": "image (frontend, frontend, prod, backend=backend) / build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803786,
+   "name": "image (migrations, backend, migrations) / build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803680,
+   "name": "Repo checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803666,
+   "name": "Landing",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803662,
+   "name": "image (backend, backend, prod) / build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803644,
+   "name": "API",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803628,
+   "name": "pr-title / check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205803503,
+   "name": "Web",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 111206191427,
+   "name": "smoke",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111206191177,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111206135084,
+   "name": "Release PR and tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111206135072,
+   "name": "Backend Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205849094,
+   "name": "Frontend Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205654703,
+   "name": "image (frontend, frontend, prod, backend=backend) / build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205654638,
+   "name": "image (backend, backend, prod) / build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205654618,
+   "name": "Landing",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205654601,
+   "name": "image (migrations, backend, migrations) / build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205654598,
+   "name": "API",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205654581,
+   "name": "Web",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111205654480,
+   "name": "Repo checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

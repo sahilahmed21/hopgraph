@@ -1,0 +1,48 @@
+{
+ "id": "7bb974b1d756",
+ "repo": "hmcts/nodejs-info-provider",
+ "number": 124,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-09T07:36:04Z",
+ "head_sha": "05153e229c8fd9d759cbf94788aadab6c805e1b2",
+ "base_sha": "fbe9d1f65147dda294e8be6b483d5f69401559bf",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 148577960575,
+   "name": "test (24)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148577960036,
+   "name": "test (18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 122716454905,
+   "name": "test (24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122716454565,
+   "name": "test (18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

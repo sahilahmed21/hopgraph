@@ -1,0 +1,39 @@
+{
+ "id": "25ae5c142ef2",
+ "repo": "kutay/islamic-prayer-times-spa",
+ "number": 57,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-06T07:48:07Z",
+ "head_sha": "214729f050aef406c3189cd803da76ffc3c6570b",
+ "base_sha": "89b55f93db20ab637bb8096e42faf74de80697e8",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150755455808,
+   "name": "Redirect rules - quirky-colden-8ede18",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150755453710,
+   "name": "Header rules - quirky-colden-8ede18",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150755451456,
+   "name": "Pages changed - quirky-colden-8ede18",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

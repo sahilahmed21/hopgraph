@@ -1,0 +1,97 @@
+{
+ "id": "8a2644e6b454",
+ "repo": "beckandwhite/VirtualWardrobe",
+ "number": 169,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-30T22:49:10Z",
+ "head_sha": "3171521d8f62dcf2b005ff9490efcc164d7077c4",
+ "base_sha": "11d3e77ccbc5a4793c83c1722bb3279b86392ac4",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 145804234994,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 145803882287,
+   "name": "Dependency review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803882238,
+   "name": "Web smoke (Playwright)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803882205,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803882176,
+   "name": "Quality and dependency security",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803881988,
+   "name": "Jest tests and coverage",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 145803179632,
+   "name": "Dependency review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803178339,
+   "name": "Jest tests and coverage",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803178208,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803178170,
+   "name": "Quality and dependency security",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 145803177896,
+   "name": "Web smoke (Playwright)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "a903c65d2a09",
+ "repo": "X-oss-byte/Xopencollective-frontend-template",
+ "number": 38,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-03T03:45:39Z",
+ "head_sha": "5f0412b0f64ed0a597f6148bb253137e0b288c11",
+ "base_sha": "8dc83bf808618eb5dd12d4ae66dc7f07f8bd2729",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

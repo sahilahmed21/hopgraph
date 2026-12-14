@@ -1,0 +1,39 @@
+{
+ "id": "6b896f2e3e55",
+ "repo": "lukeandersen/killerbfoundation",
+ "number": 148,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-03T05:16:51Z",
+ "head_sha": "e3b24aa4cc6aba2f0a664219c1af448032a814e9",
+ "base_sha": "34c220c22c1b81d9c9846d227d49dd87c36af1a6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150424722393,
+   "name": "Redirect rules",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150424718893,
+   "name": "Header rules",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150424714985,
+   "name": "Pages changed",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

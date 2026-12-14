@@ -1,0 +1,33 @@
+{
+ "id": "02cd9d5d1d57",
+ "repo": "gerkoh/excalidraw-mac",
+ "number": 30,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-25T15:31:12Z",
+ "head_sha": "911b569957db7c51e9b094848229c3f60b519035",
+ "base_sha": "85559ec099ca28f3b49c0bbcba5911a8950e22d3",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150271937906,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 149777773515,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

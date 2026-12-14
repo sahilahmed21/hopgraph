@@ -1,0 +1,33 @@
+{
+ "id": "f2e48b1d34fe",
+ "repo": "MillCloud/wechat-token-server",
+ "number": 32,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-26T03:30:15Z",
+ "head_sha": "17bee2ce73ad4d61acb18beaeed048b9ea1691f1",
+ "base_sha": "b50b074680681ed6a590375610dc0127e69d1ee9",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 121383479760,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 121383282698,
+   "name": "sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

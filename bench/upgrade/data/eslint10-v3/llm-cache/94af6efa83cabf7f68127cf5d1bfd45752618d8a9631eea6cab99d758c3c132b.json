@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo uses @typescript-eslint/eslint-plugin and @typescript-eslint/parser v5.x, whose peer ranges only accept eslint ^6 || ^7 || ^8. Upgrading eslint to v10 will cause a peer dependency conflict. No lockfile change or engine pin suggests a different failure is more likely than Node/lock issues."}

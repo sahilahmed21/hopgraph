@@ -1,0 +1,89 @@
+{
+ "id": "085110397e6c",
+ "repo": "andrewaylett/downgrade-build",
+ "number": 401,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-10T10:50:04Z",
+ "head_sha": "6b4affe08fe5d8d810fea45404201deddaafc3d2",
+ "base_sha": "3c21d263e36ca5ca044706057dab05a74c69154a",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152107954114,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 152107582608,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152107582582,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  },
+  {
+   "id": 152107582027,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152107573721,
+   "name": "Build, lint, and test on Node 22.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152107573236,
+   "name": "Build, lint, and test on Node 20.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 152047155613,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152047154691,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152047147775,
+   "name": "Build, lint, and test on Node 20.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152047147258,
+   "name": "Build, lint, and test on Node 22.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "e6712eb0a171",
+ "repo": "BaronaGroup/health-checker",
+ "number": 61,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T14:47:24Z",
+ "head_sha": "e3bcf2eb7f1af99abe809bc6eb04a6b98444be24",
+ "base_sha": "3535df76f3a0cd861de87083e427f4f77364a10b",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

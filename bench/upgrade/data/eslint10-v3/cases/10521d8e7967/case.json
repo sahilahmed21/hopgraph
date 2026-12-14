@@ -1,0 +1,17 @@
+{
+ "id": "10521d8e7967",
+ "repo": "agsayyed/hb-ags-modules-template",
+ "number": 40,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-08T15:11:20Z",
+ "head_sha": "cc7ab10e21f5d6501150cc9238c7aacd3cc6f218",
+ "base_sha": "88b76f479f0a6d68db1e264dfc1f8c472163a864",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

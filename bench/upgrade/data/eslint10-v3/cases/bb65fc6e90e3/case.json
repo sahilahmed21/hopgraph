@@ -1,0 +1,75 @@
+{
+ "id": "bb65fc6e90e3",
+ "repo": "ecto0310/sit_graduation_checker",
+ "number": 452,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:41:26Z",
+ "head_sha": "574d009066e80710e765d44330b9b8be76a2f141",
+ "base_sha": "8623c2e54a951445d87440ca1ccd1ce613a11ddf",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150266163817,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 150266011702,
+   "name": "Format",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150266011464,
+   "name": "ESLint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150266011050,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 70759053587,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 70758815014,
+   "name": "ESLint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70758815009,
+   "name": "Format",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70758814968,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

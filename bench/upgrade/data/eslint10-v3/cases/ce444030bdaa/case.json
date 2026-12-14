@@ -1,0 +1,117 @@
+{
+ "id": "ce444030bdaa",
+ "repo": "finleyfamily/action-enforce-branch-name",
+ "number": 366,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:06:05Z",
+ "head_sha": "46ef7a5195b19ace234f4db47ba617d946c9cbf5",
+ "base_sha": "39218c90bee490c28f6e1ca40b8ad1b5a178b01d",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150257579703,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150257147331,
+   "name": "spellcheck / spellcheck",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150257146687,
+   "name": "TypeScript Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150257144143,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150257144127,
+   "name": "Check dist/",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150257143903,
+   "name": "Analyze (TypeScript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 148729002337,
+   "name": "Analyze (TypeScript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144143712091,
+   "name": "Analyze (TypeScript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143432025482,
+   "name": "release-drafter / release-drafter",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143432024875,
+   "name": "spellcheck / spellcheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143432024420,
+   "name": "TypeScript Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143432023443,
+   "name": "Check dist/",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143432023205,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 143432023193,
+   "name": "Analyze (TypeScript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

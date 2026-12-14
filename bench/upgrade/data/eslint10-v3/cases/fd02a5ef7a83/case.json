@@ -1,0 +1,62 @@
+{
+ "id": "fd02a5ef7a83",
+ "repo": "home-assistant/service-hub",
+ "number": 413,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-19T07:28:14Z",
+ "head_sha": "202e4f1a589560b0e0dbce0fe8a339f17a65fe96",
+ "base_sha": "bdfe2062a0239bdaa266d82d1fdf20d163cd8a51",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 129131282882,
+   "name": "Build container",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129130958992,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 129130958731,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 129129267407,
+   "name": "Build container",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129128927502,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129128927110,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

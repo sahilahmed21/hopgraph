@@ -1,0 +1,54 @@
+{
+ "id": "77f6a6c0a848",
+ "repo": "benbalter/copy-issue-link-bookmarklet",
+ "number": 40,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-30T22:59:57Z",
+ "head_sha": "e87a2955c382801923ee8d0e0a312962dc87a2d0",
+ "base_sha": "d1b3674a91a12fcc032375e95ebb7c89d067303e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 110144442876,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 110144358377,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110144358311,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110144263044,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110144260227,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

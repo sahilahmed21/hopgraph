@@ -1,0 +1,33 @@
+{
+ "id": "3d08d2f11901",
+ "repo": "mafiono/vuex-casino-ui",
+ "number": 13,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T07:08:55Z",
+ "head_sha": "290c871351a272f9c44102abb1b195d3e8f79ce2",
+ "base_sha": "9058ce3994cfdc20fff0c30b4a0d0146833ac4ed",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150705281243,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 150705259202,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": []
+}

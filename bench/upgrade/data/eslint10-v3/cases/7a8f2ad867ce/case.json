@@ -1,0 +1,26 @@
+{
+ "id": "7a8f2ad867ce",
+ "repo": "natura-cosmeticos/clio-nodejs-logger",
+ "number": 100,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T20:56:30Z",
+ "head_sha": "d3517674a652be87ab89b7ceb91525456146e1e8",
+ "base_sha": "da4d838b3a35dabbf37d9eef4b96d89fae9845a5",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150440809501,
+   "name": "Mergeable",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergeable"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "42c691111232",
+ "repo": "playglitch/southnode",
+ "number": 95,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T09:09:04Z",
+ "head_sha": "429ca1be0a5d2c36c1519201b3f6176f4158bf73",
+ "base_sha": "19d5f16f878c9bf96c53efbbb6de5ed23c5bb0f8",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 142328071065,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142328070483,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

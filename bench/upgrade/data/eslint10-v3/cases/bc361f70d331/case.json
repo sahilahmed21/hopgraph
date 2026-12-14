@@ -1,0 +1,54 @@
+{
+ "id": "bc361f70d331",
+ "repo": "IBM/secrets-manager-management-node-sdk",
+ "number": 62,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-05T06:00:52Z",
+ "head_sha": "50d6464ed62e2cf50e1f853db65251d355d1ccba",
+ "base_sha": "cfe786c3f81a54c052d035bbf2b9e1fd6a89d077",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151999050902,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151998518596,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151998476051,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151996859041,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151996857025,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

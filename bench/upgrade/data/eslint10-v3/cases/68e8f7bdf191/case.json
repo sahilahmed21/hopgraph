@@ -1,0 +1,18 @@
+{
+ "id": "68e8f7bdf191",
+ "repo": "jsuddsjr/scripture-protocol",
+ "number": 15,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:39:40Z",
+ "head_sha": "5c0a1f1a9be5ecdda87f587364ee4dd44acbf2ef",
+ "base_sha": "83df92dae6df491a68b1953986afc02e82dd4c53",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

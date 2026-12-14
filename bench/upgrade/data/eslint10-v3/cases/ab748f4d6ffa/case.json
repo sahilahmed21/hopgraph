@@ -1,0 +1,118 @@
+{
+ "id": "ab748f4d6ffa",
+ "repo": "michelescarlato/icin-rq1-cleanarchitecture-dependabot",
+ "number": 10,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-25T17:51:27Z",
+ "head_sha": "c5daa7dec4b8dff9bc10127889c8052c0fbcd288",
+ "base_sha": "1fc8784313c94c3d3c9774488ecd6e71b48f87fd",
+ "files": [
+  "src/Web/ClientApp-React/package-lock.json",
+  "src/Web/ClientApp-React/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150291113478,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150290245438,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150290245420,
+   "name": "Analyze",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151677986648,
+   "name": "Analyze",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552557192,
+   "name": "angular-sqlite",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552557116,
+   "name": "react-sqlserver",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552557099,
+   "name": "angular-postgresql",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552557049,
+   "name": "react-postgresql",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552556936,
+   "name": "angular-sqlserver",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552556935,
+   "name": "none-sqlserver",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552556860,
+   "name": "none-sqlite",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552556811,
+   "name": "none-postgresql",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552556463,
+   "name": "react-sqlite",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146552555860,
+   "name": "Analyze",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

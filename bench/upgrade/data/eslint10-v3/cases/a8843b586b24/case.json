@@ -1,0 +1,32 @@
+{
+ "id": "a8843b586b24",
+ "repo": "realbrodiwhite/Bloqz",
+ "number": 18,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-06T03:17:27Z",
+ "head_sha": "c571beda6d8b5be2735169a4e3c9114cd1f80e11",
+ "base_sha": "61a554bb33ffb4c07642e09f9d1dc12f51ba0d5a",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 101420331297,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 101420323829,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": []
+}

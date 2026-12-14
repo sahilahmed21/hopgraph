@@ -1,0 +1,17 @@
+{
+ "id": "15529d7f6d7f",
+ "repo": "lukasdotcom/funeral",
+ "number": 34,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T02:11:10Z",
+ "head_sha": "8a4618a7a48962cb1f3fc5749a692a548f5f1645",
+ "base_sha": "67378a11e3fc765813626b4c24809ab1e16de91a",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

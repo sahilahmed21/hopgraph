@@ -1,0 +1,18 @@
+{
+ "id": "84463c5bb03d",
+ "repo": "ImmoweltGroup/eslint-config-immowelt-vuejs",
+ "number": 143,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-28T23:52:06Z",
+ "head_sha": "2ba12ffbf19dea1bb61a4860fd91eacdf5438c9d",
+ "base_sha": "7d5a13f977b9b4db20cd82d5fe19a89465c780d2",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

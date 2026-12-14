@@ -1,0 +1,55 @@
+{
+ "id": "e17fae125bb7",
+ "repo": "damingerdai/hoteler-web",
+ "number": 1536,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-21T05:01:09Z",
+ "head_sha": "b9357b6cc95fdf68b4eca3c43bad7c289963a685",
+ "base_sha": "907e0d0e3b85dee5e3b813c0bf650c85c6e176db",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150388956325,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 150388947742,
+   "name": "build-docker",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150388761866,
+   "name": "build (26.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150022517126,
+   "name": "build-docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150021923369,
+   "name": "build (26.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

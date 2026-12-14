@@ -1,0 +1,26 @@
+{
+ "id": "46a805ffa8f3",
+ "repo": "kmilogp/tools",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-09T01:58:18Z",
+ "head_sha": "5c23b15fb3c18bee2dccf58769e55a1401901c4d",
+ "base_sha": "06cdc6bba592f33cf121581e2c01f113f0e21497",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150899099952,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

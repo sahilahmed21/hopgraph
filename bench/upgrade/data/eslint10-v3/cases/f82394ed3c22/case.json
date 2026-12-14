@@ -1,0 +1,25 @@
+{
+ "id": "f82394ed3c22",
+ "repo": "pesto-students/safar-saathi-fe-n13-delta-2",
+ "number": 58,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-14T19:59:58Z",
+ "head_sha": "5a39226a00038f800bfb180c3b0886dde2cbb161",
+ "base_sha": "88a11ff3a477aaecc4b08da572546eef3be686e8",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150367187780,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "10d26e5ed26d",
+ "repo": "WhyAydan/vue-highlightjs",
+ "number": 8,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T07:34:34Z",
+ "head_sha": "56d08ccc1cc6c109194550ed2dd94272bb3f3ebf",
+ "base_sha": "529d5544c3961cd25d2fa731117d4a5e4d4b96bd",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

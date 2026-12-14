@@ -1,0 +1,25 @@
+{
+ "id": "e4a68cfb7ed1",
+ "repo": "bennett0/dftc",
+ "number": 9,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-15T13:10:15Z",
+ "head_sha": "b29ef95a46eceae1ca7e26b0d429c4405ae9c042",
+ "base_sha": "0fe1f3f6184ae6ce80a448028f58403fec8928ed",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150791307890,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

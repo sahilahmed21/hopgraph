@@ -1,0 +1,47 @@
+{
+ "id": "8db063b636a5",
+ "repo": "flaan4me/bolt",
+ "number": 7,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-01-19T00:02:27Z",
+ "head_sha": "7d7b90794f51fcad0125a8f2c5f527735e9c6d1d",
+ "base_sha": "45d177ee4f54d8fa123e334afc2b62f2c966f418",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152067964001,
+   "name": "Workers Builds: bolt",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 152067928933,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 152067830403,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 77665444970,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ]
+}

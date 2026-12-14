@@ -1,0 +1,194 @@
+{
+ "id": "d49c598e6d3e",
+ "repo": "mairie360/lib-components",
+ "number": 283,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-02T10:35:36Z",
+ "head_sha": "9aea887eb44dfac09cdd88342c72b8a24c77e782",
+ "base_sha": "faa5563c8d1863dcaa4df18dfbb8a32eaf787db0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 107029291493,
+   "name": "CICD / Package Publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029291363,
+   "name": "CICD / Storybook Chain",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029291186,
+   "name": "CICD / Security & Quality Checks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029291004,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029290629,
+   "name": "CICD / Run Tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029290510,
+   "name": "CICD / Lint code",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029290046,
+   "name": "CICD / Build library",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029288754,
+   "name": "CICD / Storybook Chain",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029288546,
+   "name": "CICD / Package Publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029288065,
+   "name": "CICD / Security & Quality Checks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029287937,
+   "name": "CICD / Run Tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029287930,
+   "name": "CICD / Build library",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029287795,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029287671,
+   "name": "CICD / Lint code",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029241252,
+   "name": "CICD / Install & Security Audit",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029237079,
+   "name": "auto-approve",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107029231598,
+   "name": "CICD / Install & Security Audit",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 106852353758,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 106851819676,
+   "name": "CICD / Storybook Chain",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106851819382,
+   "name": "CICD / Package Publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106851672115,
+   "name": "CICD / Security & Quality Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106851393213,
+   "name": "CICD / Run Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106851163297,
+   "name": "CICD / Lint code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106851163110,
+   "name": "CICD / Build library",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106850955716,
+   "name": "CICD / Install & Security Audit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

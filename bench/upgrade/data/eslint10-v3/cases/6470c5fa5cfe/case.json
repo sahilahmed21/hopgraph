@@ -1,0 +1,145 @@
+{
+ "id": "6470c5fa5cfe",
+ "repo": "polydoc-tech/directus-extension-polydoc",
+ "number": 11,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-12T02:26:03Z",
+ "head_sha": "6730bcddba25587795856355038688ff0ff080df",
+ "base_sha": "e98adfc78d08bd65ac448b9497d6773a1073a64e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148600033901,
+   "name": "ci-ok",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599831965,
+   "name": "guard / no-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599830417,
+   "name": "guard / dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599830275,
+   "name": "guard / workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599830080,
+   "name": "guard / lockfile-age",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599830034,
+   "name": "guard / content",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599830004,
+   "name": "test (26)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599829967,
+   "name": "guard / secrets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148599829313,
+   "name": "test (20)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 147223646624,
+   "name": "ci-ok",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223122096,
+   "name": "guard / dependencies",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223122041,
+   "name": "guard / lockfile-age",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223121994,
+   "name": "guard / no-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223120344,
+   "name": "guard / workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223120273,
+   "name": "guard / content",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223120272,
+   "name": "guard / secrets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223120137,
+   "name": "test (26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147223119738,
+   "name": "test (20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

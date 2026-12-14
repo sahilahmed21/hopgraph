@@ -1,0 +1,69 @@
+{
+ "id": "fa5b2f1c2ab3",
+ "repo": "hideokamoto/lambda-edge-controller",
+ "number": 51,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-29T17:20:53Z",
+ "head_sha": "246cc9367d1f3e000ba49af6abeb12c1dc2003f9",
+ "base_sha": "5695ad9cfb24742f0517107e795ef4b080b145b0",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 141535985409,
+   "name": "validate-package - 4cfe278d",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "circleci-checks"
+  },
+  {
+   "id": 141535981660,
+   "name": "validate - ab6bbeb7",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "circleci-checks"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 141535831263,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141535831241,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141535794817,
+   "name": "ci-cd - d4af116b",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "circleci-checks"
+  },
+  {
+   "id": 141535794339,
+   "name": "validate - ab6bbeb7",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "circleci-checks"
+  },
+  {
+   "id": 141535793120,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "d40cad3075fe",
+ "repo": "seongilp/clickpower",
+ "number": 13,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-20T07:27:51Z",
+ "head_sha": "5162740ed6e38bd2a0f7e4a4ad5ca41c43e47533",
+ "base_sha": "825598360395daceb0809186d7d8839fc4c695ec",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150910497516,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 150909886598,
+   "name": "NShiftKey - Ignored list",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150909884284,
+   "name": "NShiftKey - Dockerfile & IaC misconfiguration",
+   "status": "completed",
+   "conclusion": "action_required",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150909881940,
+   "name": "NShiftKey - sonarqube - bug",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150909879551,
+   "name": "NShiftKey - sonarqube - code smell",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150909877289,
+   "name": "NShiftKey - sensitive data leakage check",
+   "status": "completed",
+   "conclusion": "action_required",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150909876794,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150909875290,
+   "name": "NShiftKey - open source vulnerability check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150909875073,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 150909873083,
+   "name": "NShiftKey - code security check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 135925472317,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

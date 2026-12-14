@@ -1,0 +1,18 @@
+{
+ "id": "d2f63799a1f2",
+ "repo": "Goryuchnick/UTMka-official-service",
+ "number": 8,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-02T07:05:16Z",
+ "head_sha": "14d85c498c68a7298c70789a355e00d4859b4609",
+ "base_sha": "0946d5d672bb42dbd8e30204cd2be15851437944",
+ "files": [
+  "apps/web/package.json",
+  "package-lock.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

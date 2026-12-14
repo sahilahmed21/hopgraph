@@ -1,0 +1,33 @@
+{
+ "id": "7370e823a33d",
+ "repo": "HeRoMo/ecs-github-actions-runner",
+ "number": 1254,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T02:02:15Z",
+ "head_sha": "f49a6690d2c32be82a06cd35ca56b03ecfded6c9",
+ "base_sha": "fe7a6af18f37f3c2320c79864787d821c305ead4",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150391881865,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150391881667,
+   "name": "eslint_npm",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

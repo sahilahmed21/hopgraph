@@ -1,0 +1,62 @@
+{
+ "id": "48202bdab0c9",
+ "repo": "Ulzuhan/signdrop",
+ "number": 12,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-05T01:56:33Z",
+ "head_sha": "1349012d9de632474855de615d1ac31a8e9c937b",
+ "base_sha": "ba77d227d314e63d3821b17418edc5acccbc91c5",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151147217307,
+   "name": "Container build (no publication)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151147217070,
+   "name": "checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151147215934,
+   "name": "Container build (no publication)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151147215708,
+   "name": "checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151147203238,
+   "name": "Container build (no publication)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151147203001,
+   "name": "checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

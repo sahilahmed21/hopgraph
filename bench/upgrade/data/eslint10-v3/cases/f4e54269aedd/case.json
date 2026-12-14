@@ -1,0 +1,75 @@
+{
+ "id": "f4e54269aedd",
+ "repo": "seongilp/kiki.unflix.tv",
+ "number": 10,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-19T12:39:19Z",
+ "head_sha": "13f071c0e268dd9910b3cffae2bc6c7d6e4eac2f",
+ "base_sha": "c45a69d26181043bf80a08b392cdc8480e8c34d9",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 151384457302,
+   "name": "NShiftKey - Ignored list",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 151384454567,
+   "name": "NShiftKey - Dockerfile & IaC misconfiguration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 151384451590,
+   "name": "NShiftKey - sonarqube - bug",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 151384448620,
+   "name": "NShiftKey - sonarqube - code smell",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 151384445782,
+   "name": "NShiftKey - sensitive data leakage check",
+   "status": "completed",
+   "conclusion": "action_required",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 151384442415,
+   "name": "NShiftKey - open source vulnerability check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 151384438890,
+   "name": "NShiftKey - code security check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 151384438412,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

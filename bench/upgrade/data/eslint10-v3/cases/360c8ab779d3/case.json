@@ -1,0 +1,25 @@
+{
+ "id": "360c8ab779d3",
+ "repo": "BGP-Jakob/renovate-demo-app",
+ "number": 13,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-17T13:11:15Z",
+ "head_sha": "0a9f71802450df93d17cc5280162efeb637dacac",
+ "base_sha": "01882e9344ca2d34619efccb1de74488608d33b9",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152056725697,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

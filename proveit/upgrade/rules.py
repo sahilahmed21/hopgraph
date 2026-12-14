@@ -10,7 +10,7 @@ from .semver import parse, satisfies
 
 @dataclass(frozen=True)
 class Finding:
-    rule: str            # R1 phantom | R2 engines | R3 peers
+    rule: str            # R1 phantom | R2 engines | R3 peers | R6 stale lock
     klass: str           # failure class the rule predicts: MISSING_MODULE | ENGINE | PEER
     subject: str
     detail: str
@@ -46,7 +46,7 @@ def r1_phantom(g: Graph, pkg: str) -> list[Finding]:
 
 def new_version(g: Graph, pkg: str) -> str | None:
     after, before = g.resolved("head").get(pkg, set()), g.resolved("base").get(pkg, set())
-    new = sorted(after - before, key=lambda v: parse(v) or ())
+    new = sorted(after - before, key=parse)
     return new[-1] if new else None
 
 
@@ -64,6 +64,8 @@ def r2_engines(g: Graph, pkg: str, ver: str) -> list[Finding]:
 
 def r3_peers(g: Graph, pkg: str, ver: str) -> list[Finding]:
     """A package resolved at head peer-requires `pkg` in a range that excludes the new version but included the old one."""
+    if not g.peer_fatal():
+        return []  # pnpm/yarn/legacy-peer-deps only warn on an unsatisfied peer
     out = []
     olds = g.resolved("base").get(pkg, set())
     for name, vers in sorted(g.resolved("head").items()):
@@ -83,11 +85,18 @@ def r3_peers(g: Graph, pkg: str, ver: str) -> list[Finding]:
     return out
 
 
+def r6_stale_lock(g: Graph, pkg: str) -> list[Finding]:
+    if not g.lock_stale():
+        return []
+    return [Finding("R6", "LOCKFILE", pkg, f"PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+                    ("file:package.json", "CHANGED", "package:" + pkg, "lockfile unchanged", "install frozen"))]
+
+
 def evaluate(g: Graph, pkg: str, *, readable: bool = True) -> Verdict:
     if not readable:
         return Verdict("cannot_determine", reason="head lockfile or manifests unreadable")
     ver = new_version(g, pkg)
     if ver is None:
         return Verdict("cannot_determine", reason=f"{pkg} does not resolve to a new version at head")
-    fs = r1_phantom(g, pkg) + r2_engines(g, pkg, ver) + r3_peers(g, pkg, ver)
+    fs = r1_phantom(g, pkg) + r2_engines(g, pkg, ver) + r3_peers(g, pkg, ver) + r6_stale_lock(g, pkg)
     return Verdict("breaks" if fs else "no_finding", tuple(fs))

@@ -1,0 +1,33 @@
+{
+ "id": "eee4b591e6b3",
+ "repo": "neontribe/UK-Charity-Camp",
+ "number": 173,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-19T13:55:29Z",
+ "head_sha": "c99061dd89feae3af3722589b92f164eb7bee71a",
+ "base_sha": "96767860927a20b1c4bdcc7bb4c263c0d15fc621",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150621448658,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 150621184766,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

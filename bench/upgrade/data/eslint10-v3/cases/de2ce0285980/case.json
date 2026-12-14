@@ -1,0 +1,243 @@
+{
+ "id": "de2ce0285980",
+ "repo": "mairie360/Files_Web_Service",
+ "number": 13,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-21T12:25:19Z",
+ "head_sha": "82574a61e262826fe41e7be44c0360ec8f7e54cd",
+ "base_sha": "8ccc062381ffb0db527c14ac19aa4dedde6e8334",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 107028745435,
+   "name": "CICD / release-prod",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028745303,
+   "name": "CICD / release-staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028745068,
+   "name": "CICD / Dynamic Security Tests (OWASP ZAP)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028744960,
+   "name": "CICD / Isolated Performance Tests (k6)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028744807,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028744543,
+   "name": "CICD / release-dev",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028744509,
+   "name": "CICD / Unit Tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028743977,
+   "name": "CICD / Build Check (Next.js)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028743438,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028743326,
+   "name": "CICD / Lint Code",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028736885,
+   "name": "CICD / release-prod",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028736776,
+   "name": "CICD / release-staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028736488,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028736258,
+   "name": "CICD / Dynamic Security Tests (OWASP ZAP)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028736102,
+   "name": "CICD / Isolated Performance Tests (k6)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028735954,
+   "name": "CICD / release-dev",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028735015,
+   "name": "CICD / Build Check (Next.js)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028734963,
+   "name": "CICD / Unit Tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028734628,
+   "name": "CICD / Lint Code",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028734314,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028690828,
+   "name": "CICD / Install Dependencies",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028688802,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028684917,
+   "name": "auto-approve",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028680147,
+   "name": "CICD / Install Dependencies",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107028678695,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 106895201868,
+   "name": "CICD / release-dev",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 106895041248,
+   "name": "CICD / Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106894618289,
+   "name": "CICD / Build Check (Next.js)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106894450215,
+   "name": "CICD / Lint Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106894450199,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106894300522,
+   "name": "CICD / Install Dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106894295480,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

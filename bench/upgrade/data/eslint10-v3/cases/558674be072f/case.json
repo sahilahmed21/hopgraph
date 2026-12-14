@@ -1,0 +1,124 @@
+{
+ "id": "558674be072f",
+ "repo": "gjbkz/hexo-deployer-aws-s3",
+ "number": 392,
+ "title": "deps(renovate): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-25T16:24:32Z",
+ "head_sha": "a24cc82eeddd5e9a9ad533db2f5332c69bb3fc99",
+ "base_sha": "33f162185cb886e8613ae07087757fceaa269106",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 131811653701,
+   "name": "Test (windows-latest, 22.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131811653567,
+   "name": "Test (ubuntu-latest, 24.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131811653554,
+   "name": "Test (ubuntu-latest, 22.x, 8.1.2)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131811653510,
+   "name": "Test (macos-latest, 22.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131811653495,
+   "name": "Test (ubuntu-latest, 24.x, 8.1.2)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131811653316,
+   "name": "Test (ubuntu-latest, 22.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131811653081,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 131791648223,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131791588763,
+   "name": "Test (ubuntu-latest, 22.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131791588645,
+   "name": "Test (windows-latest, 22.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131791588623,
+   "name": "Test (ubuntu-latest, 24.x, 8.1.2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131791588414,
+   "name": "Test (ubuntu-latest, 22.x, 8.1.2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131791588384,
+   "name": "Test (ubuntu-latest, 24.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131791588349,
+   "name": "Test (macos-latest, 22.x, 6.3.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131791588011,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

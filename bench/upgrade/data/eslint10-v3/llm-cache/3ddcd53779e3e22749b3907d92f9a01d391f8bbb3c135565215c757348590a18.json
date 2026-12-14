@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts show @types/node 18.17.11 and no Node engine pin/CI hint of a newer runtime, so CI is likely still running on an unsupported Node version and fail before linting."}

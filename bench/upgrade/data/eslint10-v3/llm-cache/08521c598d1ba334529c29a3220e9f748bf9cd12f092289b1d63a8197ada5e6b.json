@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo\u2019s Node engine is declared as >=20, but ESLint v10 drops support for Node <20.19 and requires at least v20.19.0. That makes CI likely fail in environments pinned to an older 20.x runtime. No lockfile or package peer issues are shown."}

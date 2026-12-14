@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo\u2019s direct devDependency @commencis/eslint-config@3.8.0 declares peerDependencies eslint: ^9.39, but the PR bumps eslint to 10.14.0. That is a peer range mismatch and is the most likely CI failure, especially under frozen install/lint/test execution."}

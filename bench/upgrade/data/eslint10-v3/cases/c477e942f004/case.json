@@ -1,0 +1,26 @@
+{
+ "id": "c477e942f004",
+ "repo": "maximilianknuerr/interview-task",
+ "number": 37,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-06T16:00:48Z",
+ "head_sha": "42e780fd6ee184d22886ca91af91b94effc10593",
+ "base_sha": "fd3d63fda5d6bb26eb9fe0da2f87affe9ee0bc25",
+ "files": [
+  "client/package-lock.json",
+  "client/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150751661414,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

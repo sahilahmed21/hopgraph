@@ -1,0 +1,48 @@
+{
+ "id": "ea8370d3ff18",
+ "repo": "danielnixon/link-fixer",
+ "number": 514,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-26T17:47:20Z",
+ "head_sha": "c7e727a95b86498163ce9f06ca991f9d822e0ad0",
+ "base_sha": "0153cbff4195028e1a385e00aa3c8b0f387965cd",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 148697149070,
+   "name": "Codacy Static Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codacy-production"
+  },
+  {
+   "id": 148696465975,
+   "name": "build (18.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 148696465099,
+   "name": "build (16.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 78394105260,
+   "name": "Codacy Static Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codacy-production"
+  }
+ ]
+}

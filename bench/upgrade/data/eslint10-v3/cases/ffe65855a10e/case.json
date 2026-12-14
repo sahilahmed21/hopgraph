@@ -1,0 +1,18 @@
+{
+ "id": "ffe65855a10e",
+ "repo": "Robot-Inventor/ORIZIN-Agent-HTML",
+ "number": 309,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T20:55:21Z",
+ "head_sha": "c3bf432adfe8444ce1fb307220dc9840fd4dd049",
+ "base_sha": "5445f89f987af7b901ac4fbd787475e6f57c6f49",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

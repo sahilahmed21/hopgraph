@@ -1,0 +1,17 @@
+{
+ "id": "d95bf5abb238",
+ "repo": "Munter/netlify-plugin-subfont",
+ "number": 177,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:39:52Z",
+ "head_sha": "d26fd7f16756583f2b5c6da79d2ae16e93dfd2f4",
+ "base_sha": "66e1f2f98c99ac1a88dfb9d1c828db6cf3c06e62",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

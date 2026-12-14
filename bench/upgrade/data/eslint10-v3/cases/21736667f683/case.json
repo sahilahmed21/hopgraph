@@ -1,0 +1,17 @@
+{
+ "id": "21736667f683",
+ "repo": "py7hon/Maownime",
+ "number": 49,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T07:41:24Z",
+ "head_sha": "d53dc231cfc15db3e8f97f2504fd5e419275e4da",
+ "base_sha": "b80a9869489c6b38a6c69b5ccaa07c361245beb6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

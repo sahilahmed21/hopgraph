@@ -1,0 +1,17 @@
+{
+ "id": "7bbde459dab2",
+ "repo": "LainezDyer/ci-simple-next-app",
+ "number": 8,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-01-30T11:31:50Z",
+ "head_sha": "915332db88bd013c7d3fe108fe340c3a30857825",
+ "base_sha": "c607ec9e2143a550f83dc84a072fe38e6581f3b7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

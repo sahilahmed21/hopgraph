@@ -1,0 +1,40 @@
+{
+ "id": "d1e51113b9df",
+ "repo": "sanity-io/concurrent-styled-components",
+ "number": 35,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-01T02:39:40Z",
+ "head_sha": "ec4e84be653e27d3cb1f2efc61a29b07b4c3ad70",
+ "base_sha": "383801458a04d435493153a7ad8fb550f218bf9e",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150917911772,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 150917844863,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 150917826761,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": []
+}

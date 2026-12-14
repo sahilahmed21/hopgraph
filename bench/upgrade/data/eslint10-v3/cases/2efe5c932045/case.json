@@ -1,0 +1,18 @@
+{
+ "id": "2efe5c932045",
+ "repo": "dnldsht/kindle-digest",
+ "number": 8,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-21T17:54:19Z",
+ "head_sha": "ea0e43b434a4f7ab12eec9f845565df4cd342b76",
+ "base_sha": "cb068ae8599a433454668d21c6f3d76dfc336634",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,455 @@
+{
+ "id": "ba67be8f4080",
+ "repo": "Platypuschan/ns8-organizr-reworked",
+ "number": 40,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-08T23:45:04Z",
+ "head_sha": "e1491abc9ace208609083c8b578ae9e052b78976",
+ "base_sha": "1aa3917a4897f07a607e20e3840262d730a29b33",
+ "files": [
+  "CATALOG_VERSION",
+  "ui/package.json",
+  "ui/yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 128911493496,
+   "name": "NS8 (rocky9, install) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128910486333,
+   "name": "NS8 (rocky9, update) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128909884446,
+   "name": "NS8 (debian13, install) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128909195980,
+   "name": "NS8 (debian13, update) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907379471,
+   "name": "trivy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907378122,
+   "name": "NS8 (rocky9, update) / update rocky9",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907378095,
+   "name": "NS8 (debian13, update) / update debian13",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907378064,
+   "name": "NS8 (debian13, install) / install debian13",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907378039,
+   "name": "NS8 (rocky9, install) / install rocky9",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907196354,
+   "name": "module / Get module info",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906807014,
+   "name": "publish-images / Publish module images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906547363,
+   "name": "UI lint and build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906547130,
+   "name": "Static checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906546431,
+   "name": "Renovate policy checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906531497,
+   "name": "existing-tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906531340,
+   "name": "Organizr runtime image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906530407,
+   "name": "Static checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906530241,
+   "name": "UI lint and build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906530128,
+   "name": "Renovate policy checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 129059937254,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128915788743,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128914771753,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128913753232,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128913705011,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128913277402,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128912982692,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128912634456,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128911953255,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128911508052,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128911146036,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128910101756,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128909928884,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128909915627,
+   "name": "NS8 (rocky9, install) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128909275699,
+   "name": "NS8 (rocky9, update) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128909025496,
+   "name": "NS8 (debian13, install) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128908223147,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128908034101,
+   "name": "NS8 (debian13, update) / screenshots",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907923113,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907790214,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907677288,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907169953,
+   "name": "Delete stale ghcr.io images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128907076382,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906936538,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906679512,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906598811,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525705,
+   "name": "NS8 (debian13, update) / update debian13",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525680,
+   "name": "NS8 (rocky9, update) / update rocky9",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525659,
+   "name": "NS8 (rocky9, install) / install rocky9",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525641,
+   "name": "NS8 (debian13, install) / install debian13",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525546,
+   "name": "trivy / Scan module UI and imageroot (ui, ./ui, true)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525528,
+   "name": "trivy / Scan images (ghcr.io/platypuschan/organizr-runtime:26aa6e3f6ceb)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525523,
+   "name": "trivy / Scan images (ghcr.io/platypuschan/organizr-reworked:latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906525476,
+   "name": "trivy / Scan module UI and imageroot (imageroot, ./imageroot, true)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906443917,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906438449,
+   "name": "module / Get module info",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906408262,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906265616,
+   "name": "publish-images / Publish module images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906228219,
+   "name": "Organizr runtime image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906228103,
+   "name": "existing-tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906226466,
+   "name": "Static checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906226177,
+   "name": "UI lint and build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128906225528,
+   "name": "Renovate policy checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "e11aef79f464",
+ "repo": "felixholfelder/bv-kasse",
+ "number": 16,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-11T11:27:59Z",
+ "head_sha": "97e9fbd7c36ef692929e3eb25723c0757112d509",
+ "base_sha": "7881c143150e551500951de8769e15f24662b033",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150734622047,
+   "name": "deploy-on-prem",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734621954,
+   "name": "Build & Upload Pages Artifact",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734621862,
+   "name": "Deploy to GitHub Pages",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734621285,
+   "name": "Build & Push Docker Image",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734589697,
+   "name": "Deploy to GitHub Pages",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734589200,
+   "name": "deploy-on-prem",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734588863,
+   "name": "Build & Upload Pages Artifact",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734588593,
+   "name": "Build & Push Docker Image",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734552214,
+   "name": "qualitygate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150734534203,
+   "name": "qualitygate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 120479937590,
+   "name": "deploy-on-prem",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120479868506,
+   "name": "Deploy to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120479676497,
+   "name": "Build & Push Docker Image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120479676362,
+   "name": "Build & Upload Pages Artifact",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120479549441,
+   "name": "qualitygate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

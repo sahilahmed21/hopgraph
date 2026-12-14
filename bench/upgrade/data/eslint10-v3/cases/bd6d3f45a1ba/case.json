@@ -1,0 +1,18 @@
+{
+ "id": "bd6d3f45a1ba",
+ "repo": "CallSignRishav/nextjs-starter-monolithic",
+ "number": 15,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T06:42:55Z",
+ "head_sha": "7d0052fcb9ad5affa6491ae1c733831a3cfe8273",
+ "base_sha": "159be27e19e787d3f20e2b6edafb8fe02a350cd7",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

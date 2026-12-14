@@ -1,0 +1,32 @@
+{
+ "id": "69887e27cc09",
+ "repo": "meydeey/git-training-lab",
+ "number": 10,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-10T04:12:47Z",
+ "head_sha": "f3d46271ae2da94c9eed004143cc85d7ecc8bbc6",
+ "base_sha": "543a85931cfe8c7811627fdba720868cb7549c06",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 67066074771,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 67066058371,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

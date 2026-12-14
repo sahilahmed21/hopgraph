@@ -1,0 +1,91 @@
+{
+ "id": "08d068900460",
+ "repo": "mitodl/ol-notebook-extensions",
+ "number": 32,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T06:25:33Z",
+ "head_sha": "50ae05da405c7934df6a99187559a0896779b1d1",
+ "base_sha": "59970a2db662eb53f2020e2c6a83c58dfe908bf2",
+ "files": [
+  "ol-jupyter-authoring/package.json",
+  "ol-themed-jupyter/package.json",
+  "ol-themed-jupyter/yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 152103911694,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 152103578505,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 152103557781,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152103557249,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150186232944,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150186232206,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145251475607,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145251475191,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143714279504,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143714278736,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

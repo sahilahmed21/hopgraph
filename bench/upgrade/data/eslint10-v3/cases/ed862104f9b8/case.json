@@ -1,0 +1,33 @@
+{
+ "id": "ed862104f9b8",
+ "repo": "morewings/ts-global-state-next",
+ "number": 99,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-01T01:51:50Z",
+ "head_sha": "f1cb8445d339f2f61c3e2391385b99c3cc338e20",
+ "base_sha": "0d1f939bbcbb46bf7da4f8c2387d5adeb10dc025",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150324366182,
+   "name": "lint-test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150324361311,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

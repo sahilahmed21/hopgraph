@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo runs on Node 22, but the migrated ESLint v10 requires Node >=22.13.0 (or >=20.19.0 / >=24). The pinned Node version does not meet the new engine floor, so CI is likely to fail on install/runtime."}

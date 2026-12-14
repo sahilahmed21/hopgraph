@@ -1,0 +1,41 @@
+{
+ "id": "b8e4906ebf0d",
+ "repo": "rajadilipkolli/springboot-kubernetes-youtube-series",
+ "number": 164,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-27T05:40:56Z",
+ "head_sha": "204a4bc993e7693d0a4dc2165c24f6074484b510",
+ "base_sha": "c4102fc851f9ee6ee2ad1655f234947c11f47322",
+ "files": [
+  "bookmarker-ui-nextjs/package.json",
+  "bookmarker-ui-nextjs/yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150417172904,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 150416372592,
+   "name": "Build bookmarker-ui",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 129724167026,
+   "name": "Build bookmarker-api",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

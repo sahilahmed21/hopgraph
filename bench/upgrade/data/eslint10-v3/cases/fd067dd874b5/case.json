@@ -1,0 +1,97 @@
+{
+ "id": "fd067dd874b5",
+ "repo": "Fchery87/glorypicks",
+ "number": 18,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-12T16:17:12Z",
+ "head_sha": "bb76b90861f5450805ad9fbc10d25c4f91516037",
+ "base_sha": "5124b28f446cb79f71ed99cd20c66bddb0917405",
+ "files": [
+  "frontend/package.json",
+  "frontend/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150816301922,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150816125244,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150816125236,
+   "name": "analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150816125072,
+   "name": "analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150816124988,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150815775994,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150815775701,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150815700190,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150815699980,
+   "name": "analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150815699799,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150815699681,
+   "name": "analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

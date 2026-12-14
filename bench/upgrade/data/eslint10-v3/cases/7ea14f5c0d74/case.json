@@ -1,0 +1,40 @@
+{
+ "id": "7ea14f5c0d74",
+ "repo": "Dave8725/human",
+ "number": 7,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-13T09:41:21Z",
+ "head_sha": "cf307b9ad7d06fabb5e112cf4818d032ddaafdbc",
+ "base_sha": "c0f0cbada814195dcd5dc7e20612b964c24668f7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150758511636,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150757846296,
+   "name": "Analyze (CodeQL v4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 71055350205,
+   "name": "Analyze (CodeQL v4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "600713ee418a",
+ "repo": "fencyai/fency-react-examples",
+ "number": 8,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-04T16:48:00Z",
+ "head_sha": "533674985d3450a61f732699a53384bcd408f462",
+ "base_sha": "42cbdaf93378dd98494ad3cb1f9f74b2fe4484d8",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 111482767261,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

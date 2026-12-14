@@ -1,0 +1,32 @@
+{
+ "id": "a71ee8c1b7e1",
+ "repo": "bryanjtc/text-extraction-app",
+ "number": 516,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-01T03:19:08Z",
+ "head_sha": "685a5efe07bbf8bdc1e093be6f48d06bad79f80d",
+ "base_sha": "576a1f85fa4457f465284137070dcf1465214fde",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150291169341,
+   "name": "automerge",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150291041605,
+   "name": "build_and_preview",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

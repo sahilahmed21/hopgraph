@@ -1,0 +1,26 @@
+{
+ "id": "90c989a30cd1",
+ "repo": "sarvex/violet-visual",
+ "number": 54,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:08:47Z",
+ "head_sha": "4f0fc92d52944b7e0175d3028a83011234c6e530",
+ "base_sha": "b3f52927ae020d33d16af4dec60eda89fd04fbe6",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150295782139,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "sourcery-ai"
+  }
+ ],
+ "base_checks": []
+}

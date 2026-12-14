@@ -11,15 +11,61 @@ from __future__ import annotations
 from typing import Protocol
 
 from . import facts
+from .semver import parse, satisfies
 
 
-def rows(snap: dict, registry: dict[str, dict]) -> list[tuple]:
+def infer_head(snap: dict, registry: dict[str, dict], pkg: str) -> dict[str, list[str]] | None:
+    """When the PR changes no lockfile, CI installs fresh: pkg resolves to the newest stable version its head manifest range allows;
+    everything else stays as in the base lock. Returns the head resolved map, or None if it cannot be inferred."""
+    ranges = [m[k][pkg] for m in snap["head"]["manifests"] for k in ("deps", "dev", "peer", "optional") if pkg in m[k]]
+    if not ranges:
+        return None
+    best = None
+    for v in registry.get(pkg, {}):
+        if "-" in v or "+" in v:
+            continue
+        try:
+            if all(satisfies(v, r) for r in ranges) and (best is None or parse(v) > parse(best)):
+                best = v
+        except ValueError:
+            continue
+    if best is None:
+        return None
+    res: dict[str, set] = {}
+    for lk in snap["base"]["locks"].values():
+        for k, vs in lk["resolved"].items():
+            res.setdefault(k, set()).update(vs)
+    res[pkg] = {best}
+    return {k: sorted(v) for k, v in res.items()}
+
+
+def peer_fatal(snap: dict) -> bool:
+    """Does an unsatisfied peer range stop the install? npm: yes unless legacy-peer-deps. pnpm and yarn: only if configured strict."""
+    rc = snap["base"].get("npmrc", {})
+    if snap["base"].get("ci_peer_flag"):
+        return False
+    locks = snap["head"]["locks"] or snap["base"]["locks"]
+    kind = next(iter(locks.values()), {}).get("kind")
+    if kind == "npm":
+        return rc.get("legacy-peer-deps") != "true"
+    return rc.get("strict-peer-dependencies") == "true" or rc.get("strict-peer-deps") == "true"
+
+
+def lock_stale(snap: dict) -> bool:
+    """The PR edits manifests but not the lockfile, and install runs frozen (pnpm freezes by default under CI), so install rejects it."""
+    if snap["head"]["locks"] or not snap["head"]["manifests"]:
+        return False
+    kind = next(iter(snap["base"]["locks"].values()), {}).get("kind")
+    return kind == "pnpm" or bool(snap["base"].get("ci_frozen"))
+
+
+def rows(snap: dict, registry: dict[str, dict], pkg: str | None = None) -> list[tuple]:
     """Flatten a Snapshot plus registry data into (relation, subject, object, attrs) rows. Pure and deterministic.
     `registry` maps package -> {version: {peer, engines, deps, bin}}; only packages that are resolved are used."""
     out: list[tuple] = []
     base, head = snap["base"], snap["head"]
-    for f, pkg in base["imports"]:
-        out.append(("IMPORTS", f, pkg, {}))
+    for f, imported in base["imports"]:
+        out.append(("IMPORTS", f, imported, {}))
     for side, manifests, locks in (("base", base["manifests"], base["locks"]),
                                    ("head", head["manifests"] or base["manifests"], head["locks"] or base["locks"])):
         for n in sorted(facts.declared(manifests)):
@@ -28,9 +74,14 @@ def rows(snap: dict, registry: dict[str, dict]) -> list[tuple]:
         for lk in locks.values():
             for k, vs in lk["resolved"].items():
                 merged.setdefault(k, set()).update(vs)
+        if side == "head" and not head["locks"] and pkg:
+            inf = infer_head(snap, registry, pkg)
+            merged = {k: set(v) for k, v in (inf or {}).items()}
         for k in sorted(merged):
             for v in sorted(merged[k]):
                 out.append(("RESOLVES_TO", side, f"{k}@{v}", {}))
+    out.append(("LOCK_STALE", "yes" if lock_stale(snap) else "no", "", {}))
+    out.append(("PEER_POLICY", "fatal" if peer_fatal(snap) else "warn", "", {}))
     for v, node in sorted(base["pins"].items()):
         out.append(("PINS_RUNTIME", v, node, {}))
     seen = {o for r, _, o, _ in out if r == "RESOLVES_TO"}
@@ -53,6 +104,8 @@ class Graph(Protocol):
     def peers(self, pkg: str, ver: str) -> dict[str, str]: ...
     def engine(self, pkg: str, ver: str) -> str | None: ...
     def pin(self) -> str | None: ...
+    def peer_fatal(self) -> bool: ...
+    def lock_stale(self) -> bool: ...
 
 
 class DictGraph:
@@ -63,6 +116,8 @@ class DictGraph:
         self._peer: dict[tuple, dict[str, str]] = {}
         self._eng: dict[tuple, str] = {}
         self._pin: str | None = None
+        self._fatal = False
+        self._stale = False
         for rel, s, o, a in rs:
             if rel == "IMPORTS":
                 self._imp.setdefault(o, []).append(s)
@@ -77,6 +132,10 @@ class DictGraph:
             elif rel == "REQUIRES_ENGINE":
                 n, _, v = s.rpartition("@")
                 self._eng[(n, v)] = a["range"]
+            elif rel == "LOCK_STALE":
+                self._stale = s == "yes"
+            elif rel == "PEER_POLICY":
+                self._fatal = s == "fatal"
             elif rel == "PINS_RUNTIME":
                 self._pin = s
 
@@ -86,6 +145,8 @@ class DictGraph:
     def peers(self, pkg, ver): return dict(self._peer.get((pkg, ver), {}))
     def engine(self, pkg, ver): return self._eng.get((pkg, ver))
     def pin(self): return self._pin
+    def peer_fatal(self): return self._fatal
+    def lock_stale(self): return self._stale
 
 
 def parity(a: Graph, b: Graph, probes: list[tuple[str, str]]) -> list[str]:
@@ -98,6 +159,10 @@ def parity(a: Graph, b: Graph, probes: list[tuple[str, str]]) -> list[str]:
             bad.append(f"resolved/{side}")
     if a.pin() != b.pin():
         bad.append("pin")
+    if a.peer_fatal() != b.peer_fatal():
+        bad.append("peer_fatal")
+    if a.lock_stale() != b.lock_stale():
+        bad.append("lock_stale")
     for p, v in probes:
         if a.peers(p, v) != b.peers(p, v):
             bad.append(f"peers/{p}@{v}")

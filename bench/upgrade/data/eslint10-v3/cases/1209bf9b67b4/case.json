@@ -1,0 +1,62 @@
+{
+ "id": "1209bf9b67b4",
+ "repo": "lassi-niruvanam/ennikkai",
+ "number": 236,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-03T07:27:44Z",
+ "head_sha": "275967688d8e4cd95c64c8996d00f3c50fb91912",
+ "base_sha": "d0efddb60747a2c6349ed49b24ef7baba9084f15",
+ "files": [
+  "\u0baf\u0bbe\u0b95\u0bbf/package.json",
+  "\u0baf\u0bbe\u0b95\u0bbf/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 144086527408,
+   "name": "\u0b95\u0bbf\u0bb3\u0bbf\u0bae\u0bc2\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bcb\u0ba4\u0ba9\u0bc8\u0b95\u0bb3\u0bcd",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 144086527102,
+   "name": "test (3.12, macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144086526857,
+   "name": "test (3.12, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 144086089439,
+   "name": "\u0b95\u0bbf\u0bb3\u0bbf\u0bae\u0bc2\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bcb\u0ba4\u0ba9\u0bc8\u0b95\u0bb3\u0bcd",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 144086089379,
+   "name": "test (3.12, macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144086089048,
+   "name": "test (3.12, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

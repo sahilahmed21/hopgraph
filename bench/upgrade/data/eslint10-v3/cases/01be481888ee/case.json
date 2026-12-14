@@ -1,0 +1,25 @@
+{
+ "id": "01be481888ee",
+ "repo": "AngelMariages/first-project-vue",
+ "number": 298,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-27T00:46:35Z",
+ "head_sha": "3e76c7c56fe1b7a163bf92cb4a59ccc2e1687daf",
+ "base_sha": "1441ff61b807af07804bca31ee0be77b25d3a031",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 100895205991,
+   "name": "build-and-deploy",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

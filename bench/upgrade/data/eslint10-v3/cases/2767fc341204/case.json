@@ -1,0 +1,33 @@
+{
+ "id": "2767fc341204",
+ "repo": "discoverygarden/action-major-tag",
+ "number": 26,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-06-21T13:10:15Z",
+ "head_sha": "57a78eee4b7c4b4900c10c700a6c108414f30e42",
+ "base_sha": "5068c0b79be44a463f3c4c96e5a0ccb0119e455d",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150345104163,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150345103944,
+   "name": "check-dist",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

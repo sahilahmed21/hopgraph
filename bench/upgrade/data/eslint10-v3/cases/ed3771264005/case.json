@@ -1,0 +1,134 @@
+{
+ "id": "ed3771264005",
+ "repo": "kazupon/ox-jsdoc",
+ "number": 138,
+ "title": "fix(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-31T09:26:38Z",
+ "head_sha": "4e6ca38ee07a6b2da8400d8c21aed091ed9b7c5b",
+ "base_sha": "419c4259f47bb7026354e83eb90f24aeac647387",
+ "files": [
+  "packages/eslint-plugin-jsdoc/package.json",
+  "packages/jsdoccomment/package.json",
+  "pnpm-lock.yaml",
+  "tasks/benchmark/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148530637296,
+   "name": "Test (macos-latest, Node.js 24)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 148530636866,
+   "name": "Lint (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148530636665,
+   "name": "Lint (macos-latest)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 148530636651,
+   "name": "Test (ubuntu-latest, Node.js 24)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148530636562,
+   "name": "Lint (windows-latest)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 148530636560,
+   "name": "Test (ubuntu-latest, Node.js 26)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 148530636199,
+   "name": "Spell check with Typos",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148530635886,
+   "name": "Test (windows-latest, Node.js 24)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 124869494500,
+   "name": "Test (ubuntu-latest, Node.js 24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124869494469,
+   "name": "Lint (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124869494406,
+   "name": "Test (windows-latest, Node.js 24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124869494389,
+   "name": "Test (macos-latest, Node.js 24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124869494386,
+   "name": "Test (ubuntu-latest, Node.js 26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124869494385,
+   "name": "Lint (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124869494209,
+   "name": "Lint (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124869494106,
+   "name": "Run zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

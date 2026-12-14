@@ -1,0 +1,75 @@
+{
+ "id": "677bf2ba7845",
+ "repo": "ScottG489/scottg489.github.io",
+ "number": 189,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-06-02T19:05:10Z",
+ "head_sha": "a7953e85a69eb6f02cc59486d22ea0fad11ce206",
+ "base_sha": "e3b037b541c4fe828feeba3072410fba2bd96eb0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 142277125483,
+   "name": "test_application",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 142274936570,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 147012633488,
+   "name": "build_application",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147009718899,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142205505166,
+   "name": "build_application",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142195051891,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139799356206,
+   "name": "build_application",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 139795293483,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo is already pinned to Node 24 and the package.json engine is >=24.0.0, which satisfies ESLint 10.17.0's engine requirement. The listed plugins/parsers also declare peer support for ESLint 10, and there\u2019s no evidence of legacy eslintrc usage, removed API use, or lockfile inconsistency that would force CI to fail."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo pins Node 20, and ESLint v10 requires Node.js >= 20.19.0 (or >= 22.13.0 / 24). With CI using frozen install, the new eslint 10 devDependency can install, but CI/runtime on Node 20 without a newer patch level is likely to fail when running ESLint."}

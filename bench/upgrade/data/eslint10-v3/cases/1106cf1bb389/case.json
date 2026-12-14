@@ -1,0 +1,62 @@
+{
+ "id": "1106cf1bb389",
+ "repo": "elifesciences/enhanced-preprints-server",
+ "number": 1615,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:22:37Z",
+ "head_sha": "9ab30c308067e36272d07e746e807977af0e0f8e",
+ "base_sha": "07578590bf7fdfa434db380de3d903580895af60",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150413987359,
+   "name": "build-and-push",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150413765554,
+   "name": "test-build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150413765268,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 131703346034,
+   "name": "build-and-push",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131703066794,
+   "name": "test-build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 131703064795,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

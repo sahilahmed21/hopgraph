@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo is bumping eslint from 8.31.0 to 10.x, and the migration notes say ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repository facts do not pin a compatible Node version or CI engine, so CI is likely to fail if it runs on an older Node release. No stronger repo-specific config incompatibility is shown."}

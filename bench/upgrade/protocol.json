@@ -1,0 +1,38 @@
+{
+ "name": "upgrade-impact-eslint-10",
+ "frozen_before_test_scoring": true,
+ "question": "For a Renovate PR bumping eslint to v10, does the detector flag PRs whose CI goes red (and not green ones), using only facts available before CI runs?",
+ "population": "all Renovate-authored 'Update dependency eslint to v10' PRs found by search (created since 2026-01-01), one per repo, collected up to 585 repos",
+ "split": "sha256(repo)[0] < 77 -> dev, else test. Rules, labeler patterns and the CI-exercise regex were changed only after reading dev cases.",
+ "gold": "red = any failed check at head, green at base, a readable failed-job log; green = no failed check and at least one passing build/test/lint-style check. Everything else excluded and counted.",
+ "arms": [
+  "detector (rules R1,R2,R3,R6 over the case graph)",
+  "flag_major",
+  "llm_notes",
+  "llm_notes_reg"
+ ],
+ "metrics": [
+  "recall on red",
+  "false-positive rate on green",
+  "precision",
+  "per-class recall",
+  "abstentions (counted as not flagged)"
+ ],
+ "decision_rules": [
+  "H1 detector false-positive rate is lower than flag_major: supported only if the paired-bootstrap 95% interval of the difference excludes 0.",
+  "H2 detector precision exceeds flag_major precision: supported only if the interval excludes 0.",
+  "H3 detector beats llm_notes_reg (an LLM given the same registry facts): claimed only if the interval of the difference on precision or on recall excludes 0 in the detector's favour; otherwise reported as no measured difference."
+ ],
+ "known_limits": [
+  "peer dependents found by name containing the package name",
+  "bun.lock unsupported",
+  "green label depends on a check-name regex",
+  "LLM arms use gpt-5.4-mini-assistant-dev once, temperature unset"
+ ],
+ "hashes": {
+  "detector_sha256": "c1a89e8d85fb45e931b0c6a1fd685d57935af5d15b8ad3769805429266c389c1",
+  "labeler_sha256": "f45521e9e41e98b5dce32c222fb6959d86e553731f1e7bcf74235e33d9da0dbb",
+  "migration_notes_sha256": "a2cfe1adf08acaedb93a7d445cf2c902a8dff5d8c8b0ab97d26866518e13a40b",
+  "baselines_sha256": "78010157bdbd7ea14913eed5f476eb75fc7593925461d0c6285526acf8e51de8"
+ }
+}

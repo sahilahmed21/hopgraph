@@ -1,0 +1,32 @@
+{
+ "id": "52eece3d3e94",
+ "repo": "mjbarton712/job-bracket",
+ "number": 8,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T07:05:23Z",
+ "head_sha": "2a2e0c6d7727c613dd3bc3fcc0f028da30014bbd",
+ "base_sha": "0fe42d0b590057ca3a5eb91fa3e9f4b70295edcd",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 104657105256,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 104656885211,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

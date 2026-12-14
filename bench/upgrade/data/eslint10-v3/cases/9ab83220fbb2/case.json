@@ -1,0 +1,18 @@
+{
+ "id": "9ab83220fbb2",
+ "repo": "TzviPM/cp-template",
+ "number": 23,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:50:59Z",
+ "head_sha": "f8a1288e8b05b7bc68e5d5cc42d65e933401d6a9",
+ "base_sha": "8e4e81e58bde0690da5619754d5f61b90c692d76",
+ "files": [
+  "packages/vscode-cp-template/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

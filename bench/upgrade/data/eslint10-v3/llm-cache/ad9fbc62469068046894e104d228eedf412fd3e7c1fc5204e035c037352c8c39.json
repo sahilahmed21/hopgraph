@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint v10 drops support for Node.js 20.11.0, and the repo is pinned to node 20.11.0. CI with frozen install will fail under the unsupported engine requirement before or during lint/test execution. No peer dependency issue is needed to explain the breakage."}

@@ -1,0 +1,76 @@
+{
+ "id": "2902cf1e1aa3",
+ "repo": "jmettler27/Pop",
+ "number": 130,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-06-14T11:35:26Z",
+ "head_sha": "9990354a4499f93283d60cdc689c813db1af1e7e",
+ "base_sha": "aaffb870e94c5ad6d364f086d27b8614013b50ca",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150305452653,
+   "name": "eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150305452077,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150305451983,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150305451612,
+   "name": "prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 121126054301,
+   "name": "eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121126054269,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121126054253,
+   "name": "prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121126054054,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

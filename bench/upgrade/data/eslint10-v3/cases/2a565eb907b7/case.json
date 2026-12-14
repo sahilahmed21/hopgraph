@@ -1,0 +1,32 @@
+{
+ "id": "2a565eb907b7",
+ "repo": "maorun/code-stats",
+ "number": 635,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-30T01:14:38Z",
+ "head_sha": "4d4918ce1da031352803f85b9b9b6cae39fb467b",
+ "base_sha": "48a2cac67640ff21a5b49db496754fe9b513a312",
+ "files": [
+  "package-lock.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148809257404,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 148809161272,
+   "name": "tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped to v10, which drops support for Node.js <20.19, 21, and 23. The repo facts do not show a Node pin or engines override, so CI will fail if it runs on an older Node version. Peer deps for the listed ESLint plugins are compatible with eslint 10, and the lockfile is updated."}

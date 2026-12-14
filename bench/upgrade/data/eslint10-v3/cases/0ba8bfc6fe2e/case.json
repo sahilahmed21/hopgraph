@@ -1,0 +1,18 @@
+{
+ "id": "0ba8bfc6fe2e",
+ "repo": "elonehoo/oicd-private-demo",
+ "number": 8,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-09T01:56:57Z",
+ "head_sha": "8427de25fd0323426c5aa8335add424149448ef5",
+ "base_sha": "e2934d3a758da724021c4c9dc06e768d3c0a92b7",
+ "files": [
+  "pnpm-lock.yaml",
+  "pnpm-workspace.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

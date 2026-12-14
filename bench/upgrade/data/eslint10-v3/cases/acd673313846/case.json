@@ -1,0 +1,41 @@
+{
+ "id": "acd673313846",
+ "repo": "MikuroXina/portfolio",
+ "number": 96,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-22T04:51:14Z",
+ "head_sha": "cb3848bf658225a7f9064567980495a5027c3af9",
+ "base_sha": "403b407336b2f207d9d390095e2cee93411bd931",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 152011307715,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151073691773,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151073536308,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "fae29e69fd68",
+ "repo": "getmaxun/maxun",
+ "number": 1308,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-25T19:39:55Z",
+ "head_sha": "8e26ede4490679690701fa780440554694dbbf39",
+ "base_sha": "9a8708b4d4a8cad4f885a321d6696317532a32a0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

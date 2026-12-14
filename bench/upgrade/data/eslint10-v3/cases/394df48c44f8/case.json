@@ -1,0 +1,300 @@
+{
+ "id": "394df48c44f8",
+ "repo": "mairie360/BFF_Email",
+ "number": 12,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-21T09:08:53Z",
+ "head_sha": "475f8be75a2d843db9e48d7a4f9311d13dea137b",
+ "base_sha": "177ebc2439bdc003a9e61a432cad4cf2b18c7e03",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 107862993099,
+   "name": "CICD / Release Prod",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862992772,
+   "name": "CICD / Release Staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862991841,
+   "name": "CICD / Isolated Performance Tests (k6)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862991703,
+   "name": "CICD / Dynamic Security Tests (OWASP ZAP)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862991602,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862990607,
+   "name": "CICD / Release Dev",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862989895,
+   "name": "CICD / Build & OpenAPI Spec",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862989630,
+   "name": "CICD / Test Check",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862968289,
+   "name": "CICD / Release Prod",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862967828,
+   "name": "CICD / Release Staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862966855,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862966613,
+   "name": "CICD / Dynamic Security Tests (OWASP ZAP)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862966239,
+   "name": "CICD / Release Dev",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862966187,
+   "name": "CICD / Isolated Performance Tests (k6)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862965421,
+   "name": "CICD / Test Check",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862964929,
+   "name": "CICD / Build & OpenAPI Spec",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862854624,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862854594,
+   "name": "CICD / Code Security Audit (Semgrep)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862854556,
+   "name": "CICD / Lint code",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862833231,
+   "name": "CICD / Lint code",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862833103,
+   "name": "CICD / Code Security Audit (Semgrep)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862833088,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862774902,
+   "name": "CICD / Install dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862774026,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862771209,
+   "name": "CICD / Install dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862768211,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862767816,
+   "name": "auto-approve",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 107862852641,
+   "name": "CICD / Release Prod",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862852183,
+   "name": "CICD / Release Staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862851653,
+   "name": "CICD / Dynamic Security Tests (OWASP ZAP)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862851607,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862851143,
+   "name": "CICD / Release Dev",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862851140,
+   "name": "CICD / Isolated Performance Tests (k6)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862850003,
+   "name": "CICD / Test Check",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862849231,
+   "name": "CICD / Build & OpenAPI Spec",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862736168,
+   "name": "CICD / Code Security Audit (Semgrep)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862736154,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862736049,
+   "name": "CICD / Lint code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862675252,
+   "name": "CICD / Install dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107862673217,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

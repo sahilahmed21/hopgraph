@@ -1,0 +1,26 @@
+{
+ "id": "5258f212dc47",
+ "repo": "Khushal-ag/eventloop",
+ "number": 41,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-07T02:29:02Z",
+ "head_sha": "7ac0db1c1c039a4ae16b9bc54715f328255bc1e4",
+ "base_sha": "f9a3b0ad76485f12f930da69ae74cd5230679f34",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150304079031,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

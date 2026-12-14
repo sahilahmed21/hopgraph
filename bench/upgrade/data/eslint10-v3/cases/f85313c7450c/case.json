@@ -1,0 +1,18 @@
+{
+ "id": "f85313c7450c",
+ "repo": "holidaycheck/push-docker-image",
+ "number": 95,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T20:52:00Z",
+ "head_sha": "2efc910b6bba18867722fa66aac62e13f97f8d98",
+ "base_sha": "c2eb7cbb0663d622adaf1caae2397698a8a9dcff",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

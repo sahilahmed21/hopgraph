@@ -1,0 +1,17 @@
+{
+ "id": "890149bebfe7",
+ "repo": "rmcdouga/dnd-mcp",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-17T06:03:00Z",
+ "head_sha": "825150bbf0b1caefcaa0eb92b858cca1afc1b736",
+ "base_sha": "bc0deaa4853a5e970d59ae8645619c1fa1ec52d7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

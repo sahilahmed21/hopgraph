@@ -1,0 +1,62 @@
+{
+ "id": "a707a1cda98a",
+ "repo": "Ronus922/almogbilling",
+ "number": 148,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-08T01:44:55Z",
+ "head_sha": "468ed8f11d0a19d9a674107ac3e1082eb34cc554",
+ "base_sha": "ada3de752a4a626497c31c5b0c63a2d0ccddff1e",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150361168673,
+   "name": "check:all",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150361167944,
+   "name": "e2e (Playwright + Mailpit)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150361136585,
+   "name": "e2e (Playwright + Mailpit)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150361136244,
+   "name": "check:all",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 144078386890,
+   "name": "check:all",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144078386656,
+   "name": "e2e (Playwright + Mailpit)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

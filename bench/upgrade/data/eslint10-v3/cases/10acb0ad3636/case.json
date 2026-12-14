@@ -1,0 +1,118 @@
+{
+ "id": "10acb0ad3636",
+ "repo": "mitchross/radar-ng",
+ "number": 411,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-12-03T04:34:34Z",
+ "head_sha": "baed7858ce5820fa8f76da0cde4e64e297d31922",
+ "base_sha": "270085d141508e3eb0bfd64eb89a9da951684cbb",
+ "files": [
+  "frontend/bun.lock",
+  "frontend/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 144013152910,
+   "name": "quality",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 144016561199,
+   "name": "publish (radar-ng-open-meteo-worker)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144016561134,
+   "name": "publish (radar-ng-temporal-worker)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144016561111,
+   "name": "publish (radar-ng-tile-server)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144014137187,
+   "name": "images",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011708595,
+   "name": "binary",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011708545,
+   "name": "lint-test",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011708478,
+   "name": "live-noaa",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011708145,
+   "name": "version",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011708109,
+   "name": "temporal",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011708040,
+   "name": "binary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011708000,
+   "name": "quality",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011707834,
+   "name": "quality",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144011707617,
+   "name": "links",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

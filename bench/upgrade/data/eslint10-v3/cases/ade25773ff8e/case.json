@@ -1,0 +1,17 @@
+{
+ "id": "ade25773ff8e",
+ "repo": "TXC/minesweeper",
+ "number": 28,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-13T02:44:02Z",
+ "head_sha": "c7f5128d5e19c225b47299f284097620dcc59a16",
+ "base_sha": "309fd84133c402ee38676df9373c9eca004b959d",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

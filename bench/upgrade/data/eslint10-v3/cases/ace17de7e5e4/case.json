@@ -1,0 +1,97 @@
+{
+ "id": "ace17de7e5e4",
+ "repo": "AlphaSphereDotAI/chattr-ui",
+ "number": 40,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-09T18:50:35Z",
+ "head_sha": "3781368715fc08590ddb7e74e58300f496b37449",
+ "base_sha": "015bb39385551a4f095666f97ac50dfd72c76e9a",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 151114529375,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 151114389650,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 151114373499,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 151114366075,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 151114353716,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151114340972,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "sourcery-ai"
+  },
+  {
+   "id": 151114339160,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  },
+  {
+   "id": 151114337431,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 151114335945,
+   "name": "Mergify Merge Protections",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151113705539,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 151113678415,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

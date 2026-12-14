@@ -1,0 +1,18 @@
+{
+ "id": "cac4aed28859",
+ "repo": "mondial7/splattercss",
+ "number": 56,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T11:53:54Z",
+ "head_sha": "c1af4c05dfebe3d4a1dd0cc9ed878bfa219d02b2",
+ "base_sha": "2e960f6705f9d5db5ecc98ce506a4f3a62b8e8d2",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

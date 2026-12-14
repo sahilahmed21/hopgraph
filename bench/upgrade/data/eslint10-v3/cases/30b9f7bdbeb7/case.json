@@ -1,0 +1,26 @@
+{
+ "id": "30b9f7bdbeb7",
+ "repo": "Vortexmind/worker-integrated-test",
+ "number": 291,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-19T10:00:23Z",
+ "head_sha": "64ae7475511091cd7858c5db580ac09e2bbd403e",
+ "base_sha": "3033fed9eff193a2fe048d7aad835098f1b2566d",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150439515997,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

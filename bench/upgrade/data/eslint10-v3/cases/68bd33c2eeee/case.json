@@ -1,0 +1,55 @@
+{
+ "id": "68bd33c2eeee",
+ "repo": "neilenns/streamdeck-vatis",
+ "number": 230,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-28T02:33:32Z",
+ "head_sha": "4491a7b22ccc0d0c6c93b25f6852a121acd424f2",
+ "base_sha": "e0b022becaa8193f61a59ee481a938be17c18734",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 108764979090,
+   "name": "Require label",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 108764978850,
+   "name": "Build, lint and pack",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 108764978770,
+   "name": "Require label",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 108765171386,
+   "name": "Add artifact links to pull request",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108765139527,
+   "name": "Add artifact links to pull request",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "a5f01f6b0592",
+ "repo": "enderdash-com/EnderShop",
+ "number": 3,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-05-27T17:08:41Z",
+ "head_sha": "85e87273d400301c0e8cacdf2d89425c8a8c51b5",
+ "base_sha": "601a1b29616993fb51d6091401af1cd634fb5497",
+ "files": [
+  "apps/web/package.json",
+  "bun.lock",
+  "packages/ui/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 132128529152,
+   "name": "Workers Builds: enderdash-shop-demo",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 132128052058,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 132128360430,
+   "name": "Workers Builds: enderdash-shop-demo",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  }
+ ]
+}

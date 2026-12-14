@@ -1,0 +1,439 @@
+{
+ "id": "54c14e4e6f51",
+ "repo": "laminas/laminas-ci-matrix-action",
+ "number": 372,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:29:03Z",
+ "head_sha": "b60e42b3e8fa836a3a2bbe286bafeb379f2f861b",
+ "base_sha": "d5d03dfc1f3254dfac38a795088576a4040475da",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150375671679,
+   "name": "QA Checks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150373038315,
+   "name": "package-lock-up-to-date",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150373038010,
+   "name": "linting",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150373037941,
+   "name": "Prepare docker container",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150373037929,
+   "name": "docker-build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150373037665,
+   "name": "testing",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150373037426,
+   "name": "Generate job matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150373015866,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150374495000,
+   "name": "QA Checks (configuration-exclude-php-dependency-combination)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494930,
+   "name": "QA Checks (doc-linting-readme)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494747,
+   "name": "QA Checks (configuration-explicit-job-wildcard-php)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494684,
+   "name": "QA Checks (configuration-explicit-job-wildcard-dependency-set)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494682,
+   "name": "QA Checks (configuration-additional-job-latest-php-version)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494670,
+   "name": "QA Checks (no-checks-due-to-diff)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494632,
+   "name": "QA Checks (doc-linting-without-code-checks-due-diff)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494624,
+   "name": "QA Checks (php-ini-from-configuration)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494615,
+   "name": "QA Checks (configuration-additional-job-lowest-php-version)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494597,
+   "name": "QA Checks (doc-linting-readme-due-diff)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494586,
+   "name": "QA Checks (code-check-phpcsfixer-php)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494580,
+   "name": "QA Checks (extensions-from-composer-json)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494570,
+   "name": "QA Checks (doc-linting-doc-book)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494565,
+   "name": "QA Checks (code-check-structarmed)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494557,
+   "name": "QA Checks (code-check-twig-cs-fixer-php)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494551,
+   "name": "QA Checks (doc-linting-mkdocs)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494527,
+   "name": "QA Checks (doc-linting-docs-book)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494526,
+   "name": "QA Checks (configuration-exclude-php-specific-version)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494521,
+   "name": "QA Checks (code-check-infection-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494511,
+   "name": "QA Checks (no-checks)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494508,
+   "name": "QA Checks (code-check-phpunit-dist-due-to-laminas-ci-json-change)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494490,
+   "name": "QA Checks (code-checks-without-linting-due-to-diff)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494466,
+   "name": "QA Checks (code-check-roave-backward-compatibility)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494445,
+   "name": "QA Checks (code-check-phpunit-nodist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494440,
+   "name": "QA Checks (code-check-psalm-nodist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494438,
+   "name": "QA Checks (code-check-psalm-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494428,
+   "name": "QA Checks (code-check-twig-cs-fixer-php-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494427,
+   "name": "QA Checks (code-check-infection-nodist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494420,
+   "name": "QA Checks (code-check-codeception-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494402,
+   "name": "QA Checks (code-check-phpstan-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494376,
+   "name": "QA Checks (code-check-phpstan-no-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494353,
+   "name": "QA Checks (code-check-locked-dependencies)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494352,
+   "name": "QA Checks (code-check-composer-require-checker)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494346,
+   "name": "QA Checks (code-check-phpcsfixer-php-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494345,
+   "name": "QA Checks (code-check-infection-roave-static-analysis-plugin-nodist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494338,
+   "name": "QA Checks (code-check-mago)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494321,
+   "name": "QA Checks (code-check-phpcs-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494308,
+   "name": "QA Checks (code-check-phpunit-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494305,
+   "name": "QA Checks (code-check-codeception-nodist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494302,
+   "name": "QA Checks (code-check-phpbench)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494262,
+   "name": "QA Checks (code-check-phpcs-nodist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494260,
+   "name": "QA Checks (code-check-phpstan-alternative-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494245,
+   "name": "QA Checks (code-check-deprecated-exclusion-via-config)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494233,
+   "name": "QA Checks (code-check-composer-dependency-analyser)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494216,
+   "name": "QA Checks (code-check-infection-roave-static-analysis-plugin-dist)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374494156,
+   "name": "QA Checks (code-check-exclusion-via-config)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150372444367,
+   "name": "linting",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150372444359,
+   "name": "testing",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150372444255,
+   "name": "Prepare docker container",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150372444235,
+   "name": "Generate job matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150372444178,
+   "name": "package-lock-up-to-date",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150372443792,
+   "name": "docker-build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

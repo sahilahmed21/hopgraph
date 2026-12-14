@@ -1,0 +1,48 @@
+{
+ "id": "f1cae2359628",
+ "repo": "CachedaCodes/nuxt-tw-shadcn-boilerplate",
+ "number": 25,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-12T16:39:37Z",
+ "head_sha": "b55ca6373a942287c592ec414ea89f1fe24d3c65",
+ "base_sha": "ad40e340ac12bf01904ca02f853862e6936cfb2d",
+ "files": [
+  "pnpm-lock.yaml",
+  "pnpm-workspace.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150902778020,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150902777792,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 114900989161,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 114900988999,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "75317c2d96d0",
+ "repo": "gjbkz/gulp-fun",
+ "number": 406,
+ "title": "deps(renovate): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-08T20:43:06Z",
+ "head_sha": "d30bdc0906d21c143cb180afc7241516e20572c4",
+ "base_sha": "1c7fa1f7d8b7342d70c7bb909b5a3d42b5b63cf0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 131893177342,
+   "name": "Test (windows-latest, 16.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177304,
+   "name": "Test (windows-latest, 12.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177270,
+   "name": "Test (windows-latest, 14.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177259,
+   "name": "Test (ubuntu-latest, 12.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177258,
+   "name": "Test (ubuntu-latest, 24.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177239,
+   "name": "Test (macos-latest, 12.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177108,
+   "name": "Test (macos-latest, 14.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177095,
+   "name": "Test (ubuntu-latest, 22.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177067,
+   "name": "Test (macos-latest, 16.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893177024,
+   "name": "Test (ubuntu-latest, 16.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893176954,
+   "name": "Test (ubuntu-latest, 14.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131893176805,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 131877300221,
+   "name": "Test (windows-latest, 14.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877300143,
+   "name": "Test (ubuntu-latest, 14.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877300085,
+   "name": "Test (macos-latest, 16.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877300080,
+   "name": "Test (macos-latest, 14.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877300067,
+   "name": "Test (ubuntu-latest, 12.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877300035,
+   "name": "Test (ubuntu-latest, 24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877299990,
+   "name": "Test (ubuntu-latest, 16.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877299972,
+   "name": "Test (ubuntu-latest, 22.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877299893,
+   "name": "Test (macos-latest, 12.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877299656,
+   "name": "Test (windows-latest, 16.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877299648,
+   "name": "Test (windows-latest, 12.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131877298991,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

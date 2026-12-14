@@ -1,0 +1,19 @@
+{
+ "id": "544e33cfdf4b",
+ "repo": "Tamil05-Tom/producthighlight",
+ "number": 25,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-13T13:26:00Z",
+ "head_sha": "ffdebd92d8cb4d3363cea54603031951a0c62253",
+ "base_sha": "70ba8332876c3c568dcbfe13bdb1cd7c302bc324",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

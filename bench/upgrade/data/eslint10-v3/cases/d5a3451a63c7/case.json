@@ -1,0 +1,41 @@
+{
+ "id": "d5a3451a63c7",
+ "repo": "peter50216/vue-template",
+ "number": 153,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T04:54:45Z",
+ "head_sha": "712ed4ead26af8949691dc42bbd5d7604353ff22",
+ "base_sha": "0eb19e60f571eefa24309913542270c1b05cea81",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 121965286066,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 121965161397,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121725518912,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

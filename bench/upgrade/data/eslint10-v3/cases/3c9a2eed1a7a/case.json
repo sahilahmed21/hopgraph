@@ -1,0 +1,47 @@
+{
+ "id": "3c9a2eed1a7a",
+ "repo": "CNSeniorious000/free-chat",
+ "number": 1078,
+ "title": "fix(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T01:03:48Z",
+ "head_sha": "0bce2118d41ab431bb4d6b757150951f8f262925",
+ "base_sha": "5a972238d61ffe85a8133de4c4d7b890c9d2871b",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 67035924920,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 67035905815,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 67043696349,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 67035508343,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

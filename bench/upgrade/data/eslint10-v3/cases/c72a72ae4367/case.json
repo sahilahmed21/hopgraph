@@ -1,0 +1,47 @@
+{
+ "id": "c72a72ae4367",
+ "repo": "luchsamapparat/rezeptor",
+ "number": 33,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-21T22:21:48Z",
+ "head_sha": "5c540be660c766be382c4a037bf866fea842d4d3",
+ "base_sha": "8a14f530c94b2dc1c771b0922f47d8889a6382a9",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 137005331813,
+   "name": "build-and-publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137005256090,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 136899593498,
+   "name": "build-and-publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136899318070,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

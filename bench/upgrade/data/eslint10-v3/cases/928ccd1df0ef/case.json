@@ -1,0 +1,61 @@
+{
+ "id": "928ccd1df0ef",
+ "repo": "ANGJustinl/zotero-plugin-hjfy",
+ "number": 33,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-01T03:27:28Z",
+ "head_sha": "7d9287ed3ee034579bf24787d9e9b2b61ee50c55",
+ "base_sha": "7e920e56c3825336638a41f1569b8491ef310796",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 141301429799,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141301343210,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141301343014,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 140884875806,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140884804820,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140884804623,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade is to ESLint v10, which drops support for Node.js < v20.19, v21, and v23. The repository facts show no Node engine/pin in manifests or CI settings, so the most likely CI failure is running on an unsupported Node version. No lockfile or manifest conflict is shown."}

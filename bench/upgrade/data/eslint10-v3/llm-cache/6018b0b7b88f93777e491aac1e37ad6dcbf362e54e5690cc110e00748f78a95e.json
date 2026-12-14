@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades to eslint ^10.0.0 while still depending on eslint-config-next 16.2.1. No lockfile change is shown, and ESLint v10 removes legacy config support plus changes core APIs, so the most likely CI failure is a compatibility/peer mismatch in the Next ESLint config rather than an engine or missing-module issue."}

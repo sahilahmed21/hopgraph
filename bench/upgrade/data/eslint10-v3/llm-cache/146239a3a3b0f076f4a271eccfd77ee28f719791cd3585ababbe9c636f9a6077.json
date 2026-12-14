@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repo is pinned to Node 20 (no patch shown). With CI using the pinned Node version, the install/lint job is likely to fail on engine support before linting runs. No peer dependency conflict is shown for eslint-config-next or the listed plugins."}

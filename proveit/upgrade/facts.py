@@ -36,11 +36,15 @@ def manifest(path: str, text: str) -> dict | None:
         return None
     if not isinstance(d, dict):
         return None
+    for k in ("dependencies", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "scripts"):
+        if not isinstance(d.get(k), dict):
+            d[k] = {}
     ws = d.get("workspaces")
     ws = ws.get("packages", []) if isinstance(ws, dict) else (ws or [])
     return {"path": path, "name": d.get("name"), "deps": d.get("dependencies") or {}, "dev": d.get("devDependencies") or {},
             "peer": d.get("peerDependencies") or {}, "optional": d.get("optionalDependencies") or {},
-            "engines": d.get("engines") or {}, "workspaces": ws, "packageManager": d.get("packageManager")}
+            "engines": d.get("engines") or {}, "workspaces": ws, "packageManager": d.get("packageManager"),
+            "scripts": {k: v for k, v in (d.get("scripts") or {}).items() if isinstance(v, str)}}
 
 
 def declared(manifests: list[dict]) -> set[str]:
@@ -139,3 +143,30 @@ def pins(files: dict[str, str]) -> dict[str, str]:
             if m:
                 found.setdefault("node", m.group(1))
     return found
+
+
+def npmrc(text: str) -> dict[str, str]:
+    """Root .npmrc settings that change whether a peer conflict is fatal."""
+    keep = {"legacy-peer-deps", "strict-peer-dependencies", "strict-peer-deps", "engine-strict", "auto-install-peers"}
+    out = {}
+    for ln in text.splitlines():
+        k, sep, v = ln.partition("=")
+        if sep and k.strip() in keep:
+            out[k.strip()] = v.strip().lower()
+    return out
+
+
+CI_PEER_FLAG = re.compile(r"legacy-peer-deps|--force\b|--no-strict-peer|strict-peer-dependencies[= ]+false|--ignore-engines|--no-engine-strict")
+
+
+def ci_flags(workflows: dict[str, str]) -> bool:
+    """Do CI workflows or scripts install with a flag that turns peer conflicts into warnings?"""
+    return any(CI_PEER_FLAG.search(t) for t in workflows.values())
+
+
+CI_FROZEN = re.compile(r"\bnpm ci\b|frozen-lockfile|--immutable|yarn install --frozen|bun install --frozen")
+
+
+def ci_frozen(workflows: dict[str, str]) -> bool:
+    """Do CI workflows install from the lockfile without being allowed to change it?"""
+    return any(CI_FROZEN.search(t) for t in workflows.values())

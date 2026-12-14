@@ -1,0 +1,53 @@
+{
+ "id": "33a60787fcaf",
+ "repo": "geostyler/geostyler-legend",
+ "number": 529,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-03T14:10:42Z",
+ "head_sha": "af1730f88d4a602d78a0e9f8094d8b7f8cd77e3b",
+ "base_sha": "f4a145350947dd1b6ce36d1672488a0f6a8f3c57",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150427232708,
+   "name": "build / build (24)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150427232578,
+   "name": "build / build (22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150427232451,
+   "name": "commitlint / commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150427232291,
+   "name": "bun_test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150427212407,
+   "name": "commitlint / commitlint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

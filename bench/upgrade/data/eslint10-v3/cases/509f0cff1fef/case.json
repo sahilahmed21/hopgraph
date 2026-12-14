@@ -1,0 +1,83 @@
+{
+ "id": "509f0cff1fef",
+ "repo": "kufu/smarthr-ui",
+ "number": 7510,
+ "title": "chore: update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-06T03:07:35Z",
+ "head_sha": "5a850a6df3843e863ec1c9d89fbfca32c95430d1",
+ "base_sha": "a8b1d8a7c97b09524b99538fd9f06501759f52ac",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 127686071134,
+   "name": "Continuous Releases",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "pkg-pr-new"
+  },
+  {
+   "id": 127685654948,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 127685630715,
+   "name": "Typo Checker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127685629068,
+   "name": "conventional_commits",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127685628902,
+   "name": "previewRelease",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127685594114,
+   "name": "update-lockfile",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 127694203474,
+   "name": "Download translations from Crowdin",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127684400127,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127684270299,
+   "name": "release_please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

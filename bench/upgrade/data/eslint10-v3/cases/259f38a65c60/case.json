@@ -1,0 +1,18 @@
+{
+ "id": "259f38a65c60",
+ "repo": "sayantan1989/businesscloud",
+ "number": 16,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-24T07:29:30Z",
+ "head_sha": "6c99a878f1ba2b6d61511f0d6963ba1c8d8eec78",
+ "base_sha": "b489e034ebbcffc50809bd5592a45fd0e537ebbd",
+ "files": [
+  "foundation/package-lock.json",
+  "foundation/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

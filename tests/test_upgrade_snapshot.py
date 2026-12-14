@@ -44,3 +44,11 @@ def test_snapshot_is_deterministic_and_never_reads_checks():
     s2 = snapshot.snapshot(H(), "o/r", "b" * 40, "h" * 40, ["package.json", "README.md"])
     assert json.dumps(s1, sort_keys=True) == json.dumps(s2, sort_keys=True)
     assert not any("check-runs" in u or "/status" in u or "/logs" in u or "/actions/" in u for u in h.urls)
+
+
+def test_ci_peer_flag_and_npmrc_read_from_base():
+    t = tar({"package.json": json.dumps({"name": "r", "scripts": {"ci": "npm ci --legacy-peer-deps"}}),
+             ".npmrc": "legacy-peer-deps=true\nregistry=x\n", ".github/workflows/a.yml": "run: npm test"})
+    b = snapshot.read_base(t)
+    assert b["npmrc"] == {"legacy-peer-deps": "true"} and b["ci_peer_flag"] is True
+    assert snapshot.read_base(tar({"package.json": "{}"}))["ci_peer_flag"] is False

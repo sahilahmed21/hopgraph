@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19.0, and this repo is pinned to Node 14.21.3. With frozen install/CI, upgrading eslint to ^10.17.0 will fail on the unsupported Node runtime before lint can run."}

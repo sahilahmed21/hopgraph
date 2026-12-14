@@ -1,0 +1,40 @@
+{
+ "id": "b04487d4c082",
+ "repo": "davidoliviersaban/windwalkers-cardgame",
+ "number": 27,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-25T00:37:56Z",
+ "head_sha": "08f2bb34337c65bb3fb809ac9585f8875380dc9a",
+ "base_sha": "36962b54b70176a45415b132e15380e009d1b8a0",
+ "files": [
+  "windwalker-web/package.json",
+  "windwalker-web/pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 147603217201,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 147603213387,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147602831504,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

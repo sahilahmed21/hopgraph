@@ -1,0 +1,18 @@
+{
+ "id": "9cdbad59b904",
+ "repo": "joshuabremerdexcom/renovate-test",
+ "number": 9,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-20T01:51:23Z",
+ "head_sha": "c942085717cec44f80c999be6d755eb69febc459",
+ "base_sha": "e19d2ccad3d42b7153e2a29590d39a88020d6eb3",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

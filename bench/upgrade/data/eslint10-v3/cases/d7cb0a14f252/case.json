@@ -1,0 +1,25 @@
+{
+ "id": "d7cb0a14f252",
+ "repo": "openrise-hub/www",
+ "number": 13,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-10T07:18:48Z",
+ "head_sha": "4392b0147ec19bdea80fbd604ca223c0d1f71d5c",
+ "base_sha": "9b31fa346d3b972871be9e7c5bb8b54e6dbc4add",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 123938926684,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,790 @@
+{
+ "id": "eded39660925",
+ "repo": "sapphiredev/framework",
+ "number": 862,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-01T06:38:27Z",
+ "head_sha": "816be0b952109c1a2e491ba8577ac22db0071d41",
+ "base_sha": "6d225bf48ebe1f324536b2a5e1c7419b0af0179f",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 145725336202,
+   "name": "NPM Deprecate PR versions On Merge / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143454620438,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 143454591136,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 143454345616,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 143453753585,
+   "name": "Typecheck / Typechecking / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143453753469,
+   "name": "Building / Building / Run yarn job",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 143453753466,
+   "name": "Linting / Linting / Run yarn job",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 143453753108,
+   "name": "Tests / Unit testing",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143453752707,
+   "name": "Docgen / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143453751974,
+   "name": "Analysis / CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 145588957174,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145556220075,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145031690908,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144723325300,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144662887320,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143785568535,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143700575311,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142759874744,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142657138777,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141701892973,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141643933960,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141290485978,
+   "name": "Analysis / CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141260720427,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141229307078,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140904753251,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140878342009,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140380089761,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140337289339,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139767950235,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139722787700,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139062294198,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139013525433,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 138346623149,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 138290389442,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137538210182,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137490885142,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137146948485,
+   "name": "Analysis / CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137117058001,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137087613952,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136763529607,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136734798087,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136134784774,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136091374401,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 135396327736,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 135350834540,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134634680889,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134591147948,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 133890461596,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 133845874299,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 133119889986,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 133078459944,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132746328078,
+   "name": "Analysis / CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132718043989,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132689600722,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132353027624,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132324018971,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131724599008,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131680385492,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131023877794,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 130980977352,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 130348649273,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 130306649841,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129680567824,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129644736838,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129002889717,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128966557001,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128665862476,
+   "name": "Analysis / CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128641676092,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128613625827,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128315981759,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128290488635,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127742320080,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127705742382,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127083572669,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127043886805,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126414574153,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126376540645,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125759737615,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125728243380,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125113678736,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125076507157,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124787476804,
+   "name": "Analysis / CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124762929493,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124735179188,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124449253164,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124425895153,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123907267926,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123874469458,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123279461544,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123244836527,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122644458428,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122605012938,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122012659757,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121980818240,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121395676880,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121364745484,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121096120017,
+   "name": "Analysis / CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121072818726,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121050666847,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120775410174,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120753831890,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120238696671,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120207097088,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119635766869,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119602947532,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119035426197,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119003934612,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 118454117666,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 118422758288,
+   "name": "NPM Auto Deprecate / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 117886264214,
+   "name": "label_sync / Label sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

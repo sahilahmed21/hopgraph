@@ -1,0 +1,25 @@
+{
+ "id": "b05711ed2835",
+ "repo": "antoinebou12/kroki-playground",
+ "number": 6,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-17T00:24:43Z",
+ "head_sha": "33bd35e32ac3fe620c3d93475603ef7b981edebb",
+ "base_sha": "8def712a64de0f9badb65f2e1a3bb855aeb25523",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 105916350558,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

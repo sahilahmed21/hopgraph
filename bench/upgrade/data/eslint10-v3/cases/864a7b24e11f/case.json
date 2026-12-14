@@ -1,0 +1,25 @@
+{
+ "id": "864a7b24e11f",
+ "repo": "FabienCallot/fabcall-website",
+ "number": 70,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-21T00:52:16Z",
+ "head_sha": "f1092f74ecc792abce45f510de627ea0629e86ba",
+ "base_sha": "e3568ab1d5eeb37dfe7bc57e88faf113a67ff913",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 72147375378,
+   "name": "Build and Push Images to Docker Hub",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

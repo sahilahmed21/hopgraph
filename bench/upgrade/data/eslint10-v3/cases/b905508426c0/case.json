@@ -1,0 +1,48 @@
+{
+ "id": "b905508426c0",
+ "repo": "KenCir/vrc-profile",
+ "number": 5,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-26T06:22:39Z",
+ "head_sha": "a29b15a09a36ff53da05aede866d7097ebf0fb38",
+ "base_sha": "b4f87064d34291b2ddf5362d360dd4e07944ec12",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 152006254393,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 152005916771,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85646302192,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 85646161976,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "54e49ad07c07",
+ "repo": "nil1729/food-order-app",
+ "number": 169,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-12T15:06:17Z",
+ "head_sha": "255bd56a8a16a3612638bdeadbf231e842e64351",
+ "base_sha": "5a954913cb382da0d226e7016d435f27ef64f234",
+ "files": [
+  "client/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 103573209550,
+   "name": "Run map action on action code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103573208324,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

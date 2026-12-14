@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo declares eslint 10.12.0, but one installed plugin has a peerDependency pinned to eslint 9.29.0: @n8n/eslint-plugin-community-nodes@0.32.1 requires eslint 9.29.0. That is incompatible with ESLint v10 and is the most likely CI failure under frozen install/lint checks."}

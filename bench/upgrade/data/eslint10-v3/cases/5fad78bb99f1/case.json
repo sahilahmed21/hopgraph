@@ -1,0 +1,40 @@
+{
+ "id": "5fad78bb99f1",
+ "repo": "bryopsida/libp2p-playground",
+ "number": 846,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:30:48Z",
+ "head_sha": "46a85f8a96adc55358eb6415422f490e8a483eed",
+ "base_sha": "fb055a561e75ac9d299e09ccaaa476cc4e0a635c",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151442723419,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 151442701917,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151442362894,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ]
+}

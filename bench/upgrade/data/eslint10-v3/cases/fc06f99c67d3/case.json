@@ -1,0 +1,104 @@
+{
+ "id": "fc06f99c67d3",
+ "repo": "KenCir/personal-desk",
+ "number": 16,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-01T10:00:26Z",
+ "head_sha": "41bf2d544d893a5c9fa759f060a8df991c4e72d4",
+ "base_sha": "5103d7098c54755825594d1d2d074d15bb95684f",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150890594848,
+   "name": "Docker and OS audit (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150890594765,
+   "name": "Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150890594742,
+   "name": "Docker and OS audit (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150890594470,
+   "name": "labeler",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150890594438,
+   "name": "E2E",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150892018548,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150890905427,
+   "name": "native (ubuntu-24.04, amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150890905139,
+   "name": "native (ubuntu-24.04-arm, arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150889822222,
+   "name": "Docker and OS audit (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150889821941,
+   "name": "Docker and OS audit (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150889821922,
+   "name": "E2E",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150889821670,
+   "name": "Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

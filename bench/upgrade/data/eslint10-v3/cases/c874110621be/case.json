@@ -1,0 +1,61 @@
+{
+ "id": "c874110621be",
+ "repo": "IBM/guardium-supported-datasources",
+ "number": 212,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-14T18:51:44Z",
+ "head_sha": "a5a7d3f15752e3bca5a53cbae5a5325318a4295f",
+ "base_sha": "f1805f0380b0f0a856f6e7baed175d8a0e15bab7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 116040863219,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 116040528753,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116040528505,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116040524121,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 116040411640,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116040411305,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade is to ESLint v10, which no longer supports Node.js versions below v20.19.0 (also v21 and v23). The repo does not declare an engine pin, so CI will fail if it runs on an older Node version; the most likely failure class is an engine/runtime incompatibility."}

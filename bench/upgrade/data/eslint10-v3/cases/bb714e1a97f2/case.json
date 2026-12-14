@@ -1,0 +1,636 @@
+{
+ "id": "bb714e1a97f2",
+ "repo": "platformatic/kafka",
+ "number": 614,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-10T14:22:37Z",
+ "head_sha": "352e2e0b64e68fee89fbadb999a5f2c99d128ba4",
+ "base_sha": "8a63bfe2b9c63e828ff64724e2d548d15c6edb4f",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150986598157,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 150986568692,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 150986544798,
+   "name": "Client upgrade E2E / KafkaJS and previous releases",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544687,
+   "name": "Node.js 26.x / Confluent Kafka 8.2.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544680,
+   "name": "Node.js 24.x / Confluent Kafka 7.9.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544653,
+   "name": "Node.js 24.x / Confluent Kafka 7.6.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544634,
+   "name": "Node.js 24.x / Confluent Kafka 8.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544621,
+   "name": "Node.js 26.x / Confluent Kafka 7.9.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544612,
+   "name": "Node.js 26.x / Confluent Kafka 8.0.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544581,
+   "name": "Node.js 24.x / Confluent Kafka 7.5.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544569,
+   "name": "Node.js 24.x / Confluent Kafka 8.2.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544564,
+   "name": "Node.js 26.x / Confluent Kafka 8.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544562,
+   "name": "Node.js 26.x / Confluent Kafka 7.8.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544557,
+   "name": "Node.js 26.x / Confluent Kafka 7.7.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544556,
+   "name": "Node.js 24.x / Confluent Kafka 8.0.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544547,
+   "name": "Node.js 24.x / Confluent Kafka 7.7.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544533,
+   "name": "Node.js 24.x / Confluent Kafka 7.8.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544513,
+   "name": "Node.js 26.x / Confluent Kafka 7.5.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544445,
+   "name": "API compatibility / Confluent Kafka 7.5.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544393,
+   "name": "Node.js 26.x / Confluent Kafka 7.6.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544385,
+   "name": "Redpanda E2E smoke test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544384,
+   "name": "API compatibility / Confluent Kafka 8.2.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986544228,
+   "name": "API compatibility / Apache Kafka 1.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986540871,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150989961464,
+   "name": "Report regression results",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986146725,
+   "name": "cleanup",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986146529,
+   "name": "cleanup",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986139111,
+   "name": "Performance / Kafka 1.1.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986139090,
+   "name": "Performance / Kafka 1.1.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986139055,
+   "name": "Performance / Kafka 8.2.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986139029,
+   "name": "Performance / Kafka 8.2.0 / performance",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986139028,
+   "name": "Performance / Kafka 8.2.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137542,
+   "name": "Performance / Kafka 8.1.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137535,
+   "name": "Performance / Kafka 8.1.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137498,
+   "name": "Performance / Kafka 7.9.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137473,
+   "name": "Performance / Kafka 8.1.0 / performance",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137437,
+   "name": "Performance / Kafka 7.9.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137429,
+   "name": "Performance / Kafka 8.0.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137418,
+   "name": "Performance / Kafka 7.8.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137415,
+   "name": "Performance / Kafka 8.0.0 / performance",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137396,
+   "name": "Performance / Kafka 8.0.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986137387,
+   "name": "Performance / Kafka 7.9.0 / performance",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135995,
+   "name": "Regression / Azure Event Hubs",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135954,
+   "name": "Performance / Kafka 7.7.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135920,
+   "name": "Performance / Kafka 7.5.0 / consume",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135901,
+   "name": "Performance / Kafka 7.6.0 / performance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135887,
+   "name": "Regression / Confluent Kafka 8.0.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135867,
+   "name": "Performance / Kafka 7.6.0 / consume",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135858,
+   "name": "Performance / Kafka 7.8.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135848,
+   "name": "Regression / Confluent Kafka 7.5.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135844,
+   "name": "Regression / Confluent Kafka 7.8.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135821,
+   "name": "Performance / Kafka 7.7.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135814,
+   "name": "Performance / Kafka 7.7.0 / performance",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135813,
+   "name": "Regression / Confluent Kafka 8.2.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135795,
+   "name": "Regression / Redpanda",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135794,
+   "name": "Performance / Kafka 7.8.0 / performance",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135788,
+   "name": "Performance / Kafka 7.5.0 / produce",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135777,
+   "name": "Regression / Confluent Kafka 8.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135772,
+   "name": "Performance / Kafka 7.5.0 / performance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135759,
+   "name": "Performance / Kafka 7.6.0 / produce",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135749,
+   "name": "Regression / Confluent Kafka 7.7.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135732,
+   "name": "Regression / Confluent Kafka 7.6.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135725,
+   "name": "Regression / Confluent Kafka 7.9.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135686,
+   "name": "Regression / Apache Kafka 1.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986135508,
+   "name": "Regression / Oracle Streaming",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150986008692,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 150985990886,
+   "name": "Check regression runner health",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982918,
+   "name": "Node.js 24.x / Confluent Kafka 8.0.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982883,
+   "name": "Node.js 24.x / Confluent Kafka 8.2.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982865,
+   "name": "Node.js 24.x / Confluent Kafka 7.8.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982859,
+   "name": "Node.js 26.x / Confluent Kafka 8.0.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982853,
+   "name": "Node.js 26.x / Confluent Kafka 7.5.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982849,
+   "name": "Node.js 26.x / Confluent Kafka 8.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982843,
+   "name": "Node.js 26.x / Confluent Kafka 7.9.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982775,
+   "name": "Node.js 26.x / Confluent Kafka 8.2.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982758,
+   "name": "Node.js 26.x / Confluent Kafka 7.7.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982730,
+   "name": "Node.js 26.x / Confluent Kafka 7.8.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982724,
+   "name": "Node.js 26.x / Confluent Kafka 7.6.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982716,
+   "name": "Node.js 24.x / Confluent Kafka 7.6.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982709,
+   "name": "Node.js 24.x / Confluent Kafka 8.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982675,
+   "name": "Node.js 24.x / Confluent Kafka 7.5.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982609,
+   "name": "Redpanda E2E smoke test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982602,
+   "name": "Node.js 24.x / Confluent Kafka 7.9.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982526,
+   "name": "API compatibility / Confluent Kafka 7.5.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982524,
+   "name": "API compatibility / Apache Kafka 1.1.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982505,
+   "name": "Node.js 24.x / Confluent Kafka 7.7.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982476,
+   "name": "API compatibility / Confluent Kafka 8.2.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150985982282,
+   "name": "Client upgrade E2E / KafkaJS and previous releases",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

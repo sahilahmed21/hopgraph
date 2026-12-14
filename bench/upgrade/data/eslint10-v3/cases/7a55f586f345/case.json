@@ -1,0 +1,608 @@
+{
+ "id": "7a55f586f345",
+ "repo": "blygger/blygger-studio",
+ "number": 207,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-28T07:01:36Z",
+ "head_sha": "e4b56f3b1327b5fb5a3966f51e97a19bf14dd519",
+ "base_sha": "e09a818d202ea502c45551777e6d287b28c15474",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148814728038,
+   "name": "ci-time-budget",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148810984312,
+   "name": "formatting-oracles",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148809688251,
+   "name": "formatting-baseline / aggregate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148809197606,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932494,
+   "name": "e2e (3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932463,
+   "name": "e2e (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932444,
+   "name": "e2e (4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932391,
+   "name": "e2e (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932330,
+   "name": "release-package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932289,
+   "name": "oauth-interop",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932267,
+   "name": "worker-tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784932258,
+   "name": "e2e-webkit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784532347,
+   "name": "mutations (oracle)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784531077,
+   "name": "browser-oracle-controls",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784530962,
+   "name": "mutations (${{ matrix.suite }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148784530737,
+   "name": "mutations (auth-security-worker-${{ matrix.pair }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780740041,
+   "name": "formatting-baseline / partitions (mixed-9, mixed-10)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739533,
+   "name": "formatting-baseline / partitions (mixed-14, newline-history-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739487,
+   "name": "formatting-baseline / partitions (mixed-5, mixed-6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739459,
+   "name": "formatting-baseline / partitions (newline-history-2, mixed-7)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739456,
+   "name": "formatting-baseline / partitions (interactions-2, links, session-3, workflows-3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739432,
+   "name": "formatting-baseline / partitions (line-break, mixed-12, mixed-2, valid-input)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739389,
+   "name": "formatting-baseline / partitions (keyboard, code-block, mixed-13, mixed-4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739387,
+   "name": "formatting-baseline / partitions (bracket-receiver, draft, interactions-1, workflows-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739379,
+   "name": "formatting-baseline / partitions (mixed-8, held-newline-3, receivers-4, receivers-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739376,
+   "name": "formatting-baseline / partitions (mixed-3, receivers-3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739364,
+   "name": "formatting-baseline / partitions (inline, held-newline-2, workflows-2, navigation-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739357,
+   "name": "formatting-baseline / partitions (held-newline-1, mixed-15, list, navigation-3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739302,
+   "name": "formatting-baseline / partitions (mixed-1, escape-layers, session-2, receivers-2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148780739298,
+   "name": "formatting-baseline / partitions (interactions-3, mixed-11, session-1, navigation-2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777074785,
+   "name": "studio-oracle-shards (2)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777074621,
+   "name": "studio-oracle-shards (1)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777074360,
+   "name": "worker-oracles",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072593,
+   "name": "formatting-baseline / schedule",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072540,
+   "name": "formatting-baseline / plan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072513,
+   "name": "browser-oracles",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072448,
+   "name": "worker-oracle-baseline (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072297,
+   "name": "worker-oracle-baseline (3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072262,
+   "name": "scope",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072259,
+   "name": "studio-oracles",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777072224,
+   "name": "worker-oracle-baseline (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148777071906,
+   "name": "source-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 148127722364,
+   "name": "ci-time-budget",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148127675769,
+   "name": "formatting-oracles",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148127341709,
+   "name": "formatting-baseline / aggregate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148123494546,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117825140,
+   "name": "e2e (3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117825106,
+   "name": "e2e (4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117825089,
+   "name": "e2e (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117825054,
+   "name": "e2e (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117825048,
+   "name": "worker-tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117825045,
+   "name": "oauth-interop",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117824960,
+   "name": "release-package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117824940,
+   "name": "e2e-webkit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212454,
+   "name": "formatting-baseline / partitions (mixed-3, receivers-3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212353,
+   "name": "formatting-baseline / partitions (mixed-14, newline-history-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212319,
+   "name": "formatting-baseline / partitions (newline-history-2, mixed-7)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212308,
+   "name": "formatting-baseline / partitions (interactions-3, mixed-11, session-1, navigation-2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212296,
+   "name": "formatting-baseline / partitions (keyboard, code-block, mixed-13, mixed-4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212288,
+   "name": "formatting-baseline / partitions (bracket-receiver, draft, interactions-1, workflows-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212266,
+   "name": "formatting-baseline / partitions (mixed-5, mixed-6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212235,
+   "name": "formatting-baseline / partitions (mixed-8, held-newline-3, receivers-4, receivers-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212230,
+   "name": "formatting-baseline / partitions (interactions-2, links, session-3, workflows-3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212208,
+   "name": "formatting-baseline / partitions (mixed-1, escape-layers, session-2, receivers-2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212204,
+   "name": "formatting-baseline / partitions (inline, held-newline-2, workflows-2, navigation-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212184,
+   "name": "formatting-baseline / partitions (mixed-9, mixed-10)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212183,
+   "name": "formatting-baseline / partitions (line-break, mixed-12, mixed-2, valid-input)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117212166,
+   "name": "formatting-baseline / partitions (held-newline-1, mixed-15, list, navigation-3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117209272,
+   "name": "mutations (oracle)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117209222,
+   "name": "mutations (auth-security-worker-${{ matrix.pair }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117208718,
+   "name": "mutations (${{ matrix.suite }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117208688,
+   "name": "browser-oracle-controls",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117106663,
+   "name": "studio-oracle-shards (1)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117106321,
+   "name": "studio-oracle-shards (2)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117106197,
+   "name": "worker-oracles",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117105117,
+   "name": "formatting-baseline / schedule",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117105069,
+   "name": "formatting-baseline / plan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117104951,
+   "name": "worker-oracle-baseline (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117104947,
+   "name": "studio-oracles",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117104913,
+   "name": "worker-oracle-baseline (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117104908,
+   "name": "source-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117104871,
+   "name": "worker-oracle-baseline (3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117104832,
+   "name": "browser-oracles",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148117104564,
+   "name": "scope",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

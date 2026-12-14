@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node.js ^20.19.0, ^22.13.0, or >=24. The repository has no Node pin/engine info showing compliance, so the most likely CI failure is running on an older Node version. Peer deps for eslint-config-next and the listed plugins are still compatible with eslint 10 not being the main blocker here."}

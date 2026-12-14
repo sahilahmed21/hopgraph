@@ -1,0 +1,141 @@
+{
+ "id": "a8bbfe22283d",
+ "repo": "OpenBookings/OpenBookings",
+ "number": 127,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-23T16:18:06Z",
+ "head_sha": "7701eb6490cfaa946886b5e512a175b026b0169e",
+ "base_sha": "626e7ad88c0ab3af82b8350c381b9ea1f2ee1e3b",
+ "files": [
+  "apps/business/package.json",
+  "apps/docs/package.json",
+  "apps/web/package.json",
+  "bun.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 120526508530,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120525425635,
+   "name": "build-support",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120525425517,
+   "name": "build-docs",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120525425480,
+   "name": "build-business",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120525425452,
+   "name": "build-web",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120525355530,
+   "name": "Detect changed apps",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120524295779,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 120524000441,
+   "name": "claude-review",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 120523999280,
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120523992222,
+   "name": "semgrep-cloud-platform/scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "semgrep-code-openbookings"
+  },
+  {
+   "id": 120523988877,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120523986838,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120523986798,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 120522988394,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120522894843,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120522894454,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120522894068,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

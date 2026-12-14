@@ -1,0 +1,55 @@
+{
+ "id": "abcdc8269db9",
+ "repo": "Doramanjyu/purin-game",
+ "number": 46,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-11T01:43:30Z",
+ "head_sha": "72e6a48153ea002da695631be4fff4fd23dc82c5",
+ "base_sha": "de34f885dbae6981f792f6eecd4ce631e6f406e0",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150437993453,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150437993419,
+   "name": "unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150437993203,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150437993167,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 71460479866,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "820d0b4446f4",
+ "repo": "Khushal-ag/react-template-viteTs",
+ "number": 118,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-09T00:54:20Z",
+ "head_sha": "59c6afdeee0b91a906b01b55313011e645f4a548",
+ "base_sha": "d90e5da0c752708162dccecb27dde4ff93aa98ed",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150268108192,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

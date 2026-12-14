@@ -1,0 +1,35 @@
+{
+ "id": "e5e62f59967a",
+ "repo": "blimmbamm/nextjs-sanity-template",
+ "number": 12,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-05T04:44:59Z",
+ "head_sha": "eb4ce772bc90fb9f83434f7ca03b37452c66531d",
+ "base_sha": "a0fce4003dcd223f1d1ecffc6a3c4de1a11a5046",
+ "files": [
+  "cms/package.json",
+  "web/package-lock.json",
+  "web/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150392809256,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 145039622934,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "6713b6a00cc9",
+ "repo": "Commencis/js-toolkit",
+ "number": 495,
+ "title": "fix(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-07T04:28:50Z",
+ "head_sha": "9f0989e733e4ea6b50133af9ef20ab8b4ed96014",
+ "base_sha": "8f80938e1fa677ea586ace0e5610cf794a6f1e19",
+ "files": [
+  "package.json",
+  "packages/eslint-config/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 152053481156,
+   "name": "Lint, Test & Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 149063827355,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "5797b8cc571b",
+ "repo": "pruthvip/scaletale",
+ "number": 62,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-27T04:44:10Z",
+ "head_sha": "11916a21e095b80df403d8f78792c37a943e3e24",
+ "base_sha": "884b068af143b4c7fe6a200f085308d471a890b3",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150377313020,
+   "name": "Redirect rules - hardcore-volhard-f96d45",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150377309493,
+   "name": "Header rules - hardcore-volhard-f96d45",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150377306025,
+   "name": "Pages changed - hardcore-volhard-f96d45",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

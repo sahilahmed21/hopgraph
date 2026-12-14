@@ -1,0 +1,18 @@
+{
+ "id": "b5ce6b8c3cf5",
+ "repo": "jsuddsjr/wdd330-w1new",
+ "number": 16,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T07:50:51Z",
+ "head_sha": "3fb660e2ab97fd85e72952257e3629961917ae3a",
+ "base_sha": "b346fb20d25bbaa4840dc218e5bcb2568191d867",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

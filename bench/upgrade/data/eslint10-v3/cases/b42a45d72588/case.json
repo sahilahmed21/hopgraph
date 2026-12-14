@@ -1,0 +1,19 @@
+{
+ "id": "b42a45d72588",
+ "repo": "AngelsProjects/in-memory-filesystem",
+ "number": 12,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-28T17:02:56Z",
+ "head_sha": "c141a499d096cf44da31541c61e9a561a3dc0f85",
+ "base_sha": "c6bec0ad57a6da1e6df6a972f5696c759e8670fb",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml",
+  "web/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

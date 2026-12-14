@@ -1,0 +1,27 @@
+{
+ "id": "0b0943c150f7",
+ "repo": "LinuxRocker/application-directory",
+ "number": 33,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:36:41Z",
+ "head_sha": "49f24591c17307992fd962cbe6066bde9d536333",
+ "base_sha": "aed19d862e086faf3ccd05e1cbabd0af8945ed74",
+ "files": [
+  "backend/package.json",
+  "frontend/package.json",
+  "package-lock.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150359493747,
+   "name": "Build and Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

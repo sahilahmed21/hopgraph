@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 22, which satisfies ESLint v10's engine requirement (^20.19.0 || ^22.13.0 || >=24 only matters if Node is too old). The package manifest has eslint ^10.0.0 with no conflicting peer ranges shown, and the PR does not change the lockfile, so nothing in the provided facts indicates CI will fail from this upgrade."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is bumped to 10.17.0, but the repo uses eslint-config-next 15.5.29 whose peerDependencies only allow eslint ^7.23.0 || ^8.0.0 || ^9.0.0, so npm CI with frozen install is likely to fail on a peer dependency conflict. Node 22.24.0 satisfies ESLint 10's engine range."}

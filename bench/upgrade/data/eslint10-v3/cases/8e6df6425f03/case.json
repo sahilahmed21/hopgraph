@@ -1,0 +1,26 @@
+{
+ "id": "8e6df6425f03",
+ "repo": "Jujulego/jill-plugin-tpl",
+ "number": 320,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-21T18:16:40Z",
+ "head_sha": "25b4f603eef987e5f65b0ab1f88f4944610505d0",
+ "base_sha": "5bd595e87ffc79ef09e1c37d22f9e9a11c51a35a",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150401084969,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

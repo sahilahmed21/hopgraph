@@ -1,0 +1,17 @@
+{
+ "id": "63297acda63c",
+ "repo": "keita-makino/qualtrics-car-make-model",
+ "number": 7,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T03:46:44Z",
+ "head_sha": "56eeed9382f7b28e6cc4cd2b8784b65b0383058b",
+ "base_sha": "5be79a8c7d1bdac41899a54a079b90c2f0b32fa4",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

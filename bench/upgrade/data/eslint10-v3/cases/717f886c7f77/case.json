@@ -1,0 +1,124 @@
+{
+ "id": "717f886c7f77",
+ "repo": "PeterDaveHello/bug-snake",
+ "number": 26,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-09T14:25:44Z",
+ "head_sha": "0e7e36955821fa5a298f7bb269a0cad4c58a66ea",
+ "base_sha": "947356cb0a8e34929bb813a655ebecc356554e94",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 101128997491,
+   "name": "WIP",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "wip"
+  },
+  {
+   "id": 100716430861,
+   "name": "Greptile Review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "greptile-apps"
+  },
+  {
+   "id": 100716418052,
+   "name": "cubic \u00b7 AI code reviewer",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "cubic-dev-ai"
+  },
+  {
+   "id": 100716413098,
+   "name": "checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 124441419333,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119517983946,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 118343968273,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 117683533787,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 117556649436,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111300740547,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103721007362,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 100716258927,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100716258831,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100716115417,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100716114920,
+   "name": "checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

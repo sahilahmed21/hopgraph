@@ -1,0 +1,47 @@
+{
+ "id": "e28370a43f67",
+ "repo": "JasonSooter/quartz-folder-page",
+ "number": 13,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-02T00:56:38Z",
+ "head_sha": "5ffa02d425bfcec8d71cec5b39627a0a9116c987",
+ "base_sha": "040b39008a051f20378d493b62435d00b1d008d3",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 125037822748,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125037751217,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 124873108240,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124872844653,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "48a9c745a9b0",
+ "repo": "dkim19375/wireguard-ui-frontend",
+ "number": 71,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T02:13:16Z",
+ "head_sha": "24c3bf6545553cbdcdf9f849f4f6e50d4cbdd2b2",
+ "base_sha": "4c5d2534210898f7710a306c1e0ef8af11ef5ba0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,76 @@
+{
+ "id": "f86767eaf963",
+ "repo": "autonomys/auto-sdk",
+ "number": 635,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-06-29T10:11:11Z",
+ "head_sha": "7edd3be671195cfc3a0c4bbcada28eeecb129668",
+ "base_sha": "b0bb4e94c328c3524bd4e30fdd141fa54283831b",
+ "files": [
+  "package.json",
+  "packages/auto-agents/package.json",
+  "packages/auto-consensus/package.json",
+  "packages/auto-utils/package.json",
+  "packages/auto-xdm/package.json",
+  "packages/utility/asynchronous/package.json",
+  "packages/utility/contracts/package.json",
+  "packages/utility/user-session/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 99671090602,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99604535940,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99604514758,
+   "name": "Build all packages and run tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99604514691,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99604514681,
+   "name": "Run integration tests with farmerless dev node",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85024077117,
+   "name": "Build all packages and run tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85024076948,
+   "name": "Run integration tests with farmerless dev node",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

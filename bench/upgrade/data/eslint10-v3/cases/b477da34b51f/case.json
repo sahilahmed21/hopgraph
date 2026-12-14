@@ -1,0 +1,40 @@
+{
+ "id": "b477da34b51f",
+ "repo": "kwelch/website",
+ "number": 72,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-04T20:05:05Z",
+ "head_sha": "42831aa96677d59ee24cb7c2b66e32496195013c",
+ "base_sha": "816fff859f0b50879e1dcfb8ae5789c8bcaae4a1",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150732130169,
+   "name": "Redirect rules",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150732128173,
+   "name": "Header rules",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150732126033,
+   "name": "Pages changed",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

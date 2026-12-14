@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The PR bumps eslint to 10.17.0, which requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repository is pinned to Node 8.16, so CI will fail on engine/runtime incompatibility before lint can run. No peer dependency issue is shown for eslint."}

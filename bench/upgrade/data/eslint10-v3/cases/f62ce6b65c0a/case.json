@@ -1,0 +1,17 @@
+{
+ "id": "f62ce6b65c0a",
+ "repo": "Level222/stylelint-order-comparison",
+ "number": 63,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-01T03:17:01Z",
+ "head_sha": "998a31170b2cd7431edcd433ac683534bc932024",
+ "base_sha": "6a12f93287e2bf81d04bba5afd38f0b6ddb47159",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": "f8d554c84f97",
+ "repo": "andrewaylett/self-throttle",
+ "number": 302,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-08T19:52:32Z",
+ "head_sha": "d81181fea6adbc39614991772a3bf98cea8b4660",
+ "base_sha": "02d5a3c8377d63be21eb9c2cb759f4bc4db1842d",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 147975134906,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  },
+  {
+   "id": 147975128708,
+   "name": "Build, lint, and test on Node 18.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 147975128268,
+   "name": "Build, lint, and test on Node 16.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 147764797038,
+   "name": "Build, lint, and test on Node 18.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147764796644,
+   "name": "Build, lint, and test on Node 16.x and ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

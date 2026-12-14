@@ -11,7 +11,7 @@ from pathlib import Path
 RED = {"failure", "timed_out", "cancelled_not_counted"}
 # first match wins; patterns are generic npm/pnpm/yarn/eslint messages, extended only from dev-split logs
 SIGNATURES = [
-    ("ENGINE", r"Unsupported engine|ERR_PNPM_UNSUPPORTED_ENGINE|The engine \"node\" is incompatible|requires (a )?node(js)? (version )?[>=^~\d]"),
+    ("ENGINE", r"Unsupported engine|ERR_PNPM_UNSUPPORTED_ENGINE|The engine \"node\" is incompatible|EBADENGINE"),
     ("PEER", r"ERESOLVE|ERR_PNPM_PEER_DEP_ISSUES|unmet peer|Could not resolve dependency|peer dep(endency)? (conflict|missing)"),
     ("LOCKFILE", r"ERR_PNPM_OUTDATED_LOCKFILE|frozen-lockfile|npm ci can only install|lockfile.*(out of date|not up to date)|yarn.lock.*needs to be updated"),
     ("MISSING_MODULE", r"Cannot find (module|package)|ERR_MODULE_NOT_FOUND|Module not found: Error: Can't resolve"),
@@ -29,6 +29,14 @@ def signature(log: str) -> str:
     return "UNKNOWN"
 
 
+# A green label needs evidence that CI actually installed and exercised the code, not just that nothing failed.
+EXERCISE = re.compile(r"build|test|lint|\bci\b|check|verify|install|e2e|compile|typecheck|type-check|validate|unit|jest|vitest|pytest", re.I)
+
+
+def exercised(checks: list[dict]) -> bool:
+    return any(c["conclusion"] == "success" and EXERCISE.search(c["name"]) for c in checks)
+
+
 def _red(checks: list[dict]) -> list[dict]:
     return [c for c in checks if c["conclusion"] in RED]
 
@@ -39,6 +47,8 @@ def label(case: dict, logs: dict) -> dict:
         return {"gold": None, "excluded": "no_head_checks"}
     reds = _red(head)
     if not reds:
+        if not exercised(head):
+            return {"gold": None, "excluded": "green_but_ci_not_exercised"}
         return {"gold": "green", "klass": None, "excluded": None}
     if _red(base):
         return {"gold": None, "excluded": "base_red"}

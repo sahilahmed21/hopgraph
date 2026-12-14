@@ -1,0 +1,55 @@
+{
+ "id": "ee75411d1c69",
+ "repo": "elineh/cy-testing-consumer",
+ "number": 60,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-08T01:05:58Z",
+ "head_sha": "93d379fcf66af39edec39cb49dd22a8de7bb48d7",
+ "base_sha": "8fb6b01472a7c5204c861ea23cfd2c2df87ce1fa",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150901427755,
+   "name": "pr-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150901427695,
+   "name": "e2e-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150901427311,
+   "name": "merge-gatekeeper",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150901409194,
+   "name": "contract-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 145895987346,
+   "name": "contract-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

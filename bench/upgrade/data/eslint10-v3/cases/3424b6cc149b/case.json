@@ -1,0 +1,25 @@
+{
+ "id": "3424b6cc149b",
+ "repo": "kerrongordon/whatsapp-linux",
+ "number": 115,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T13:16:23Z",
+ "head_sha": "38839fa4213bd17390e37cc43fc4ab663a6f0c58",
+ "base_sha": "b4235699872b761a5cc9df0ed6496ce5d042cefb",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 140809857925,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

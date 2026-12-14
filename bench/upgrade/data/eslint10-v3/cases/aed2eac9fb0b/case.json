@@ -1,0 +1,32 @@
+{
+ "id": "aed2eac9fb0b",
+ "repo": "moznion/limited-concurrent-workers-js",
+ "number": 15,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T18:44:44Z",
+ "head_sha": "568bd9be4d38a193a2d07820b375e682aaee0cc9",
+ "base_sha": "5b4aad498aafb671cbecaf039ac6b344eada62d6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 69407927673,
+   "name": "CI checking (16, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69407927632,
+   "name": "CI checking (18, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

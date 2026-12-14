@@ -1,0 +1,76 @@
+{
+ "id": "2366f8215b06",
+ "repo": "hideokamoto-archives/aws-api-responsebuilder",
+ "number": 87,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-27T21:00:28Z",
+ "head_sha": "02b7b085cc3c9a0426cf9ef20f74b26b84972142",
+ "base_sha": "a2fa93a964a6bbb9d1ce237127e4d1a17a501437",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 124346250009,
+   "name": "build (12.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124346249659,
+   "name": "build (14.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 124342028811,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124342028749,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124341963837,
+   "name": "build (14.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124341963641,
+   "name": "release_package",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124341963614,
+   "name": "build (12.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124341962731,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

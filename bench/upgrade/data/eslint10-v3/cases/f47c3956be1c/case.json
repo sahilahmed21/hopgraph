@@ -1,0 +1,25 @@
+{
+ "id": "f47c3956be1c",
+ "repo": "Thomas-Hallo/renovate-demo-app",
+ "number": 16,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-16T14:53:18Z",
+ "head_sha": "940d6f274104f2087d148d3a72fa4d6343ce5985",
+ "base_sha": "57f49ea733d0b5428503c9c02dfa4f39700b185d",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150461959220,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

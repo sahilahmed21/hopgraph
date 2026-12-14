@@ -1,0 +1,68 @@
+{
+ "id": "88a6381966ae",
+ "repo": "appotry/hexoback",
+ "number": 25,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-08-06T17:59:04Z",
+ "head_sha": "5ae4e5a4e1013027852bd0a1c69fe6dfd6cb425b",
+ "base_sha": "14f4a20b7fd5edfc4685f54245ea297a403320a4",
+ "files": [
+  "libs/prism/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 93063663646,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 93063068545,
+   "name": "Add a comment to the commit that caused the failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93063065829,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 93062697103,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 93062645901,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 93062645395,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 93190704185,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  }
+ ]
+}

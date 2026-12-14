@@ -1,0 +1,17 @@
+{
+ "id": "7dfa416172cc",
+ "repo": "kissgyorgy/szorzotabla",
+ "number": 10,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-02T07:58:54Z",
+ "head_sha": "4b2db819c80ef37ac91b626b222f5d2ce8400b46",
+ "base_sha": "8680cce6841663330a4bda2448b5a593fa6fc07a",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

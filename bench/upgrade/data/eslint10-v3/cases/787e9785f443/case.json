@@ -1,0 +1,25 @@
+{
+ "id": "787e9785f443",
+ "repo": "Hikari7/portfolio-v2",
+ "number": 39,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-12T05:07:28Z",
+ "head_sha": "765b199e01adaac62d20f8f746fbe4646a85a543",
+ "base_sha": "59be7c3070934356b80b67d5623426114157f2a5",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 103504399061,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

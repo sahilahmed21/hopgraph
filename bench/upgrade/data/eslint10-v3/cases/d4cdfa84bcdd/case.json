@@ -1,0 +1,40 @@
+{
+ "id": "d4cdfa84bcdd",
+ "repo": "hashim21223445/Andoka-",
+ "number": 76,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-09T02:00:53Z",
+ "head_sha": "04012d1b86c67911bd3f84149a9a2d5bedd8db8c",
+ "base_sha": "9580c6539a57091e187a2b4f8f5b3a33082c9ec7",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 147043915291,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  },
+  {
+   "id": 147043908940,
+   "name": "Mergify Merge Protections",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  },
+  {
+   "id": 147043902869,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": []
+}

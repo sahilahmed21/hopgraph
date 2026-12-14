@@ -1,0 +1,187 @@
+{
+ "id": "cfc90a8b28e1",
+ "repo": "mkobar/tree-d3-demo",
+ "number": 495,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T16:31:18Z",
+ "head_sha": "30413b3817e1639c8e615eb902c628793ca5bda9",
+ "base_sha": "8ad8d6540707e13738752bf4b708cebabd8bb4d6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150349343742,
+   "name": "nodejsscan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150348904219,
+   "name": "build (20.19.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150348903875,
+   "name": "HawkScan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150348903661,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150348903343,
+   "name": "lighthouse",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150348903039,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150348865926,
+   "name": "HawkScan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151171311236,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148198503132,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146182857076,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143367350277,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141436379221,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 139114432579,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137297414737,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134712633440,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132900590803,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 130445015619,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128811029814,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126504721955,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125343313984,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125343313664,
+   "name": "build (20.19.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125343313171,
+   "name": "StackHawk1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125343312474,
+   "name": "lighthouse",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125343312273,
+   "name": "HawkScan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

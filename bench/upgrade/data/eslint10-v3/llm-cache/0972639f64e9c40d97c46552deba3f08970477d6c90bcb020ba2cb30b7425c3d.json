@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 20, but ESLint v10 requires Node >=20.19.0 (or 22.13+/24+). CI on Node 20 without a newer patch release will fail to run/install ESLint. There is also a peer mismatch from @zotero-plugin/eslint-config (^9.28.0), but the engine requirement is the most likely blocker."}

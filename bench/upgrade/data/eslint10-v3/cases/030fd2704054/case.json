@@ -1,0 +1,33 @@
+{
+ "id": "030fd2704054",
+ "repo": "bennett0/fcdb",
+ "number": 7,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-15T01:45:52Z",
+ "head_sha": "fabfb93d8c44f5f1061c24feeaceaf357d4e6980",
+ "base_sha": "3ea90a81b80d44f8809c982fc9c4a6f3ba75c879",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150415834512,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 145926274854,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "951f594b5142",
+ "repo": "iagocavalcante/api-comic-books",
+ "number": 93,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:14:22Z",
+ "head_sha": "6de08bcb2a79727879781467f6a952a7c8d1fffc",
+ "base_sha": "cbcd7e0f48cb92628d515679d569871266c6cdcb",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,61 @@
+{
+ "id": "88b147d3dcf9",
+ "repo": "bhovhannes/redux-profiler",
+ "number": 1118,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T01:49:43Z",
+ "head_sha": "c85363f2c439c2e9785824daefb409a5a69d724e",
+ "base_sha": "d012a870deb802080fc0a52d4531f21f35f75f9f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 124148521236,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124148520474,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124148471788,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124148471763,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 121103025233,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121103024989,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

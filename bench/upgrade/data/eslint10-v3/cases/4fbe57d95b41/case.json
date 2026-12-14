@@ -1,0 +1,68 @@
+{
+ "id": "4fbe57d95b41",
+ "repo": "jrtapsell/MetabaseAutoCovid",
+ "number": 92,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T11:01:34Z",
+ "head_sha": "b87af9d96c0733409cd8f6693b7b1e7133fcbef6",
+ "base_sha": "29322e73c8205eabda3ff35f67388217fd81be01",
+ "files": [
+  "validation/package-lock.json",
+  "validation/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150333101414,
+   "name": "Create full release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150333099729,
+   "name": "Create branch release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150333098554,
+   "name": "Test Build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150333038640,
+   "name": "Codacy Static Code Analysis",
+   "status": "completed",
+   "conclusion": "action_required",
+   "app": "codacy-production"
+  },
+  {
+   "id": 150332979745,
+   "name": "Hadolint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150332979469,
+   "name": "Python Linter",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150332978227,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

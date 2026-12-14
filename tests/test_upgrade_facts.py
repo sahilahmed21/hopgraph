@@ -36,3 +36,8 @@ def test_lockfiles():
 def test_pins():
     got = facts.pins({".nvmrc": "v22.24.0\n", ".github/workflows/ci.yml": "      node-version: '20'\n"})
     assert got == {"node": "22.24.0"}
+
+
+def test_malformed_manifest_fields_do_not_crash():
+    m = facts.manifest("package.json", '{"name":"x","dependencies":"oops","engines":["node"],"scripts":null}')
+    assert m["deps"] == {} and m["engines"] == {} and m["scripts"] == {}

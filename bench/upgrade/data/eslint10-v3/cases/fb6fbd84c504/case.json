@@ -1,0 +1,26 @@
+{
+ "id": "fb6fbd84c504",
+ "repo": "eddeee888/graphql-react-template",
+ "number": 87,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-15T12:45:39Z",
+ "head_sha": "6894bb7f54bc3da55fa82550df23c788fa57118a",
+ "base_sha": "d5221399529ac4c0e516d05def4c8308f81ac2d4",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150386868886,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

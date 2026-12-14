@@ -1,0 +1,61 @@
+{
+ "id": "e4f117debdc5",
+ "repo": "adobe/aio-cli-plugin-aem-edge-functions",
+ "number": 18,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-06T06:51:38Z",
+ "head_sha": "dae677f7838109a1365587769277046f224e52ce",
+ "base_sha": "b32d5578a5a3ed2c46101a780d9689328385bbbe",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 111075155206,
+   "name": "Kodiak",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "adobe-kodiak"
+  },
+  {
+   "id": 111075153843,
+   "name": "lint-and-format",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 111075140463,
+   "name": "Adobe CLA Signed?",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "adobe-cla-bot"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 108107254098,
+   "name": "Kodiak",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "adobe-kodiak"
+  },
+  {
+   "id": 108107085909,
+   "name": "lint-and-format",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 108107085815,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is upgraded to v10.17.0, but installed plugins have peer ranges that only support eslint up to v8: eslint-plugin-react@7.34.1 and eslint-plugin-react-hooks@4.6.0. This is the most likely CI failure, typically causing npm peer dependency resolution or install/lint compatibility issues."}

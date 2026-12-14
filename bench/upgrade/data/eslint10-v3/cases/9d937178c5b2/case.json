@@ -1,0 +1,46 @@
+{
+ "id": "9d937178c5b2",
+ "repo": "griffonnage/griffonnage-sync",
+ "number": 376,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-27T00:51:05Z",
+ "head_sha": "45d1b7b05d7e67fa9398d12b0e3d9b643ab544fd",
+ "base_sha": "62bfded27d54af0180d8417bcf0977b2fd37dc6e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 68813879699,
+   "name": "Deploy Staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68813879623,
+   "name": "Deploy Production",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68813879584,
+   "name": "Docker build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68813871640,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

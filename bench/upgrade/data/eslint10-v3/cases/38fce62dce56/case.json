@@ -1,0 +1,48 @@
+{
+ "id": "38fce62dce56",
+ "repo": "MarioMH8/mariomh.com",
+ "number": 276,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T01:30:17Z",
+ "head_sha": "4e786712f1e4b76560c135e8ec0da92e55b56db4",
+ "base_sha": "a7eaacea3f535d53f7e432b5c7ace036a1098c5f",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 129128386277,
+   "name": "Check (lint)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 129128385639,
+   "name": "Check (typecheck)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 124589414796,
+   "name": "Check (typecheck)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124589414646,
+   "name": "Check (lint)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

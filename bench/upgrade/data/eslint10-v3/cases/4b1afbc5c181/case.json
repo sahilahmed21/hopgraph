@@ -1,0 +1,131 @@
+{
+ "id": "4b1afbc5c181",
+ "repo": "Mbehbahani/joblab-analytics-frontend",
+ "number": 24,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-08-05T16:33:45Z",
+ "head_sha": "9f1a1c14d86fc0646046fdf675bdd7b5ca40d3a6",
+ "base_sha": "daf509a8f9b6a063d047ee01ac913b2731a21424",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 105987667569,
+   "name": "Redirect rules - joboploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 105987666760,
+   "name": "Header rules - joboploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 105987666204,
+   "name": "Pages changed - joboploy",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 105987217149,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sourcery-ai"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 118005093011,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 114809160767,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111747443508,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 108901302776,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106293656539,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103935301772,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 101695097932,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99466873105,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 97330759595,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95291588929,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93367811062,
+   "name": "update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92372284317,
+   "name": "maintain",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

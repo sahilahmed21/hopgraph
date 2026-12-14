@@ -1,0 +1,39 @@
+{
+ "id": "60d3a37e56d7",
+ "repo": "DEV-PLUG/Portfolio",
+ "number": 26,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T17:24:14Z",
+ "head_sha": "1fe4cc2f35fe594cea310d891739679e9be3e7ab",
+ "base_sha": "0b39e22a3edc2bc3ac92428e869d17fb326a4cb5",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150419494425,
+   "name": "Redirect rules - devplug",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150419492142,
+   "name": "Header rules - devplug",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  },
+  {
+   "id": 150419489664,
+   "name": "Pages changed - devplug",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

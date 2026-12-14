@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint@10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repository facts do not show a Node pin or CI Node version, so the upgrade will fail in any CI environment still running an unsupported Node release. The lockfile was updated and peer ranges look compatible, so ENGINE is the most likely failure class."}

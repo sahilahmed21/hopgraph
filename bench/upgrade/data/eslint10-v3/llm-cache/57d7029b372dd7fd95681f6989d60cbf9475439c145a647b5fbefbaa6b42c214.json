@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node >=20.19.0 or >=22.13.0, but the repo is pinned to Node 22 with package.json engines >=22.11 and engine-strict=true. That means CI on Node 22.11 will fail the install/runtime engine check even though the package itself is upgraded correctly."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node to 22, but ESLint v10 requires Node >=22.13.0 (or >=20.19.0 / v24+). With CI on frozen install, the upgrade is likely to fail on the Node engine check before tests run."}

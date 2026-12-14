@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js <20.19, 21, and 23; the repo pins Node 22 and requires >=22.11, but the migration notes say v10 needs Node 22.13.0 or above. With engine-strict enabled, CI can fail on engine checks if the runner is below 22.13.0."}

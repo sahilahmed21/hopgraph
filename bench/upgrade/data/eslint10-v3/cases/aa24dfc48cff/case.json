@@ -1,0 +1,26 @@
+{
+ "id": "aa24dfc48cff",
+ "repo": "jrang188/alpine",
+ "number": 19,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-09T01:11:14Z",
+ "head_sha": "e6b7688bc094e7ad98bb81960a88b6f326560dd6",
+ "base_sha": "47ecf50065aab5e0ab0321bfe4ecad66929db285",
+ "files": [
+  "bun.lockb",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150867900920,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

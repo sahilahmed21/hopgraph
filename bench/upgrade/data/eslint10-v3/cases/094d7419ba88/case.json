@@ -1,0 +1,244 @@
+{
+ "id": "094d7419ba88",
+ "repo": "grecomatteo/GalluccioParrucchieri",
+ "number": 141,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-14T00:11:37Z",
+ "head_sha": "c981aa7e18374a8406946e4033c644003189202e",
+ "base_sha": "dabb69ef197a850d0a225c532a39ee70ef860a3e",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152105401715,
+   "name": "CI ok",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099402439,
+   "name": "Controllo leggero (documenti)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099402277,
+   "name": "Configurazione Renovate valida",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399456,
+   "name": "Schermate su ogni dispositivo (5/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399437,
+   "name": "Schermate su ogni dispositivo (4/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399382,
+   "name": "Schermate su ogni dispositivo (6/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399330,
+   "name": "Schermate su ogni dispositivo (3/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399304,
+   "name": "Schermate su ogni dispositivo (2/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399248,
+   "name": "Schermate su ogni dispositivo (1/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399239,
+   "name": "Database (prova di robustezza)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399235,
+   "name": "Verify (lint, typecheck, test, build)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399212,
+   "name": "Aspetto (detector unslop-anything)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399158,
+   "name": "Postino (test con il database)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099399111,
+   "name": "Database (migrazioni, RLS, controlli)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099341563,
+   "name": "Nessuna attribuzione",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099304680,
+   "name": "Cosa \u00e8 cambiato",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152099304370,
+   "name": "Nessuna attribuzione",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 152103737948,
+   "name": "CI ok",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098064710,
+   "name": "Configurazione Renovate valida",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098064344,
+   "name": "Controllo leggero (documenti)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098062281,
+   "name": "Schermate su ogni dispositivo (5/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098062278,
+   "name": "Schermate su ogni dispositivo (4/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098062258,
+   "name": "Schermate su ogni dispositivo (1/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098062256,
+   "name": "Schermate su ogni dispositivo (6/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098062187,
+   "name": "Schermate su ogni dispositivo (2/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098062164,
+   "name": "Schermate su ogni dispositivo (3/6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098061988,
+   "name": "Verify (lint, typecheck, test, build)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098061922,
+   "name": "Postino (test con il database)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098061911,
+   "name": "Database (prova di robustezza)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098061866,
+   "name": "Aspetto (detector unslop-anything)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152098061852,
+   "name": "Database (migrazioni, RLS, controlli)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152097941361,
+   "name": "Cosa \u00e8 cambiato",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "bcf6530583d4",
+ "repo": "blablatdinov/web-s3",
+ "number": 155,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-08T07:09:49Z",
+ "head_sha": "fa99bd755ffaf37dbbe42a9482167e22a901f615",
+ "base_sha": "1aea5230ccb8316b4d2fc61afa857108970e10a9",
+ "files": [
+  "frontend/package-lock.json",
+  "frontend/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150383072739,
+   "name": "Build and Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150383064247,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 99968284693,
+   "name": "update-go_modules-graph",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99968257693,
+   "name": "Build and Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "0b4ff3b8b0c5",
+ "repo": "a-takamin/chess-insights",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-06-07T05:39:23Z",
+ "head_sha": "3f1687f7d0e972507fa7d0551f08e5b8775343f7",
+ "base_sha": "aad1640a18d9a153170f66aef945334cd7e2df45",
+ "files": [
+  "frontend/package.json",
+  "frontend/pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 79936360774,
+   "name": "build-and-push (frontend, ./frontend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79936360770,
+   "name": "build-and-push (backend, ./backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "10fc3fa0c945",
+ "repo": "RichDom2185/glam-mailer",
+ "number": 449,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:08:47Z",
+ "head_sha": "10f8011394a4349330760aa495a026c08b970b64",
+ "base_sha": "91d450021cc8e9f1f9d7f09d5185bb76c0c81a81",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150415941626,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150415923576,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 137145396078,
+   "name": "update-pip-graph",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137145384274,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

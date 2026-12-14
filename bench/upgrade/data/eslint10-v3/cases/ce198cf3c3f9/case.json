@@ -1,0 +1,25 @@
+{
+ "id": "ce198cf3c3f9",
+ "repo": "Good-Games-Munich/water-heater",
+ "number": 34,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-01T05:10:25Z",
+ "head_sha": "4f150d60d93e1b97f39cb35596bd6e535651fd9b",
+ "base_sha": "b24b6381b75272d946a4930ecbd26252e281c912",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 136296725553,
+   "name": "deploy / deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

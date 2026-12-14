@@ -1,0 +1,39 @@
+{
+ "id": "cbe4b3a66ab6",
+ "repo": "ErenayDev/ErenayDev.com.tr",
+ "number": 25,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-08-31T11:31:39Z",
+ "head_sha": "71ccaacfd943f6a1663ac51c410181994f94953d",
+ "base_sha": "e22b527a1110484b67650c992e82e9d1c8041b74",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 99481467816,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 99473904529,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 99473894939,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sourcery-ai"
+  }
+ ],
+ "base_checks": []
+}

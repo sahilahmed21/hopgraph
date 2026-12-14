@@ -1,0 +1,70 @@
+{
+ "id": "7b01726895ea",
+ "repo": "escapace/pointe",
+ "number": 269,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-23T03:05:09Z",
+ "head_sha": "04fff4521656bd20f58939742bd9f56de02b45db",
+ "base_sha": "86023c5c599942779e910dc48b44adf352155075",
+ "files": [
+  "package.json",
+  "packages/types/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 148735112747,
+   "name": "ci-typescript / continuous-integration",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148734911770,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 148734870980,
+   "name": "dependency-review / security-analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148734870628,
+   "name": "context / context",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148734866894,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150691598255,
+   "name": "scorecard / security-analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150537483643,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

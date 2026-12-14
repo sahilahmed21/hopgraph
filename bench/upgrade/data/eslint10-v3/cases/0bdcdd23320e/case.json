@@ -1,0 +1,47 @@
+{
+ "id": "0bdcdd23320e",
+ "repo": "penwern/penwern-ci",
+ "number": 75,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-23T06:22:48Z",
+ "head_sha": "54562c8f15cc7af4885ace44097d5899b142ea20",
+ "base_sha": "e8aadcb03bfadf43ff920813f5845725b28d292d",
+ "files": [
+  "configs/tool-versions.env"
+ ],
+ "head_checks": [
+  {
+   "id": 151884335122,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 151884313953,
+   "name": "bash-suite",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 152125041829,
+   "name": "audit",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151883511607,
+   "name": "bash-suite",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

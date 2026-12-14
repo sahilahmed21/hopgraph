@@ -1,0 +1,48 @@
+{
+ "id": "ee3165961056",
+ "repo": "kufu/smarthr-patterns",
+ "number": 733,
+ "title": "chore: update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-27T04:12:20Z",
+ "head_sha": "8b89dd1a77a9c2d9e42ec29859f0b6a32d5af48e",
+ "base_sha": "25946391c7a94761b62f4adb4f5d90b7efd51ded",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 136167872792,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136167841707,
+   "name": "chromatic-deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 136161858509,
+   "name": "chromatic-deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136161837926,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

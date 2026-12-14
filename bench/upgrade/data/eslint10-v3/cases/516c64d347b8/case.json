@@ -1,0 +1,40 @@
+{
+ "id": "516c64d347b8",
+ "repo": "flynncao/astro-blog",
+ "number": 16,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-16T04:13:16Z",
+ "head_sha": "37a6be568ccc8e555c027a0d74d36bae70ef42bf",
+ "base_sha": "e356859b71aa2a7d544e9fc6b37af3525f644ed4",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150730036140,
+   "name": "Redirect rules - resilient-dusk-521a76",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 150730034096,
+   "name": "Header rules - resilient-dusk-521a76",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 150730031877,
+   "name": "Pages changed - resilient-dusk-521a76",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

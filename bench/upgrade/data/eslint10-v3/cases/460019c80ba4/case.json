@@ -1,0 +1,32 @@
+{
+ "id": "460019c80ba4",
+ "repo": "moznion/miniq",
+ "number": 15,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T11:38:19Z",
+ "head_sha": "a86da0890e0a4f1b9f93a35ac8dbb0155d2bcd10",
+ "base_sha": "4d1d832763e5934dfe4d637d5ac640feb3aa920f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 69340979904,
+   "name": "CI checking (16, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69340979892,
+   "name": "CI checking (18, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

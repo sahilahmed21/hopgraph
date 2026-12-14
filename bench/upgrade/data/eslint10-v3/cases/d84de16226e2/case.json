@@ -1,0 +1,40 @@
+{
+ "id": "d84de16226e2",
+ "repo": "bryopsida/object-store-janitor",
+ "number": 452,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:39:57Z",
+ "head_sha": "1d9188b3fb77971ebc4fe50f4a7768b5d7270899",
+ "base_sha": "c2c38820ed5779316bec1fc44bdc9a65f53b2db1",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151582361933,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 151582322738,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151581802973,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ]
+}

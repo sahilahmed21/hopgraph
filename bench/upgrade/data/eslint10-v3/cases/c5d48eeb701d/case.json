@@ -1,0 +1,26 @@
+{
+ "id": "c5d48eeb701d",
+ "repo": "onbloc/gnoscan",
+ "number": 448,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-03T02:11:09Z",
+ "head_sha": "b833b41021d5f21b06608c810245b347a0d47fc6",
+ "base_sha": "d146f021e7d5c822d52763ed9f1da34057047b98",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 143952666091,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

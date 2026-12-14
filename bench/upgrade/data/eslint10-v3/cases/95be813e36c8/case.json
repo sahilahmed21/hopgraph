@@ -1,0 +1,32 @@
+{
+ "id": "95be813e36c8",
+ "repo": "meydeey/anatomies-tech-le-labo-ia",
+ "number": 10,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-10T11:59:24Z",
+ "head_sha": "51ae579c3950b046024b763b0cd2629da985bec2",
+ "base_sha": "ed7782ddd4e0fac8ac4da307b36b899b86cfb290",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 66985088986,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66984981830,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

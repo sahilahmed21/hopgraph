@@ -1,0 +1,26 @@
+{
+ "id": "53d405306767",
+ "repo": "ryancbutler/cosmo-watch-dashboard",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-21T11:57:05Z",
+ "head_sha": "561191575f81dfb20b9e18f34e546ce266f3b748",
+ "base_sha": "2f6ef84d81b1c35b4716aad0b00e83aefbe89afd",
+ "files": [
+  "dashboard/package-lock.json",
+  "dashboard/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150720919745,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,117 @@
+{
+ "id": "8f89230d7bd3",
+ "repo": "openbunny/scrollmark",
+ "number": 32,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-22T05:03:55Z",
+ "head_sha": "f4b7b542cab54222cbac5e8fe5e8772f5256ee2d",
+ "base_sha": "19b46590b5fda03613ea5899511dc43b91d03312",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150331523198,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 150331497974,
+   "name": "Check / Check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150331496180,
+   "name": "REUSE / REUSE",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150331495026,
+   "name": "Gitleaks / Gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150331494625,
+   "name": "Zizmor / Zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150331491961,
+   "name": "DCO / DCO",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150331488119,
+   "name": "OSV",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150331462328,
+   "name": "Proof",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "blacksmith-sh"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 136811484377,
+   "name": "Check / Check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 136811483989,
+   "name": "Scorecard / Scorecard",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136811483478,
+   "name": "REUSE / REUSE",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136811483390,
+   "name": "Zizmor / Zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136811483249,
+   "name": "Gitleaks / Gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 136811481198,
+   "name": "OSV",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

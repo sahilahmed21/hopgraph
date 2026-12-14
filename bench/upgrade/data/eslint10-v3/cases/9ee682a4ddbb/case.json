@@ -1,0 +1,69 @@
+{
+ "id": "9ee682a4ddbb",
+ "repo": "hmcts/darts-portal",
+ "number": 2472,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-02T09:27:27Z",
+ "head_sha": "8c1f87c6162c00fa92882f39005d927115691f31",
+ "base_sha": "e2f3873afe81dfb7b1b1f690a1df880038dcb8e5",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 106751160262,
+   "name": "remove-internal-ad-callback-urls",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106751160100,
+   "name": "remove-external-ad-b2c-callback-urls",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103107531147,
+   "name": "set-internal-ad-callback-urls",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103107530947,
+   "name": "set-external-ad-b2c-callback-urls",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 105535980865,
+   "name": "Jenkins - nightly",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "hmcts-jenkins-cnp"
+  },
+  {
+   "id": 102853174897,
+   "name": "Tests / Functional Test - stg",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "hmcts-jenkins-cnp"
+  },
+  {
+   "id": 102848408196,
+   "name": "Tests / Smoke Test - AKS stg",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "hmcts-jenkins-cnp"
+  }
+ ]
+}

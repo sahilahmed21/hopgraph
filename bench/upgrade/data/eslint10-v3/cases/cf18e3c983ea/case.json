@@ -1,0 +1,26 @@
+{
+ "id": "cf18e3c983ea",
+ "repo": "TKOaly/laulum.me",
+ "number": 181,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-11T10:48:24Z",
+ "head_sha": "c896b95aa829a6905aa149b2b36f90118a18bca5",
+ "base_sha": "9ead6392dd1eb7d5c478d34a6023b1a90942dfdb",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 149933120976,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

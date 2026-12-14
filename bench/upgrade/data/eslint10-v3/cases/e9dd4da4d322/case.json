@@ -1,0 +1,48 @@
+{
+ "id": "e9dd4da4d322",
+ "repo": "Turbo87/semver-cargo",
+ "number": 413,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-13T11:46:33Z",
+ "head_sha": "c1bc1a8925c865192d64d0733a6e06e0ac96c1ed",
+ "base_sha": "2de222809f593b5eb3dc402cdcf12677c4718099",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150361239063,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150361238720,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 147855665372,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147855664795,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

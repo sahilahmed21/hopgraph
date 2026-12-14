@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped to v10.x, which drops support for Node.js < v20.19, v21, and v23. The repository facts do not show a Node engine pin, so CI will fail only if the runner/editor uses an unsupported Node version. The most likely failure class from the migration notes is ENGINE."}

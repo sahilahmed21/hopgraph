@@ -1,0 +1,349 @@
+{
+ "id": "dbc3c09da5f2",
+ "repo": "ashcoft/psa-tool",
+ "number": 293,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-05T12:58:41Z",
+ "head_sha": "7411e18e7073873a16987b41185813af230e3624",
+ "base_sha": "0918e9803213249809faef53f745226ecb07449f",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 147447779745,
+   "name": "gitStream.cm",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "gitstream-cm"
+  },
+  {
+   "id": 145703554825,
+   "name": "aviator/checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "aviator-app"
+  },
+  {
+   "id": 145703515746,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 145703210462,
+   "name": "Codacy Static Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codacy-production"
+  },
+  {
+   "id": 145703030321,
+   "name": "codecov/patch",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 145702855629,
+   "name": "Upload coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702828861,
+   "name": "Upload coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702651699,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 145702557466,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 145702414567,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 145702398336,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sourcery-ai"
+  },
+  {
+   "id": 145702395853,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 145702391868,
+   "name": "CodeFactor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codefactor-io"
+  },
+  {
+   "id": 145702385940,
+   "name": "cubic \u00b7 AI code reviewer",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "cubic-dev-ai"
+  },
+  {
+   "id": 145702385332,
+   "name": "Run Tests (25.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702385306,
+   "name": "Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702385304,
+   "name": "Run Tests (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702385106,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702385099,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702385066,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702385056,
+   "name": "Run Tests (26.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702384701,
+   "name": "E2E Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702383762,
+   "name": "Mergify Merge Protections",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  },
+  {
+   "id": 145702376319,
+   "name": "Run Tests (26.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702376305,
+   "name": "E2E Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702376280,
+   "name": "Run Tests (25.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702376279,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702376209,
+   "name": "Server tier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702376095,
+   "name": "Run Tests (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702376022,
+   "name": "Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702375996,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 145702108847,
+   "name": "Upload coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702014942,
+   "name": "Publish release image",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 145702014875,
+   "name": "Deploy release to GitHub Pages",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701967375,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 145701692224,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701692100,
+   "name": "Run Tests (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701692034,
+   "name": "Run Tests (26.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691942,
+   "name": "Build and push to GHCR",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691905,
+   "name": "E2E Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691836,
+   "name": "Run Tests (25.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691786,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691738,
+   "name": "Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691684,
+   "name": "Deploy production",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691622,
+   "name": "Server tier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691580,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145701691548,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

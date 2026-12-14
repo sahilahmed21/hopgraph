@@ -1,0 +1,48 @@
+{
+ "id": "ea8e0233fead",
+ "repo": "rock8-cloud/strapi-next-turborepo-starter",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-04T10:49:34Z",
+ "head_sha": "eb6663bdf511198b3ff307ed8ba67c5b4a0b8b3b",
+ "base_sha": "72fb1bf2d8d9b9a6bba83478892caef932d3dcad",
+ "files": [
+  "apps/web/package.json",
+  "bun.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 151658584495,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151658023090,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151311469424,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151311173627,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

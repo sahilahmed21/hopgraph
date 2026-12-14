@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < 20.19, and this repo only declares >=20.0.0. That means CI can run on 20.0\u201320.18 and fail when installing or executing ESLint v10."}

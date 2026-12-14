@@ -1,0 +1,95 @@
+{
+ "id": "bf001d79fd29",
+ "repo": "muratkeremozcan/pw-book",
+ "number": 47,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-19T04:29:35Z",
+ "head_sha": "8433eff8c583192f9c969a25b4efc900cd849bdd",
+ "base_sha": "189d90987967fe23fa8e4698f1addd498ec6ca9a",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150479580352,
+   "name": "merge-reports",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479477220,
+   "name": "burn-in / burn-in-rwf",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479475551,
+   "name": "pw-e2e (2, 4)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479475534,
+   "name": "pw-e2e (4, 4)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479475533,
+   "name": "pw-e2e (1, 4)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479475522,
+   "name": "pw-e2e (3, 4)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479467507,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 150479454289,
+   "name": "pr-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479454048,
+   "name": "merge-gatekeeper",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150479445899,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 150479439104,
+   "name": "burn-in / detect-changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "1a85614b2157",
+ "repo": "ArmandBernard/Attuned",
+ "number": 120,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-10T19:04:29Z",
+ "head_sha": "90267f20da8fc506da1b2a3b082e9b3aac8746e1",
+ "base_sha": "6c05071995e34355fbd7d630e3dc9f71f3f5104e",
+ "files": [
+  "AttunedWeb/front-end/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 132961159101,
+   "name": "Test .NET",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132961158761,
+   "name": "Test front-end",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 132960969615,
+   "name": "Test .NET",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132960969442,
+   "name": "Test front-end",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

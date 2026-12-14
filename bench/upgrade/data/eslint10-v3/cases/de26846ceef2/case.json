@@ -1,0 +1,706 @@
+{
+ "id": "de26846ceef2",
+ "repo": "cchurctrip/verity-mcp",
+ "number": 54,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-09T11:17:41Z",
+ "head_sha": "c9a3141cc57a386c968b80217d47bcb6feb64eee",
+ "base_sha": "9082b334cdcecb0beb126c591a0bc25bed8721e0",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150741982149,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150741482290,
+   "name": "Semgrep OSS",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150741444531,
+   "name": "osv-scanner",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150741332090,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150741331665,
+   "name": "Semgrep",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150741330882,
+   "name": "Lint \u00b7 Typecheck \u00b7 Test \u00b7 Wrangler dry-run \u00b7 Manifest schema",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150741330573,
+   "name": "Codex Code Review (gpt-5.5)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150741330289,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151490862556,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151420150238,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150990509990,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150557381217,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149838687506,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148999965729,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148146891140,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 147308647406,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 146490368769,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 146421601013,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146008650843,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 145604079660,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 144912860831,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 144108534937,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 143315728315,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142495971660,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 141715729693,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 141652581353,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141278377796,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 140915870792,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 140387121088,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 139775819496,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 139067368414,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 138306661715,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 137564412236,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 137505217429,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137143790063,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 136783816242,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 136167134145,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 135427262292,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 134666167428,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 133906688936,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 133175305697,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 133110788650,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132747905449,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132385342141,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131770820666,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 131055983798,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 130403688705,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 129709399841,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 129050109471,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 128996666929,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128672171274,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 128348719125,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 127785715088,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 127127888331,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 126464775008,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125800532340,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125164767143,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125111297936,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124792082381,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124485370801,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 123960447397,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 123335331319,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 122704270597,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 122082578456,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 121468370019,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 121416045029,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121116223050,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 120823233561,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 120313915999,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 119716284909,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 119114837069,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 118526174429,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 117959646672,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 117906383026,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 117626001844,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 117349792603,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 116879938661,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 116320768137,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 115752449349,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 115200285973,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114727224780,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114679127879,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 114425127466,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114170261664,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 113733887313,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 113217678193,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 112698506615,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 112174996685,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 111677276361,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 111632492694,
+   "name": "OSV scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111413370845,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 111163425198,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 110762165768,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 110281841751,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 109801032967,
+   "name": "Live contract e2e (skips without secret)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 109699846932,
+   "name": "Lint \u00b7 Typecheck \u00b7 Test \u00b7 Wrangler dry-run \u00b7 Manifest schema",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 109699846901,
+   "name": "Semgrep",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 109699846744,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

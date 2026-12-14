@@ -1,0 +1,82 @@
+{
+ "id": "d2cefdb56380",
+ "repo": "isearch-gp/landing-page-auth",
+ "number": 238,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-30T15:00:16Z",
+ "head_sha": "24ba476bbcd58a912825e2d9e85c51281e0b1d5f",
+ "base_sha": "80d1fa3ece6a94d55d2ad744c641a3564cfa5d17",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150351252519,
+   "name": "nodejsscan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 150350746664,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150350746366,
+   "name": "build (20.19.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151460990058,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151248849534,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151248849296,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148897128834,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146749125074,
+   "name": "build (20.19.0)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146749124092,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

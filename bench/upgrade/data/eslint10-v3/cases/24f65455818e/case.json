@@ -1,0 +1,40 @@
+{
+ "id": "24f65455818e",
+ "repo": "k2snowman69/exec-if-exists",
+ "number": 1395,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:55:04Z",
+ "head_sha": "83e3d5323c43462f0fa60aed3c6f9edb7c6172ee",
+ "base_sha": "5a399dee2507afa771f2221baa8df5df72814e78",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150943725636,
+   "name": "build (20.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150943725435,
+   "name": "build (lts/*)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150943435682,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

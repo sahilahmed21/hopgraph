@@ -1,0 +1,82 @@
+{
+ "id": "1adee1dd0f54",
+ "repo": "guitar0-net/mobile",
+ "number": 162,
+ "title": "chore(deps): Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-10T05:01:40Z",
+ "head_sha": "cf19a9fb9b06c81fdf0d40e975f02d062b930b2d",
+ "base_sha": "9fd014fc7be5d1e87aab96a472e74a0b9cd320ba",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 114195562391,
+   "name": "REUSE compliance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 114195562385,
+   "name": "Prettier",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114195562378,
+   "name": "Content snapshot version file",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 114195562377,
+   "name": "Jest + Coverage",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114195562360,
+   "name": "TypeScript type checking",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114195562353,
+   "name": "Expo dependency check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114195562261,
+   "name": "ESLint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 114195561869,
+   "name": "Label PR",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 114195418646,
+   "name": "Lessons content snapshot is up to date",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

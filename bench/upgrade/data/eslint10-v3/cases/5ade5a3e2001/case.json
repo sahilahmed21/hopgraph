@@ -1,0 +1,25 @@
+{
+ "id": "5ade5a3e2001",
+ "repo": "FlippedCodes/agent-black",
+ "number": 105,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T19:11:27Z",
+ "head_sha": "44db6aeabb4688b8b40995452eb43e0d4293a413",
+ "base_sha": "ecd579a027a8cef8cabcf95fcc3910b39f970344",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 137338126813,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 22, but ESLint v10 requires Node >=22.13.0 on the 22.x line. The facts show engines are >=22.11 and engine-strict is enabled, so install/CI will fail on the Node version check."}

@@ -1,0 +1,25 @@
+{
+ "id": "231eed8cb204",
+ "repo": "sarvex/qwik-affirmations",
+ "number": 111,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:36:05Z",
+ "head_sha": "1e97d64423d695bbd68e7dcb8fa73b8046d33d8c",
+ "base_sha": "d574eba22427519363781288209e2490df2f417f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150423145227,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sourcery-ai"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "bfe0f2e600b4",
+ "repo": "sarvex/svelte-app",
+ "number": 80,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T12:04:27Z",
+ "head_sha": "28fbe430836c47eef9cdda569db75963164cfa93",
+ "base_sha": "b66246148c35e382bc74b2bc08419c3768d5f54b",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150385763161,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "sourcery-ai"
+  }
+ ],
+ "base_checks": []
+}

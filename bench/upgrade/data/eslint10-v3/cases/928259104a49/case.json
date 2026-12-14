@@ -1,0 +1,40 @@
+{
+ "id": "928259104a49",
+ "repo": "netlify-templates/astro-sanity-starter",
+ "number": 329,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-26T01:21:58Z",
+ "head_sha": "419d363bfc0e85ffd0529e78b15c25b0bff18020",
+ "base_sha": "b5abd2bd2d85e5cc55c852620eb078085c425245",
+ "files": [
+  "studio/package-lock.json",
+  "studio/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148577219633,
+   "name": "Redirect rules - astro-sanity-starter-demo",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 148577213162,
+   "name": "Header rules - astro-sanity-starter-demo",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 148577206105,
+   "name": "Pages changed - astro-sanity-starter-demo",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

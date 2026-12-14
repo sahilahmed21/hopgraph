@@ -1,0 +1,89 @@
+{
+ "id": "c2d19b817c54",
+ "repo": "ScottG489/metadiff-ui",
+ "number": 276,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-06-02T18:51:26Z",
+ "head_sha": "7e45581e3f8385bcceb952ec1b78a0d3a5337318",
+ "base_sha": "0003d84fe34ca0fd461b8b48dc61c4ef1493bed5",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 142289209848,
+   "name": "test_application",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142286328636,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151344228117,
+   "name": "build_application",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151343011159,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 146203872566,
+   "name": "build_application",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 146202889959,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142191291458,
+   "name": "build_application",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142173225265,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140430383535,
+   "name": "build_application",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 140430169749,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

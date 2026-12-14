@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade is to ESLint 10.14.0, which requires Node.js >=20.19.0, >=22.13.0, or >=24. The repository facts do not show a Node engine pin or CI Node version to confirm compatibility, so the most likely CI failure is an engine/runtime mismatch if the workflow still uses an older Node version."}

@@ -1,0 +1,68 @@
+{
+ "id": "578ec9cab583",
+ "repo": "benbalter/gmail-and-google-calendar-stats",
+ "number": 63,
+ "title": "fix(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-30T23:09:35Z",
+ "head_sha": "adb7f09b9513343321853f2f10ea5aba3e1fcf4a",
+ "base_sha": "3e81c3b7b88fde02ca9d31c16922292b415292cd",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152008449656,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 152008039680,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152008018977,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152008018286,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151435473627,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151435473357,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151435466708,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

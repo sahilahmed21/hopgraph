@@ -1,0 +1,35 @@
+{
+ "id": "2c8821c26d5e",
+ "repo": "prem043m/devsecops-test-repo",
+ "number": 15,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-18T23:09:31Z",
+ "head_sha": "48c9573d532fbd542c5e86e6031381544bf94923",
+ "base_sha": "648536d095c2d5c9c7fb0e72cb4901510f48f1f6",
+ "files": [
+  "demo-repos/outdated-dependencies/package.json",
+  "demo-repos/safe-repo/package.json",
+  "demo-repos/vulnerable-repo/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150443467570,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 135457717402,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

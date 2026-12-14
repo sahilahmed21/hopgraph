@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node to \">=20\" in package.json, but ESLint v10 requires Node >=20.19.0 (or >=22.13.0 / >=24). Since the current engine range allows 20.0.0-20.18.x, CI can fail on environments using those versions. No lockfile/peer conflict is shown, so the most likely break is the Node engine requirement."}

@@ -1,0 +1,33 @@
+{
+ "id": "945e4f25f606",
+ "repo": "pubkey/array-push-at-sort-position",
+ "number": 290,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-10T00:38:16Z",
+ "head_sha": "b30958c4ff2d8d338c117c928af8d62a3eec363d",
+ "base_sha": "4394006cb749cfe69e8f400bd00ce97e595e136d",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150943554617,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150943420950,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

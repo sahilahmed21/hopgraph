@@ -1,0 +1,25 @@
+{
+ "id": "ba899d9ae039",
+ "repo": "sarvex/get-ready-player",
+ "number": 119,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T13:16:12Z",
+ "head_sha": "6ded8748fea3b82a441ea9e5a7dc0d11788bb13e",
+ "base_sha": "05cd6ea1491838316ad989ef6d94f26feeae19c2",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150289777423,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sourcery-ai"
+  }
+ ],
+ "base_checks": []
+}

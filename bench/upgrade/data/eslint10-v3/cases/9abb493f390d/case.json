@@ -1,0 +1,17 @@
+{
+ "id": "9abb493f390d",
+ "repo": "ryoma116/slack-gas-calendar-scheduling",
+ "number": 43,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-06T09:13:27Z",
+ "head_sha": "db9de6aaaacacf384cef9ff7d6cc30fdf301c2d7",
+ "base_sha": "9a77c82a5b9a5d5b520d54db39bde0891895f17e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,18 @@
+{
+ "id": "8f945b555127",
+ "repo": "Arties-Templates/bot-template",
+ "number": 48,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:53:45Z",
+ "head_sha": "eb59af2bdf197559369f671b5513ee43a5e334a6",
+ "base_sha": "f63e6dae72095c07d7850cfb0a115cb4eebbe0f4",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

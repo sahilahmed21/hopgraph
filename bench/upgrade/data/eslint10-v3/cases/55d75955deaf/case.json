@@ -1,0 +1,26 @@
+{
+ "id": "55d75955deaf",
+ "repo": "larvit/larvitbase-api",
+ "number": 40,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T10:34:04Z",
+ "head_sha": "2332330af3704feb8828b5dfafc4f28b31feba9e",
+ "base_sha": "99019f5323f18e9f6c71a8035f54f929142fb1f3",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150431230704,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  }
+ ],
+ "base_checks": []
+}

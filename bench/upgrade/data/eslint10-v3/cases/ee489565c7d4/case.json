@@ -1,0 +1,75 @@
+{
+ "id": "ee489565c7d4",
+ "repo": "equalogic/vue-apollo-smart-ops",
+ "number": 401,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-14T20:51:55Z",
+ "head_sha": "7ba880f1f8a692c974408c6cd08009b5e67c94ef",
+ "base_sha": "eadd52669c4796cdeafee527c05446ed8b82fbed",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152011043352,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152011042829,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152011042801,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152010916609,
+   "name": "dependencies",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151191887494,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151191887442,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151191887438,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151191832978,
+   "name": "dependencies",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

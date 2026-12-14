@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repo pins Node 22 and package.json only allows >=22.11. Since CI uses engine-strict=true, install/runtime will fail on the Node engine mismatch before tests run."}

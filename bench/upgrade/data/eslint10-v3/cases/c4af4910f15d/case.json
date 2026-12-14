@@ -1,0 +1,26 @@
+{
+ "id": "c4af4910f15d",
+ "repo": "adriandmitroca/wordpress-theme-starter",
+ "number": 116,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-04-01T01:04:01Z",
+ "head_sha": "0f71c751bf13aba5c6100690448ea1ba85154b1d",
+ "base_sha": "cabb909ffa2a5e1c53eaacd2c6a3f0666dc12e67",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 117058801121,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

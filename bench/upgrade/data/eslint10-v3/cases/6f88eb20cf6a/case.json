@@ -1,0 +1,69 @@
+{
+ "id": "6f88eb20cf6a",
+ "repo": "bash-lsp/bash-language-server",
+ "number": 1405,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-15T01:09:39Z",
+ "head_sha": "57d9253ff87e7d08d723552973456240a126b3b2",
+ "base_sha": "f160dd688e821dcb12cf5cd01edd644a10cab824",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 104214302078,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 104214073592,
+   "name": "verify (20.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 104214073515,
+   "name": "CodeQL-Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104214073466,
+   "name": "verify (22.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 104458180823,
+   "name": "upgrade_tree_sitter",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 104029455208,
+   "name": "CodeQL-Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104029454356,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

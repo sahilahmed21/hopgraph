@@ -1,0 +1,26 @@
+{
+ "id": "6ed3196b839c",
+ "repo": "convex/turbo-expo-nextjs-clerk-convex-monorepo",
+ "number": 67,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-22T18:55:11Z",
+ "head_sha": "341b5d9a5c8b28c3d6931849538692ce107964d1",
+ "base_sha": "5787f78d9128a4702bc51b4a5f3ab91291102f39",
+ "files": [
+  "apps/web/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 151664643419,
+   "name": "cubic \u00b7 AI code reviewer",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "cubic-dev-ai"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "753c13bc24e1",
+ "repo": "FineArchs/MFM-MOJI",
+ "number": 286,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:40:53Z",
+ "head_sha": "e43bdaffebc0e24cc165e0b3ca09ebfc42e3acf2",
+ "base_sha": "5a4d219adc30e0dc53f0ba26aa34f52a69728a82",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

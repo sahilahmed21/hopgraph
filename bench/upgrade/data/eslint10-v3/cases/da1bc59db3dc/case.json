@@ -1,0 +1,40 @@
+{
+ "id": "da1bc59db3dc",
+ "repo": "neilenns/streamdeck-cli-pack",
+ "number": 162,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-01T01:32:32Z",
+ "head_sha": "edb50919acd3e9ab24bdcd666dc4af7a02b35272",
+ "base_sha": "b74b1a7abc813da25dd15e917c08e33da3970658",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 124715589434,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 124715573101,
+   "name": "Check dist/",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 124707551699,
+   "name": "Check dist/",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

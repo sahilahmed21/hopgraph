@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade is to eslint@10.0.0, which drops support for Node.js < v20.19.0, v21, and v23. The repository facts show no Node engine pin and a very old package.json engine range (>=0.8.0), so CI is likely to run on an unsupported Node version and fail immediately on install or startup."}

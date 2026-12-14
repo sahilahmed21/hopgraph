@@ -1,0 +1,40 @@
+{
+ "id": "24e4d5cc6465",
+ "repo": "dan-schel/physics-animations",
+ "number": 29,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:59:51Z",
+ "head_sha": "fa7dd84c31c9cb935fd1547a124979b565e055aa",
+ "base_sha": "2d46010da6d7272795913f698cac552c4a828fae",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150384617934,
+   "name": "Formatted correctly",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150384617919,
+   "name": "No lint errors",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150384617593,
+   "name": "Builds successfully",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

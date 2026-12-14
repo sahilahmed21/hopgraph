@@ -1,0 +1,54 @@
+{
+ "id": "711ace7605a8",
+ "repo": "andreasnicklaus/rockpaperscissors",
+ "number": 19,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-28T20:12:27Z",
+ "head_sha": "815387ca467644fe43949b33c5bffd53dd8db5ef",
+ "base_sha": "6c8be8f5c9f908a92eac1010a1546c1145f76132",
+ "files": [
+  "app/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 123073240056,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 123072750854,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123072750845,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123072517572,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123072497244,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

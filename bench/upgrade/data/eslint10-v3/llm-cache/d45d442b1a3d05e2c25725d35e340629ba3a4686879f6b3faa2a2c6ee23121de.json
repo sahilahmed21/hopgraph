@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 26.13.1, which satisfies ESLint v10\u2019s engine requirements (>=20.19 / >=22.13 / >=24). However, CI uses frozen install and the PR changes the lockfile for a pnpm workspace, so the most likely failure mode is an install/lockfile mismatch rather than an ESLint runtime/API issue."}

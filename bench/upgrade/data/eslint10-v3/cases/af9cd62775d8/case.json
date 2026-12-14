@@ -1,0 +1,76 @@
+{
+ "id": "af9cd62775d8",
+ "repo": "catppuccin/jupyterlab",
+ "number": 77,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-04T00:32:34Z",
+ "head_sha": "481cf3ece8bda5d6fce698cd0376d9048877593b",
+ "base_sha": "d45ae5111631385eb3aa99d6cc4956475dff5680",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150374315190,
+   "name": "test_isolated",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374030621,
+   "name": "Check Links",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374030306,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150374030119,
+   "name": "check_release",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 77799471347,
+   "name": "test_isolated",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77799262213,
+   "name": "check_release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77799262082,
+   "name": "Check Links",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77799262056,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

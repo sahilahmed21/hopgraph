@@ -1,0 +1,33 @@
+{
+ "id": "f27734098e21",
+ "repo": "piro0919/parari",
+ "number": 5,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-21T16:12:13Z",
+ "head_sha": "80e6680e98db161dc7a42e7cf740d284a8580ba1",
+ "base_sha": "3eeea73d04605b7b7986dfa374f420180960036d",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150758453206,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 150758445418,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

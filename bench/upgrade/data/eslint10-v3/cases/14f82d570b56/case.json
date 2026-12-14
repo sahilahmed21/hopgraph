@@ -1,0 +1,17 @@
+{
+ "id": "14f82d570b56",
+ "repo": "OpenBanking-BNPPF/demo-app-psd2-server",
+ "number": 76,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-02T22:29:31Z",
+ "head_sha": "29fa04bb7115c77262de372bff51166a75a51e18",
+ "base_sha": "cc15661072e9f751e1973b0a804b3c51240168f0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

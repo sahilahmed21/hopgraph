@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "MISSING_MODULE", "why": "The repo imports @eslint/js in eslint.config.js, but it is not declared in any manifest. Upgrading eslint to v10 does not by itself provide @eslint/js, so CI is likely to fail at install or runtime due to the missing dependency."}

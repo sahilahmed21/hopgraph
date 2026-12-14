@@ -1,0 +1,18 @@
+{
+ "id": "a6b19bcd5fa6",
+ "repo": "oxylbot/event-handler",
+ "number": 55,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-08T05:28:50Z",
+ "head_sha": "d5ff1eb429a09a6a86ae4dbb85d90b5353fdea6d",
+ "base_sha": "e62dbbe76d4feb62d4054dad4c25335a0d8035c3",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

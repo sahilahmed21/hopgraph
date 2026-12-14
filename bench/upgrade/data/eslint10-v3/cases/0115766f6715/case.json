@@ -1,0 +1,111 @@
+{
+ "id": "0115766f6715",
+ "repo": "FDU-SC/foi",
+ "number": 52,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-02T12:58:38Z",
+ "head_sha": "2375f1e64f0d25f71e14f6b2cdabda7aa726dd7a",
+ "base_sha": "f98987e3a19a27af548eb2c0d5e6e6a982cc6529",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 104520224681,
+   "name": "\u53ea\u8bb8\u5411\u4e0b\u6e38\u5408\u5e76",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104520224342,
+   "name": "\u68c0\u67e5",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 104520224010,
+   "name": "\u62bd\u7a7a content",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 104568061406,
+   "name": "\u5931\u8d25\u65f6\u5f00 issue",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 104567535876,
+   "name": "\u91cd\u653e\u8865\u4e01\u5e76\u53d1\u5e03\u955c\u50cf",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104566920803,
+   "name": "\u68c0\u67e5 / \u68c0\u67e5",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104566920352,
+   "name": "\u68c0\u67e5 / \u62bd\u7a7a content",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104165850225,
+   "name": "\u5931\u8d25\u65f6\u5f00 issue",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 104165419321,
+   "name": "\u91cd\u653e\u8865\u4e01\u5e76\u53d1\u5e03\u955c\u50cf",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104164869673,
+   "name": "\u68c0\u67e5 / \u68c0\u67e5",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104164869458,
+   "name": "\u68c0\u67e5 / \u62bd\u7a7a content",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104071093709,
+   "name": "\u62bd\u7a7a content",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104071093413,
+   "name": "\u68c0\u67e5",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

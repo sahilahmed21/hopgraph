@@ -12,7 +12,7 @@ def snap(base_res, head_res, imports, base_decl=(), head_decl=(), pin=None):
 def build(s, reg):
     if s["base"]["pins"]:
         s["base"]["pins"] = {"22.1.0": "22.1.0"}
-    return G.DictGraph(G.rows(s, reg))
+    return G.DictGraph(G.rows(s, reg, "eslint"))
 
 
 def test_r1_phantom_dependency_is_found_and_declared_one_is_not():
@@ -47,3 +47,44 @@ def test_parity_detects_difference():
     assert G.parity(a, b, []) == []
     b._pin = "20.0.0"
     assert G.parity(a, b, []) == ["pin"]
+
+
+def test_infer_head_when_no_lockfile_changed():
+    s = snap({"eslint": ["9.0.0"]}, {}, [])
+    s["head"]["locks"] = {}
+    s["head"]["manifests"] = [{"path": "package.json", "deps": {}, "dev": {"eslint": "^10.0.0"}, "peer": {}, "optional": {}}]
+    reg = {"eslint": {"9.9.0": {}, "10.0.0": {}, "10.2.1": {}, "11.0.0": {}, "10.3.0-rc.1": {}}}
+    assert G.infer_head(s, reg, "eslint")["eslint"] == ["10.2.1"]
+    assert R.new_version(G.DictGraph(G.rows(s, reg, "eslint")), "eslint") == "10.2.1"
+
+
+def test_inference_survives_imports_in_snapshot():
+    s = snap({"eslint": ["9.0.0"]}, {}, [("a.js", "left-pad")])
+    s["head"]["locks"] = {}
+    s["head"]["manifests"] = [{"path": "package.json", "deps": {}, "dev": {"eslint": "^10"}, "peer": {}, "optional": {}}]
+    reg = {"eslint": {"10.1.0": {}}}
+    assert R.new_version(G.DictGraph(G.rows(s, reg, "eslint")), "eslint") == "10.1.0"
+
+
+def test_r3_silent_when_peer_conflicts_only_warn():
+    reg = {"plug": {"1.0.0": {"peer": {"eslint": "^9"}, "engines": {}, "deps": {}, "bin": False}}}
+    s = snap({"eslint": ["9.0.0"], "plug": ["1.0.0"]}, {"eslint": ["10.0.0"], "plug": ["1.0.0"]}, [])
+    assert [f.rule for f in R.evaluate(build(s, reg), "eslint").findings] == ["R3"]
+    s["base"]["npmrc"] = {"legacy-peer-deps": "true"}
+    assert R.evaluate(build(s, reg), "eslint").state == "no_finding"
+    s["base"]["npmrc"] = {}
+    s["base"]["locks"]["pnpm-lock.yaml"] = {"kind": "pnpm", "resolved": {}}
+    s["base"]["locks"].pop("package-lock.json"); s["head"]["locks"].pop("package-lock.json")
+    s["head"]["locks"]["pnpm-lock.yaml"] = {"kind": "pnpm", "resolved": {"eslint": ["10.0.0"], "plug": ["1.0.0"]}}
+    assert R.evaluate(build(s, reg), "eslint").state == "no_finding"
+
+
+def test_r6_stale_lock_only_when_install_is_frozen():
+    s = snap({"eslint": ["9.0.0"]}, {}, [])
+    s["head"]["locks"] = {}
+    s["head"]["manifests"] = [{"path": "package.json", "deps": {}, "dev": {"eslint": "^10.0.0"}, "peer": {}, "optional": {}}]
+    reg = {"eslint": {"10.0.0": {"peer": {}, "engines": {}, "deps": {}, "bin": False}}}
+    assert R.evaluate(build(s, reg), "eslint").state == "no_finding"
+    s["base"]["ci_frozen"] = True
+    v = R.evaluate(build(s, reg), "eslint")
+    assert [f.rule for f in v.findings] == ["R6"]

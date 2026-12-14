@@ -1,0 +1,18 @@
+{
+ "id": "ab8e5da2aa4c",
+ "repo": "fantasticmrdavid/carbie",
+ "number": 65,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-01T01:26:37Z",
+ "head_sha": "eb318eb0569a837c5805a51495ff18dcaa6f131c",
+ "base_sha": "d9821b7fac0033d7b52372aee8fc5cbe9e6e2deb",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

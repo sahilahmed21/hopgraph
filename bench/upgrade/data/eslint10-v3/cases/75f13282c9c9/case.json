@@ -1,0 +1,54 @@
+{
+ "id": "75f13282c9c9",
+ "repo": "jburrow/react-svg-dag",
+ "number": 875,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-16T04:43:02Z",
+ "head_sha": "d0d768ae745b245da3f7b24a45f77d7b189d206d",
+ "base_sha": "6ddf5b82f4ff6cf3b9a74e05e08e5fdf3ff1f62e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150271246035,
+   "name": "build (16.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 123838501716,
+   "name": "report-build-status",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123838501669,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123838459194,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123838458003,
+   "name": "build (16.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

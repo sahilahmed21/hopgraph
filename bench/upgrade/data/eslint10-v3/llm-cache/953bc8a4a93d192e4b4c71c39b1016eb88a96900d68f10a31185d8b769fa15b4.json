@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo pins Node 26, which satisfies ESLint 10.16.0\u2019s engine range (^20.19.0 || ^22.13.0 || >=24). There is no lockfile change needed, no undeclared imports, and the migration notes only indicate failures for old Node, legacy eslintrc/flags, or removed APIs if the repo uses them; none are shown in the provided facts."}

@@ -1,0 +1,107 @@
+{
+ "id": "e3ec6bf54204",
+ "repo": "ral-facilities/datagateway",
+ "number": 1866,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-28T05:02:05Z",
+ "head_sha": "ca6575bb2ebb79570536d4555b8944aacabdbb3e",
+ "base_sha": "5ac4e5cf957772592281e4d77ebf2823a5f75beb",
+ "files": [
+  "packages/datagateway-common/package.json",
+  "packages/datagateway-dataview/package.json",
+  "packages/datagateway-download/package.json",
+  "packages/datagateway-search/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 148469420167,
+   "name": "Docker",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 148447556150,
+   "name": "Lint & Unit Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148447556049,
+   "name": "DataGateway DataView End to End Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148447556014,
+   "name": "DataGateway Search End to End Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148447555449,
+   "name": "DataGateway Download End to End Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 148224781772,
+   "name": "Docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148208627113,
+   "name": "DataGateway DataView End to End Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148208627057,
+   "name": "DataGateway Search End to End Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148208626989,
+   "name": "Lint & Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148208626502,
+   "name": "Docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148208626378,
+   "name": "DataGateway Download End to End Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148208626081,
+   "name": "Release Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

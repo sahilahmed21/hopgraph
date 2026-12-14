@@ -1,0 +1,258 @@
+{
+ "id": "f840a86907de",
+ "repo": "it-at-m/mucgpt",
+ "number": 1354,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-26T18:14:52Z",
+ "head_sha": "d240abc900a190acddd6318316dc592472fb4512",
+ "base_sha": "7d5256a2646702c687f7e543cad31a6292d92cfa",
+ "files": [
+  "mucgpt-frontend/package-lock.json",
+  "mucgpt-frontend/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151995202870,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151995103955,
+   "name": "Trivy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151994859542,
+   "name": "License check mucgpt-core-service on ubuntu-22.04",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994859387,
+   "name": "License check Frontend on ubuntu-22.04 Node 24.18.1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994858894,
+   "name": "License check mucgpt-assistant-service on ubuntu-22.04",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994856096,
+   "name": "Security Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994849091,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 151994809793,
+   "name": "Test ubuntu-22.04 Python 3.13.18",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994809049,
+   "name": "Type check (ty) \u2014 core-service",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994807993,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994807843,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994807224,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994791458,
+   "name": "Test ubuntu-22.04 Python 3.13.18",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994790881,
+   "name": "Test Frontend on ubuntu-22.04 Node 24.18.1",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994790833,
+   "name": "Test Frontend on ubuntu-22.04 Node 24.18.1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994790703,
+   "name": "Type check (ty) \u2014 assistant-service",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151889083381,
+   "name": "Security Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829763429,
+   "name": "build-and-push-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829762172,
+   "name": "Type check (ty) \u2014 assistant-service",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829761548,
+   "name": "Test ubuntu-22.04 Python 3.13.18",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829760931,
+   "name": "Test Frontend on ubuntu-22.04 Node 24.18.1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829760352,
+   "name": "Type check and self-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829760217,
+   "name": "Type check (ty) \u2014 core-service",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829759758,
+   "name": "Test Frontend on ubuntu-22.04 Node 24.18.1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829759674,
+   "name": "Test ubuntu-22.04 Python 3.13.18",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829020282,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829019965,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829019586,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829012391,
+   "name": "Test ubuntu-22.04 Python 3.13.18",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829011910,
+   "name": "Type check (ty) \u2014 assistant-service",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829011892,
+   "name": "Test ubuntu-22.04 Python 3.13.18",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829011858,
+   "name": "Test Frontend on ubuntu-22.04 Node 24.18.1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829011672,
+   "name": "Test Frontend on ubuntu-22.04 Node 24.18.1",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151829011245,
+   "name": "Type check (ty) \u2014 core-service",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

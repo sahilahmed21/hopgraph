@@ -1,0 +1,17 @@
+{
+ "id": "51c0e8c4e3f2",
+ "repo": "X-oss-byte/Mark-it-down",
+ "number": 36,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-22T21:36:46Z",
+ "head_sha": "0fee419d92cd6b5da3fbb2aa6a14259073e968ce",
+ "base_sha": "4ea83ca4fc9c9ded0cda7554b617045ccceb5475",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

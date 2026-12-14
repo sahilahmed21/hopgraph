@@ -1,0 +1,17 @@
+{
+ "id": "5919b27efeb5",
+ "repo": "onechiporenko/eslint-plugin-ember-addons",
+ "number": 15,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T07:41:14Z",
+ "head_sha": "115014c868b2e625dfcbe3b3361a5b95a02a921c",
+ "base_sha": "7458417b17ead06cabed3c6589e9fe11f424196a",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

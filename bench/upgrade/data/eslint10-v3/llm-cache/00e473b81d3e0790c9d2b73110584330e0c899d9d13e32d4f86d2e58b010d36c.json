@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint 10 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repo is pinned to Node 22 with package.json engines >=22.11. That is below the minimum 22.13.0, and .npmrc has engine-strict=true, so install/CI will fail on the engine check. The lockfile update itself is fine."}

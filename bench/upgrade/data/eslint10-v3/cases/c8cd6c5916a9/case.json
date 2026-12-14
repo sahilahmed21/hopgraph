@@ -1,0 +1,110 @@
+{
+ "id": "c8cd6c5916a9",
+ "repo": "elineh/react-consumer",
+ "number": 101,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-06-07T01:45:03Z",
+ "head_sha": "5cfd9a726ba2f9fb3951000b2744e8f69af23c04",
+ "base_sha": "f175988efe6b5269291c562dd60043c46b58d4dd",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150882428594,
+   "name": "Run Unit Test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150882428554,
+   "name": "cypress-e2e-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150882428495,
+   "name": "Run Lint",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150882428298,
+   "name": "cypress-ct-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150882428027,
+   "name": "Run typecheck",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150882402057,
+   "name": "merge-gatekeeper",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150882387896,
+   "name": "Install Dependencies",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 112668936016,
+   "name": "Run typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 112668935987,
+   "name": "Run Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 112668935930,
+   "name": "cypress-ct-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 112668935901,
+   "name": "Run Unit Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 112668935885,
+   "name": "cypress-e2e-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 112668701324,
+   "name": "Install Dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

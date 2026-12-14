@@ -1,0 +1,596 @@
+{
+ "id": "cc9478750b42",
+ "repo": "mairie360/Mairie360_Web_Service",
+ "number": 3,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-26T17:46:40Z",
+ "head_sha": "2fd2b8b672b4c862e24fb441fe23d01b20d36618",
+ "base_sha": "0c11ec35d16f763de3d0755bd3723337f487959b",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "tests/compose-readiness.test.cjs",
+  "tests/support/compose-policy.cjs"
+ ],
+ "head_checks": [
+  {
+   "id": 152015589339,
+   "name": "codecov/patch",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 152015017681,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152015015341,
+   "name": "CICD / Main gates",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152015015042,
+   "name": "CICD / release-dev",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151996042553,
+   "name": "CICD / Build Check (Next.js)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151995655844,
+   "name": "CICD / Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994849618,
+   "name": "CICD / Lint Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994849481,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994626594,
+   "name": "gdpr / GDPR checklist",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994547840,
+   "name": "CICD / Code Security Audit (Semgrep, Gitleaks)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994546988,
+   "name": "CICD / Install Dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994546140,
+   "name": "CICD / Code Security Audit (Semgrep)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994542538,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994540869,
+   "name": "measure",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151994531215,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 152070603841,
+   "name": "promote / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152070011860,
+   "name": "promote / Release Staging",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679880,
+   "name": "promote / Dynamic Security Tests (OWASP ZAP) (settings)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679804,
+   "name": "promote / Isolated Performance Tests (k6) (training)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679776,
+   "name": "promote / Dynamic Security Tests (OWASP ZAP) (admin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679717,
+   "name": "promote / Isolated Performance Tests (k6) (settings)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679669,
+   "name": "promote / Isolated Performance Tests (k6) (dashboard)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679645,
+   "name": "promote / Isolated Performance Tests (k6) (calendar)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679619,
+   "name": "promote / Dynamic Security Tests (OWASP ZAP) (dashboard)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679616,
+   "name": "promote / Dynamic Security Tests (OWASP ZAP) (training)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679581,
+   "name": "promote / Isolated Performance Tests (k6) (admin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679557,
+   "name": "promote / Isolated Performance Tests (k6) (projects)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679531,
+   "name": "promote / Isolated Performance Tests (k6) (messages)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679501,
+   "name": "promote / Dynamic Security Tests (OWASP ZAP) (projects)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679440,
+   "name": "promote / Dynamic Security Tests (OWASP ZAP) (calendar)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066679378,
+   "name": "promote / Dynamic Security Tests (OWASP ZAP) (messages)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066590644,
+   "name": "promote / Integration tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066587902,
+   "name": "promote / List the test modules",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152066410058,
+   "name": "promote / Resolve the commit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152039333303,
+   "name": "prod",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152039223978,
+   "name": "staging / Release Staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152039221526,
+   "name": "staging / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855864,
+   "name": "staging / Isolated Performance Tests (k6) (projects)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855853,
+   "name": "staging / Isolated Performance Tests (k6) (dashboard)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855844,
+   "name": "staging / Isolated Performance Tests (k6) (admin)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855816,
+   "name": "staging / Dynamic Security Tests (OWASP ZAP) (messages)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855779,
+   "name": "staging / Isolated Performance Tests (k6) (training)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855762,
+   "name": "staging / Dynamic Security Tests (OWASP ZAP) (training)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855753,
+   "name": "staging / Isolated Performance Tests (k6) (settings)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855737,
+   "name": "staging / Dynamic Security Tests (OWASP ZAP) (projects)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855720,
+   "name": "staging / Isolated Performance Tests (k6) (messages)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855714,
+   "name": "staging / Isolated Performance Tests (k6) (calendar)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855707,
+   "name": "staging / Dynamic Security Tests (OWASP ZAP) (admin)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855682,
+   "name": "staging / Dynamic Security Tests (OWASP ZAP) (dashboard)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855624,
+   "name": "staging / Dynamic Security Tests (OWASP ZAP) (settings)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038855560,
+   "name": "staging / Dynamic Security Tests (OWASP ZAP) (calendar)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038727851,
+   "name": "staging / Integration tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038723797,
+   "name": "staging / List the test modules",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038540105,
+   "name": "staging / Resolve the commit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152038412918,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151993387338,
+   "name": "CICD / Notify n8n on failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481610,
+   "name": "CICD / Main gates / Isolated Performance Tests (k6) (messages)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481580,
+   "name": "CICD / Main gates / Dynamic Security Tests (OWASP ZAP) (projects)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481565,
+   "name": "CICD / Main gates / Isolated Performance Tests (k6) (training)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481548,
+   "name": "CICD / Main gates / Isolated Performance Tests (k6) (admin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481547,
+   "name": "CICD / Main gates / Dynamic Security Tests (OWASP ZAP) (dashboard)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481437,
+   "name": "CICD / Main gates / Isolated Performance Tests (k6) (calendar)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481418,
+   "name": "CICD / Main gates / Dynamic Security Tests (OWASP ZAP) (settings)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481407,
+   "name": "CICD / Main gates / Dynamic Security Tests (OWASP ZAP) (training)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481278,
+   "name": "CICD / Main gates / Dynamic Security Tests (OWASP ZAP) (admin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481272,
+   "name": "CICD / Main gates / Dynamic Security Tests (OWASP ZAP) (calendar)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481119,
+   "name": "CICD / Main gates / Isolated Performance Tests (k6) (settings)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481118,
+   "name": "CICD / Main gates / Isolated Performance Tests (k6) (projects)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988481110,
+   "name": "CICD / Main gates / Dynamic Security Tests (OWASP ZAP) (messages)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988480983,
+   "name": "CICD / Main gates / Isolated Performance Tests (k6) (dashboard)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988112500,
+   "name": "CICD / Main gates / Integration tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151988107862,
+   "name": "CICD / Main gates / List the test modules",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987502097,
+   "name": "CICD / Main gates / Check the commit is still the newest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151983549746,
+   "name": "CICD / release-dev",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151966473610,
+   "name": "CICD / Build Check (Next.js)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151965948258,
+   "name": "CICD / Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151965569786,
+   "name": "CICD / Lint Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151965568003,
+   "name": "CICD / Security Audit (npm audit)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151965366845,
+   "name": "CICD / Code Security Audit (Semgrep)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151965366710,
+   "name": "CICD / Code Security Audit (Semgrep, Gitleaks)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151965366027,
+   "name": "CICD / Install Dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151965361671,
+   "name": "contracts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

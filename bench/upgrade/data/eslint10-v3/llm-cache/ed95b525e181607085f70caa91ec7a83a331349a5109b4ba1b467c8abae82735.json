@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint 10.17.0 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repository is pinned to Node 14.21.3. CI with frozen install will hit an engine incompatibility/fail to run under the current Node version. No peer-dependency conflict is shown for eslint itself."}

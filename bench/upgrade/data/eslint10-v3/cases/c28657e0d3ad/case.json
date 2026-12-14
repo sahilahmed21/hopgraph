@@ -1,0 +1,17 @@
+{
+ "id": "c28657e0d3ad",
+ "repo": "ShSato4JPN/brooom",
+ "number": 20,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-17T16:52:01Z",
+ "head_sha": "ea7b312a5f97be282eb49780113da0f0bd16ad2a",
+ "base_sha": "b5f7fbc0a446b39d54c7947dbb39d84961236c97",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

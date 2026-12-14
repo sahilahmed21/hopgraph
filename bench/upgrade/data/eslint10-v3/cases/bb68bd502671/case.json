@@ -1,0 +1,853 @@
+{
+ "id": "bb68bd502671",
+ "repo": "sapphiredev/type",
+ "number": 701,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-08T02:02:40Z",
+ "head_sha": "18d6ef3788efc5314e63d0d291ace5d625e733f3",
+ "base_sha": "94dbf6354142fe05215c35e59adf45daa0d9ad70",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 132210858550,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 132210851394,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 132209981157,
+   "name": "Linting / Linting / Run yarn job",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209980954,
+   "name": "Docgen / Run yarn job",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209980656,
+   "name": "Sonar Analysis / Sonar Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975758,
+   "name": "Build and Test x86_64 (windows-2022, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975460,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975443,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975425,
+   "name": "Build and Test x86_64 (windows-2022, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975407,
+   "name": "Build and Test x86_64 (windows-2022, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975396,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975395,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975382,
+   "name": "Build and Test x86_64 (windows-2025, 22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975375,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975348,
+   "name": "Build and Test x86_64 (windows-2025, 23)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975326,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975325,
+   "name": "Build and Test aarch64(musl) (23)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975319,
+   "name": "Build and Test x86_64 (windows-2022, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975311,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975310,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975301,
+   "name": "Build and Test x86_64 (windows-2025, 21)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975266,
+   "name": "Build and Test aarch64(musl) (20)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975233,
+   "name": "Build and Test aarch64(musl) (19)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975204,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975175,
+   "name": "Build and Test x86_64 (macos-15, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975169,
+   "name": "Build and Test x86_64(musl) (23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975160,
+   "name": "Build and Test x86_64 (windows-2022, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975156,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975155,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975137,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975125,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975110,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975085,
+   "name": "Build and Test x86_64 (windows-2022, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975083,
+   "name": "Build and Test x86_64 (macos-15, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975071,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975070,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975069,
+   "name": "Build and Test x86_64(musl) (21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975049,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975047,
+   "name": "Build and Test x86_64(musl) (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975032,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209975003,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974990,
+   "name": "Build and Test x86_64(musl) (20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974989,
+   "name": "Build and Test aarch64(musl) (21)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974985,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974982,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974981,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974980,
+   "name": "Build and Test x86_64 (macos-15, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974975,
+   "name": "Build and Test x86_64 (windows-2025, 20)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974968,
+   "name": "Build and Test x86_64 (macos-15, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974967,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974960,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974954,
+   "name": "Build and Test x86_64 (windows-2025, 19)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974944,
+   "name": "Build and Test x86_64 (macos-15, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974940,
+   "name": "Build and Test aarch64(musl) (18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974926,
+   "name": "Build and Test x86_64(musl) (19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974925,
+   "name": "Build and Test x86_64 (windows-2025, 18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974882,
+   "name": "Build and Test x86_64 (macos-15, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974867,
+   "name": "Build and Test aarch64(musl) (22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132209974640,
+   "name": "Build and Test x86_64(musl) (18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 125333978164,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 125333277428,
+   "name": "docgen / upload / Upload Documentation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332857045,
+   "name": "Build and Test x86_64 (windows-2025, 19)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332844086,
+   "name": "Build and Test x86_64 (macos-15, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843847,
+   "name": "Build and Test x86_64(musl) (23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843689,
+   "name": "Build and Test x86_64 (windows-2025, 22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843358,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843315,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843238,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843231,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843149,
+   "name": "Build and Test aarch64(musl) (21)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332843097,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842924,
+   "name": "Build and Test x86_64(musl) (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842921,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842862,
+   "name": "Build and Test x86_64 (windows-2025, 20)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842735,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842369,
+   "name": "Build and Test x86_64 (windows-2022, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842366,
+   "name": "Build and Test x86_64 (windows-2022, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842341,
+   "name": "Build and Test x86_64(musl) (21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842234,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842148,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332842098,
+   "name": "Build and Test x86_64 (macos-15, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841986,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841949,
+   "name": "Build and Test x86_64 (macos-15, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841901,
+   "name": "Build and Test x86_64 (macos-15, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841846,
+   "name": "Build and Test x86_64 (windows-2022, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841841,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841807,
+   "name": "Build and Test x86_64 (windows-2022, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841806,
+   "name": "Build and Test x86_64 (windows-2022, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841779,
+   "name": "Build and Test x86_64 (windows-2022, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841712,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841699,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841697,
+   "name": "Build and Test x86_64 (macos-15, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841690,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841641,
+   "name": "Build and Test x86_64 (windows-2025, 18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841576,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841559,
+   "name": "Build and Test x86_64 (macos-15, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841545,
+   "name": "Build and Test x86_64 (ubuntu-22.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841519,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841508,
+   "name": "Build and Test aarch64(musl) (23)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841452,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841415,
+   "name": "Build and Test x86_64 (ubuntu-24.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841377,
+   "name": "Build and Test x86_64 (windows-2025, 23)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841324,
+   "name": "Build and Test x86_64 (windows-2025, 21)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841188,
+   "name": "Build and Test aarch64 (ubuntu-24.04, 23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841097,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332841002,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840825,
+   "name": "Build and Test x86_64(musl) (20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840753,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840659,
+   "name": "Build and Test aarch64 (ubuntu-22.04, 18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840583,
+   "name": "Build and Test x86_64(musl) (19)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840446,
+   "name": "Build and Test aarch64(musl) (20)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840412,
+   "name": "Build and Test aarch64(musl) (18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840407,
+   "name": "Docgen",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840290,
+   "name": "Build and Test aarch64(musl) (19)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332840140,
+   "name": "Build and Test x86_64(musl) (18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332839931,
+   "name": "Build and Test aarch64(musl) (22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332835466,
+   "name": "Linting / Linting / Run yarn job",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332834833,
+   "name": "Sonar Analysis / Sonar Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125332828649,
+   "name": "docgen / build / Build Documentation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

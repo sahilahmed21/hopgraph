@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo depends on @beuluis/eslint-config@3.0.1, whose peerDependency on eslint is ^9. Upgrading eslint to 10.17.0 will violate that peer range and is the most likely CI failure. The repo\u2019s Node engine is ^24, which satisfies ESLint 10\u2019s engine requirements, and no lockfile issue is indicated."}

@@ -1,0 +1,17 @@
+{
+ "id": "dbf643885c82",
+ "repo": "gautchap/react-context-cartshop",
+ "number": 25,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T18:02:33Z",
+ "head_sha": "30f651e1fe1a4f2a5e22b767347dd4b9eb69440a",
+ "base_sha": "34f9a06e2474ce5428458594b4a0e06d3dd64905",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

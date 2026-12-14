@@ -1,0 +1,89 @@
+{
+ "id": "3904c0f3a861",
+ "repo": "jenkins-infra/stories",
+ "number": 480,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-01T22:39:46Z",
+ "head_sha": "14d0baeafb403d325af79f862f60703de3b92e78",
+ "base_sha": "d10ad029c6e732b79530b60e99fcb6ec8e40abb6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 147344274361,
+   "name": "Typos",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "ci-jenkins-io"
+  },
+  {
+   "id": 147344193610,
+   "name": "Jenkins",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "ci-jenkins-io"
+  },
+  {
+   "id": 147090753545,
+   "name": "Typos",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "infra-ci-jenkins-io"
+  },
+  {
+   "id": 147090677611,
+   "name": "jenkins",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "infra-ci-jenkins-io"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151567650640,
+   "name": "calibreapp/image-actions",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151416698620,
+   "name": "Typos",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "ci-jenkins-io"
+  },
+  {
+   "id": 151416646730,
+   "name": "Jenkins",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "ci-jenkins-io"
+  },
+  {
+   "id": 151375728774,
+   "name": "Typos",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "infra-ci-jenkins-io"
+  },
+  {
+   "id": 146387665188,
+   "name": "calibreapp/image-actions",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145641489061,
+   "name": "copilot-pull-request-reviewer",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

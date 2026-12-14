@@ -1,0 +1,1062 @@
+{
+ "id": "5d46a417fedc",
+ "repo": "SonarSource/SonarJS",
+ "number": 8307,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-02T14:02:19Z",
+ "head_sha": "cf541023e38ce4ab2dee2d0153d3225b34f1dfbf",
+ "base_sha": "c0037621e1a4c4d027e98f5ad1d2a31037225c65",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 125341867873,
+   "name": "cleanup",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125341860528,
+   "name": "Cleanup PR caches and artifacts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125341859776,
+   "name": "Pull Request Closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125327325880,
+   "name": "Notify build failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125327325665,
+   "name": "IRIS SQ NEXT -> ${{ matrix.shadow-name }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125327325580,
+   "name": "Releasability",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125327324642,
+   "name": "Analyze in ${{ matrix.platform }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125327324158,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125327323961,
+   "name": "Analyze in SonarQube NEXT",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125325414483,
+   "name": "ruling-diff-comment",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324963568,
+   "name": "Update JS/TS ruling results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324962677,
+   "name": "JS/TS Ruling Replay",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324466907,
+   "name": "Gitar",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitar-bot"
+  },
+  {
+   "id": 125324432088,
+   "name": "QA without Node on Ubuntu SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324431979,
+   "name": "Fast QA without Node on Ubuntu SQ:DEV",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324431934,
+   "name": "Fast QA without Node on Alpine SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324431137,
+   "name": "QA without Node on Alpine SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324431098,
+   "name": "Fast QA on Windows with Node (${{ matrix.group }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324431073,
+   "name": "QA on Windows (${{ matrix.group }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324430997,
+   "name": "Fast QA without Node on Ubuntu SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324430935,
+   "name": "Ruling Test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324430888,
+   "name": "Generated Files Freshness",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324430763,
+   "name": "QA SonarLint on Windows",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324430590,
+   "name": "QA with Node ${{ matrix.node-version }} on Ubuntu",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324430520,
+   "name": "Fast QA with Node ${{ matrix.node-version }} on Ubuntu",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125324430352,
+   "name": "QA without Node on Ubuntu SQ:DEV",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125323673694,
+   "name": "Submit Review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125323623466,
+   "name": "Submit Review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125323583821,
+   "name": "Submit Review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125323300659,
+   "name": "ESLint Plugin Test - ESLint ${{ matrix.eslint-version }} Node ${{ matrix.node-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321997470,
+   "name": "Build SonarJS on Windows",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321997454,
+   "name": "Build SonarJS on Linux",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321997406,
+   "name": "Knip",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321997358,
+   "name": "Unit tests JavaScript/TypeScript",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321997159,
+   "name": "Build ESLint Plugin",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321997106,
+   "name": "Unit tests JavaScript on Windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321997087,
+   "name": "JS/TS Ruling",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321004479,
+   "name": "Pull Request Created",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320850060,
+   "name": "Prepare RSPEC rule data",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320684371,
+   "name": "Validate release npm install through SaaS without publishing",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320681414,
+   "name": "Populate NPM cache for Windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320681219,
+   "name": "Populate NPM cache for Linux",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320520053,
+   "name": "Get build number",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320206316,
+   "name": "StepSecurity Optional Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "stepsecurity-actions-security"
+  },
+  {
+   "id": 125320198298,
+   "name": "StepSecurity Required Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "stepsecurity-actions-security"
+  },
+  {
+   "id": 125320193328,
+   "name": "Validate public npm install without credentials",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320190972,
+   "name": "ruling-diff-comment",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320190844,
+   "name": "Setup - Prepare Node.js versions and test hashes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320190785,
+   "name": "verify-sca",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 125340409263,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125326329583,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125326160447,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125325740746,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125321099838,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320622927,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320290299,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125320224819,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125311502016,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125310847339,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125303499489,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125301529076,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125301230809,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125301056109,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125292787198,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125290518167,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125273369015,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125272803651,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125271092827,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125270756915,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125264378167,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125261695066,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125261140995,
+   "name": "Notify build failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125260314777,
+   "name": "Releasability",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125259774165,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125259129325,
+   "name": "SonarQube Code Analysis",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "sonarqube-next"
+  },
+  {
+   "id": 125259085939,
+   "name": "IRIS SQ NEXT -> ${{ matrix.shadow-name }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125258837997,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255686425,
+   "name": "QA without Node on Alpine SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255686422,
+   "name": "QA without Node on Ubuntu SQ:DEV",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255686103,
+   "name": "Analyze in ${{ matrix.platform }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255685822,
+   "name": "Fast QA without Node on Ubuntu SQ:DEV",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255685516,
+   "name": "Fast QA without Node on Alpine SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255685337,
+   "name": "Generated Files Freshness",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255684090,
+   "name": "QA SonarLint on Windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255684052,
+   "name": "QA on Windows (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255684012,
+   "name": "Fast QA on Windows with Node (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683954,
+   "name": "Ruling Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683934,
+   "name": "QA with Node 26.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683920,
+   "name": "Fast QA with Node 24.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683919,
+   "name": "Fast QA without Node on Ubuntu SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683908,
+   "name": "QA with Node 24.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683888,
+   "name": "QA on Windows (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683838,
+   "name": "Fast QA on Windows with Node (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683832,
+   "name": "Fast QA with Node 26.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683762,
+   "name": "QA without Node on Ubuntu SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683749,
+   "name": "QA with Node 22.12.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683743,
+   "name": "Analyze in SonarQube NEXT",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255683728,
+   "name": "Fast QA with Node 22.12.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255270782,
+   "name": "Update JS/TS ruling results",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255268197,
+   "name": "JS/TS Ruling Replay",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125255141977,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125254824771,
+   "name": "ESLint Plugin Test - ESLint 9 Node 18.18.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125254824589,
+   "name": "ESLint Plugin Test - ESLint 8 Node 18.18.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125254824538,
+   "name": "ESLint Plugin Test - ESLint 10 Node 20.19.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253934274,
+   "name": "Knip",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253934227,
+   "name": "Unit tests JavaScript/TypeScript",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253934205,
+   "name": "Build ESLint Plugin",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253934103,
+   "name": "Build SonarJS on Windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253934096,
+   "name": "Build SonarJS on Linux",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253934093,
+   "name": "Unit tests JavaScript on Windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253934060,
+   "name": "JS/TS Ruling",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253905343,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253190633,
+   "name": "Prepare RSPEC rule data",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253074948,
+   "name": "Validate release npm install through SaaS without publishing",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253072225,
+   "name": "Populate NPM cache for Linux",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125253072216,
+   "name": "Populate NPM cache for Windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125252937555,
+   "name": "Get build number",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125252829973,
+   "name": "Validate public npm install without credentials",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125252828128,
+   "name": "Setup - Prepare Node.js versions and test hashes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125252551525,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125252512159,
+   "name": "Update dogfood branch",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125252480357,
+   "name": "Notify build failure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125251988769,
+   "name": "Releasability",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125251647220,
+   "name": "IRIS SQ NEXT -> ${{ matrix.shadow-name }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125251644121,
+   "name": "promote",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125250545183,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125248179836,
+   "name": "Analyze in ${{ matrix.platform }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125248176892,
+   "name": "Analyze in SonarQube NEXT",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125247898968,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125247492666,
+   "name": "trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243835910,
+   "name": "Validate public npm install without credentials",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243778295,
+   "name": "JS/TS Ruling Replay",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243778277,
+   "name": "QA SonarLint on Windows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777926,
+   "name": "Ruling Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777806,
+   "name": "Generated Files Freshness",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777789,
+   "name": "ESLint Plugin Test - ESLint 9 Node 18.18.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777727,
+   "name": "Fast QA with Node 26.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777721,
+   "name": "Fast QA with Node 24.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777649,
+   "name": "Fast QA without Node on Alpine SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777628,
+   "name": "ESLint Plugin Test - ESLint 8 Node 18.18.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777485,
+   "name": "QA with Node 26.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777397,
+   "name": "Update JS/TS ruling results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777385,
+   "name": "ESLint Plugin Test - ESLint 10 Node 20.19.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777367,
+   "name": "Fast QA without Node on Ubuntu SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777325,
+   "name": "QA with Node 22.12.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777306,
+   "name": "Fast QA on Windows with Node (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777276,
+   "name": "Fast QA with Node 22.12.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777218,
+   "name": "QA with Node 24.0.0 on Ubuntu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125243777041,
+   "name": "QA without Node on Alpine SQ:LATEST_RELEASE",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  }
+ ]
+}

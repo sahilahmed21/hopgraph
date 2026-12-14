@@ -1,0 +1,26 @@
+{
+ "id": "ae072f22ea00",
+ "repo": "r3mcos3/klat",
+ "number": 13,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-01T13:03:18Z",
+ "head_sha": "6d537e8090701ad70c2c8928e7aab1ee34c6b306",
+ "base_sha": "369f11c5d270ceb37c3245b7016d7187ca4557b7",
+ "files": [
+  "apps/frontend/package.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 91617896084,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

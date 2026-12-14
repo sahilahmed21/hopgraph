@@ -1,0 +1,17 @@
+{
+ "id": "b4f999b3b5b1",
+ "repo": "Ivoozz/entra-branding-generator",
+ "number": 7,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-08T04:00:06Z",
+ "head_sha": "4ab316c6b60edc82ea16d6868b2fa82a28ed59b7",
+ "base_sha": "03171fe22c06b410628133c38c9d9bc37fb7b6b2",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

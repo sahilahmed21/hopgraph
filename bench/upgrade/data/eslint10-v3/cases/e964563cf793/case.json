@@ -1,0 +1,34 @@
+{
+ "id": "e964563cf793",
+ "repo": "TaurusSoft/n8n-collmex",
+ "number": 15,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-18T04:50:17Z",
+ "head_sha": "2c66a4e0c63795b1d7387b21d4948eb34b154a37",
+ "base_sha": "a80931ae7ec0970b0c910ac0d0f612d13fe1046f",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 111454417335,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 111454273580,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

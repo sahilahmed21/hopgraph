@@ -1,0 +1,17 @@
+{
+ "id": "ac357b74eb6f",
+ "repo": "onechiporenko/eslint-plugin-sentry",
+ "number": 21,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T06:53:34Z",
+ "head_sha": "7f17294282ead9858264652910dd2681c9bbb764",
+ "base_sha": "76acaf4b762e88bc29397ea18d01b0c29b92d3c7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

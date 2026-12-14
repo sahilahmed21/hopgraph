@@ -1,0 +1,17 @@
+{
+ "id": "9e326cbb4f02",
+ "repo": "quivero/graph-use-case",
+ "number": 82,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:31:14Z",
+ "head_sha": "dd938b235a8c3864fe91c33936085acb049fcff6",
+ "base_sha": "0b7f5f406e9f300cdcc6912edce60cf18b551960",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

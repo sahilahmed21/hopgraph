@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was upgraded to 10.17.0, whose engine requirement is Node ^20.19.0 || ^22.13.0 || >=24. The repo pins @types/node 20.16.4 and gives no Node engine pin, so CI running an older Node (common if not already at 20.19+) will fail before or during install/lint. No peer-dependency mismatch is shown for eslint itself."}

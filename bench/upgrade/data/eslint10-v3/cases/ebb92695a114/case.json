@@ -1,0 +1,18 @@
+{
+ "id": "ebb92695a114",
+ "repo": "jaridmargolin/jest-dedupe-resolver",
+ "number": 97,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T19:54:22Z",
+ "head_sha": "f54ca9fa63353184202a1aafa19fad5cc93932d1",
+ "base_sha": "c6ef248db32ac941c50dadb664f47555ff736fd1",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

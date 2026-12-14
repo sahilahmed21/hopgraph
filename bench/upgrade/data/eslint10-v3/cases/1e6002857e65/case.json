@@ -1,0 +1,75 @@
+{
+ "id": "1e6002857e65",
+ "repo": "RMHAM/co-ares-catalog",
+ "number": 379,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-30T12:53:31Z",
+ "head_sha": "d7f7c20e067d93f61ad06ff1408268c687b2393a",
+ "base_sha": "b1ae5b4888874e421a29689bacf8c2dd81168001",
+ "files": [
+  "data/js/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 125414961374,
+   "name": "test-data",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125414961078,
+   "name": "test-firestore",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125414961044,
+   "name": "test-functions",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125414960596,
+   "name": "test-web",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 125068027035,
+   "name": "test-functions",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125068026989,
+   "name": "test-firestore",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125068026971,
+   "name": "test-web",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125068026795,
+   "name": "test-data",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

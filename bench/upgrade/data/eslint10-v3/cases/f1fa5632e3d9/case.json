@@ -1,0 +1,97 @@
+{
+ "id": "f1fa5632e3d9",
+ "repo": "h3poteto/electron-mock-ipc",
+ "number": 910,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:31:36Z",
+ "head_sha": "448c30a660b72f3096ff6fa5e33bdb7606567ad4",
+ "base_sha": "f2d107a47cec4327025cfbd433275c795ffbc75b",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150319256101,
+   "name": "test (20.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150319255677,
+   "name": "test (22.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150319255600,
+   "name": "test (24.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150319255440,
+   "name": "example-jest",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150319255183,
+   "name": "eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150319255134,
+   "name": "example-mocha",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 73210689575,
+   "name": "example-jest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73210689557,
+   "name": "test (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73210689535,
+   "name": "test (22.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73210689479,
+   "name": "example-mocha",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73210689415,
+   "name": "test (20.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "d671d7680887",
+ "repo": "CallSignRishav/portfolio-v2",
+ "number": 34,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-12T04:34:45Z",
+ "head_sha": "2468cd0b0acfc1db1cae644e774af485aba5e95e",
+ "base_sha": "b695fe691f961abd478b5b03905a78bc7c9ce6d5",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150714004525,
+   "name": "Redirect rules - rishav-mondal",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 150714002202,
+   "name": "Header rules - rishav-mondal",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 150713999943,
+   "name": "Pages changed - rishav-mondal",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  }
+ ],
+ "base_checks": []
+}

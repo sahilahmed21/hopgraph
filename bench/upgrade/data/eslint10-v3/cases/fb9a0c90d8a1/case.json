@@ -1,0 +1,17 @@
+{
+ "id": "fb9a0c90d8a1",
+ "repo": "pludmale/AMTestTask2023",
+ "number": 29,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-04T00:08:51Z",
+ "head_sha": "21a31a6ca1bc71b11a75554b5e713bd543211f5d",
+ "base_sha": "b5a986bdf3ecaf589b3df0744c73d240a36398e2",
+ "files": [
+  "vue/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

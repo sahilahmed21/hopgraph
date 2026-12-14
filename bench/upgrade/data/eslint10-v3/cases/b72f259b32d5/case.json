@@ -1,0 +1,17 @@
+{
+ "id": "b72f259b32d5",
+ "repo": "oneetyan/oneetyan",
+ "number": 58,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T10:28:42Z",
+ "head_sha": "712eb732d2fc9394bb0b6b0638bcfedd3b6bb1ec",
+ "base_sha": "c19bbe3df7626fda7a8e670160d214df7e910d45",
+ "files": [
+  "api/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

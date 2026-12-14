@@ -1,0 +1,3542 @@
+[
+ {
+  "repo": "8hobbies/vite-plugin-year",
+  "number": 169,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "9ntonio/9ntonio",
+  "number": 431,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ANGJustinl/zotero-plugin-hjfy",
+  "number": 33,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Agentova-ai-Company/n8n-nodes-agentova-ai",
+  "number": 12,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "AlgoRealm/algorealm-cli",
+  "number": 42,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "AlphaSphereDotAI/chattr-ui",
+  "number": 40,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "AnasHafsi/MSBH",
+  "number": 145,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "AngelMariages/first-project-vue",
+  "number": 298,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "AngelsProjects/hoag-frontend",
+  "number": 16,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "AngelsProjects/in-memory-filesystem",
+  "number": 12,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "AntelopeJS/dms-api",
+  "number": 200,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "AriPerkkio/renovate-ignorepaths-issue-repro",
+  "number": 24,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ArmandBernard/Attuned",
+  "number": 120,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Arties-Templates/bot-template",
+  "number": 48,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ashpan/CrodieBot",
+  "number": 63,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Audiflo/floEditor",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "AurimasNav/atlieku-surinkimo-grafikas",
+  "number": 28,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "BGP-Jakob/renovate-demo-app",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "BaronaGroup/health-checker",
+  "number": 61,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "BaronaGroup/jelpp-wei-client",
+  "number": 51,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "BonnierNews/logger",
+  "number": 290,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "BoomchainLabs/agu-protocol",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "BoomchainLabs/nextflare-earn",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "CNSeniorious000/free-chat",
+  "number": 1078,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "CachedaCodes/nuxt-tw-shadcn-boilerplate",
+  "number": 25,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "CallSignRishav/nextjs-starter-monolithic",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "CallSignRishav/portfolio-v2",
+  "number": 34,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Clivern/Cognit",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Clivern/Sloth",
+  "number": 166,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "CodeforLeipzig/weihnachtsmarktkarte",
+  "number": 100,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Commencis/cli",
+  "number": 236,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Commencis/js-toolkit",
+  "number": 495,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Commencis/starter-nextjs",
+  "number": 177,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Commencis/starter-react-vite",
+  "number": 448,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Crafter-Y/dhbw-app-wrapper",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "CruGlobal/know-god-web",
+  "number": 371,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "DEV-PLUG/Portfolio",
+  "number": 26,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Dave8725/human",
+  "number": 7,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "DavidOsipov/Vision-ui",
+  "number": 27,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Dehoist/Open-Source",
+  "number": 218,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "DevSecOps-Learning-Lab/CarPro",
+  "number": 66,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Djeisen642/typescript-template",
+  "number": 284,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Doramanjyu/purin-game",
+  "number": 46,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Elieez/Portfolio",
+  "number": 186,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ErenayDev/ErenayDev.com.tr",
+  "number": 25,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "EvChurch/Abound",
+  "number": 103,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "EventAccess/Crewgrensesnitt",
+  "number": 35,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "FDU-SC/foi",
+  "number": 52,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "FabienCallot/fabcall-website",
+  "number": 70,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "FaserF/Solumati",
+  "number": 1088,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Fchery87/glorypicks",
+  "number": 18,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "FineArchs/MFM-MOJI",
+  "number": 286,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "FlippedCodes/agent-black",
+  "number": 105,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "For-Hives/forhives-experiment",
+  "number": 193,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "For-Hives/forhives-front",
+  "number": 295,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "GW2Treasures/gw2.me",
+  "number": 2266,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Generation-D/application-platform",
+  "number": 439,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Gisat/app-esaWorldCerealProcesses",
+  "number": 282,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Good-Games-Munich/water-heater",
+  "number": 34,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "GoogleCloudPlatform/cloud-code-custom-samples-example",
+  "number": 180,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Goryuchnick/UTMka-official-service",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Hack-PSU/adminv2",
+  "number": 189,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Hack-PSU/emails",
+  "number": 433,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "HeRoMo/ecs-github-actions-runner",
+  "number": 1254,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Hikari7/portfolio-v2",
+  "number": 39,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "IBM/guardium-supported-datasources",
+  "number": 212,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "IBM/secrets-manager-management-node-sdk",
+  "number": 62,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "IgorKowalczyk/is-browser",
+  "number": 479,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "IgorKowalczyk/majo.exe",
+  "number": 2034,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ImmoweltGroup/eslint-config-immowelt-vuejs",
+  "number": 143,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ivoozz/entra-branding-generator",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "JaimeTR/buscomimascotaperdida",
+  "number": 9,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "JasonSooter/quartz-folder-page",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "JasonSooter/quartz-graph",
+  "number": 25,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Jujulego/jill-plugin-tpl",
+  "number": 320,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Jujulego/wordsearch",
+  "number": 44,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "JustinMelger/Upstream",
+  "number": 87,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Justineo/clone-element",
+  "number": 9,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "KagamiChan/toaru",
+  "number": 672,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "KenCir/personal-desk",
+  "number": 16,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "KenCir/vrc-profile",
+  "number": 5,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ketryon/template-backend",
+  "number": 14,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ketryon/template-gateway",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ketryon/template-next-mongo",
+  "number": 5,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ketryon/template-next-supabase",
+  "number": 5,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ketryon/template-react-native",
+  "number": 14,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "KhoeLe/khoele-portfolio",
+  "number": 57,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Khushal-ag/eventloop",
+  "number": 41,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Khushal-ag/react-template-viteTs",
+  "number": 118,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "KoichiKiyokawa/aws-sandbox",
+  "number": 92,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "KoichiKiyokawa/bun-sandbox",
+  "number": 26,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "LainezDyer/ci-simple-next-app",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Level222/stylelint-order-comparison",
+  "number": 63,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "LilyCalico/kotoba",
+  "number": 11,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "LinuxRocker/application-directory",
+  "number": 33,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "LumenWipe/lumenwipe",
+  "number": 614,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "MacBootglass/casanova",
+  "number": 29,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Malek-Zaag/CloudiVops",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ManageIQ/ui-components",
+  "number": 607,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "MarioMH8/mariomh.com",
+  "number": 276,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "MatsAnd/yr-homey",
+  "number": 494,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Mbehbahani/joblab-analytics-frontend",
+  "number": 24,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "MikuroXina/portfolio",
+  "number": 96,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "MillCloud/wechat-token-server",
+  "number": 32,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Morin3/e-justice",
+  "number": 12,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "MrSwitch/tricks",
+  "number": 187,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Munter/netlify-plugin-subfont",
+  "number": 177,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Muzykant-Team/node-soundcloud-downloader",
+  "number": 203,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "NCherfaoui/actions-learning-pathway",
+  "number": 55,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "NdagiStanley/quasar",
+  "number": 19,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "OpenBanking-BNPPF/demo-app-psd2-server",
+  "number": 76,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "OpenBookings/OpenBookings",
+  "number": 127,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Otahoas/Otahoas-Web",
+  "number": 64,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "PeterDaveHello/bug-snake",
+  "number": 26,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "PhantomKnight287/ghost",
+  "number": 306,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "PiersAG/house-starter",
+  "number": 167,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Platypuschan/ns8-obsidian-livesync",
+  "number": 17,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Platypuschan/ns8-organizr-reworked",
+  "number": 40,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ProductsWay/fb-seeder-tool",
+  "number": 317,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "RMHAM/co-ares-catalog",
+  "number": 379,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "RasimAghayev/nestjs-task-management",
+  "number": 151,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Recodive/Recodive",
+  "number": 158,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "RichDom2185/glam-mailer",
+  "number": 449,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Robot-Inventor/ORIZIN-Agent-HTML",
+  "number": 309,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ronus922/almogbilling",
+  "number": 148,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "RyuSeiri/lofi-focus",
+  "number": 10,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "RyuSeiri/next.js-template",
+  "number": 12,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "SAP/ai-sdk",
+  "number": 651,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "SUNRUSE/dreck-gamepad-plugin",
+  "number": 32,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ScottG489/fairpoints",
+  "number": 235,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ScottG489/metadiff-ui",
+  "number": 276,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ScottG489/scottg489.github.io",
+  "number": 189,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ShSato4JPN/brooom",
+  "number": 20,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "ShaddyDC/tinytools",
+  "number": 74,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Simple-With-Us/Socratic-Trade",
+  "number": 4325,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Simple-With-Us/Usage-Monitor",
+  "number": 1621,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "SinLess-Games/sinlessgames.com",
+  "number": 70,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "SlashNephy/arm-supplementary",
+  "number": 980,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "SlashNephy/radiko-enhance-track-links-extension",
+  "number": 38,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "SonarSource/SonarJS",
+  "number": 8307,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "StefanoSaffran/todo-list-vueJS",
+  "number": 89,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Svmybe/renovate-lab",
+  "number": 7,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TIGNUM/eslint-config",
+  "number": 79,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TKOaly/laulum.me",
+  "number": 181,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TXC/minesweeper",
+  "number": 28,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "TakahashiIkki/previous-issue-finder",
+  "number": 66,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Tamil05-Tom/producthighlight",
+  "number": 25,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TanStack/intent",
+  "number": 251,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "TaurusSoft/n8n-billomat",
+  "number": 12,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TaurusSoft/n8n-collmex",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TaurusSoft/n8n-docusign",
+  "number": 17,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "Teejay-Shorter-QA/cy-node",
+  "number": 70,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TheDanniCraft/TerminalWebsite",
+  "number": 275,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Thomas-Hallo/renovate-demo-app",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Trashnokdu/planetearth-art",
+  "number": 19,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TrasteCC/ActualBudget-Overview-Dash",
+  "number": 14,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "TresSims/cardboard-companion",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TryGhost/NQL",
+  "number": 162,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TryGhost/SDK",
+  "number": 765,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TryGhost/eslint-plugin-ghost",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Turbo87/semver-cargo",
+  "number": 413,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "TzviPM/cp-template",
+  "number": 23,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Ulzuhan/signdrop",
+  "number": 12,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "VRoam10/Transit-Track_er",
+  "number": 43,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "VTKLeuven/vtk-app",
+  "number": 5,
+  "title": "chore: update dependency eslint to v10"
+ },
+ {
+  "repo": "Vortexmind/worker-integrated-test",
+  "number": 291,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "WandersonGSantos/compra-de-passagens",
+  "number": 653,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "WandersonGSantos/ranqueamento-automatico-de-questoes",
+  "number": 335,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "WhyAydan/vue-highlightjs",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "William-Blackie/williamblackie.com",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "X-oss-byte/Develop-vercel-",
+  "number": 30,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "X-oss-byte/Mark-it-down",
+  "number": 36,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "X-oss-byte/Xopencollective-frontend-template",
+  "number": 38,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "X-oss-byte/ai-alt-text-generator",
+  "number": 22,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "X-oss-byte/opencollective-frontend-template",
+  "number": 31,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "X-oss-byte/turborepo-react-native",
+  "number": 30,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Yuuji-Hasegawa/myAstro",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "Zype-Z/ShareImage-Docs",
+  "number": 33,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "a-takamin/chess-insights",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "activescott/automate-environment-deployment-approval",
+  "number": 129,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "activescott/gpu-poet",
+  "number": 146,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "adamdanielczyk/RLAD",
+  "number": 217,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "admantium-sg/bentoboard",
+  "number": 67,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "adobe/aio-cli-plugin-aem-edge-functions",
+  "number": 18,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "adriandmitroca/wordpress-theme-starter",
+  "number": 116,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "agsayyed/hb-ags-modules-template",
+  "number": 40,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "aiti-ai/aiti-demos",
+  "number": 33,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "akashic-games/eslint-config",
+  "number": 68,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "andreasnicklaus/concept-game",
+  "number": 23,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "andreasnicklaus/rockpaperscissors",
+  "number": 19,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "andrewaylett/downgrade-build",
+  "number": 401,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "andrewaylett/self-throttle",
+  "number": 302,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "andrinoff/games",
+  "number": 11,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "anikku-app/anikku-app.github.io",
+  "number": 79,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "antoinebou12/kroki-playground",
+  "number": 6,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "appotry/hexoback",
+  "number": 25,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "apptly-dev/sass-dispatcher",
+  "number": 10,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ashcoft/psa-tool",
+  "number": 293,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "autonomys/auto-sdk",
+  "number": 635,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "bagussatoto/GusBio",
+  "number": 496,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "barikedoo/nest-app-be",
+  "number": 52,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bash-lsp/bash-language-server",
+  "number": 1405,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "batazor/react-dnd-dashboard",
+  "number": 461,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bcgov/nr-nmp",
+  "number": 737,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "beckandwhite/VirtualWardrobe",
+  "number": 169,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "benbalter/copy-issue-link-bookmarklet",
+  "number": 40,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "benbalter/gmail-and-google-calendar-stats",
+  "number": 63,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "bennett0/dapg",
+  "number": 9,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bennett0/dftc",
+  "number": 9,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bennett0/fcdb",
+  "number": 7,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bentekkie/bentekkie-mainframe",
+  "number": 127,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "berlysia/blog.berlysia.net",
+  "number": 163,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "bhovhannes/redux-profiler",
+  "number": 1118,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "blablatdinov/web-s3",
+  "number": 155,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "blimmbamm/nextjs-sanity-template",
+  "number": 12,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "blygger/blygger-studio",
+  "number": 207,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bradwindy/dev-blog",
+  "number": 175,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "brave/brave-core-crx-packager",
+  "number": 1213,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "brave/slim-list-lambda",
+  "number": 197,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "briangann/grafana-gauge-panel",
+  "number": 197,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "bryanjtc/text-extraction-app",
+  "number": 516,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bryopsida/libp2p-playground",
+  "number": 846,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bryopsida/node-ts-starter",
+  "number": 704,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bryopsida/object-store-janitor",
+  "number": 452,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "bryopsida/object-store-router",
+  "number": 880,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "catppuccin/jupyterlab",
+  "number": 77,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "cazanelena/renovate-demo",
+  "number": 9,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "cchurctrip/verity-mcp",
+  "number": 54,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "celo-org/mondeto",
+  "number": 299,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "cerbos-gtm/cerbos-epdp-react-native",
+  "number": 62,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "cetteup/bf2.cx",
+  "number": 47,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "chrisashwalker/swellbeing-ui",
+  "number": 10,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "clemlatz/microstory",
+  "number": 31,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "cloudfour/cloudfour.com-patterns",
+  "number": 2455,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "cohstats/coh3-stats",
+  "number": 1063,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "convex/turbo-expo-nextjs-clerk-convex-monorepo",
+  "number": 67,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "crdschurch/crds-net",
+  "number": 3618,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "croct-tech/sdk-js",
+  "number": 504,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "croutonn/graphql-codegen-plugin-typescript-swr",
+  "number": 290,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "curiousgeorgios/linear-gratis",
+  "number": 47,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "cutiepie-at/Vampire",
+  "number": 300,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "cyc-seattle/commodore",
+  "number": 4,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "cyc-seattle/gsuite-sdk",
+  "number": 4,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "d-zero-dev/kamado",
+  "number": 473,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "damingerdai/hoteler-web",
+  "number": 1536,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "dan-schel/physics-animations",
+  "number": 29,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "danielnixon/link-fixer",
+  "number": 514,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "datacrew-space/app-baseline",
+  "number": 77,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "davidoliviersaban/windwalkers-cardgame",
+  "number": 27,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "descope-sample-apps/linkedin-sample-app",
+  "number": 26,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "devorg101/react-hello",
+  "number": 10,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "discoverygarden/action-major-tag",
+  "number": 26,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "discoverygarden/enforce-label",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "dkim19375/wireguard-ui-frontend",
+  "number": 71,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "dnldsht/donld.me",
+  "number": 11,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "dnldsht/kindle-digest",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "dnldsht/mobile-preview",
+  "number": 9,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "dorji-tshering/chit-chat",
+  "number": 84,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "dorji-tshering/dorji-dev",
+  "number": 21,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "dqkqd/nixconfig",
+  "number": 14,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "drewmrk/get-url-slug",
+  "number": 35,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ecomplus/app-bling-erp",
+  "number": 123,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "ecto0310/atcoder_shojin_point",
+  "number": 467,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ecto0310/kanekae.site",
+  "number": 444,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ecto0310/sit_graduation_checker",
+  "number": 452,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "eddeee888/graphql-react-template",
+  "number": 87,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "elifesciences/enhanced-preprints-e2e",
+  "number": 3720,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "elifesciences/enhanced-preprints-server",
+  "number": 1615,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "elineh/cy-testing-consumer",
+  "number": 60,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "elineh/react-consumer",
+  "number": 101,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "elliotwutingfeng/DayBreak",
+  "number": 248,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "elonehoo/oicd-private-demo",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "elonehoo/unplugin-deploy-info",
+  "number": 75,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "elonehoo/venmo-admin",
+  "number": 42,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "emon5122/LinkVault",
+  "number": 22,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "emon5122/qrcode",
+  "number": 17,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "enderdash-com/EnderShop",
+  "number": 3,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "equalogic/vue-apollo-smart-ops",
+  "number": 401,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "escapace/pointe",
+  "number": 269,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "faergeek/js-webapp-template",
+  "number": 2415,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "faergeek/violette",
+  "number": 904,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "faizhasim/glean-search",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "faluciano/portfolio",
+  "number": 10,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "fantasticmrdavid/carbie",
+  "number": 65,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "fathulfahmy/kintool",
+  "number": 58,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "felipeWanderson/vendas-meu-imovel-api",
+  "number": 45,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "felipeqq2/eleventy-plugin-lazyload",
+  "number": 353,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "felixholfelder/bv-kasse",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "fencyai/fency-react-examples",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "fernquay/public-agent-provisioning",
+  "number": 9,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "findyourexit/figgit",
+  "number": 30,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "finleyfamily/action-enforce-branch-name",
+  "number": 366,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "finos/fluxnova-website",
+  "number": 19,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "finos/vuu",
+  "number": 2854,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "fjcloudaiconsulting/ziftbook",
+  "number": 170,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "flaan4me/bolt",
+  "number": 7,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "flynncao/astro-blog",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "folio-org/fqm-tools",
+  "number": 132,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "foxundermoon/feishu-action",
+  "number": 93,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "gautchap/react-context-cartshop",
+  "number": 25,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "geostyler/geostyler-legend",
+  "number": 529,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "gerkoh/excalidraw-mac",
+  "number": 30,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "getmaxun/maxun",
+  "number": 1308,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "getsequence/n8n-nodes-getsequence",
+  "number": 24,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "gevorggalstyan/project-mat",
+  "number": 33,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "gianpaj/walnut.tv",
+  "number": 305,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "gjbkz/360image",
+  "number": 21,
+  "title": "deps(renovate): update dependency eslint to v10"
+ },
+ {
+  "repo": "gjbkz/esifycss-webpack-plugin",
+  "number": 99,
+  "title": "deps(renovate): update dependency eslint to v10"
+ },
+ {
+  "repo": "gjbkz/gulp-fun",
+  "number": 406,
+  "title": "deps(renovate): update dependency eslint to v10"
+ },
+ {
+  "repo": "gjbkz/hexo-deployer-aws-s3",
+  "number": 392,
+  "title": "deps(renovate): update dependency eslint to v10"
+ },
+ {
+  "repo": "gjoseph/spenno",
+  "number": 322,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "gr1m0h/google-slides-textbox-merger",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "grecomatteo/GalluccioParrucchieri",
+  "number": 141,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "griffonnage/griffonnage-sync",
+  "number": 376,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "guitar0-net/mobile",
+  "number": 162,
+  "title": "chore(deps): Update dependency eslint to v10"
+ },
+ {
+  "repo": "guitar0-net/web",
+  "number": 229,
+  "title": "chore(deps): Update dependency eslint to v10"
+ },
+ {
+  "repo": "h1alexbel/ghminer",
+  "number": 145,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "h3poteto/electron-mock-ipc",
+  "number": 910,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "hashim21223445/Andoka-",
+  "number": 76,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "hezkiawan/sandbox-nextjs",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "hideokamoto-archives/aws-api-responsebuilder",
+  "number": 87,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "hideokamoto/lambda-edge-controller",
+  "number": 51,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "hideokamoto/pricectl",
+  "number": 73,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "hmcts/cookie-manager",
+  "number": 96,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "hmcts/darts-portal",
+  "number": 2472,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "hmcts/nfdiv-frontend",
+  "number": 4590,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "hmcts/nodejs-info-provider",
+  "number": 124,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "holidaycheck/push-docker-image",
+  "number": 95,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "home-assistant/service-hub",
+  "number": 413,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "hsh2001/old_dev.hsh.kr",
+  "number": 85,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "https-quantumblockchainai-atlassian-net/constellation.wiki.js",
+  "number": 120,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "iagocavalcante/api-comic-books",
+  "number": 93,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "idrinth-api-bench/duplicate-style-check",
+  "number": 37,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "idrinth-api-bench/typescript-language-from-yaml",
+  "number": 38,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "internetarchive/iaux-reviews",
+  "number": 51,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "isBatak/ikona",
+  "number": 57,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "isearch-gp/landing-page-auth",
+  "number": 238,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "it-at-m/mucgpt",
+  "number": 1354,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "it-at-m/wjh-rechner",
+  "number": 161,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jamesthemullet/randomholiday",
+  "number": 44,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jaridmargolin/jest-dedupe-resolver",
+  "number": 97,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jburrow/react-svg-dag",
+  "number": 875,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jdwillmsen/countdown-app",
+  "number": 69,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "jeanmolossi/lista-de-compras",
+  "number": 23,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jellydn/i18n-react-app",
+  "number": 123,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jenkins-infra/stories",
+  "number": 480,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "jest-community/eslint-plugin-jest",
+  "number": 1982,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "jmettler27/Pop",
+  "number": 130,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jmorgancusick/dependabot-test2",
+  "number": 30,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jo3-l/obscenity",
+  "number": 128,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "joshuabremerdexcom/renovate-test",
+  "number": 9,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jrang188/alpine",
+  "number": 19,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jrtapsell/MetabaseAutoCovid",
+  "number": 92,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "js-soft/ts-documentdb-access",
+  "number": 69,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jsuddsjr/scripture-protocol",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "jsuddsjr/wdd330-w1new",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "juan-martinez-herrero/automatic-podcast-ai",
+  "number": 6,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "k2snowman69/exec-if-exists",
+  "number": 1395,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "k8up-io/antora-ui-default",
+  "number": 26,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kazupon/ox-jsdoc",
+  "number": 138,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "keita-makino/qualtrics-car-make-model",
+  "number": 7,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/boilerplate-update",
+  "number": 566,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/collapse-prototypes",
+  "number": 191,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/create-react-app-updater",
+  "number": 449,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/ember-cli-blueprint",
+  "number": 340,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/ember-cli-test-server",
+  "number": 297,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/ember-cli-update-test-helpers",
+  "number": 290,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/eslint-config",
+  "number": 14,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/eslint-config-sane-node",
+  "number": 33,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/eslint-plugin-json-files",
+  "number": 255,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/eslint-plugin-no-async-in-foreach",
+  "number": 39,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/fs-move",
+  "number": 201,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/git-diff-apply",
+  "number": 553,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/git-fixtures",
+  "number": 315,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/merge-package.json",
+  "number": 230,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/mocha-helpers",
+  "number": 227,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/rfc6902-ordered",
+  "number": 224,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/standard-node-template",
+  "number": 292,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/textlint-rule-eol-last",
+  "number": 86,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kellyselden/vfile-reporter-junit",
+  "number": 158,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kelvin27315/visx-demo",
+  "number": 1008,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kerrongordon/whatsapp-linux",
+  "number": 115,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kissgyorgy/szorzotabla",
+  "number": 10,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kit-data-manager/com_mapping-service-input",
+  "number": 138,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kit-data-manager/json-schema-check-action",
+  "number": 70,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kitware-resonant/vue-maplibre-compare",
+  "number": 74,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "klicktipp/n8n-community-node-klicktipp",
+  "number": 45,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "km-tr/pr.kumata.ro",
+  "number": 442,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kmilogp/tools",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kota65535/github-git-config-action",
+  "number": 50,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kubernetichq/www.kubernetic.com",
+  "number": 23,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kufu/smarthr-patterns",
+  "number": 733,
+  "title": "chore: update dependency eslint to v10"
+ },
+ {
+  "repo": "kufu/smarthr-ui",
+  "number": 7510,
+  "title": "chore: update dependency eslint to v10"
+ },
+ {
+  "repo": "kutay/islamic-prayer-times-spa",
+  "number": 57,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kwelch/website",
+  "number": 72,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kylescudder/spark-plug-raycast",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kzhrk/kzhrk.github.io",
+  "number": 5,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "kzhrk/wareki-utils",
+  "number": 23,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "l246804/vite-proxy-from-env",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "laminas/laminas-ci-matrix-action",
+  "number": 372,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "larvit/larvitbase-api",
+  "number": 40,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "lassi-niruvanam/ennikkai",
+  "number": 236,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "left0ver/iconfont-url-plugin",
+  "number": 27,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "leizongmin/jssh",
+  "number": 173,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "line/abc-user-feedback",
+  "number": 2562,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "livekit/agents-playground",
+  "number": 188,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "lodestar-platform/fullstack_template",
+  "number": 36,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "lousy-agents/coach",
+  "number": 1142,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "lucahost/go-web",
+  "number": 20,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "lucascurti/morrocoy-theme",
+  "number": 21,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "luchsamapparat/rezeptor",
+  "number": 33,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "ludorival/pact-js-mock",
+  "number": 347,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "lukasdotcom/fantasy-manager",
+  "number": 941,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "lukasdotcom/funeral",
+  "number": 34,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "lukeandersen/killerbfoundation",
+  "number": 148,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "lumina-w/blog-w",
+  "number": 196,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mafiono/vuex-casino-ui",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/BFF_Email",
+  "number": 12,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/BFF_Files",
+  "number": 12,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/Dashboard_Web_Service",
+  "number": 9,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/Emails_Web_Service",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/Files_Web_Service",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/Mairie360_Web_Service",
+  "number": 3,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/Settings_Web_Service",
+  "number": 9,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mairie360/lib-components",
+  "number": 283,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "maorun/code-stats",
+  "number": 635,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mariosknl/portfolio_new",
+  "number": 335,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mariosknl/quick-ticket",
+  "number": 140,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mastodon/mastodon",
+  "number": 42036,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "maximilianknuerr/interview-task",
+  "number": 37,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "metadist/synaplan-nextcloud",
+  "number": 136,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "metrics-js/guard",
+  "number": 105,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "metrics-js/metric",
+  "number": 108,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "meydeey/DEMO_ELITE_REACT",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "meydeey/anatomies-tech-le-labo-ia",
+  "number": 10,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "meydeey/claude-code-guide-2026",
+  "number": 6,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "meydeey/git-training-lab",
+  "number": 10,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "meydeey/lexique_universel_labo_ia",
+  "number": 6,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mhmh261/quasarframework-4mywcz11",
+  "number": 32,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "michelescarlato/icin-rq1-cleanarchitecture-dependabot",
+  "number": 10,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "michielvha/extended-k8s-vscode-plugin",
+  "number": 17,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "michielvha/image-resizer",
+  "number": 7,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "midnightntwrk/midnight-dapp-connector-api",
+  "number": 38,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mikinovation/mikinovation",
+  "number": 365,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mircowidmer/barry",
+  "number": 43,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mitchross/radar-ng",
+  "number": 411,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "mitodl/ol-notebook-extensions",
+  "number": 32,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mjbarton712/job-bracket",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mkobar/tree-d3-demo",
+  "number": 495,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "modded-android/awiapps-shorts",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mondial7/splattercss",
+  "number": 56,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "morewings/ts-global-state-next",
+  "number": 99,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "morisha/LoopBackApi",
+  "number": 59,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mozilla-releng/buildhub2",
+  "number": 1090,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "moznion/limited-concurrent-workers-js",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "moznion/miniq",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mpppk/mono",
+  "number": 286,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mrlynn/cursteroids",
+  "number": 14,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mrstefangrimm/Phaso",
+  "number": 97,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "mukulRajSharma/words_myweb",
+  "number": 26,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "muratkeremozcan/pw-book",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "nakashunsan/namoo-san-website",
+  "number": 155,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "narrowstacks/stenobar-raycast",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "natainditama/snapshotora",
+  "number": 52,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "natura-cosmeticos/clio-nodejs-logger",
+  "number": 100,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "neilenns/opennextjs-template",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "neilenns/streamdeck-cli-pack",
+  "number": 162,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "neilenns/streamdeck-vatis",
+  "number": 230,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "neontribe/UK-Charity-Camp",
+  "number": 173,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "nethesis/nethvoice-cti",
+  "number": 571,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "netlify-templates/astro-sanity-starter",
+  "number": 329,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "netlify/netlify-plugin-lighthouse",
+  "number": 658,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "nginx/aws-marketplace-publish",
+  "number": 481,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "nil1729/food-order-app",
+  "number": 169,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "notrab/headless-dropshipping-starter",
+  "number": 153,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "nuxtaid/nuxt-mongoose-auth",
+  "number": 7,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "olipayne/grafana-cloudflare-d1-datasource",
+  "number": 129,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "onbloc/gnoscan",
+  "number": 448,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "onechiporenko/eslint-plugin-ember-addons",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "onechiporenko/eslint-plugin-sentry",
+  "number": 21,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "oneetyan/oneetyan",
+  "number": 58,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "oota-sushikuitee/next-ssg-template",
+  "number": 95,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "open-resource-discovery/overlay-editor",
+  "number": 33,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "openbunny/glyphmark",
+  "number": 33,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "openbunny/scrollmark",
+  "number": 32,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "openedx/frontend-plugin-aspects",
+  "number": 200,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "openoereb/oereb_client",
+  "number": 1603,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "openrise-hub/www",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "optidigi/optidigi-cms",
+  "number": 59,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ordermentum/myob-javascript-sdk",
+  "number": 229,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "oxylbot/event-handler",
+  "number": 55,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "oxylbot/feeds",
+  "number": 60,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "oxylbot/gateway",
+  "number": 81,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "oxylbot/message-handler",
+  "number": 83,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "oxylbot/shard-orchestrator",
+  "number": 80,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "p4443/green-beat-navi",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "papanyanko/react-internals",
+  "number": 22,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "patriksimms/psimms-astro",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pekay23/c2droneconsult",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "penwern/penwern-ci",
+  "number": 75,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pesto-students/safar-saathi-fe-n13-delta-2",
+  "number": 58,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "peter50216/vue-template",
+  "number": 153,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "phibkro/drinks",
+  "number": 22,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "pinefile/pinex",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pinkroccade/nl-portal",
+  "number": 968,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "piro0919/parari",
+  "number": 5,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "platformatic/fastify-cerbos",
+  "number": 100,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "platformatic/kafka",
+  "number": 614,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "platformatic/memcached",
+  "number": 46,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "platformatic/platformatic",
+  "number": 5217,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "platformatic/principe",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "platformatic/python",
+  "number": 58,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "platformatic/sqlite-js-stream",
+  "number": 10,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "playglitch/southnode",
+  "number": 95,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pludmale/AMTestTask2023",
+  "number": 29,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pmcelhaney/element-test-harness",
+  "number": 38,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "podium-lib/context",
+  "number": 344,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "polydoc-tech/directus-extension-polydoc",
+  "number": 11,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "polydoc-tech/n8n-nodes-polydoc",
+  "number": 12,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "polydoc-tech/pipedream-polydoc",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "polydoc-tech/polydoc-mcp",
+  "number": 16,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "porscheinformatik/material-addons",
+  "number": 251,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pplancq/dev-tools",
+  "number": 2063,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "prem043m/devsecops-test-repo",
+  "number": 15,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "proeco/proeco-ogp",
+  "number": 704,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "provenance-io/npm-publish",
+  "number": 114,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pruthvip/scaletale",
+  "number": 62,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pschmucker/modiffy",
+  "number": 14,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pubkey/array-push-at-sort-position",
+  "number": 290,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "pubkey/async-test-util",
+  "number": 351,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "py7hon/Maownime",
+  "number": 49,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "qapris/nextjs-blog-theme",
+  "number": 36,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "quivero/graph-use-case",
+  "number": 82,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "r3mcos3/klat",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "raiomarco/discord-bot-rastreadorEncomendasSequoia",
+  "number": 14,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "raiomarco/vocontabil",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "rajadilipkolli/springboot-kubernetes-youtube-series",
+  "number": 164,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rajput-hemant/lipi",
+  "number": 103,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "ral-facilities/datagateway",
+  "number": 1866,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rareview/rareview-starter-theme",
+  "number": 69,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "rdwz/refactored-umbrella",
+  "number": 61,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "re-taro/slides",
+  "number": 88,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "realbrodiwhite/Bloqz",
+  "number": 18,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "repobuddy/eslint-plugin-harmony",
+  "number": 970,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "reseau-constellation/utils-tests",
+  "number": 764,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rhys-e/consistent-hashing-demo",
+  "number": 117,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "richard-w/planc",
+  "number": 249,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ridmitri/agent-ref",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rmcdouga/dnd-mcp",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rock8-cloud/medusajs-tanstack-start-blueprint",
+  "number": 17,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rock8-cloud/strapi-next-turborepo-starter",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rondlite/ghostarchitect",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "rrd108/vue-mess-detector",
+  "number": 635,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "ryancbutler/cosmo-watch-dashboard",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ryanjdillon/brygge",
+  "number": 102,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "ryasmi/baseroo",
+  "number": 1036,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "ryo-utsunomiya/amazon-block",
+  "number": 62,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ryoma116/slack-gas-calendar-scheduling",
+  "number": 43,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "samply/blaze",
+  "number": 4271,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sanity-io/concurrent-styled-components",
+  "number": 35,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "sapphiredev/framework",
+  "number": 862,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "sapphiredev/type",
+  "number": 701,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "sarvex/ai-companion",
+  "number": 221,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sarvex/coliving-vue",
+  "number": 31,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sarvex/get-ready-player",
+  "number": 119,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sarvex/qwik-affirmations",
+  "number": 111,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sarvex/svelte-app",
+  "number": 80,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sarvex/violet-visual",
+  "number": 54,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sayantan1989/businesscloud",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sea-edge/eth-tx-decoder",
+  "number": 82,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "seedcord/seedcord",
+  "number": 476,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "selemondev/nuxt-signature-pad",
+  "number": 119,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/clickpower",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/doro",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/expo-demo",
+  "number": 13,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/ive.unflix.tv",
+  "number": 10,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kiki.unflix.tv",
+  "number": 10,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/korea-mountain",
+  "number": 8,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-airport-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-baby-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-camping-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-events-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-expense-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-finance-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-library-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-market-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-mfds-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-museum-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-redev-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/kr-taxfree-now",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/nimbo",
+  "number": 16,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/oyguard",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/pet-travel",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/shortflow",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "seongilp/worldcup-2026",
+  "number": 13,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "sequelize/website",
+  "number": 826,
+  "title": "meta: update dependency eslint to v10"
+ },
+ {
+  "repo": "sgorshechnikov/contexts-authz",
+  "number": 111,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "shahradelahi/msgpack",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sharlayan/mastodon",
+  "number": 274,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "shidetake/triplot",
+  "number": 31,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "simonihmig/ember-window-mock",
+  "number": 632,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sirech/homepage2",
+  "number": 1076,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sisques-labs/beacon-api",
+  "number": 69,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "six-group/six-webcomponents",
+  "number": 532,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "skriptfabrik/directus-extensions",
+  "number": 217,
+  "title": "chore: update dependency eslint to v10"
+ },
+ {
+  "repo": "skriptfabrik/n8n-nodes",
+  "number": 1340,
+  "title": "chore: update dependency eslint to v10"
+ },
+ {
+  "repo": "smartinio/amerikaner",
+  "number": 274,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "smartlyio/validate-redoc-openapi-action",
+  "number": 313,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "smirowstanitzok/sascha-ms-examples",
+  "number": 16,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "snowcoders/jest-react-mock-utils",
+  "number": 736,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "snowcoders/sortier-vscode",
+  "number": 1621,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "socialincome-san/public",
+  "number": 3322,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sohanemon/AutoCommit",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sohanemon/firebase-beyond",
+  "number": 6,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sohanemon/use-search-highlight",
+  "number": 5,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sota-museum/sota",
+  "number": 23,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "souhait0614/yomutalk-plus",
+  "number": 17,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "source-academy/js-slang",
+  "number": 2084,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "sozysozbot/pekzep_markov",
+  "number": 296,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ssvlabs/ssv-keys",
+  "number": 121,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "startmunich/website",
+  "number": 307,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "stegripe/discord-chat-mirror",
+  "number": 380,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "stegripe/eslint-config",
+  "number": 365,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "stentorium/stentor",
+  "number": 3064,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "steve192/opencookbook-frontend",
+  "number": 556,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "stuartb55/timesheet",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "stubijs/statuspage",
+  "number": 697,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "sulthonzh/monorepo-switcher",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "support-and-care-africa/scea-website",
+  "number": 24,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "svlapin/fixer-api",
+  "number": 744,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "symbo-ls/default",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "symbo-ls/domql",
+  "number": 289,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "symbo-ls/example-ai-usage",
+  "number": 17,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tasshi-me/eslint-plugin-roro",
+  "number": 480,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tasshi-me/jest-md-dashboard",
+  "number": 1075,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tasshi-me/kintone-customize-auto-calc-total-cost",
+  "number": 83,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tasshi-me/locale-leaper",
+  "number": 733,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tasshi-me/slack-bot-message-cleaner",
+  "number": 158,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tasshi-me/vite-plugin-license",
+  "number": 441,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "team401/website",
+  "number": 46,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tecchu11/my-blog",
+  "number": 160,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tegonal/cv-manager",
+  "number": 190,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "teixeira-fernando/supertest-architecture",
+  "number": 223,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tennis-wire/tennis-wire",
+  "number": 233,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "terodox/argument-contracts",
+  "number": 108,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tesserahq/tessera-ui",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tesserahq/vaulta-portal",
+  "number": 27,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tgmarinho/t3-stack-turbo",
+  "number": 815,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "thangved/cgv-fake-backend",
+  "number": 73,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "theomenden/TheOmenDen.Shared.Components",
+  "number": 90,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "theomenden/YoumaconSecurityOps.Web",
+  "number": 127,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "thunderbird-conversations/thunderbird-conversations",
+  "number": 2347,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tobyrosen/theteebox-golfviewer",
+  "number": 29,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tohsaka888/drag-between-two-svg",
+  "number": 35,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tokn-authenticator/website",
+  "number": 5,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tomacheese/twitter-accounts-classifier",
+  "number": 405,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "toof-jp/blues",
+  "number": 9,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "trojs/tux",
+  "number": 77,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "trpc/trpc",
+  "number": 7155,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "tuist/tuist-vscode",
+  "number": 19,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "tullo/keystone-sickfits",
+  "number": 511,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ultrametricai/ultrametric",
+  "number": 22,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "unabandoned/commonjs-assert",
+  "number": 9,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "unlock-protocol/unlock",
+  "number": 16568,
+  "title": "fix(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "unstaticlabs/evergreen-notes-markdown-website",
+  "number": 43,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "unstaticlabs/fuckthevcs.com",
+  "number": 27,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "unstaticlabs/swiper-cleaner",
+  "number": 21,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "user-komeda/qiita-trend",
+  "number": 857,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "vaulted-fyi/vaulted-raycast",
+  "number": 6,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "vergissberlin/fridayiamin.love",
+  "number": 79,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "vidalatina/website",
+  "number": 86,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "vincentvella/Caliburr",
+  "number": 36,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "vivid-planet/dev-oidc-provider",
+  "number": 134,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "vivid-planet/dev-process-manager",
+  "number": 242,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "vladimyr/radiocloud",
+  "number": 147,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "vschoener/admin.vincelivemix",
+  "number": 77,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "vue-spark/back-handler",
+  "number": 7,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "vueComponent/ant-design-vue",
+  "number": 8607,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "wangjiezhe/hexo-next-discussbot",
+  "number": 14,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "wavival/nullbreach",
+  "number": 139,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "wayfair/one-version",
+  "number": 73,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "wilf312/podcast-referrence",
+  "number": 32,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "windyakin/173n-town",
+  "number": 140,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "windyakin/kosen-website-crawler",
+  "number": 424,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "windyakin/streaming-plus-sequencer",
+  "number": 83,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "winpax/website",
+  "number": 56,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "wisekaa03/test-arenda-avtomobiley",
+  "number": 47,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "wptide/wptide.org",
+  "number": 168,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "wussh/sonarqube-js",
+  "number": 4,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "xfxf233/zotero-latex-math-tool",
+  "number": 9,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "xwiki-contrib/aws",
+  "number": 33,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "xwiki-contrib/guided-tour",
+  "number": 87,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "y-l-g/gwenn",
+  "number": 11,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "y2o-lab/loom",
+  "number": 10,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yasuoza/homebridge-echonet-lite-heater-cooler",
+  "number": 331,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yaytrade/nova-percent-field",
+  "number": 57,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yegor256/apex2www",
+  "number": 77,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yuiseki/LUNATIC",
+  "number": 95,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yuiseki/hatebu-ai",
+  "number": 185,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yuiseki/langchainjs-ollama-tester",
+  "number": 294,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yuiseki/portfolio.yuiseki.net",
+  "number": 33,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yuiseki/study-react-google-maps",
+  "number": 162,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yuiseki/study-recharts",
+  "number": 123,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yummy-recipes/yummy-next",
+  "number": 333,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "yuu19/SubTrack",
+  "number": 68,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "zhijunio/icheck",
+  "number": 8,
+  "title": "Update dependency eslint to v10"
+ },
+ {
+  "repo": "ziyadedher/ziyadedher",
+  "number": 2094,
+  "title": "chore(deps): update dependency eslint to v10"
+ },
+ {
+  "repo": "zono0013/codegen",
+  "number": 91,
+  "title": "chore(deps): update dependency eslint to v10"
+ }
+]

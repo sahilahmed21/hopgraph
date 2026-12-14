@@ -1,0 +1,89 @@
+{
+ "id": "3994e944f359",
+ "repo": "findyourexit/figgit",
+ "number": 30,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-04T12:36:56Z",
+ "head_sha": "bfeafeefdea00ed0baaf629b5dacdc3e528fe356",
+ "base_sha": "63591a45adc71d166c05ad90308ef31645da89fd",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 126602792160,
+   "name": "All Checks Passed",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 126577194488,
+   "name": "TypeScript Type Check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 126577194177,
+   "name": "Lint Code",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 126577194150,
+   "name": "Build Plugin",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 126577193643,
+   "name": "Run Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 80315382900,
+   "name": "All Checks Passed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80315263253,
+   "name": "TypeScript Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80315263214,
+   "name": "Build Plugin",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80315263176,
+   "name": "Run Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80315263153,
+   "name": "Lint Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

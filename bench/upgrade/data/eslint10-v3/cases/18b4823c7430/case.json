@@ -1,0 +1,17 @@
+{
+ "id": "18b4823c7430",
+ "repo": "meydeey/claude-code-guide-2026",
+ "number": 6,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-09T22:10:24Z",
+ "head_sha": "f554f87631298ab92e55163d4237ae77c23c4138",
+ "base_sha": "6b91001b47b7858431271f62718e6d79f9f9a61c",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

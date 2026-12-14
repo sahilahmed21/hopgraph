@@ -1,0 +1,132 @@
+{
+ "id": "aaee8e46106a",
+ "repo": "reseau-constellation/utils-tests",
+ "number": 764,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-06T13:09:24Z",
+ "head_sha": "ce218f800be1e5c2de17276db17bb0b0aafc553f",
+ "base_sha": "c8dccbe1505dbbd077f4eb4fb84779e8366fcb68",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150965690659,
+   "name": "IPA sur \u00c9lectron principal (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965690633,
+   "name": "IPA sur \u00c9lectron principal (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965690629,
+   "name": "IPA sur \u00c9lectron principal (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965333188,
+   "name": "codecov/project",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 150965303321,
+   "name": "codecov/patch",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 150965079005,
+   "name": "IPA sur Node.js (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965078919,
+   "name": "IPA sur Node.js (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965078912,
+   "name": "IPA sur Node.js (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965078797,
+   "name": "IPA sur le navigateur",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150965300314,
+   "name": "IPA sur \u00c9lectron principal (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965300308,
+   "name": "IPA sur \u00c9lectron principal (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150965300307,
+   "name": "IPA sur \u00c9lectron principal (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150964737487,
+   "name": "IPA sur Node.js (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150964737456,
+   "name": "IPA sur Node.js (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150964737429,
+   "name": "IPA sur Node.js (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150964737244,
+   "name": "IPA sur le navigateur",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

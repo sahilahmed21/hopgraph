@@ -1,0 +1,47 @@
+{
+ "id": "67b1c5f595c4",
+ "repo": "nethesis/nethvoice-cti",
+ "number": 571,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-21T04:37:43Z",
+ "head_sha": "ca13478a3d7b8f84a7d0fcc0f7bc75e0d4a1749f",
+ "base_sha": "0a71def1a762870512614b1d63c8e38b0b062665",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 111058945367,
+   "name": "Build and publish image",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 110866148058,
+   "name": "Delete ghcr.io images fix_qm_empty_dropdowns",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110866140037,
+   "name": "SBOM",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110866138655,
+   "name": "Build and publish image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

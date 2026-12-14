@@ -1,0 +1,454 @@
+{
+ "id": "865994a7a211",
+ "repo": "rrd108/vue-mess-detector",
+ "number": 635,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-17T09:34:57Z",
+ "head_sha": "908aa64b98140a99d85b1bc85b2be1b6a95898bc",
+ "base_sha": "1ab019381e559035e15abc744a17e04ebb7acd85",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 142136684726,
+   "name": "Testing Vue with bun on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684698,
+   "name": "Testing Vue with bun on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684647,
+   "name": "Testing Vue with npm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684619,
+   "name": "Testing Vue with pnpm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684612,
+   "name": "Testing Vue with npm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684566,
+   "name": "Testing Vue with yarn on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684550,
+   "name": "Testing Vue with pnpm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684495,
+   "name": "Testing Vue with bun on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684479,
+   "name": "Testing Vue with yarn on macos-latest",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684469,
+   "name": "Testing Vue with pnpm on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684447,
+   "name": "Testing Vue with yarn on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684356,
+   "name": "Testing Vue with npm on macos-latest",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684341,
+   "name": "Testing Nuxt with yarn on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684330,
+   "name": "Testing Nuxt with npm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684262,
+   "name": "Testing Nuxt with pnpm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684251,
+   "name": "Testing Nuxt with pnpm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684245,
+   "name": "Testing Nuxt with bun on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684218,
+   "name": "Testing Nuxt with bun on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684160,
+   "name": "Testing Nuxt with npm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684152,
+   "name": "Testing Nuxt with pnpm on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684138,
+   "name": "Testing Nuxt with bun on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684114,
+   "name": "Testing Nuxt with yarn on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684103,
+   "name": "Testing Nuxt with yarn on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136684017,
+   "name": "Testing Nuxt with npm on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136654106,
+   "name": "Continuous Releases",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "pkg-pr-new"
+  },
+  {
+   "id": 142136291797,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136290985,
+   "name": "build-and-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136289683,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136289573,
+   "name": "autofix",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136276736,
+   "name": "Detect Vue Mess",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142136260036,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 134003050417,
+   "name": "Testing Vue with bun on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050366,
+   "name": "Testing Vue with pnpm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050359,
+   "name": "Testing Nuxt with npm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050337,
+   "name": "Testing Nuxt with yarn on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050298,
+   "name": "Testing Vue with pnpm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050288,
+   "name": "Testing Vue with npm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050274,
+   "name": "Testing Vue with yarn on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050270,
+   "name": "Testing Nuxt with bun on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050242,
+   "name": "Testing Vue with yarn on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050237,
+   "name": "Testing Vue with pnpm on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050217,
+   "name": "Testing Nuxt with bun on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050202,
+   "name": "Testing Vue with bun on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050192,
+   "name": "Testing Nuxt with yarn on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050191,
+   "name": "Testing Vue with bun on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050176,
+   "name": "Testing Vue with npm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050175,
+   "name": "Testing Vue with yarn on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050150,
+   "name": "Testing Nuxt with npm on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050144,
+   "name": "Testing Nuxt with bun on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050138,
+   "name": "Testing Nuxt with pnpm on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050134,
+   "name": "Testing Nuxt with npm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050131,
+   "name": "Testing Nuxt with pnpm on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050127,
+   "name": "Testing Nuxt with pnpm on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050102,
+   "name": "Testing Vue with npm on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134003050100,
+   "name": "Testing Nuxt with yarn on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134002930817,
+   "name": "Continuous Releases",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "pkg-pr-new"
+  },
+  {
+   "id": 134002802582,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134002693857,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134002693540,
+   "name": "build-and-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134002693472,
+   "name": "Detect Vue Mess",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134002693060,
+   "name": "autofix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 134002693049,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "22d475f3d09c",
+ "repo": "gjoseph/spenno",
+ "number": 322,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-09T01:43:26Z",
+ "head_sha": "48b597a47ea85da5b83826aa2ec3f1cef08362ac",
+ "base_sha": "d3898451bd2ca50448951f998dac8cae9860939e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151358741478,
+   "name": "build (build)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151358741367,
+   "name": "build (test)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151358741295,
+   "name": "build (prettier-check-all)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151358741110,
+   "name": "build (lint)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 140217622513,
+   "name": "build (test)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140217622460,
+   "name": "build (prettier-check-all)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140217622354,
+   "name": "build (lint)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 140217622158,
+   "name": "build (build)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

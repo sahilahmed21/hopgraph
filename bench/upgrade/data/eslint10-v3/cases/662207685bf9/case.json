@@ -1,0 +1,83 @@
+{
+ "id": "662207685bf9",
+ "repo": "VTKLeuven/vtk-app",
+ "number": 5,
+ "title": "chore: update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-19T21:10:40Z",
+ "head_sha": "3b6cde05b24bf6e7849c20f2e04fbe4a7ffba7d0",
+ "base_sha": "794a535d38cea0db315b4f04a8c6f158614dc80e",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148495568518,
+   "name": "Types, lint en routes",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148495568507,
+   "name": "Audit dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148495568012,
+   "name": "Metro bundle",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148495501461,
+   "name": "Types, lint en routes",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148495501228,
+   "name": "Metro bundle",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148495500677,
+   "name": "Audit dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 148493652087,
+   "name": "Metro bundle",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148493652067,
+   "name": "Types, lint en routes",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 148493651581,
+   "name": "Audit dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "ded55eebb7fd",
+ "repo": "EventAccess/Crewgrensesnitt",
+ "number": 35,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:58:40Z",
+ "head_sha": "28e58f2f6dcea314df351a648e36781dbe7b39ee",
+ "base_sha": "2305f16c64ed41d9928d52e98f5ede213417d8ce",
+ "files": [
+  "frontend/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

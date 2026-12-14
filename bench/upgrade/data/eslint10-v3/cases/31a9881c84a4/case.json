@@ -1,0 +1,62 @@
+{
+ "id": "31a9881c84a4",
+ "repo": "faergeek/violette",
+ "number": 904,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-15T10:44:26Z",
+ "head_sha": "518befba1d0dd293790bf1a9a5a66c3dd1529e1d",
+ "base_sha": "70588a9ea3685c3cd928cd55483784c42abfe8de",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 149997602897,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 149997600710,
+   "name": "deploy-preview",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149997600281,
+   "name": "checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 149997601888,
+   "name": "deploy-preview",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 149997600370,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149997599601,
+   "name": "checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

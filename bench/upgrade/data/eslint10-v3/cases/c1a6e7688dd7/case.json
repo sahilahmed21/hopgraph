@@ -1,0 +1,19 @@
+{
+ "id": "c1a6e7688dd7",
+ "repo": "MacBootglass/casanova",
+ "number": 29,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T19:40:42Z",
+ "head_sha": "ffb425f87a46bded11df7998d2b13cd76a94832a",
+ "base_sha": "ae83d12c8c39e6ae414052074c1eabadedae8a7c",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

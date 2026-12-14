@@ -1,0 +1,18 @@
+{
+ "id": "495883a6af0d",
+ "repo": "ryo-utsunomiya/amazon-block",
+ "number": 62,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-29T09:26:15Z",
+ "head_sha": "51051b268aec8e8418d3849b96bb3cbebed1436b",
+ "base_sha": "9a0e11bca2f17bcde612710823dbd9d096076dac",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": "ca731879dee4",
+ "repo": "rock8-cloud/medusajs-tanstack-start-blueprint",
+ "number": 17,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-01T18:04:51Z",
+ "head_sha": "125e93bd7b0d32c07bf9210eb6c9a03fb87012d3",
+ "base_sha": "8e5f68de4a5cfcb64afd8ec38f1904aced515a89",
+ "files": [
+  "apps/backend/package.json",
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 147194313135,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147194062805,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 142528553646,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142528028606,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

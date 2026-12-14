@@ -1,0 +1,17 @@
+{
+ "id": "0696ff709faa",
+ "repo": "NdagiStanley/quasar",
+ "number": 19,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-17T00:07:32Z",
+ "head_sha": "627713caa53992ec06efcfbe66ed944e217bb3ae",
+ "base_sha": "274cd1994e5c34d675dea30f3ac14b4c83e188e7",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,4573 @@
+{
+ "02a9d9ea7e5f": {
+  "findings": [],
+  "reason": "",
+  "repo": "elonehoo/venmo-admin",
+  "state": "no_finding"
+ },
+ "04460c966115": {
+  "findings": [
+   {
+    "detail": "@n8n/eslint-plugin-community-nodes@0.40.0 peer-requires eslint 9.29.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@n8n/eslint-plugin-community-nodes@0.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@n8n/eslint-plugin-community-nodes"
+   }
+  ],
+  "reason": "",
+  "repo": "TaurusSoft/n8n-docusign",
+  "state": "breaks"
+ },
+ "0abe03cc82f1": {
+  "findings": [
+   {
+    "detail": "eslint-config-next@15.5.28 peer-requires eslint ^7.23.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-next@15.5.28",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-next"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.2.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "PiersAG/house-starter",
+  "state": "breaks"
+ },
+ "0b0943c150f7": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.50.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.50.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.50.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.50.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.50.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.50.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.50.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.50.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@7.0.1 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@7.0.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "LinuxRocker/application-directory",
+  "state": "breaks"
+ },
+ "0b2382036659": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "cetteup/bf2.cx",
+  "state": "breaks"
+ },
+ "0d2fd08afe52": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "JaimeTR/buscomimascotaperdida",
+  "state": "breaks"
+ },
+ "10521d8e7967": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "agsayyed/hb-ags-modules-template",
+  "state": "breaks"
+ },
+ "10d26e5ed26d": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "WhyAydan/vue-highlightjs",
+  "state": "cannot_determine"
+ },
+ "1106cf1bb389": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/eslintrc; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.mjs",
+     "IMPORTS",
+     "package:@eslint/eslintrc",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/eslintrc"
+   },
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.mjs",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   }
+  ],
+  "reason": "",
+  "repo": "elifesciences/enhanced-preprints-server",
+  "state": "breaks"
+ },
+ "12261b26a545": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "hmcts/cookie-manager",
+  "state": "breaks"
+ },
+ "14f82d570b56": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "OpenBanking-BNPPF/demo-app-psd2-server",
+  "state": "breaks"
+ },
+ "170932972ff2": {
+  "findings": [],
+  "reason": "",
+  "repo": "kellyselden/textlint-rule-eol-last",
+  "state": "no_finding"
+ },
+ "1e6002857e65": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jest@27.9.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jest@27.9.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jest"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "RMHAM/co-ares-catalog",
+  "state": "breaks"
+ },
+ "1fe9853edd7f": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "descope-sample-apps/linkedin-sample-app",
+  "state": "breaks"
+ },
+ "256908625f6a": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@2.34.0 peer-requires eslint ^5.0.0 || ^6.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@2.34.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/eslint-plugin@3.10.1 peer-requires eslint ^5.0.0 || ^6.0.0 || ^7.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@3.10.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@2.34.0 peer-requires eslint ^5.0.0 || ^6.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@2.34.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/parser@3.10.1 peer-requires eslint ^5.0.0 || ^6.0.0 || ^7.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@3.10.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "eslint-config-react-app@5.2.1 peer-requires eslint 6.x; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-react-app@5.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-react-app"
+   },
+   {
+    "detail": "eslint-loader@3.0.3 peer-requires eslint ^5.0.0 || ^6.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-loader@3.0.3",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-loader"
+   },
+   {
+    "detail": "eslint-plugin-import@2.20.1 peer-requires eslint 2.x - 6.x; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.20.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.2.3 peer-requires eslint ^3 || ^4 || ^5 || ^6; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.2.3",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.19.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@1.7.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@1.7.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "hsh2001/old_dev.hsh.kr",
+  "state": "breaks"
+ },
+ "2822b093a212": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/parser@5.32.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@5.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "eslint-config-next@12.2.5 peer-requires eslint ^7.23.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-next@12.2.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-next"
+   },
+   {
+    "detail": "eslint-plugin-import@2.26.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.26.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.6.1 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.6.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.30.1 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.30.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@4.6.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@4.6.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "dorji-tshering/chit-chat",
+  "state": "breaks"
+ },
+ "2902cf1e1aa3": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "jmettler27/Pop",
+  "state": "breaks"
+ },
+ "312f6b90d19c": {
+  "findings": [],
+  "reason": "",
+  "repo": "AntelopeJS/dms-api",
+  "state": "no_finding"
+ },
+ "32291fa3886b": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "kzhrk/kzhrk.github.io",
+  "state": "cannot_determine"
+ },
+ "33a60787fcaf": {
+  "findings": [
+   {
+    "detail": "@terrestris/eslint-config-typescript@10.0.0 peer-requires eslint >= ~9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@terrestris/eslint-config-typescript@10.0.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@terrestris/eslint-config-typescript"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "geostyler/geostyler-legend",
+  "state": "breaks"
+ },
+ "360c8ab779d3": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "BGP-Jakob/renovate-demo-app",
+  "state": "cannot_determine"
+ },
+ "38fce62dce56": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "MarioMH8/mariomh.com",
+  "state": "cannot_determine"
+ },
+ "3ad6f918eb30": {
+  "findings": [],
+  "reason": "snapshot: Refused",
+  "repo": "kubernetichq/www.kubernetic.com",
+  "state": "cannot_determine"
+ },
+ "3c9a2eed1a7a": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/utils@8.47.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.47.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-svelte@3.14.0 peer-requires eslint ^8.57.1 || ^9.0.0; PR resolves eslint@10.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-svelte@3.14.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-svelte"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "CNSeniorious000/free-chat",
+  "state": "breaks"
+ },
+ "3eee5e942165": {
+  "findings": [],
+  "reason": "",
+  "repo": "l246804/vite-proxy-from-env",
+  "state": "no_finding"
+ },
+ "3fac0be7a030": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@7.0.1 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@7.0.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "juan-martinez-herrero/automatic-podcast-ai",
+  "state": "breaks"
+ },
+ "40f9f7639a8a": {
+  "findings": [],
+  "reason": "",
+  "repo": "finos/vuu",
+  "state": "no_finding"
+ },
+ "48202bdab0c9": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "Ulzuhan/signdrop",
+  "state": "breaks"
+ },
+ "48a9c745a9b0": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-svelte@3.11.0 peer-requires eslint ^8.57.1 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-svelte@3.11.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-svelte"
+   },
+   {
+    "detail": "typescript-eslint@8.40.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.40.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "dkim19375/wireguard-ui-frontend",
+  "state": "breaks"
+ },
+ "4a89a1a79fa6": {
+  "findings": [],
+  "reason": "eslint does not resolve to a new version at head",
+  "repo": "admantium-sg/bentoboard",
+  "state": "cannot_determine"
+ },
+ "4b1afbc5c181": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.51.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.51.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.51.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.51.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.51.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.51.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.51.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.51.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@7.0.1 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@7.0.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "typescript-eslint@8.51.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.51.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "Mbehbahani/joblab-analytics-frontend",
+  "state": "breaks"
+ },
+ "4b87d4c6466d": {
+  "findings": [],
+  "reason": "",
+  "repo": "kellyselden/eslint-plugin-no-async-in-foreach",
+  "state": "no_finding"
+ },
+ "4b9cec48e423": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "gr1m0h/google-slides-textbox-merger",
+  "state": "cannot_determine"
+ },
+ "4d43a880debf": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@3.10.1 peer-requires eslint ^5.0.0 || ^6.0.0 || ^7.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@3.10.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@3.10.1 peer-requires eslint ^5.0.0 || ^6.0.0 || ^7.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@3.10.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   }
+  ],
+  "reason": "",
+  "repo": "Justineo/clone-element",
+  "state": "breaks"
+ },
+ "4dcc0e88f66d": {
+  "findings": [
+   {
+    "detail": "eslint-config-next@15.5.29 peer-requires eslint ^7.23.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-next@15.5.29",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-next"
+   },
+   {
+    "detail": "eslint-plugin-import@2.31.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.31.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.3 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.3",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.1.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "ecto0310/kanekae.site",
+  "state": "breaks"
+ },
+ "51c0e8c4e3f2": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "X-oss-byte/Mark-it-down",
+  "state": "cannot_determine"
+ },
+ "5452e8af3738": {
+  "findings": [
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "brave/brave-core-crx-packager",
+  "state": "breaks"
+ },
+ "555b26392a58": {
+  "findings": [],
+  "reason": "",
+  "repo": "kellyselden/rfc6902-ordered",
+  "state": "no_finding"
+ },
+ "558674be072f": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "gjbkz/hexo-deployer-aws-s3",
+  "state": "breaks"
+ },
+ "59c7123ac277": {
+  "findings": [
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "TanStack/intent",
+  "state": "breaks"
+ },
+ "5e71f65d7e4b": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "JasonSooter/quartz-graph",
+  "state": "breaks"
+ },
+ "6093cdfccb94": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-react-hooks@5.2.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "JustinMelger/Upstream",
+  "state": "breaks"
+ },
+ "609b1a55e029": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.54.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.54.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.54.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.54.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.54.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.54.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.54.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.54.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@7.0.1 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@7.0.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "typescript-eslint@8.54.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.54.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "RyuSeiri/next.js-template",
+  "state": "breaks"
+ },
+ "63297acda63c": {
+  "findings": [
+   {
+    "detail": "@babel/eslint-parser@7.27.0 peer-requires eslint ^7.5.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@babel/eslint-parser@7.27.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@babel/eslint-parser"
+   },
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.31.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.31.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.31.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.31.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.31.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.31.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.31.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.31.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-import@2.31.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.31.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.2.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "keita-makino/qualtrics-car-make-model",
+  "state": "breaks"
+ },
+ "6713b6a00cc9": {
+  "findings": [],
+  "reason": "",
+  "repo": "Commencis/js-toolkit",
+  "state": "no_finding"
+ },
+ "68e8f7bdf191": {
+  "findings": [],
+  "reason": "",
+  "repo": "jsuddsjr/scripture-protocol",
+  "state": "no_finding"
+ },
+ "6abeaafdfd02": {
+  "findings": [],
+  "reason": "",
+  "repo": "briangann/grafana-gauge-panel",
+  "state": "no_finding"
+ },
+ "6aec421c4903": {
+  "findings": [],
+  "reason": "",
+  "repo": "left0ver/iconfont-url-plugin",
+  "state": "no_finding"
+ },
+ "6cf736d26b2e": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "PhantomKnight287/ghost",
+  "state": "cannot_determine"
+ },
+ "6d9743ec3598": {
+  "findings": [],
+  "reason": "",
+  "repo": "anikku-app/anikku-app.github.io",
+  "state": "no_finding"
+ },
+ "704678513e7e": {
+  "findings": [],
+  "reason": "",
+  "repo": "kellyselden/eslint-config-sane-node",
+  "state": "no_finding"
+ },
+ "75317c2d96d0": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/eslint-plugin@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/parser@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@6.19.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@6.19.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-import@2.29.1 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8; PR resolves eslint@10.14.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.29.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "gjbkz/gulp-fun",
+  "state": "breaks"
+ },
+ "753c13bc24e1": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@6.19.1 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@6.19.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@6.19.1 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@6.19.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@6.19.1 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@6.19.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@6.19.1 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@6.19.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-airbnb-base@15.0.0 peer-requires eslint ^7.32.0 || ^8.2.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-airbnb-base@15.0.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-airbnb-base"
+   },
+   {
+    "detail": "eslint-plugin-compat@4.2.0 peer-requires eslint ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-compat@4.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-compat"
+   },
+   {
+    "detail": "eslint-plugin-import@2.29.1 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.29.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-vue@9.20.1 peer-requires eslint ^6.2.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-vue@9.20.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-vue"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "FineArchs/MFM-MOJI",
+  "state": "breaks"
+ },
+ "76974cfda733": {
+  "findings": [],
+  "reason": "",
+  "repo": "Ketryon/template-gateway",
+  "state": "no_finding"
+ },
+ "78f0e1339766": {
+  "findings": [
+   {
+    "detail": "@eslint-community/eslint-plugin-eslint-comments@4.6.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@eslint-community/eslint-plugin-eslint-comments@4.6.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@eslint-community/eslint-plugin-eslint-comments"
+   },
+   {
+    "detail": "eslint-plugin-import-newlines@1.4.1 peer-requires eslint >=6.0.0 < 10.0.0; PR resolves eslint@10.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import-newlines@1.4.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import-newlines"
+   },
+   {
+    "detail": "eslint-plugin-import-x@4.16.1 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import-x@4.16.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import-x"
+   },
+   {
+    "detail": "eslint-plugin-jest-dom@5.5.0 peer-requires eslint ^6.8.0 || ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jest-dom@5.5.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jest-dom"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.2.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "croct-tech/sdk-js",
+  "state": "breaks"
+ },
+ "790c38df33a6": {
+  "findings": [],
+  "reason": "",
+  "repo": "Hack-PSU/emails",
+  "state": "no_finding"
+ },
+ "791b95aea6b5": {
+  "findings": [],
+  "reason": "",
+  "repo": "lodestar-platform/fullstack_template",
+  "state": "no_finding"
+ },
+ "7b01726895ea": {
+  "findings": [],
+  "reason": "",
+  "repo": "escapace/pointe",
+  "state": "no_finding"
+ },
+ "7b647fbf26bc": {
+  "findings": [
+   {
+    "detail": "eslint-config-airbnb@18.2.1 peer-requires eslint ^5.16.0 || ^6.8.0 || ^7.2.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-airbnb@18.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-airbnb"
+   },
+   {
+    "detail": "eslint-config-airbnb-base@14.2.1 peer-requires eslint ^5.16.0 || ^6.8.0 || ^7.2.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-airbnb-base@14.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-airbnb-base"
+   },
+   {
+    "detail": "eslint-plugin-import@2.27.5 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.27.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.7.1 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.7.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.33.0 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.33.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "batazor/react-dnd-dashboard",
+  "state": "breaks"
+ },
+ "7bab0dee5375": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-next@15.5.29 peer-requires eslint ^7.23.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-next@15.5.29",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-next"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.2.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "activescott/gpu-poet",
+  "state": "breaks"
+ },
+ "7bb974b1d756": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.js",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   }
+  ],
+  "reason": "",
+  "repo": "hmcts/nodejs-info-provider",
+  "state": "breaks"
+ },
+ "7dc7356b1a7d": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.46.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.46.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.46.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.46.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.46.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.46.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.46.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.46.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-svelte@3.12.4 peer-requires eslint ^8.57.1 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-svelte@3.12.4",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-svelte"
+   },
+   {
+    "detail": "typescript-eslint@8.46.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.46.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "andrinoff/games",
+  "state": "breaks"
+ },
+ "7ea14f5c0d74": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Dave8725/human",
+  "state": "cannot_determine"
+ },
+ "852d40898a27": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.15.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.15.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "AurimasNav/atlieku-surinkimo-grafikas",
+  "state": "breaks"
+ },
+ "8820bc966423": {
+  "findings": [],
+  "reason": "",
+  "repo": "X-oss-byte/turborepo-react-native",
+  "state": "no_finding"
+ },
+ "8f69e624a84a": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@5.59.6 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@5.59.6",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@5.59.6 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@5.59.6",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.59.6 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.59.6",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   }
+  ],
+  "reason": "",
+  "repo": "discoverygarden/enforce-label",
+  "state": "breaks"
+ },
+ "8f945b555127": {
+  "findings": [],
+  "reason": "",
+  "repo": "Arties-Templates/bot-template",
+  "state": "no_finding"
+ },
+ "928ccd1df0ef": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.39.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.39.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.39.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.39.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.39.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.39.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.39.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.39.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "@zotero-plugin/eslint-config@0.6.7 peer-requires eslint ^9.28.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@zotero-plugin/eslint-config@0.6.7",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@zotero-plugin/eslint-config"
+   },
+   {
+    "detail": "eslint-config-flat-gitignore@2.1.0 peer-requires eslint ^9.5.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-flat-gitignore@2.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-flat-gitignore"
+   },
+   {
+    "detail": "typescript-eslint@8.39.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.39.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "ANGJustinl/zotero-plugin-hjfy",
+  "state": "breaks"
+ },
+ "98d659d5d20b": {
+  "findings": [],
+  "reason": "",
+  "repo": "kellyselden/create-react-app-updater",
+  "state": "no_finding"
+ },
+ "9c23e1a4eb15": {
+  "findings": [],
+  "reason": "",
+  "repo": "emon5122/LinkVault",
+  "state": "no_finding"
+ },
+ "9ee682a4ddbb": {
+  "findings": [],
+  "reason": "",
+  "repo": "hmcts/darts-portal",
+  "state": "no_finding"
+ },
+ "a27788ad873b": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-sonarjs@0.25.1 peer-requires eslint ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-sonarjs@0.25.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-sonarjs"
+   },
+   {
+    "detail": "eslint-plugin-vue@9.33.0 peer-requires eslint ^6.2.0 || ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-vue@9.33.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-vue"
+   }
+  ],
+  "reason": "",
+  "repo": "TIGNUM/eslint-config",
+  "state": "breaks"
+ },
+ "a5738e5f06eb": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:web/eslint.config.js",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   }
+  ],
+  "reason": "",
+  "repo": "Clivern/Cognit",
+  "state": "breaks"
+ },
+ "a5f01f6b0592": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "enderdash-com/EnderShop",
+  "state": "cannot_determine"
+ },
+ "a71c057c80a7": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.8.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.8.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.8.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.8.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.8.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.8.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-next@15.2.4 peer-requires eslint ^7.23.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-next@15.2.4",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-next"
+   },
+   {
+    "detail": "eslint-plugin-import@2.31.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.31.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.4 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.4",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.0.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.0.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "NCherfaoui/actions-learning-pathway",
+  "state": "breaks"
+ },
+ "a71ee8c1b7e1": {
+  "findings": [
+   {
+    "detail": "eslint-config-next@15.5.29 peer-requires eslint ^7.23.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-next@15.5.29",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-next"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.2.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "bryanjtc/text-extraction-app",
+  "state": "breaks"
+ },
+ "a729c3e28a01": {
+  "findings": [],
+  "reason": "",
+  "repo": "fjcloudaiconsulting/ziftbook",
+  "state": "no_finding"
+ },
+ "a884e7ad2333": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.1 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.1 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "Morin3/e-justice",
+  "state": "breaks"
+ },
+ "ab8565351f3b": {
+  "findings": [],
+  "reason": "",
+  "repo": "jmorgancusick/dependabot-test2",
+  "state": "no_finding"
+ },
+ "ade25773ff8e": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@5.42.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@5.42.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@5.42.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@5.42.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.42.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.42.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   }
+  ],
+  "reason": "",
+  "repo": "TXC/minesweeper",
+  "state": "breaks"
+ },
+ "aff8448b0526": {
+  "findings": [],
+  "reason": "",
+  "repo": "kellyselden/eslint-plugin-json-files",
+  "state": "no_finding"
+ },
+ "b42a45d72588": {
+  "findings": [],
+  "reason": "",
+  "repo": "AngelsProjects/in-memory-filesystem",
+  "state": "no_finding"
+ },
+ "b5397d4d06fb": {
+  "findings": [],
+  "reason": "",
+  "repo": "kellyselden/git-diff-apply",
+  "state": "no_finding"
+ },
+ "b9b6570201e3": {
+  "findings": [],
+  "reason": "",
+  "repo": "TryGhost/SDK",
+  "state": "no_finding"
+ },
+ "b9f93ac4ae04": {
+  "findings": [
+   {
+    "detail": "@rocketseat/eslint-config@2.2.2 peer-requires eslint ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@rocketseat/eslint-config@2.2.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@rocketseat/eslint-config"
+   },
+   {
+    "detail": "@typescript-eslint/eslint-plugin@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@6.21.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@6.21.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-standard@17.1.0 peer-requires eslint ^8.0.1; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-standard@17.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-standard"
+   },
+   {
+    "detail": "eslint-plugin-import@2.29.1 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.29.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.8.0 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.8.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-promise@6.1.1 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-promise@6.1.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-promise"
+   },
+   {
+    "detail": "eslint-plugin-react@7.34.1 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.34.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@4.6.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@4.6.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "felipeWanderson/vendas-meu-imovel-api",
+  "state": "breaks"
+ },
+ "bc361f70d331": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@4.33.0 peer-requires eslint ^5.0.0 || ^6.0.0 || ^7.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@4.33.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/parser@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-airbnb@18.2.1 peer-requires eslint ^5.16.0 || ^6.8.0 || ^7.2.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-airbnb@18.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-airbnb"
+   },
+   {
+    "detail": "eslint-config-airbnb-base@14.2.1 peer-requires eslint ^5.16.0 || ^6.8.0 || ^7.2.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-airbnb-base@14.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-airbnb-base"
+   },
+   {
+    "detail": "eslint-config-airbnb-base@15.0.0 peer-requires eslint ^7.32.0 || ^8.2.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-airbnb-base@15.0.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-airbnb-base"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jest@27.9.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jest@27.9.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jest"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@4.6.2 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@4.6.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "IBM/secrets-manager-management-node-sdk",
+  "state": "breaks"
+ },
+ "bdf0cf35240a": {
+  "findings": [],
+  "reason": "",
+  "repo": "Commencis/starter-react-vite",
+  "state": "no_finding"
+ },
+ "bf78165c1513": {
+  "findings": [],
+  "reason": "",
+  "repo": "jellydn/i18n-react-app",
+  "state": "no_finding"
+ },
+ "c16fade214a6": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-react@7.34.1 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.34.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@4.6.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@4.6.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "devorg101/react-hello",
+  "state": "breaks"
+ },
+ "c1a6e7688dd7": {
+  "findings": [
+   {
+    "detail": "eslint-config-airbnb-base@13.1.0 peer-requires eslint ^4.19.1 || ^5.3.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-airbnb-base@13.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-airbnb-base"
+   },
+   {
+    "detail": "eslint-plugin-import@2.14.0 peer-requires eslint 2.x - 5.x; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.14.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   }
+  ],
+  "reason": "",
+  "repo": "MacBootglass/casanova",
+  "state": "breaks"
+ },
+ "c2cc7c7dc8e5": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   }
+  ],
+  "reason": "",
+  "repo": "Gisat/app-esaWorldCerealProcesses",
+  "state": "breaks"
+ },
+ "c4de8859f0a7": {
+  "findings": [],
+  "reason": "",
+  "repo": "Ketryon/template-backend",
+  "state": "no_finding"
+ },
+ "c61d2314a206": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.js",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   },
+   {
+    "detail": "1 file(s) import globals; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.js",
+     "IMPORTS",
+     "package:globals",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "globals"
+   }
+  ],
+  "reason": "",
+  "repo": "dqkqd/nixconfig",
+  "state": "breaks"
+ },
+ "ca9be8d2278b": {
+  "findings": [],
+  "reason": "",
+  "repo": "VRoam10/Transit-Track_er",
+  "state": "no_finding"
+ },
+ "caca62777394": {
+  "findings": [],
+  "reason": "",
+  "repo": "Simple-With-Us/Usage-Monitor",
+  "state": "no_finding"
+ },
+ "cb8bcd6f1e05": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "kit-data-manager/json-schema-check-action",
+  "state": "breaks"
+ },
+ "cbe4b3a66ab6": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-svelte@2.46.1 peer-requires eslint ^7.0.0 || ^8.0.0-0 || ^9.0.0-0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-svelte@2.46.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-svelte"
+   }
+  ],
+  "reason": "",
+  "repo": "ErenayDev/ErenayDev.com.tr",
+  "state": "breaks"
+ },
+ "ce198cf3c3f9": {
+  "findings": [
+   {
+    "detail": "@beuluis/eslint-config@3.0.1 peer-requires eslint ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@beuluis/eslint-config@3.0.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@beuluis/eslint-config"
+   },
+   {
+    "detail": "eslint-config-canonical@44.3.43 peer-requires eslint ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-canonical@44.3.43",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-canonical"
+   },
+   {
+    "detail": "eslint-plugin-jest@28.14.0 peer-requires eslint ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jest@28.14.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jest"
+   },
+   {
+    "detail": "eslint-plugin-jsdoc@50.8.0 peer-requires eslint ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsdoc@50.8.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsdoc"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.2.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.2.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "Good-Games-Munich/water-heater",
+  "state": "breaks"
+ },
+ "ce444030bdaa": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "finleyfamily/action-enforce-branch-name",
+  "state": "breaks"
+ },
+ "cece84228dc0": {
+  "findings": [],
+  "reason": "",
+  "repo": "Platypuschan/ns8-obsidian-livesync",
+  "state": "no_finding"
+ },
+ "d2cefdb56380": {
+  "findings": [
+   {
+    "detail": "@angular-eslint/eslint-plugin@15.2.1 peer-requires eslint ^7.20.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@angular-eslint/eslint-plugin@15.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@angular-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@angular-eslint/eslint-plugin-template@15.2.1 peer-requires eslint ^7.20.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@angular-eslint/eslint-plugin-template@15.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@angular-eslint/eslint-plugin-template"
+   },
+   {
+    "detail": "@angular-eslint/template-parser@15.2.1 peer-requires eslint ^7.20.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@angular-eslint/template-parser@15.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@angular-eslint/template-parser"
+   },
+   {
+    "detail": "@angular-eslint/utils@15.2.1 peer-requires eslint ^7.20.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@angular-eslint/utils@15.2.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@angular-eslint/utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.48.2 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.48.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   }
+  ],
+  "reason": "",
+  "repo": "isearch-gp/landing-page-auth",
+  "state": "breaks"
+ },
+ "ded55eebb7fd": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.18.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.18.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.18.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.18.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-next@15.3.2 peer-requires eslint ^7.23.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-next@15.3.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-next"
+   },
+   {
+    "detail": "eslint-plugin-import@2.31.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.31.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jsx-a11y@6.10.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsx-a11y@6.10.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsx-a11y"
+   },
+   {
+    "detail": "eslint-plugin-react@7.37.2 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react@7.37.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react"
+   },
+   {
+    "detail": "eslint-plugin-react-hooks@5.1.0 peer-requires eslint ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-react-hooks@5.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-react-hooks"
+   }
+  ],
+  "reason": "",
+  "repo": "EventAccess/Crewgrensesnitt",
+  "state": "breaks"
+ },
+ "e11aef79f464": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "felixholfelder/bv-kasse",
+  "state": "cannot_determine"
+ },
+ "e28370a43f67": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@7.18.0 peer-requires eslint ^8.56.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@7.18.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "JasonSooter/quartz-folder-page",
+  "state": "breaks"
+ },
+ "e4f117debdc5": {
+  "findings": [
+   {
+    "detail": "@adobe/eslint-config-aio-lib-config@4.0.0 peer-requires eslint ^8; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@adobe/eslint-config-aio-lib-config@4.0.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@adobe/eslint-config-aio-lib-config"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-standard@17.1.0 peer-requires eslint ^8.0.1; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-standard@17.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-standard"
+   },
+   {
+    "detail": "eslint-plugin-import@2.32.0 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jest@27.9.0 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jest@27.9.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jest"
+   },
+   {
+    "detail": "eslint-plugin-jsdoc@48.11.0 peer-requires eslint ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsdoc@48.11.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsdoc"
+   },
+   {
+    "detail": "eslint-plugin-promise@6.6.0 peer-requires eslint ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-promise@6.6.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-promise"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "adobe/aio-cli-plugin-aem-edge-functions",
+  "state": "breaks"
+ },
+ "e6712eb0a171": {
+  "findings": [],
+  "reason": "",
+  "repo": "BaronaGroup/health-checker",
+  "state": "no_finding"
+ },
+ "e7ed2915d235": {
+  "findings": [],
+  "reason": "",
+  "repo": "cazanelena/renovate-demo",
+  "state": "no_finding"
+ },
+ "e964563cf793": {
+  "findings": [
+   {
+    "detail": "@n8n/eslint-plugin-community-nodes@0.32.1 peer-requires eslint 9.29.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@n8n/eslint-plugin-community-nodes@0.32.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@n8n/eslint-plugin-community-nodes"
+   },
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.35.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.35.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.35.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.35.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.35.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.35.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.35.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.35.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.35.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.12.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.35.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "TaurusSoft/n8n-collmex",
+  "state": "breaks"
+ },
+ "ea8370d3ff18": {
+  "findings": [],
+  "reason": "",
+  "repo": "danielnixon/link-fixer",
+  "state": "no_finding"
+ },
+ "eb6a661a90bf": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:tooling/eslint/base.js",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   },
+   {
+    "detail": "1 file(s) import globals; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:apps/api/eslint.config.mjs",
+     "IMPORTS",
+     "package:globals",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "globals"
+   }
+  ],
+  "reason": "",
+  "repo": "line/abc-user-feedback",
+  "state": "breaks"
+ },
+ "eb6b9def7d38": {
+  "findings": [],
+  "reason": "",
+  "repo": "faergeek/js-webapp-template",
+  "state": "no_finding"
+ },
+ "ed3771264005": {
+  "findings": [],
+  "reason": "",
+  "repo": "kazupon/ox-jsdoc",
+  "state": "no_finding"
+ },
+ "ee3165961056": {
+  "findings": [],
+  "reason": "",
+  "repo": "kufu/smarthr-patterns",
+  "state": "no_finding"
+ },
+ "ee75411d1c69": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.mjs",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   }
+  ],
+  "reason": "",
+  "repo": "elineh/cy-testing-consumer",
+  "state": "breaks"
+ },
+ "f1fa5632e3d9": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.js",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   }
+  ],
+  "reason": "",
+  "repo": "h3poteto/electron-mock-ipc",
+  "state": "breaks"
+ },
+ "f62ce6b65c0a": {
+  "findings": [
+   {
+    "detail": "@antfu/eslint-config@4.13.0 peer-requires eslint ^9.10.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@antfu/eslint-config@4.13.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@antfu/eslint-config"
+   },
+   {
+    "detail": "@eslint-community/eslint-plugin-eslint-comments@4.5.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@eslint-community/eslint-plugin-eslint-comments@4.5.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@eslint-community/eslint-plugin-eslint-comments"
+   },
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.32.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.32.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.32.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.32.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.32.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-flat-gitignore@2.1.0 peer-requires eslint ^9.5.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-flat-gitignore@2.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-flat-gitignore"
+   },
+   {
+    "detail": "eslint-plugin-import-x@4.11.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import-x@4.11.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import-x"
+   },
+   {
+    "detail": "eslint-plugin-jsdoc@50.6.11 peer-requires eslint ^7.0.0 || ^8.0.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jsdoc@50.6.11",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jsdoc"
+   },
+   {
+    "detail": "eslint-plugin-pnpm@0.3.1 peer-requires eslint ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-pnpm@0.3.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-pnpm"
+   },
+   {
+    "detail": "eslint-plugin-unused-imports@4.1.4 peer-requires eslint ^9.0.0 || ^8.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-unused-imports@4.1.4",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-unused-imports"
+   },
+   {
+    "detail": "eslint-plugin-vue@10.1.0 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-vue@10.1.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-vue"
+   },
+   {
+    "detail": "vue-eslint-parser@10.1.3 peer-requires eslint ^8.57.0 || ^9.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:vue-eslint-parser@10.1.3",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "vue-eslint-parser"
+   }
+  ],
+  "reason": "",
+  "repo": "Level222/stylelint-order-comparison",
+  "state": "breaks"
+ },
+ "f840a86907de": {
+  "findings": [
+   {
+    "detail": "2 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.mjs",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   },
+   {
+    "detail": "1 file(s) import medium-zoom; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:docs/.vitepress/theme/LhmThemeExtension.vue",
+     "IMPORTS",
+     "package:medium-zoom",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "medium-zoom"
+   },
+   {
+    "detail": "2 file(s) import vue; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:docs/.vitepress/theme/LhmThemeExtension.vue",
+     "IMPORTS",
+     "package:vue",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "vue"
+   }
+  ],
+  "reason": "",
+  "repo": "it-at-m/mucgpt",
+  "state": "breaks"
+ },
+ "f85313c7450c": {
+  "findings": [
+   {
+    "detail": "eslint-config-holidaycheck@0.13.1 peer-requires eslint ^5.0.0; PR resolves eslint@10.17.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-holidaycheck@0.13.1",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-holidaycheck"
+   }
+  ],
+  "reason": "",
+  "repo": "holidaycheck/push-docker-image",
+  "state": "breaks"
+ },
+ "f86767eaf963": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @eslint/eslintrc; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.mjs",
+     "IMPORTS",
+     "package:@eslint/eslintrc",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/eslintrc"
+   },
+   {
+    "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:eslint.config.mjs",
+     "IMPORTS",
+     "package:@eslint/js",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@eslint/js"
+   }
+  ],
+  "reason": "",
+  "repo": "autonomys/auto-sdk",
+  "state": "breaks"
+ },
+ "f8d554c84f97": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/experimental-utils@5.61.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/experimental-utils@5.61.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/experimental-utils"
+   },
+   {
+    "detail": "@typescript-eslint/parser@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.61.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.61.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "@typescript-eslint/utils@5.62.0 peer-requires eslint ^6.0.0 || ^7.0.0 || ^8.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@5.62.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "eslint-config-andrewaylett@2.3.0 peer-requires eslint ^8; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-config-andrewaylett@2.3.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-config-andrewaylett"
+   },
+   {
+    "detail": "eslint-plugin-import@2.27.5 peer-requires eslint ^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-import@2.27.5",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-import"
+   },
+   {
+    "detail": "eslint-plugin-jest@27.2.2 peer-requires eslint ^7.0.0 || ^8.0.0; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-jest@27.2.2",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-jest"
+   },
+   {
+    "detail": "eslint-plugin-sort-destructure-keys@1.5.0 peer-requires eslint 3 - 8; PR resolves eslint@10.16.0",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-sort-destructure-keys@1.5.0",
+     "PEER_REQUIRES",
+     "package:eslint"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-sort-destructure-keys"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:eslint",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "andrewaylett/self-throttle",
+  "state": "breaks"
+ },
+ "faad495c046d": {
+  "findings": [],
+  "reason": "",
+  "repo": "ManageIQ/ui-components",
+  "state": "no_finding"
+ },
+ "fb6fbd84c504": {
+  "findings": [],
+  "reason": "",
+  "repo": "eddeee888/graphql-react-template",
+  "state": "no_finding"
+ },
+ "fc06f99c67d3": {
+  "findings": [],
+  "reason": "",
+  "repo": "KenCir/personal-desk",
+  "state": "no_finding"
+ },
+ "fcc62eb8f7ec": {
+  "findings": [],
+  "reason": "",
+  "repo": "apptly-dev/sass-dispatcher",
+  "state": "no_finding"
+ },
+ "fcec96b33fed": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "kelvin27315/visx-demo",
+  "state": "cannot_determine"
+ },
+ "fd02a5ef7a83": {
+  "findings": [],
+  "reason": "",
+  "repo": "home-assistant/service-hub",
+  "state": "no_finding"
+ },
+ "fe7fdc345854": {
+  "findings": [],
+  "reason": "",
+  "repo": "X-oss-byte/ai-alt-text-generator",
+  "state": "no_finding"
+ },
+ "ffe65855a10e": {
+  "findings": [],
+  "reason": "",
+  "repo": "Robot-Inventor/ORIZIN-Agent-HTML",
+  "state": "no_finding"
+ }
+}

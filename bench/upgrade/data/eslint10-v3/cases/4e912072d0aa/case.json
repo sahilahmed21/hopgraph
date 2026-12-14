@@ -1,0 +1,55 @@
+{
+ "id": "4e912072d0aa",
+ "repo": "CodeforLeipzig/weihnachtsmarktkarte",
+ "number": 100,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-12-02T20:14:44Z",
+ "head_sha": "21abc144d7d656cce90a94789ae6336626782b6c",
+ "base_sha": "e3572fd38c3886798fce795ebd2b5e6d5584545a",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 143750603045,
+   "name": "Redirect rules - leipziger-weihnachtsmaerkte",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 143750592216,
+   "name": "Header rules - leipziger-weihnachtsmaerkte",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 143750580251,
+   "name": "Pages changed - leipziger-weihnachtsmaerkte",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 143749254674,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 143748484153,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

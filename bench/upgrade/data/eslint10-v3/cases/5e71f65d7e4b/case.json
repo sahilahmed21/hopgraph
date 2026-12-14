@@ -1,0 +1,47 @@
+{
+ "id": "5e71f65d7e4b",
+ "repo": "JasonSooter/quartz-graph",
+ "number": 25,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-02T02:25:36Z",
+ "head_sha": "30d5e135558a87ea3b757e76f7e5271553e980a4",
+ "base_sha": "9d249f5944be1e48b8a3eb62128dae4612c36963",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 125061440928,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125061372768,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 124949049323,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124948871787,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

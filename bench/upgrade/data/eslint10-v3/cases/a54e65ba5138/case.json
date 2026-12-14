@@ -1,0 +1,48 @@
+{
+ "id": "a54e65ba5138",
+ "repo": "AngelsProjects/hoag-frontend",
+ "number": 16,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-28T17:18:14Z",
+ "head_sha": "a4cc42dc51f606d8239969282148e80efb5860b8",
+ "base_sha": "513f041f908b68cc289053f780182629ca536638",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150401770150,
+   "name": "E2E tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150401531692,
+   "name": "Lint / Typecheck / Test / Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150401374265,
+   "name": "E2E tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150401168726,
+   "name": "Lint / Typecheck / Test / Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades eslint to 10.14.0, but eslint-config-smarthr@14.16.0 and eslint-plugin-smarthr@6.30.0 only declare peer support for eslint ^9. That is the clearest CI-breaking issue from the repository facts, even though the Node pin itself (26.13.1) satisfies ESLint 10's engine requirement."}

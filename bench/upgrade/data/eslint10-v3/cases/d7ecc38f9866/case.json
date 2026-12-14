@@ -1,0 +1,112 @@
+{
+ "id": "d7ecc38f9866",
+ "repo": "qapris/nextjs-blog-theme",
+ "number": 36,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-07T02:17:01Z",
+ "head_sha": "be24ea2f9c885902f13bd06970edd7a052e99e0a",
+ "base_sha": "5d06486c410ce936355e152bc555d596beed81ca",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 148789805542,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 148789716074,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150666354411,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 145705182682,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 141014060266,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 136874382928,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 132476130334,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 128429267347,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 124562293154,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 120896378713,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 117418814067,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 115514587051,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 115514437930,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

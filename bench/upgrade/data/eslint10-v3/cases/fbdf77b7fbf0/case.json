@@ -1,0 +1,17 @@
+{
+ "id": "fbdf77b7fbf0",
+ "repo": "jeanmolossi/lista-de-compras",
+ "number": 23,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:43:19Z",
+ "head_sha": "b129639670f3cf10bd2c813ad8d5517b27bb2ada",
+ "base_sha": "4ae77468cc8bae97c099f365b897fa075c7c3793",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

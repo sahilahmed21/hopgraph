@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo is upgrading to eslint ^10.0.0, which drops support for Node.js < v20.19.0 (and v21/v23). No Node engine pin is present, so if CI/editor runs on an older Node version than required, install/lint will fail. The lockfile was updated, so package resolution itself is not the likely issue."}

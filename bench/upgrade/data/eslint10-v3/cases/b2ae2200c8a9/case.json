@@ -1,0 +1,47 @@
+{
+ "id": "b2ae2200c8a9",
+ "repo": "lucahost/go-web",
+ "number": 20,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-23T02:12:43Z",
+ "head_sha": "44c5f23b39d27cabbaa095f7db53f929d87c8d80",
+ "base_sha": "a51bc558b86d673ef0f9a8586683fc8eb51c277b",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 137685492147,
+   "name": "Lint, Test & Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 137685491983,
+   "name": "Security Audit",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 137659165489,
+   "name": "Deploy to Production",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137658588546,
+   "name": "Build Application",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

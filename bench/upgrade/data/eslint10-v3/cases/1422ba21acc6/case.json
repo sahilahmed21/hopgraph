@@ -1,0 +1,17 @@
+{
+ "id": "1422ba21acc6",
+ "repo": "X-oss-byte/Develop-vercel-",
+ "number": 30,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-05T00:18:46Z",
+ "head_sha": "8d97c0796f66ae1f01db3615e8389ec02451ac78",
+ "base_sha": "02a4854b33e52b4b0a884a693f4ee5fe25fc7448",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

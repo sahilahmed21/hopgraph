@@ -1,0 +1,25 @@
+{
+ "id": "8de0a73533d3",
+ "repo": "gevorggalstyan/project-mat",
+ "number": 33,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-12T20:58:26Z",
+ "head_sha": "c67cd13a9cfb34aff25eae31c6d3b8bbc02985fb",
+ "base_sha": "77c23613ab47b46af19a3c9c0b0b81619bed755e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150796948099,
+   "name": "Workers Builds: project-mat",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "cloudflare-workers-and-pages"
+  }
+ ],
+ "base_checks": []
+}

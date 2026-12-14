@@ -1,0 +1,26 @@
+{
+ "id": "69b5d74ee653",
+ "repo": "sea-edge/eth-tx-decoder",
+ "number": 82,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-09T22:59:17Z",
+ "head_sha": "c0bcfce338115ff1e801b47313f176833f19c35f",
+ "base_sha": "443b94765d667ea30d2055a409f746043b47ab3d",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 142057748604,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

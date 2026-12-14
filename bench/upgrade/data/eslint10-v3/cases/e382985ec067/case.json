@@ -1,0 +1,18 @@
+{
+ "id": "e382985ec067",
+ "repo": "StefanoSaffran/todo-list-vueJS",
+ "number": 89,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-05T00:02:36Z",
+ "head_sha": "0b753daa43e0cd960745db112b7b9d9182ef1755",
+ "base_sha": "18d75ce1b601216abaa810c0791c20c77e71f09d",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

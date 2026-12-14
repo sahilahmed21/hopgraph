@@ -1,0 +1,18 @@
+{
+ "id": "4dbe5ac67c7e",
+ "repo": "oxylbot/feeds",
+ "number": 60,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-08T01:58:28Z",
+ "head_sha": "abe2563df75392d4c9e1c79e6a529e785a94cf5d",
+ "base_sha": "921016b8f90e7c66feec6df08131b68b2a454a3f",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

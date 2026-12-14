@@ -1,0 +1,18 @@
+{
+ "id": "c921c93d5f65",
+ "repo": "Ketryon/template-next-mongo",
+ "number": 5,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-01T10:24:14Z",
+ "head_sha": "d62a7e7d624215803ee87c68b726b38b1716907b",
+ "base_sha": "613752e19354a9a648a1bfeb85534693f3be68e9",
+ "files": [
+  "apps/web/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js <20.19, Node 21, and Node 23. The repo has no Node engine pin, but .npmrc sets engine-strict=true, so CI/runtime on an unsupported Node version would fail during install or execution. The upgrade otherwise has no lockfile or peer-dependency issue shown."}
