@@ -4,6 +4,7 @@ vqs_live.py), not on HydraDB. Without both, /api/ask answers 503 and the page fa
 /readyz is true only when Q&A is configured, so "ready" means a question can be answered.
 
     python -m proveit.live            # PORT (default 8000), DEMO_WEB_ORIGIN (CORS), VQS_SLICE, PROVEIT_AZURE_*"""
+import asyncio
 import logging
 import os
 import socket
@@ -68,6 +69,12 @@ def build_app(hydra_ready: Callable[[], Awaitable[bool]] | None = None):
                      ready=hydra_ready)
     uri = os.environ.get("HYDRA_URI")
     token = os.environ.get("PROVEIT_HYDRA_TOKEN")
+    if svc.backend == "vqs" and uri and token:
+        from .vqs_live import attach_hydra
+
+        async def load_scope_graph():
+            app.state.scope_load = asyncio.create_task(attach_hydra(svc.scope_switch, svc.scope_rows, uri, token, svc.scope_store))
+        app.add_event_handler("startup", load_scope_graph)
     trace = ReviewTrace(uri, token) if uri and token else None
     trace_rate = RateLimit(int(os.environ.get("RATE_PER_MIN", "10")))
 

@@ -40,9 +40,9 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     });
     await page.goto('https://replay.invalid/');
     await page.context().grantPermissions(['clipboard-read', 'clipboard-write'], {origin:'https://replay.invalid'});
-    await page.getByRole('heading', {name:'Check what changed before you upgrade.'}).waitFor();
+    await page.getByRole('heading', {name:'A routine ESLint bump broke lint. We caught why.'}).waitFor();
     const upgrade = page.locator('#eslint-review');
-    await upgrade.getByRole('heading', {name:'Configuration lookup now starts at the linted file'}).waitFor();
+    await upgrade.getByRole('heading', {name:/Shared config imports/}).waitFor();
     await upgrade.getByRole('button', {name:'Node runtime'}).click();
     await upgrade.getByRole('heading', {name:'The pinned Node version meets the target range'}).waitFor();
     assert.match(page.url(), /finding=runtime#eslint-review$/);
@@ -61,18 +61,18 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     await upgrade.getByText(/Citation rejected for the target/).waitFor();
     const generic = page.locator('#gen');
     await generic.getByRole('button', {name:'Copy corpus summary'}).click();
-    await generic.getByText('Corpus summary copied.', {exact:true}).waitFor();
+    await generic.getByText('Copied the ticked rows with their sources.', {exact:true}).waitFor();
     const corpusSummary = await page.evaluate(() => navigator.clipboard.readText());
-    const visibleRows = await generic.locator('#gen-list li').count();
+    const visibleRows = await generic.locator('#gen-list input:checked').count();
     assert.equal(corpusSummary.split('\n').filter(line => line.startsWith('- [')).length, visibleRows);
-    assert.match(corpusSummary, /Corpus source: https:\/\/huggingface\.co\//);
+    assert.match(corpusSummary, /Source: VersionQA-Software corpus/);
     const earlier = page.getByRole('button', {name:/v8\.0\.0 Single named curve/});
     const later = page.getByRole('button', {name:/v8\.6\.0 List documented/});
     assert.equal(await later.getAttribute('aria-pressed'), 'true');
     await earlier.click();
     assert.equal(await earlier.getAttribute('aria-pressed'), 'true');
     await page.getByText('The v8.0.0 docs describe a single curve.', {exact:false}).waitFor();
-    await page.getByRole('button', {name:'Copy review note'}).click();
+    await page.locator('#copy-review').click();
     await page.getByText('Review note copied.', {exact:true}).waitFor();
     const note = await page.evaluate(() => navigator.clipboard.readText());
     assert.match(note, /v8\.0\.0\/doc\/api\/tls\.md#L970/);
@@ -83,8 +83,9 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
       await reviewLink.click();
       await page.getByRole('heading', {name:'Reviewer-selected change records'}).waitFor();
       await page.getByText('(generated summary)', {exact:false}).waitFor();
-      await page.goto('https://replay.invalid/');
+      await page.goto('https://replay.invalid/#multihop');
     }
+    await page.goto('https://replay.invalid/#multihop');
     await page.getByRole('heading',{name:/What nationality/}).waitFor();
     assert.equal(await page.locator('#source-title').textContent(),'Kelvin Tong');
     await page.getByRole('link',{name:'Same required sources, different answers'}).click();
@@ -109,6 +110,7 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     assert.equal(postCount,0);
     assert.ok(!requestUrls.some(url=>url.includes('/api/') || url.includes('/readyz')));
     await page.goto('https://enabled.invalid/');
+    await upgrade.getByRole('button', {name:'Config lookup'}).click();
     await upgrade.getByText('Check citation scope and graph path', {exact:true}).click();
     await upgrade.getByRole('button', {name:'Read live graph path'}).click();
     await upgrade.getByText(/Live path read from HydraDB/).waitFor();

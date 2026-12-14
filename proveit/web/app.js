@@ -215,6 +215,7 @@ function paint(id, title, sub, d, isGraph) {
   if (isGraph && added.size) chips.append(el('span', 'chip add', added.size + ' added through the graph'));
   if (d.refused) chips.append(el('span', 'chip add', 'refused: version not in corpus'));
   if (d.scope && d.scope.projects.length) chips.append(el('span', 'chip', 'scope: ' + d.scope.projects.join(', ') + (d.scope.versions.length ? ' ' + d.scope.versions.join(', ') : ' (all versions)')));
+  if (d.scope && d.scope.reads && d.scope.reads.length) chips.append(el('span', 'chip add', 'scope read from ' + d.scope.store + ': ' + d.scope.reads.map((r) => r.entity + ' (' + (r.sources === null ? 'over cap' : r.sources + ' sources') + ')').join(', ') + ' in ' + Math.max(...d.scope.reads.map((r) => r.ms)) + ' ms'));
   if (d.scope && !d.refused) chips.append(el('span', 'chip', d.scope.change_records + ' change records · ' + d.scope.document_passages + ' document passages'));
   if (d.support) chips.append(el('span', 'chip' + (d.support.missing.length ? ' add' : ''), d.support.missing.length ? 'not in the passages: ' + d.support.missing.join(', ') : 'all ' + d.support.checked + ' specific terms appear in the passages'));
   c.append(el('div', 'answer', d.answer), chips);
@@ -230,7 +231,7 @@ function paint(id, title, sub, d, isGraph) {
 }
 
 function graphSubtitle() {
-  if (META.backend === 'vqs') return 'Scoped to the project and version the question names, read from graph entities (in memory); refuses versions the corpus lacks';
+  if (META.backend === 'vqs') return 'Scoped to the project and version the question names, read from graph entities (HydraDB once its load is verified, otherwise the same rows in memory; each answer says which); refuses versions the corpus lacks';
   return META.backend === 'dict'
     ? 'Closest passages, then passages linked through shared entities (in-memory graph)'
     : 'Closest passages, then passages linked through shared entities read from HydraDB';

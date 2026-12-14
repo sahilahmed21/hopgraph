@@ -321,7 +321,8 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
     @app.get("/api/meta")
     async def meta():
         return {"backend": svc.backend, "passages": len(svc.corpus), "chain": svc.chain is not None,
-                "screen": svc.screener is not None, "screen_examples": svc.screen_examples}
+                "screen": svc.screener is not None, "screen_examples": svc.screen_examples,
+                "scope_store": getattr(svc, "scope_store", None)}
 
     @app.get("/")
     async def page():

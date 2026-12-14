@@ -1,4 +1,7 @@
-"""Live Q&A over a slice of VersionQA-Software, held in memory (no HydraDB: it OOMs near 20 version-inserts in 512 MiB).
+"""Live Q&A over a slice of VersionQA-Software. Passages and vectors are held in memory; the version scope is read from
+the entity graph. The graph is loaded into HydraDB through SelfGraph at boot (one source at a time and a 16 MiB cache keep
+HydraDB inside 512 MiB) and, once the load is verified against the corpus, `SwitchIndex` serves scope reads from HydraDB.
+Until then, and if a read fails, it serves the identical rows from memory and each answer says which store it used.
 
 Slice file (.npz): `vectors` float16 (n, dim), `rows` one JSON string (list of corpus/change rows, same order).
 Retrieval is the measured `graph-dict` arm (proveit.vqs.Scoped over graph_scope(DictIndex(...))): bench/report-vqs-*.md
@@ -8,8 +11,12 @@ refused on the scoped side before any model call.
 """
 from __future__ import annotations
 
+import asyncio
+import contextvars
 import hashlib
 import json
+import logging
+import time
 import urllib.request
 from pathlib import Path
 
@@ -18,6 +25,72 @@ import numpy as np
 from . import vqs
 from .app import Service
 from .retrievers import Bm25, Dense
+
+log = logging.getLogger(__name__)
+_READS: contextvars.ContextVar[list | None] = contextvars.ContextVar("scope_reads", default=None)
+HYDRA_READ_TIMEOUT = 5.0
+
+
+class SwitchIndex:
+    """Entity -> source ids. Reads HydraDB once `use_hydra` is called, else the in-memory copy of the same rows, and records
+    what each request read so the answer can show it."""
+
+    def __init__(self, mem):
+        self.mem, self.hydra = mem, None
+
+    def use_hydra(self, index) -> None:
+        self.hydra = index
+
+    async def passages(self, eids, cap):
+        t, store = time.perf_counter(), "hydradb" if self.hydra else "memory"
+        try:
+            got = await asyncio.wait_for((self.hydra or self.mem).passages(eids, cap), HYDRA_READ_TIMEOUT)
+        except Exception as e:  # noqa: BLE001 - a failed HydraDB read serves the same rows from memory, and says so
+            if not self.hydra:
+                raise
+            log.warning("hydra_scope_read_failed error_type=%s", type(e).__name__)
+            store, got = "memory (HydraDB read failed)", await self.mem.passages(eids, cap)
+        reads = _READS.get()
+        if reads is not None:
+            ms = round((time.perf_counter() - t) * 1000, 1)
+            reads += [{"entity": e, "sources": None if got.get(e) is None else len(got[e]), "store": store, "ms": ms}
+                      for e in eids]
+        return got
+
+
+class LiveScoped(vqs.Scoped):
+    async def retrieve(self, question, budget_tokens):
+        reads: list = []
+        tok = _READS.set(reads)
+        try:
+            ctx = await super().retrieve(question, budget_tokens)
+        finally:
+            _READS.reset(tok)
+        ctx.trace["reads"] = reads
+        ctx.trace["store"] = reads[0]["store"] if reads else "none"
+        return ctx
+
+
+async def attach_hydra(switch: SwitchIndex, rows: list[dict], uri: str, token: str, state: dict, *,
+                       namespace: str = "vqslive") -> None:
+    """Load the version graph into HydraDB, check it against the corpus, then switch scope reads to it."""
+    from selfgraph import HydraDBStore, SelfGraph
+
+    from .dsge import HydraIndex
+    state["state"] = "loading"
+    t = time.perf_counter()
+    try:
+        graph = await SelfGraph(store=HydraDBStore(uri, auth=token), namespace=namespace).__aenter__()
+        res = await vqs.load_graph(graph, rows, concurrency=1)
+        index = HydraIndex(graph.run_cypher, namespace)
+        checked = await vqs.verify_graph(index, rows)
+        if res["failed"] or checked["mismatched"]:
+            raise RuntimeError(f"graph load incomplete: {len(res['failed'])} failed, {len(checked['mismatched'])} mismatched")
+        switch.use_hydra(index)
+        state.update(state="hydradb", sources=res["sources"], load_s=round(time.perf_counter() - t, 1))
+    except Exception as e:  # noqa: BLE001 - Q&A keeps serving from memory
+        log.warning("hydra_attach_failed error_type=%s", type(e).__name__)
+        state.update(state="memory (HydraDB load failed)", error=type(e).__name__)
 
 
 def save_slice(path: str | Path, rows: list[dict], vectors: np.ndarray, examples: list[dict] | None = None) -> None:
@@ -106,8 +179,10 @@ def build_service(rows: list[dict], vectors: np.ndarray, gw, *, embedder, reader
     naive = Dense(chunk_rows, full.m[: len(chunks)], gw, embedder)
     reg = vqs.registry(chunk_rows)
     from .dsge import DictIndex
-    graph = vqs.Scoped("graph-dict", Bm25(pool), full, pool, reg,
-                       vqs.graph_scope(DictIndex(vqs.evidence_pairs(pool)), reg, vqs.graph_sources(pool)[1]))
+    switch = SwitchIndex(DictIndex(vqs.evidence_pairs(pool)))
+    graph = LiveScoped("graph-dict", Bm25(pool), full, pool, reg,
+                       vqs.graph_scope(switch, reg, vqs.graph_sources(pool)[1]))
     svc = Service(naive, graph, gw, reader=reader, corpus={r["pid"]: r for r in pool}, examples=examples or [],
                   budget=budget, backend="vqs", guard=lambda q: refusal(q, reg))
+    svc.scope_switch, svc.scope_rows, svc.scope_store = switch, pool, {"state": "memory"}
     return svc
