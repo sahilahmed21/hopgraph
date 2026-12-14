@@ -108,9 +108,17 @@ def save_slice(path: str | Path, rows: list[dict], vectors: np.ndarray, examples
                         examples=np.asarray(json.dumps(examples or [])))
 
 
+# Order checked against the live /api/ask on 2026-12-15: these two are answered correctly by the graph
+# (the first one is a case where plain RAG invents an answer), and the TensorRT change questions
+# are wrong for both arms, so they go last instead of being hidden.
+_FIRST = ("vr038c199be0f6", "vr06e8721b83f5")
+_LAST = ("vr10c8f0b4601a", "vr11e18e4246ec")
+
+
 def load_examples(path: str | Path) -> list[dict]:
     with np.load(path, allow_pickle=False) as z:
-        return json.loads(str(z["examples"])) if "examples" in z.files else []
+        ex = json.loads(str(z["examples"])) if "examples" in z.files else []
+    return sorted(ex, key=lambda e: (e.get("id") in _LAST) - (e.get("id") in _FIRST))
 
 
 def load_slice(path: str | Path) -> tuple[list[dict], np.ndarray]:
