@@ -15,7 +15,7 @@
 <a class="skip" href="#main">Skip to upgrade review</a>
 <nav aria-label="Main navigation"><div class="wrap">
   <a class="wordmark" href="#main">HopGraph</a>
-  <a href="#review">Upgrade review</a><a href="#library">Docs cases</a><a href="#fit">Pilot</a><a href="#versionqa">Benchmarks</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
+  <a href="#review">Upgrade review</a><a href="#compare">Your docs</a><a href="#library">Docs cases</a><a href="#fit">Pilot</a><a href="#versionqa">Benchmarks</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
 </div></nav>
 
 <main id="main">
@@ -74,6 +74,21 @@
 </div></section>
 
 
+<section id="compare"><div class="wrap">
+  <h2>Compare your own two versions</h2>
+  <p class="lede">Paste two versions of a markdown document. You get the sections added, removed and changed, with no model call. When the live server is awake it runs SelfGraph's own versioning (<code>insert.text</code> with <code>replace_source</code>) and shows its <code>source_diff</code> counts; when it is asleep the same list is computed in your browser.</p>
+  <form id="cmp-form">
+    <div class="cmp-grid">
+      <label>Older version<textarea id="cmp-old" rows="10" spellcheck="false" placeholder="# Title&#10;## Section&#10;text"></textarea></label>
+      <label>Newer version<textarea id="cmp-new" rows="10" spellcheck="false" placeholder="# Title&#10;## Section&#10;text"></textarea></label>
+    </div>
+    <p><button class="btn" type="submit">Compare</button> <button class="btn ghost" type="button" id="cmp-example">Load an example</button> <span id="cmp-status" class="muted small" role="status" aria-live="polite"></span></p>
+  </form>
+  <div class="cmp-grid three" id="cmp-res" aria-live="polite"></div>
+  <p class="muted small" id="cmp-note"></p>
+  <p class="muted small">Each version can be up to 200,000 characters. Nothing you paste is stored. To compare whole folders on your own HydraDB, run <code>make try OLD=dir NEW=dir</code>.</p>
+</div></section>
+
 <section id="library"><div class="wrap">
   <h2>Review a documentation answer</h2>
   <p class="lede">116 questions drawn at random (20 per question type, fewer where a type has fewer distinct questions) from the 706 scored rows of the VersionQA-Software official test split (869 rows; 163 were held out first as a development set) (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. Each case shows vector RAG, a plain metadata filter and HopGraph side by side; the tags compare HopGraph with vector RAG. The list opens on the first question HopGraph wins.</p>
@@ -82,6 +97,16 @@
     <ol class="lib-list" id="lib-list" aria-label="Questions"></ol>
     <article class="lib-case" id="lib-case" aria-live="polite"><p class="muted">Loading the recorded questions…</p></article>
   </div>
+</div></section>
+
+<section id="lists"><div class="wrap">
+  <h2>List questions: what text search cannot do</h2>
+  <p class="lede">"What changed between these two versions?" needs every change, not the passages that look most similar. For each adjacent version pair with at least five change records we asked BM25 over the project's change records, and counted how many of the changes it returned.</p>
+  <div class="scroll"><table id="lists-table"><tr><td>Loading…</td></tr></table></div>
+  <p class="muted small">A metadata filter on project and version pair, and a graph walk over the change records, return every change by construction. So this does not show an edge of the graph over a filter (the test showed a tie); it shows that nearest-text search alone cannot answer a list question. Computed by code from recorded data, no model, no score: <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/analysis-vqs.md">bench/analysis-vqs.md</a>.</p>
+  <h3 style="margin-top:26px">Does the context hold a passage from the wrong project or version?</h3>
+  <p class="muted">Among the VersionQA-Software test questions that name a project and a version, share whose context holds at least one passage from a project or version the question did not name (a loose measure).</p>
+  <div class="scroll"><table id="scope-table"><tr><td>Loading…</td></tr></table></div>
 </div></section>
 
 <section id="limits"><div class="wrap">
@@ -227,21 +252,6 @@
   <p class="muted small">Prices are our assumptions for the model calls, not the provider's rates. Wikipedia stands in for a firm's own files: we have not tested this on a customer's documents.</p>
 </div></section>
 
-<section id="try"><div class="wrap">
-  <h2>Explore relationship sources</h2>
-  <p class="lede">Look up related people and inspect the Wikipedia passages that mention them.</p>
-  <div id="screen-box">
-    <form id="sf">
-      <input id="sq" maxlength="100" autocomplete="off" aria-label="Person to screen" placeholder="A person in the demo corpus">
-      <button class="btn" id="sgo">Screen</button>
-    </form>
-    <div class="chips" id="sex" aria-label="Example people"></div>
-    <p id="sstatus" class="status" role="status" aria-live="polite"></p>
-    <div id="sres"></div>
-    <p class="muted small">Relations are read from what the extractor wrote ("child of", "married to"), and the role follows the edge direction. Against 2Wiki's gold triples that role was right for 92 of 93 linked fathers, 29 of 29 mothers and 30 of 30 spouses on the first sample (<code>bench/role-check-w2.md</code>). A link is confirmed when one cited paragraph names both people: across 300 randomly chosen people, 74% of direct links are (<code>bench/screen-stats.md</code>). The rest are often name variants or two people merged into one node, so they are flagged for a human to check.</p>
-  </div>
-</div></section>
-
 <section id="reproduce"><div class="wrap">
   <h2>Reproduce the evaluation</h2>
   <p>Use the checksummed release to replay cached model responses, or follow the fresh-run instructions for HydraDB.</p>
@@ -260,6 +270,6 @@
   </ul>
 </div></footer>
 <script id="demo-release" type="application/json">null</script>
-<script src="static/app.js" data-benchmark-url="static/results.json" data-library-url="static/library.json" data-review-url="static/review.json"></script>
+<script src="static/app.js" data-benchmark-url="static/results.json" data-library-url="static/library.json" data-review-url="static/review.json" data-analysis-url="static/analysis.json"></script>
 </body>
 </html>

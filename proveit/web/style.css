@@ -198,3 +198,7 @@ details.src summary{cursor:pointer;color:var(--ink-2)}details.src .t{color:var(-
 .gen-list li{padding:8px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
 #lib-case .case-answers,#lib-case .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:800px){#lib-case .case-answers,#lib-case .cols{grid-template-columns:1fr}}
+
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cmp-grid.three{grid-template-columns:repeat(3,1fr);margin-top:18px}.cmp-grid label{display:grid;gap:6px;font-weight:600}.cmp-grid textarea{width:100%;font:13px/1.45 'DM Mono',monospace;padding:10px;border:1px solid var(--line);border-radius:var(--radius);background:transparent;color:var(--ink);resize:vertical}@media(max-width:760px){.cmp-grid,.cmp-grid.three{grid-template-columns:1fr}}
+#cmp-form{width:100%;max-width:none}#cmp-form .cmp-grid{width:100%}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);padding:0 18px}
+#cmp-form{display:block}#cmp-form p{margin:14px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}#cmp-form .btn{min-height:44px}

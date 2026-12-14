@@ -315,109 +315,16 @@ async function ask(question) {
 
 $('f').addEventListener('submit', (e) => { e.preventDefault(); ask($('q').value); });
 
-// ---------- screening ----------
-const skey = (n) => n.trim().toLowerCase();
-const steptext = (st) => [st.from, st.type.toLowerCase().replace(/_/g, ' '), st.to];
-
-function relcard(r) {
-  const c = el('div', 'relcard');
-  const h = el('div', 'relh');
-  h.append(el('b', '', r.name), el('span', 'badge graph', r.role), el('span', 'badge dense', r.hops === 1 ? 'direct' : '2 steps'),
-    el('span', 'badge ' + (r.confirmed ? 'ok' : 'warn'), r.confirmed ? 'source names both' : 'not confirmed: check the source'));
-  const path = el('div', 'relpath');
-  r.path.forEach((st, i) => { const [a, rel, b] = steptext(st); if (i) path.append(el('br')); path.append(a + ' ', el('span', 'rel', rel), ' ' + b); });
-  c.append(h, path);
-  r.sources.forEach((x) => {
-    const d = el('details', 'src');
-    d.append(el('summary', '', 'Source: ' + (x.title || x.pid)), el('div', 't', short(x.text || '', 420)));
-    c.append(d);
-  });
-  if (!r.sources.length) c.append(el('div', 'muted small', 'No source paragraph found for this link.'));
-  return c;
-}
-
-function showScreen(j) {
-  const host = $('sres'); host.replaceChildren();
-  if (!j.found) {
-    host.append(el('div', 'empty', '"' + j.name + '" is not in this demo\'s graph.'));
-    if (j.suggestions && j.suggestions.length) {
-      const chips = el('div', 'chips'); chips.append(el('span', 'muted small', 'Did you mean: '));
-      j.suggestions.forEach((x) => { const b = el('button', 'chip', x.name); b.type = 'button'; b.onclick = () => { $('sq').value = x.name; screen(x.name); }; chips.append(b); });
-      host.append(chips);
-    }
-    return;
-  }
-  const n1 = j.relatives.filter((r) => r.hops === 1).length, n2 = j.relatives.length - n1;
-  host.append(el('h3', '', j.person.name + ': ' + n1 + ' direct and ' + n2 + ' two-step relatives in the graph'));
-  if (j.relatives.length) host.append(el('p', 'muted small', j.confirmed + ' of ' + j.relatives.length + ' links are confirmed by a source paragraph that names both people.'));
-  if (j.ambiguous && j.ambiguous.length) host.append(el('p', 'muted small', 'Other people share this name; showing the first match.'));
-  if (j.error) host.append(el('div', 'empty', 'The graph could not be read just now. Try again.'));
-  else if (!j.relatives.length) host.append(el('div', 'empty', 'No family links for this person in the graph.'));
-  const grid = el('div', 'relgrid'); j.relatives.forEach((r) => grid.append(relcard(r))); host.append(grid);
-}
-
-async function screen(name) {
-  const st = $('sstatus'), go = $('sgo');
-  const rec = CFG && CFG.screens && CFG.screens[skey(name)];
-  if (rec) {
-    st.className = 'status'; st.textContent = 'Recorded result from the live demo (' + CFG.exported_at + ', commit ' + CFG.git_sha + ').';
-    showScreen(rec); return;
-  }
-  if (API === null) {
-    st.className = 'status err'; st.textContent = 'Live screening is offline right now: the demo server runs on the author\'s machine. The example people above replay real recorded results.';
-    return;
-  }
-  st.className = 'status'; st.textContent = 'Reading the graph in HydraDB…'; go.disabled = true;
-  try {
-    const r = await fetch(API + '/api/screen', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name }) });
-    if (!r.ok) {
-      const j = await r.json().catch(() => ({}));
-      st.className = 'status err'; st.textContent = typeof j.detail === 'string' ? j.detail : 'Could not screen (error ' + r.status + '). Try again in a moment.';
-      return;
-    }
-    const j = await r.json();
-    st.textContent = j.found ? 'Read from HydraDB in ' + j.ms + ' ms. No model call, no cost.' : '';
-    showScreen(j);
-  } catch (e) {
-    st.className = 'status err'; st.textContent = 'Could not reach the server. Check your connection and try again.';
-  } finally { go.disabled = false; }
-}
-
-$('sf').addEventListener('submit', (e) => { e.preventDefault(); screen($('sq').value); });
-
-function screenChips(names) {
-  const host = $('sex'); host.replaceChildren();
-  names.forEach((n) => { const b = el('button', 'chip', n); b.type = 'button'; b.onclick = () => { $('sq').value = n; screen(n); }; host.append(b); });
-}
-
-function examples(xs) {
-  const host = $('examples');
-  let group = null, box = host;
-  xs.forEach((x) => {
-    if (x.group && x.group !== group) {
-      group = x.group;
-      host.append(el('div', 'ex-label', 'Real outcomes from the frozen run, ' + x.group + ' (' + x.total + ' of 496 questions):'));
-      box = el('div', 'chips'); host.append(box);
-    }
-    const b = el('button', 'chip', short(x.question, 84)); b.type = 'button';
-    b.onclick = () => { $('q').value = x.question; ask(x.question); };
-    box.append(b);
-  });
-}
-
 function meta(m) {
   META = m;
   const sub = document.querySelector('#graph .sub');
   if (sub) sub.textContent = graphSubtitle();
-  $('screen-box').hidden = !m.screen;
-  screenChips(m.screen_examples || []);
 }
 
 // config.json exists only in the static export; on the live server it is a 404 and the page talks to its own origin.
 async function startDemo() {
   if (RELEASE) {
     API = null;
-    $('try').hidden = true;
     $('ask').hidden = !RELEASE.live_api;
     if (RELEASE.live_api) {
       const check = $('check-live');
@@ -647,3 +554,82 @@ fetch(appScript.dataset.reviewUrl).then((r) => { if (!r.ok) throw new Error('rev
 
 fetch(appScript.dataset.libraryUrl).then((r) => { if (!r.ok) throw new Error('library unavailable'); return r.json(); }).then(initLib)
   .catch(() => { $('lib-case').textContent = 'The recorded questions are unavailable. The benchmark section below is still available.'; });
+
+// ---------- compare two pasted versions ----------
+// BEGIN compare
+const HEAD_RX = /^(#{1,4})\s+(.+?)\s*(?:\[#\]\(.*)?$/;
+function sectionsOf(text) {
+  const out = {}; let cur = null;
+  for (const line of text.split('\n')) {
+    const m = HEAD_RX.exec(line);
+    if (m) {
+      cur = m[2].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'x';
+      while (cur in out) cur += '-';
+      out[cur] = '';
+    } else if (cur !== null) out[cur] += line + '\n';
+  }
+  return out;
+}
+const squash = (t) => t.split(/\s+/).filter(Boolean).join(' ');
+function diffVersions(oldText, newText) {
+  const a = sectionsOf(oldText), b = sectionsOf(newText);
+  return {
+    added: Object.keys(b).filter((k) => !(k in a)).sort(),
+    removed: Object.keys(a).filter((k) => !(k in b)).sort(),
+    changed: Object.keys(a).filter((k) => k in b && squash(a[k]) !== squash(b[k])).sort(),
+  };
+}
+// END compare
+
+(function initCompare() {
+  const form = $('cmp-form'); if (!form) return;
+  const MAX = 200000;
+  const render = (r, how) => {
+    const host = $('cmp-res'); host.replaceChildren();
+    [['added', 'Added sections'], ['removed', 'Removed sections'], ['changed', 'Changed sections']].forEach(([k, label]) => {
+      const box = el('div', 'cmp-col'); box.append(el('h3', '', label + ' (' + r[k].length + ')'));
+      const ul = el('ul', 'plain'); r[k].slice(0, 40).forEach((x) => ul.append(el('li', '', x)));
+      if (r[k].length > 40) ul.append(el('li', 'muted', '… and ' + (r[k].length - 40) + ' more'));
+      if (!r[k].length) ul.append(el('li', 'muted', 'none'));
+      box.append(ul); host.append(box);
+    });
+    const sd = r.source_diff;
+    $('cmp-note').textContent = sd
+      ? 'Computed on the live server with SelfGraph\'s source_diff: ' + sd.added + ' relations added, ' + sd.retired + ' retired, ' + sd.kept + ' kept. No model call.'
+      : 'Computed in your browser. The live server is asleep or offline, so SelfGraph\'s source_diff counts are not shown; the section list is the same.';
+  };
+  const base = () => (RELEASE && RELEASE.live_api) || (CFG && CFG.live_api) || '';
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const o = $('cmp-old').value, n = $('cmp-new').value, st = $('cmp-status');
+    if (!o.trim() || !n.trim()) { st.textContent = 'Paste both versions.'; return; }
+    if (o.length > MAX || n.length > MAX) { st.textContent = 'Each version can be at most 200,000 characters.'; return; }
+    st.textContent = 'Comparing…';
+    let result = null;
+    if (base()) {
+      try {
+        const r = await fetch(base() + '/api/diff', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ old: o, new: n }), signal: withTimeout(8000) });
+        if (r.ok) result = await r.json();
+      } catch (err) { console.info('Live diff unavailable', err.name); }
+    }
+    render(result || diffVersions(o, n), result ? 'live' : 'browser');
+    st.textContent = 'Done.';
+  });
+  $('cmp-example').addEventListener('click', () => {
+    $('cmp-old').value = '# tls\n## tls.connect(options)\nThe ecdhCurve option takes the name of a single curve.\n## tls.createServer\nCreates a server.\n## Legacy renegotiation\nRenegotiation is allowed.\n';
+    $('cmp-new').value = '# tls\n## tls.connect(options)\nThe ecdhCurve option takes a colon-separated list of curves.\n## tls.createServer\nCreates a server.\n## tls.getCiphers()\nReturns the supported cipher names.\n';
+  });
+})();
+
+fetch(appScript.dataset.analysisUrl).then((r) => { if (!r.ok) throw new Error('analysis unavailable'); return r.json(); }).then((d) => {
+  const fill = (id, head, rows) => {
+    const tb = $(id); tb.replaceChildren();
+    const hr = el('tr'); head.forEach((h) => hr.append(el('th', '', h))); tb.append(hr);
+    rows.forEach((r) => { const tr = el('tr'); r.forEach((c) => tr.append(el('td', '', c))); tb.append(tr); });
+  };
+  const pct = (x) => Math.round(x * 100) + '%';
+  fill('lists-table', ['Project', 'Version pairs', 'Mean changes per pair', 'BM25 top 10 returns', 'BM25 with room for the whole list returns', 'Filter or graph walk'],
+    d.lists.rows.map((r) => [r.project, r.pairs, r.mean_changes, pct(r.bm25_top10), pct(r.bm25_room_for_all), '100%']));
+  fill('scope-table', ['Arm', 'Questions', 'Context holds a wrong-scope passage'],
+    Object.entries(d.scope).map(([a, v]) => [a, v.questions, (v.wrong_scope_share * 100).toFixed(1) + '%']));
+}).catch(() => { $('lists-table').textContent = 'The analysis is unavailable.'; $('scope-table').textContent = ''; });

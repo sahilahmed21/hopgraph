@@ -142,7 +142,7 @@ def build_release(bundle: dict, out: Path, previous: Path | None = None, live_ap
                 source = previous / "static" / name
                 if source.is_file():
                     shutil.copy2(source, assets / name)
-        for name in ("theme.css", "style.css", "app.js", "results.json", "library.json", "review.json"):
+        for name in ("theme.css", "style.css", "app.js", "results.json", "library.json", "review.json", "analysis.json"):
             content = (WEB / name).read_bytes()
             stem, ext = name.rsplit(".", 1)
             fingerprinted = f"{stem}.{_sha(content)[:16]}.{ext}"
