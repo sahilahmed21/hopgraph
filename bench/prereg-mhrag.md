@@ -59,3 +59,20 @@ What happened. Docker Desktop crashed during the first HydraDB load. I deleted t
 Effect. Only the `dsge` arm reads HydraDB, so its numbers in `mh-tune-1` and `mh-eval-1` are invalid. The other five arms, including the in-memory mirror `dsge-dict`, read the full 1,400-chunk store and are valid. The mismatch between `dsge` and `dsge-dict` (violating H3) is what exposed the fault.
 
 Action. Move the stale log aside, load a fresh container, check the loaded entity count against the SQLite store, and rerun both splits as `mh-tune-2` and `mh-eval-2` with the same frozen method, arms, data and caps. Reader calls for the other arms hit the call cache, so they cost nothing. This is a repair of an infrastructure fault, not a change to the method, and no result was used to choose it. The first runs' reports are kept in the repo as `bench/mhrag-run1-*` with the invalid `dsge` column marked, and the README reports both. If the load is not complete again, the run is reported as failed.
+
+## Results (Dec 14, recorded as registered; corrected runs `mh-tune-2`, `mh-eval-2`)
+
+Reports: `bench/report-mh-tune-2.md`, `bench/report-mh-eval-2.md`. The first runs are kept as `bench/report-mh-*-1-invalid-dsge.md`; their `dsge` column is invalid (Amendment 1), the other columns are identical to the corrected runs.
+
+The reload loaded all 1,400 of 1,400 chunks. `dsge` and `dsge-dict` now match on every question (H3 holds).
+
+On the eval split (488 questions, paired against `dense`):
+
+- H1 fails. DSGE all-gold minus dense all-gold is -0.033 [-0.051, -0.014].
+- H2 fails. DSGE F1 minus dense F1 is -0.008 [-0.029, +0.012].
+- BM25 reaches all-gold +0.070 [+0.043, +0.096] over dense; hybrid +0.043 [+0.025, +0.064]. F1 differences for both are not distinguishable from zero.
+- Closed-book F1 is 0.692, because about half the questions are yes/no. Evidence metrics carry the signal on this benchmark.
+
+Reading. On news articles with this 68-article subset, graph expansion from dense seeds did not beat dense retrieval or lexical retrieval at the same context budget. We report this as a negative result. We did not change the method, the arms or the split after seeing it.
+
+Spend for this benchmark: $4.37 (extraction $2.23, tune run $0.95, eval run $1.19). The second runs cost $0 because the reader replies were cached.
