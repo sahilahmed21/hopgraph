@@ -91,3 +91,15 @@ Estimates: change records about $1.5, embeddings about $0.2, `dev` runs about $1
 1. The Amendment 2 load (5,880 sources) stalled at about 6,900 evidence rows: HydraDB 0.5.0 scans the whole vertex set on every write, the rate fell from 11 rows/s to about 0.2/s, and connections went defunct. It could not finish.
 2. The graph now stores one source per document version (882) and one per change set, i.e. the change records between two versions of one document (191), 1,073 sources and 3,410 entity links in all. A change set is expanded to its change-record ids by the corpus listing, exactly as a document-version source is expanded to its chunks. The scope rule, parser, retrieval, prompts, reader, judge, split and budget are unchanged, and `graph-dict` and the metadata arms use the same rule.
 3. No graph-arm answer exists yet. The non-graph arms of the test run (`vqs-test-1`) are unaffected.
+
+## Results (recorded as registered; test run `vqs-test-1`, 706 rows, 508 groups, one pass)
+
+Report: `bench/report-vqs-test-1.md`. Dev report: `bench/report-vqs-dev-1.md`. Gate G1 was missed on dev (+0.098 [-0.008, +0.236]) and waived in Amendment 3 before any test row was read.
+
+- **H1 confirmed:** graph minus naive +0.190 [+0.112, +0.272] (0.826 vs 0.636). hybrid minus naive +0.023 [-0.025, +0.079].
+- **H2' confirmed:** vfilter-diff minus vfilter on the two change types +0.087 [+0.039, +0.139].
+- **H3 / H3' confirmed:** graph (HydraDB) retrieves the same passages as graph-dict and as vfilter-diff on 706 of 706 questions; accuracy is identical (0.826).
+- **The graph is not better than the filter.** graph = vfilter-diff = graph-dict = 0.826; vfilter 0.810. The gain over unstructured RAG comes from version scope plus change records.
+- **Losses:** Content Retrieval and Content Retrieval Complex are lower in the scoped arms than in naive (0.871/0.687 vs 0.919/0.739). Hybrid beats naive by a margin that includes 0.
+- **Latency:** graph retrieval p50 1,772 ms (p95 2,819) vs 162 ms for graph-dict; end-to-end p50 3,718 vs 2,081 ms.
+- **Run notes:** the graph-dict control rows first written under the Amendment 2 load were replaced by a rerun under the Amendment 4 code (old rows kept in a side table); one naive row failed with `database is locked` and was retried. 21 of 1,225 change-record batches were unparseable. No arm, prompt or split was changed after seeing results. Judge is the reader's model (same family), with a code check for yes/no gold; the 120-answer re-mark has not been run.
