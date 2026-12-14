@@ -41,7 +41,7 @@
 <section id="watch"><div class="wrap">
   <p class="eyebrow">15 seconds</p>
   <h2>The result in one clip</h2>
-  <div class="clip"><video id="clip" src="static/hopgraph-short.mp4" poster="static/hopgraph-short-poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Launch cut: VersionQA-Software, vector RAG 0.636, HopGraph 0.826, metadata filter alone 0.810"></video></div>
+  <div class="clip"><video class="autoclip" src="static/hopgraph-short.mp4" poster="static/hopgraph-short-poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Launch cut: VersionQA-Software, vector RAG 0.636, HopGraph 0.826, metadata filter alone 0.810"></video></div>
   <p class="muted small">Plays muted when it scrolls into view; use the controls for sound or to pause. The 0.810 is the plain filter without change records; with the same change records it also scores 0.826.</p>
 </div></section>
 <section id="try"><div class="wrap">
@@ -226,7 +226,23 @@
     <tr><td>One-time build</td><td>embeddings only</td><td>about $0.70 of change records, 4 minutes to load</td></tr>
   </table></div>
 </div></section>
-<section class="band" id="proof"><div class="wrap"><p class="eyebrow">Evidence</p><h2>Check the claims before you trust them</h2><p class="lede">Every number below comes from a recorded run you can rerun with <code>make eval</code>. A plain metadata filter ties HopGraph on VersionQA, and we say so where it matters.</p></div></section>
+<section class="band" id="proof"><div class="wrap">
+  <div class="proof-head">
+    <div>
+      <p class="eyebrow">Evidence</p>
+      <h2>Check the claims before you trust them</h2>
+      <p class="lede">Every number below comes from a recorded run you can rerun with <code>make eval</code>. A plain metadata filter ties HopGraph on VersionQA, and we say so where it matters.</p>
+      <ul class="toc" aria-label="Evidence sections">
+        <li><a href="#library">Cases</a></li><li><a href="#lists">Lists</a></li><li><a href="#evidence">2Wiki</a></li><li><a href="#versionqa">VersionQA</a></li><li><a href="#how">Pipeline</a></li><li><a href="#evaluate">Costs</a></li><li><a href="#limits">Limits</a></li><li><a href="#reproduce">Reproduce</a></li>
+      </ul>
+    </div>
+    <div class="clip"><video class="autoclip" src="static/hopgraph-short.mp4" poster="static/hopgraph-short-poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Launch cut: VersionQA-Software, vector RAG 0.636, HopGraph 0.826, metadata filter alone 0.810"></video></div>
+  </div>
+  <div class="charts">
+    <img src="static/headline-dark.svg" alt="Bar charts: 2Wiki every needed source found 48.4% for vector RAG and 62.5% for HopGraph; VersionQA accuracy 0.636, 0.826 for a plain metadata filter and 0.826 for HopGraph; MultiHop-RAG 5.1% for vector RAG and 1.8% for HopGraph" width="880" height="560">
+    <img src="static/vqs-by-type-dark.svg" alt="VersionQA-Software accuracy by question type for vector RAG, a plain metadata filter and HopGraph" width="880" height="700">
+  </div>
+</div></section>
 <section id="library"><div class="wrap">
   <h2>Review a documentation answer</h2>
   <p class="lede">116 test questions drawn at random, 20 per question type, from the 706 scored rows of VersionQA-Software (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems.</p>
@@ -383,9 +399,9 @@
     const t = document.getElementById(id); if (t) t.scrollIntoView(); else if (!id) scrollTo(0, 0);
   };
   addEventListener('hashchange', apply); apply();
-  const clip = document.getElementById('clip');
-  if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    new IntersectionObserver(([e]) => { if (e.isIntersecting) clip.play().catch(() => {}); else clip.pause(); }, { threshold: 0.5 }).observe(clip);
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: 0.5 });
+    document.querySelectorAll('video.autoclip').forEach((v) => io.observe(v));
   }
 })();
 </script>
