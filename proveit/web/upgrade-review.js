@@ -120,7 +120,7 @@
     }
 
     for (const finding of review.findings) {
-      const button = element('button', finding.id === 'lookup' ? 'Config lookup' : 'Node runtime');
+      const button = element('button', {esjs: 'Breaks lint: @eslint/js', lookup: 'Config lookup', runtime: 'Node runtime'}[finding.id] || finding.title);
       button.className = 'chip';
       button.type = 'button';
       button.addEventListener('click', () => select(finding, true));

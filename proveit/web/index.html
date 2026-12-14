@@ -15,13 +15,20 @@
 <a class="skip" href="#main">Skip to upgrade review</a>
 <nav aria-label="Main navigation"><div class="wrap">
   <a class="wordmark" href="#main">HopGraph</a>
-  <a href="#review">Upgrade review</a><a href="#deps">Your dependencies</a><a href="#compare">Your docs</a><a href="#ask">Ask live</a><a href="#fit">Pilot</a><a href="#versionqa">Methods</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
+  <a href="#review">Upgrade review</a><a href="#deps">Your dependencies</a><a href="#compare">Your docs</a><a href="#ask">Ask live</a><a href="#proof">Evidence</a><a href="#limits">Limits</a><a href="#fit">Pilot</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
 </div></nav>
 
 <main id="main">
 <section class="hero" id="review"><div class="wrap">
+  <p class="eyebrow">Dependency upgrade review</p>
   <h1>Check what changed before you upgrade.</h1>
-  <p class="lede">See what the release changes in your repo. Check the source and copy the verification steps into your PR.</p>
+  <p class="lede">Compare two releases, read the exact source passages, and paste a cited review into your upgrade PR.</p>
+  <div class="cta"><a class="btn" href="#deps">Review your dependency file</a><a class="ghost" href="#proof">See the numbers</a></div>
+  <dl class="stats" aria-label="Measured results">
+    <div><dt>VersionQA, 706 test questions</dt><dd>0.636 <i>to</i> 0.826</dd><dd class="n">accuracy, vector RAG to HopGraph</dd></div>
+    <div><dt>2WikiMultiHopQA</dt><dd>48.4% <i>to</i> 62.5%</dd><dd class="n">questions with every needed source found</dd></div>
+    <div><dt>Honest limit</dt><dd>0.826 <i>=</i> 0.826</dd><dd class="n">a plain metadata filter ties us on VersionQA</dd></div>
+  </dl>
   <article class="upgrade-review" id="eslint-review" aria-labelledby="eslint-review-title">
     <div class="review-header">
       <div><p class="review-project">tgmarinho/t3-stack-turbo</p><h2 id="eslint-review-title">ESLint 9.39.5 to 10.17.0</h2></div>
@@ -142,9 +149,29 @@
   <p class="muted small">Each version can be up to 200,000 characters. Nothing you paste is stored. To compare whole folders on your own HydraDB, run <code>make try OLD=dir NEW=dir</code>.</p>
 </div></section>
 
+<section id="ask"><div class="wrap">
+  <h2>Ask live</h2>
+  <p class="lede">Ask about the docs of Node.js (0.10 to 11), Go, Kubernetes, PyTorch, ROS 2 or TensorRT-LLM. Left: plain vector search. Right: retrieval scoped to the version your question names, which refuses a version the corpus does not hold instead of guessing. On our benchmark a plain metadata filter ties this scoping, so the gain over vector search is from version scoping, not from the graph itself.</p>
+  <p id="live-readiness" role="status"></p>
+  <button id="check-live" type="button" class="chip" hidden>Check availability</button>
+  <form id="f">
+    <input id="q" minlength="3" maxlength="300" required autocomplete="off" aria-label="Your question" placeholder="Ask about the demo corpus">
+    <button class="btn" id="go">Ask live</button>
+  </form>
+  <div class="chips" id="examples" aria-label="Example questions"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div class="cols">
+    <div class="card" id="rag"><h3>Vector RAG</h3><div class="sub">Closest passages by meaning only</div><div class="empty">Ask a question to see the passages vector search picks.</div></div>
+    <div class="card graph" id="graph"><h3>Graph retrieval</h3><div class="sub" id="graphsub">Closest passages, then passages linked through shared entities</div><div class="empty">The same question, plus the links the graph followed.</div></div>
+  </div>
+  <p class="muted small">The cost shown is for both answers together.</p>
+</div></section>
+
+<section class="band" id="proof"><div class="wrap"><p class="eyebrow">Evidence</p><h2>Check the claims before you trust them</h2><p class="lede">Every number below comes from a recorded run you can rerun with <code>make eval</code>. A plain metadata filter ties HopGraph on VersionQA, and we say so where it matters.</p></div></section>
 <section id="library"><div class="wrap">
   <h2>Review a documentation answer</h2>
-  <p class="lede">116 questions drawn at random (20 per question type, fewer where a type has fewer distinct questions) from the 706 scored rows of the VersionQA-Software official test split (869 rows in the split; 163 were set aside first as a development set, so 706 are scored) (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems. Each case shows vector RAG, a plain metadata filter and HopGraph side by side; the tags compare HopGraph with vector RAG. The list opens on the first question HopGraph wins.</p>
+  <p class="lede">116 test questions drawn at random, 20 per question type, from the 706 scored rows of VersionQA-Software (17 projects, 882 documentation versions). Nothing was picked for how it looks, so some answers are wrong for both systems.</p>
+  <p class="muted small">The official test split has 869 rows; 163 were set aside first as a development set. Each case shows vector RAG, a plain metadata filter and HopGraph side by side. Tags compare HopGraph with vector RAG. The list opens on the first question HopGraph wins.</p>
   <div class="chips" id="lib-types" role="group" aria-label="Question type"></div>
   <div class="lib">
     <ol class="lib-list" id="lib-list" aria-label="Questions"></ol>
@@ -160,6 +187,94 @@
   <h3 style="margin-top:26px">Does the context hold a passage from the wrong project or version?</h3>
   <p class="muted">Among the VersionQA-Software test questions that name a project and a version, share whose context holds at least one passage from a project or version the question did not name (a loose measure).</p>
   <div class="scroll"><table id="scope-table"><tr><td>Loading…</td></tr></table></div>
+</div></section>
+
+<section id="evidence"><div class="wrap">
+  <h2>Proof</h2>
+  <p>On 496 paired 2WikiMultiHopQA questions, graph retrieval found every required source for 62.5% of questions compared with 48.4% for dense retrieval. Both used a 1,000-token context budget.</p>
+  <div class="benchmark-notes">
+    <p><b>2Wiki replication.</b> 60.7% compared with 47.1% complete evidence on 499 paired questions. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w3-eval-2.md">Read the replication report</a>.</p>
+    <p><b>MuSiQue and MultiHop-RAG.</b> The MuSiQue F1 interval crossed zero. On 488 paired MultiHop-RAG questions, dense found every source on 5.1% and graph on 1.8%. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-mh-eval-2.md">Read the MultiHop-RAG report</a>.</p>
+    <p><b>Storage control.</b> HydraDB and the in-memory graph returned the same benchmark scores. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w2-eval-1-replay.md">Read the 2Wiki report</a>.</p>
+  </div>
+  <div class="verdict" id="verdict"></div>
+  <div class="tabs" role="group" aria-label="Benchmark"><button type="button" data-b="2wiki" aria-pressed="true">2WikiMultiHopQA</button><button type="button" data-b="musique" aria-pressed="false">MuSiQue</button></div>
+  <div class="two">
+    <div><h3>Answer F1</h3><div class="bars" id="bars-f1"></div></div>
+    <div><h3>All needed paragraphs retrieved</h3><div class="bars" id="bars-ag"></div></div>
+  </div>
+  <h3>Against the vector baseline (paired, 95% confidence interval)</h3>
+  <div class="scroll"><table id="paired"></table></div>
+  <h3 style="margin-top:22px">All measurements</h3>
+  <div class="scroll"><table id="arms"></table></div>
+  <div id="hops-wrap"><h3 style="margin-top:22px">By number of hops</h3><div class="scroll"><table id="hops"></table></div></div>
+  <p class="muted small" style="margin-top:14px" id="evnote"></p>
+</div></section>
+
+<section id="versionqa"><div class="wrap">
+  <h2>Which version is the answer about? VersionQA-Software</h2>
+  <p class="muted" id="vqs-sub"></p>
+  <div class="verdict" id="vqs-verdict"></div>
+  <div class="scroll"><table id="vqs-arms"></table></div>
+  <h3 style="margin-top:22px">Against the vector baseline (paired, 95% confidence interval)</h3>
+  <div class="scroll"><table id="vqs-paired"></table></div>
+  <h3 style="margin-top:22px">By question type</h3>
+  <div class="scroll"><table id="vqs-types"></table></div>
+  <p class="muted small" style="margin-top:14px">The judge is the reader's own model family; a re-mark of 120 answers with reversed prompt order agreed on 112 (93.3%). Gold answers are model-written. <a id="vqs-report" href="#">Read the full report</a>.</p>
+</div></section>
+
+<section id="multihop"><div class="wrap">
+  <h2>The same graph across documents</h2>
+  <p class="lede">Inspect cases where graph expansion recovers a missing Wikipedia source and cases where dense retrieval does better.</p>
+  <p class="muted small" id="release-state" role="status"></p>
+  <div id="workbench" class="workbench" hidden>
+    <nav class="case-nav" id="case-nav" aria-label="Recorded cases"></nav>
+    <div class="case-body">
+      <p id="case-run" class="muted small"></p>
+      <h2 id="case-question"></h2>
+      <dl id="case-answers" class="case-answers"></dl>
+      <div class="case-evidence">
+        <div>
+          <h3 id="case-source-heading">Required sources</h3>
+          <div id="case-sources"></div>
+        </div>
+        <article class="source-panel" id="case-source" aria-labelledby="source-title">
+          <h3 id="source-title" tabindex="-1"></h3>
+          <p id="source-membership"></p>
+          <blockquote id="source-excerpt" hidden></blockquote>
+          <a id="source-url" href="#">Read source on Wikipedia</a>
+        </article>
+      </div>
+      <p class="case-note" id="case-note"></p>
+      <details id="case-context"><summary>Show both retrieval lists</summary><div id="case-passage-lists" class="cols"></div></details>
+    </div>
+  </div>
+  <p class="muted small" id="headline"></p>
+  <noscript><p>The workbench needs JavaScript to open the recorded cases. <a href="#evidence">Read the benchmark summary</a>.</p></noscript>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How a question travels</h2>
+  <ol class="steps">
+    <li><b>Find seeds</b>The 5 passages closest to the question by meaning.</li>
+    <li><b>Read the links</b>The entities those passages mention are read from the graph in HydraDB.</li>
+    <li><b>Follow them</b>Other passages that mention the same entities are scored by how close they are to the question.</li>
+    <li><b>Answer</b>The best passages that fit in 1,000 tokens go to the same reader model as the baseline.</li>
+  </ol>
+  <p>The recorded cases show which passages were available to each reader. Live answers show the project and version the question was scoped to, how many change records and document passages were read, and a check of whether the specific terms in the answer (version numbers, function names) appear in those passages. That check is lexical: it catches an invented name or number, not a wrong claim.</p>
+</div></section>
+
+<section id="evaluate"><div class="wrap">
+  <h2>Evaluate a documentation assistant</h2>
+  <p class="lede">Start with recent questions your team had to check manually. Compare which passages each retriever found and how long it takes a reviewer to verify the answer.</p>
+  <h3 style="margin-top:26px">What it costs, measured</h3>
+  <div class="scroll"><table>
+    <tr><th>Item</th><th>Vector RAG</th><th>Graph retrieval</th></tr>
+    <tr><td>Reader cost per question</td><td>$0.00055</td><td>$0.00055</td></tr>
+    <tr><td>Retrieval time, median</td><td>10 ms</td><td>162 ms on HydraDB, 12 ms on plain dicts (one query at a time)</td></tr>
+    <tr><td>One-time graph build</td><td>none</td><td>$4.48 for 3,317 paragraphs (about $1.35 per 1,000)</td></tr>
+  </table></div>
+  <p class="muted small">Prices are our assumptions for the model calls, not the provider's rates. Wikipedia stands in for a firm's own files: we have not tested this on a customer's documents.</p>
 </div></section>
 
 <section id="limits"><div class="wrap">
@@ -205,112 +320,6 @@
     <tr><td>Retrieval time, median</td><td>128 ms</td><td>1.8 s on HydraDB, 0.16 s from memory</td></tr>
     <tr><td>One-time build</td><td>embeddings only</td><td>about $0.70 of change records, 4 minutes to load</td></tr>
   </table></div>
-</div></section>
-
-<section id="multihop"><div class="wrap">
-  <h2>The same graph across documents</h2>
-  <p class="lede">Inspect cases where graph expansion recovers a missing Wikipedia source and cases where dense retrieval does better.</p>
-  <p class="muted small" id="release-state" role="status"></p>
-  <div id="workbench" class="workbench" hidden>
-    <nav class="case-nav" id="case-nav" aria-label="Recorded cases"></nav>
-    <div class="case-body">
-      <p id="case-run" class="muted small"></p>
-      <h2 id="case-question"></h2>
-      <dl id="case-answers" class="case-answers"></dl>
-      <div class="case-evidence">
-        <div>
-          <h3 id="case-source-heading">Required sources</h3>
-          <div id="case-sources"></div>
-        </div>
-        <article class="source-panel" id="case-source" aria-labelledby="source-title">
-          <h3 id="source-title" tabindex="-1"></h3>
-          <p id="source-membership"></p>
-          <blockquote id="source-excerpt" hidden></blockquote>
-          <a id="source-url" href="#">Read source on Wikipedia</a>
-        </article>
-      </div>
-      <p class="case-note" id="case-note"></p>
-      <details id="case-context"><summary>Show both retrieval lists</summary><div id="case-passage-lists" class="cols"></div></details>
-    </div>
-  </div>
-  <p class="muted small" id="headline"></p>
-  <noscript><p>The workbench needs JavaScript to open the recorded cases. <a href="#evidence">Read the benchmark summary</a>.</p></noscript>
-</div></section>
-
-<section id="ask"><div class="wrap">
-  <h2>Ask live</h2>
-  <p class="lede">Ask about the docs of Node.js (0.10 to 11), Go, Kubernetes, PyTorch, ROS 2 or TensorRT-LLM. Left: plain vector search. Right: retrieval scoped to the version your question names, which refuses a version the corpus does not hold instead of guessing. On our benchmark a plain metadata filter ties this scoping, so the gain over vector search is from version scoping, not from the graph itself.</p>
-  <p id="live-readiness" role="status"></p>
-  <button id="check-live" type="button" class="chip" hidden>Check availability</button>
-  <form id="f">
-    <input id="q" minlength="3" maxlength="300" required autocomplete="off" aria-label="Your question" placeholder="Ask about the demo corpus">
-    <button class="btn" id="go">Ask live</button>
-  </form>
-  <div class="chips" id="examples" aria-label="Example questions"></div>
-  <p id="status" role="status" aria-live="polite"></p>
-  <div class="cols">
-    <div class="card" id="rag"><h3>Vector RAG</h3><div class="sub">Closest passages by meaning only</div><div class="empty">Ask a question to see the passages vector search picks.</div></div>
-    <div class="card graph" id="graph"><h3>Graph retrieval</h3><div class="sub" id="graphsub">Closest passages, then passages linked through shared entities</div><div class="empty">The same question, plus the links the graph followed.</div></div>
-  </div>
-  <p class="muted small">The cost shown is for both answers together.</p>
-</div></section>
-
-<section id="evidence"><div class="wrap">
-  <h2>Proof</h2>
-  <p>On 496 paired 2WikiMultiHopQA questions, graph retrieval found every required source for 62.5% of questions compared with 48.4% for dense retrieval. Both used a 1,000-token context budget.</p>
-  <div class="benchmark-notes">
-    <p><b>2Wiki replication.</b> 60.7% compared with 47.1% complete evidence on 499 paired questions. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w3-eval-2.md">Read the replication report</a>.</p>
-    <p><b>MuSiQue and MultiHop-RAG.</b> The MuSiQue F1 interval crossed zero. On 488 paired MultiHop-RAG questions, dense found every source on 5.1% and graph on 1.8%. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-mh-eval-2.md">Read the MultiHop-RAG report</a>.</p>
-    <p><b>Storage control.</b> HydraDB and the in-memory graph returned the same benchmark scores. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/report-w2-eval-1-replay.md">Read the 2Wiki report</a>.</p>
-  </div>
-  <div class="verdict" id="verdict"></div>
-  <div class="tabs" role="group" aria-label="Benchmark"><button type="button" data-b="2wiki" aria-pressed="true">2WikiMultiHopQA</button><button type="button" data-b="musique" aria-pressed="false">MuSiQue</button></div>
-  <div class="two">
-    <div><h3>Answer F1</h3><div class="bars" id="bars-f1"></div></div>
-    <div><h3>All needed paragraphs retrieved</h3><div class="bars" id="bars-ag"></div></div>
-  </div>
-  <h3>Against the vector baseline (paired, 95% confidence interval)</h3>
-  <div class="scroll"><table id="paired"></table></div>
-  <h3 style="margin-top:22px">All measurements</h3>
-  <div class="scroll"><table id="arms"></table></div>
-  <div id="hops-wrap"><h3 style="margin-top:22px">By number of hops</h3><div class="scroll"><table id="hops"></table></div></div>
-  <p class="muted small" style="margin-top:14px" id="evnote"></p>
-</div></section>
-
-<section id="versionqa"><div class="wrap">
-  <h2>Which version is the answer about? VersionQA-Software</h2>
-  <p class="muted" id="vqs-sub"></p>
-  <div class="verdict" id="vqs-verdict"></div>
-  <div class="scroll"><table id="vqs-arms"></table></div>
-  <h3 style="margin-top:22px">Against the vector baseline (paired, 95% confidence interval)</h3>
-  <div class="scroll"><table id="vqs-paired"></table></div>
-  <h3 style="margin-top:22px">By question type</h3>
-  <div class="scroll"><table id="vqs-types"></table></div>
-  <p class="muted small" style="margin-top:14px">The judge is the reader's own model family; a re-mark of 120 answers with reversed prompt order agreed on 112 (93.3%). Gold answers are model-written. <a id="vqs-report" href="#">Read the full report</a>.</p>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <h2>How a question travels</h2>
-  <ol class="steps">
-    <li><b>Find seeds</b>The 5 passages closest to the question by meaning.</li>
-    <li><b>Read the links</b>The entities those passages mention are read from the graph in HydraDB.</li>
-    <li><b>Follow them</b>Other passages that mention the same entities are scored by how close they are to the question.</li>
-    <li><b>Answer</b>The best passages that fit in 1,000 tokens go to the same reader model as the baseline.</li>
-  </ol>
-  <p>The recorded cases show which passages were available to each reader. Live answers show the project and version the question was scoped to, how many change records and document passages were read, and a check of whether the specific terms in the answer (version numbers, function names) appear in those passages. That check is lexical: it catches an invented name or number, not a wrong claim.</p>
-</div></section>
-
-<section id="evaluate"><div class="wrap">
-  <h2>Evaluate a documentation assistant</h2>
-  <p class="lede">Start with recent questions your team had to check manually. Compare which passages each retriever found and how long it takes a reviewer to verify the answer.</p>
-  <h3 style="margin-top:26px">What it costs, measured</h3>
-  <div class="scroll"><table>
-    <tr><th>Item</th><th>Vector RAG</th><th>Graph retrieval</th></tr>
-    <tr><td>Reader cost per question</td><td>$0.00055</td><td>$0.00055</td></tr>
-    <tr><td>Retrieval time, median</td><td>10 ms</td><td>162 ms on HydraDB, 12 ms on plain dicts (one query at a time)</td></tr>
-    <tr><td>One-time graph build</td><td>none</td><td>$4.48 for 3,317 paragraphs (about $1.35 per 1,000)</td></tr>
-  </table></div>
-  <p class="muted small">Prices are our assumptions for the model calls, not the provider's rates. Wikipedia stands in for a firm's own files: we have not tested this on a customer's documents.</p>
 </div></section>
 
 <section id="reproduce"><div class="wrap">

@@ -43,9 +43,33 @@
       "label": "Pinned CI lint step",
       "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/7164d66a69fe3eaad1768e784da6268c731f75f8/.github/workflows/ci.yml",
       "excerpt": "pnpm lint && pnpm lint:ws"
+    },
+    "basejs": {
+      "label": "tooling/eslint/base.js line 5: import eslint from \"@eslint/js\"",
+      "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/7164d66a69fe3eaad1768e784da6268c731f75f8/tooling/eslint/base.js",
+      "excerpt": "import eslint from \"@eslint/js\";"
+    },
+    "dependsjs": {
+      "label": "ESLint 10.17.0 package.json (dependencies no longer include @eslint/js)",
+      "version": "10.17.0",
+      "url": "https://github.com/eslint/eslint/blob/v10.17.0/package.json",
+      "excerpt": "npm view eslint@10.17.0 dependencies lists no @eslint/js; eslint@9.39.5 depends on @eslint/js 9.39.5"
     }
   },
   "findings": [
+    {
+      "id": "esjs",
+      "title": "Shared config imports @eslint/js, which ESLint 10 no longer installs",
+      "claim": "tooling/eslint/base.js imports @eslint/js, but tooling/eslint/package.json never declares it. ESLint 9 pulled it in; ESLint 10 does not, and the PR lockfile removes @eslint/js@9.39.5.",
+      "repoFact": "Measured on the PR head: loading the config fails in apps/nextjs and packages/api with 'Cannot find package @eslint/js' (lint exits 2). Adding @eslint/js ^10.0.1 to tooling/eslint/package.json restores both; lint results then equal base (apps/nextjs 6 errors, packages/api 0).",
+      "check": "Add @eslint/js ^10.0.1 to tooling/eslint/package.json and run the lint job. Evidence: bench/eslint-case/summary.json.",
+      "citation": "dependsjs",
+      "sources": [
+        "basejs",
+        "ci"
+      ],
+      "status": "Breaks lint as opened"
+    },
     {
       "id": "lookup",
       "title": "Configuration lookup now starts at the linted file",
