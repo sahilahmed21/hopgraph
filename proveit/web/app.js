@@ -41,7 +41,7 @@ reviewButtons.forEach((button) => button.addEventListener('click', () => updateR
 $('copy-review').addEventListener('click', async () => {
   const version = $('review-version').textContent.slice(1);
   const review = reviewVersions[version];
-  const note = 'Node.js TLS ecdhCurve ? v' + version + '\n' + review.decision + '\nSource: ' + $(review.source).href;
+  const note = 'Node.js TLS ecdhCurve · v' + version + '\n' + review.decision + '\nSource: ' + $(review.source).href;
   try {
     await navigator.clipboard.writeText(note);
     $('review-copy-status').textContent = 'Review note copied.';

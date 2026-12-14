@@ -16,7 +16,7 @@ The first pilot is for platform or developer-experience teams that already maint
 - **On VersionQA-Software (documentation across 882 versions of 17 projects, pre-registered; 706 of the 869 official test-split rows scored, after a seeded 163-row dev holdout), version scope plus change records beat vector RAG by +0.190 accuracy (0.826 vs 0.636, 95% CI +0.112 to +0.272).** Version-listing questions go from 0.14 to 0.87 and implicit "which version changed it" questions from 0.56 to 0.81. A plain metadata filter with the same change records ties the graph (0.826 each, same passages on 706 of 706 questions), so the gain is structure, not HydraDB; HydraDB retrieval is about 11 times slower (p50 1.8 s vs 0.16 s); content questions score slightly lower than plain vector search (0.87 vs 0.92). The development gate was missed (+0.098) and waived in a dated amendment before the test split was read. [Report](bench/report-vqs-test-1.md) · [Pre-registration and amendments](bench/prereg-vqs.md) · [Judge re-mark, 93.3% agreement](bench/remark-vqs.md)
 - On MultiHop-RAG, complete evidence was **1.8% with graph versus 5.1% with dense** on 488 paired questions. [Report](bench/report-mh-eval-2.md)
 
-**Does HydraDB matter?** HydraDB stores and serves the graph and returns the same rows as an in-memory copy (they agree on every question), so the accuracy gain comes from the graph data and the expansion algorithm, not from the database. What the database adds is a shared, queryable store: the screening page reads relatives and their source paragraphs straight from it in tens of milliseconds, and `POST /api/retrieve` lets any RAG stack ask for graph-expanded passages. We do not claim the database makes answers better than the same graph in memory.
+**Does HydraDB matter?** HydraDB stores and serves the graph and returns the same rows as an in-memory copy (they agree on every question), so the accuracy gain comes from the graph data and the expansion algorithm, not from the database. What the database adds is one shared store that any process can query, with parity against the in-memory copy checked on every question. `POST /api/retrieve` (local `proveit serve`, not the public site) lets any RAG stack ask for graph-expanded passages. We do not claim the database makes answers better than the same graph in memory.
 
 Question: does a knowledge graph built by SelfGraph and stored in HydraDB answer multi-hop questions better than vector RAG over the same text, with the same reader LLM and the same token budget?
 
@@ -104,7 +104,6 @@ for p in r["passages"]:
 print(r["chain"]["paths"][0])                                      # HydraDB algo.MSpaths: Dionysius Vossius -CHILD_OF-> Gerardus Vossius
 ```
 
-`POST /api/screen` with `{"name": "Selim II"}` returns a person's relatives (1 and 2 hops): role, path, the cited paragraphs and whether one of them names both people. It reads HydraDB only and costs nothing. `scripts/serve_demo.sh` starts both exactly as deployed.
 
 ## Reproduce
 
@@ -137,14 +136,14 @@ Not verified: the Docker deployment (`deploy/docker-compose.prod.yml`) and the H
 
 ## Honest limits
 
-- **Scope.** Both benchmarks are general Wikipedia questions, not an industry's documents. The relatives-screening demo uses Wikipedia people as a stand-in for the real thing (sanctions, filings, news); we have no accuracy result on compliance documents. The brief asks for a benchmark "for your use case"; we found no finance, medical or legal multi-hop set with an official split and exact-match scoring that fit in the time (FinMultiHopQA is judged by LLMs and states no official split; FinanceBench is single-document; LegalBench-RAG scores spans).
+- **Scope.** 2Wiki and MuSiQue are general Wikipedia questions, not an industry's documents. The industry result is VersionQA-Software (software documentation).
 - **2Wiki questions are templated from Wikidata.** Family and date relations are structured by construction, which favours a graph. Treat the 2Wiki gain as evidence for relation-style multi-hop questions, not for all text.
 - **The gain is modest.** F1 +0.063 over a dense baseline with the same reader and token budget. We did not add a reranker arm or tune the dense baseline (hybrid was no better than dense in our runs).
 - **By-question-type results are post hoc.** The bridge and family-wording slices (`bench/by-type-w2.md`, `bench/by-type-w3.md`) were chosen after seeing the data. They point the same way on both samples, but the family-wording F1 gain on the fresh sample has a CI that crosses 0. Comparison questions are slightly worse with the graph. On 4-hop questions BM25 has the best F1 (0.783 vs DSGE 0.700) and every arm is near zero on all-gold.
 - **Latency.** Graph retrieval on HydraDB is much slower than dense (p50 about 160 ms one at a time vs about 10 ms; 0.7 s at 4 in flight, 3.2 s at 16 in flight on one node, `bench/load.md`). The reader call dominates end to end.
 - **Cost.** Per-question reader cost is equal at equal context. The "one third" comparison is a 1,000-token graph context against a 3,000-token dense context. Building the graph costs extra once: $4.71 for 3,302 paragraphs at assumed Azure prices (dense indexing is embeddings only).
-- **Coverage.** The extracted graph holds 77% of the 233 gold family links in the w2 sample (76% on w3) and 44% of non-family links; date links are 8 to 13%. The screening page flags each relative as confirmed only when one cited paragraph names both people (74% of 509 sampled direct relatives). Entity merging can attach a wrong relative to a person.
-- **Not measured.** Superseded or changing facts (the brief's temporal case). Versioned edges are roadmap only.
+- **Coverage.** The extracted graph holds 77% of the 233 gold family links in the w2 sample (76% on w3) and 44% of non-family links; date links are 8 to 13%. Entity merging can attach a wrong relative to a person.
+- **Versions are modelled as document versions plus change records.** SelfGraph's own valid-time and `replace_source` versioning is not used yet.
 - **Single reader model.** MuSiQue has 150 evaluation questions, so a 3-point gain cannot be detected there (minimum detectable F1 difference about 0.06); 2Wiki has 500.
 - **Replay.** `make eval` replays cached model calls, so it needs the `replay-v2` release and spends nothing; `FRESH=1` needs your own provider keys and will not reproduce byte for byte, because LLM extraction is not deterministic.
 - **Content filter.** Two paragraphs per benchmark were refused during extraction and 4 questions during answering.
