@@ -326,3 +326,29 @@ def test_http_429_body_retry_delay_is_parsed(monkeypatch):
     with pytest.raises(ProviderError) as e:
         providers.http_post_json("http://x", {}, {})
     assert e.value.retriable and e.value.retry_after == 23.0 and e.value.status == 429
+
+
+def test_incomplete_read_is_a_retriable_transport_error(monkeypatch):
+    import http.client
+    import urllib.request
+
+    from proveit.gateway.core import ProviderError
+    from proveit.gateway.providers import http_post_json
+
+    class Boom:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self, *a):
+            raise http.client.IncompleteRead(b"abc", 10)
+
+    monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: Boom())
+    try:
+        http_post_json("http://x", {}, {})
+    except ProviderError as e:
+        assert e.retriable
+    else:
+        raise AssertionError("expected ProviderError")

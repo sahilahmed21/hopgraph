@@ -6,6 +6,7 @@ appear in errors or logs.
 """
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import re
@@ -35,7 +36,7 @@ def http_post_json(url: str, headers: dict, body: dict, timeout: float = 120) ->
             retry_after = float(m.group(1)) if m else None
         raise ProviderError(f"HTTP {e.code}: {snippet}", status=e.code, retry_after=retry_after,
                             retriable=e.code in (408, 429) or e.code >= 500) from None
-    except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
+    except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError, http.client.HTTPException) as e:
         raise ProviderError(f"transport error: {type(e).__name__}", retriable=True) from None
 
 

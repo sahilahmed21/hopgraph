@@ -39,3 +39,11 @@ DSGE today seeds graph expansion only from the top 5 dense passages. `DSGEFact` 
 ## Budget
 
 Part A: embeddings of about 60k short texts (cents) and about $0.3 for the `w3` reader calls of one new arm. Part B: about $1 for both readers at the assumed prices. Hard caps per run as above.
+
+## Results (added after the runs; the text above was not changed)
+
+- **Tuning on w2** (`bench/tune-link.md`): selected `fact`, k = 3; all-gold 0.632 against plain DSGE 0.624 (4 questions of 500). Stop rule 1 passed by that margin, so the confirmation ran.
+- **Part A, one run on w3** (`bench/report-b4-w3.md`, 499 paired, spend $0.10): `dsge-fact` minus `dense-2hop` F1 +0.027 [-0.010, +0.065], all-gold +0.050 [+0.004, +0.096]. By the rule written above (lower bound above 0 on at least one metric) H8 is met on all-gold. The margin is a lower bound of +0.004, two metrics were tested, and plain DSGE alone already scores +0.042 [-0.004, +0.086] on the same comparison. H9: `dsge-fact` minus `dsge-dict` F1 -0.003 [-0.018, +0.011], all-gold +0.008 [+0.002, +0.016], i.e. the link adds 4 questions of 499 and nothing on F1. Reading: the link is not a practical improvement and is not claimed as one. Stop rule 2 (fresh sample) did not trigger: the lower bound on all-gold is above -0.01 but the effect is too small to justify $5.
+- **Part B** (readers on w3, `bench/report-b3-*.md`, `bench/report-b2-w3.md`): DSGE minus dense F1 is +0.071 [+0.039, +0.106] (gpt-5.4-mini), +0.066 [+0.037, +0.095] (gpt-4o-mini), +0.084 [+0.054, +0.116] (gpt-5.4-nano). DSGE minus `dense-2hop` F1 is +0.030 [-0.007, +0.068], +0.082 [+0.040, +0.125], +0.038 [+0.000, +0.075]. `gpt-5.6-luna-achira-dev` was dropped: it rejects temperature 0, which the harness sets for every arm, so every call failed (spend $0).
+- **HydraDB** (`bench/report-b5-w3-hydra.md`, concurrency 1): the link arm on HydraDB returned the same passages as on dicts for 496 of 499 questions and the same accuracy to three decimals; retrieval p50 475 ms against 46 ms.
+- Spend this round at ledger prices: readers $0.51, link run $0.10, embeddings of graph items a few cents.

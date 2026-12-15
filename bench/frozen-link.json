@@ -1,0 +1,13 @@
+{
+  "selected_on": "w2",
+  "n": 500,
+  "unit": "fact",
+  "k": 3,
+  "all_gold": 0.632,
+  "dsge_all_gold": 0.624,
+  "link_helps": true,
+  "budget": 1000,
+  "seeds": 5,
+  "lam": 0.6,
+  "hub_cap": 10
+}

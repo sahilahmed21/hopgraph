@@ -178,3 +178,79 @@ def test_path_never_lists_a_seed_as_an_added_passage():
     ctx = run(make(lam=1.0, hub=5, index=DictIndex(rows2)).retrieve("q", BUDGET))
     assert all(step["pid"] not in ("s1", "s2") for step in ctx.trace["path"])
     assert any(step["pid"] == "n1" for step in ctx.trace["path"])
+
+
+# --- question-to-graph link (bench/prereg-link.md) -------------------------------------------------------------
+
+def _snapshot(tmp_path):
+    import json
+
+    rows = [{"kind": "node", "label": "Entity", "props": {"id": "p:a", "name": "Alpha"}},
+            {"kind": "node", "label": "Entity", "props": {"id": "p:b", "name": "Beta"}},
+            {"kind": "edge", "from_label": "Entity", "to_label": "Entity", "from_id": "p:a", "to_id": "p:b",
+             "type": "BORN_IN", "props": {}},
+            {"kind": "edge", "from_label": "Entity", "to_label": "Source", "from_id": "p:a", "to_id": "s:1",
+             "type": "FROM", "props": {}}]
+    p = tmp_path / "snap.jsonl"
+    p.write_text("\n".join(json.dumps(r) for r in rows), encoding="utf-8")
+    return p
+
+
+def test_link_items_entity_and_fact_texts(tmp_path):
+    from proveit.dsge import link_items
+
+    snap = _snapshot(tmp_path)
+    assert link_items(snap, "entity") == [("Alpha", ["p:a"]), ("Beta", ["p:b"])]
+    assert link_items(snap, "fact") == [("Alpha born in Beta", ["p:a", "p:b"])]  # the Entity-to-Source edge is dropped
+    with pytest.raises(ValueError):
+        link_items(snap, "other")
+
+
+class FakeGateway:
+    """embed(): the vector of a text is its one-hot on a fixed vocabulary, so cosines are exact."""
+    VOCAB = ["alpha", "beta", "gamma"]
+
+    async def embed(self, provider, texts, persist=True):
+        return [[1.0 if w in t.lower() else 0.0 for w in self.VOCAB] for t in texts]
+
+
+EMB = SimpleNamespace(name="fake", model="fake")
+
+
+def _link(k, tmp_path=None):
+    from proveit.dsge import FactLink
+
+    items = [("Alpha", ["e:alpha"]), ("Beta", ["e:beta"]), ("Gamma", ["e:gamma"])]
+    return run(FactLink.build(items, FakeGateway(), EMB, k, cache=(tmp_path / "v.npz") if tmp_path else None))
+
+
+def test_factlink_returns_top_k_items_by_cosine():
+    hits = run(_link(2).top("who is beta?"))
+    assert hits[0] == (1.0, ["e:beta"]) and len(hits) == 2
+    assert run(_link(0).top("who is beta?")) == []
+
+
+def test_factlink_cache_is_reused_and_keyed_by_text(tmp_path):
+    first = _link(1, tmp_path)
+    again = run(__import__("proveit.dsge", fromlist=["FactLink"]).FactLink.build(
+        [("Alpha", ["e:alpha"]), ("Beta", ["e:beta"]), ("Gamma", ["e:gamma"])], None, EMB, 1, cache=tmp_path / "v.npz"))
+    assert (first.m == again.m).all()  # gateway=None: a rebuild would have crashed, so the cache was used
+
+
+def test_link_promotes_a_gated_passage_and_k0_is_plain_dsge():
+    from proveit.dsge import DSGE, DictIndex
+
+    # 'far' shares no entity with the dense seeds, but the question matches entity e:c, which 'far' mentions.
+    link = SimpleNamespace(top=lambda q: _async([(0.9, ["e:c"])]))
+    plain = DSGE(FakeDense(SIMS), DictIndex(rows()), seeds=2, lam=1.0, hub_cap=2).retrieve("q", BUDGET)
+    linked = DSGE(FakeDense(SIMS), DictIndex(rows()), seeds=2, lam=1.0, hub_cap=2, link=link).retrieve("q", BUDGET)
+    pc, lc = run(plain), run(linked)
+    why = lambda c, p: next(x.why for x in c.passages if x.pid == p)  # noqa: E731
+    assert why(pc, "far") == "dense" and why(lc, "far") == "graph: seed link -e:c-> far"
+    p_rank = pc.pids
+    nolink = SimpleNamespace(top=lambda q: _async([]))
+    assert run(DSGE(FakeDense(SIMS), DictIndex(rows()), seeds=2, lam=1.0, hub_cap=2, link=nolink).retrieve("q", BUDGET)).pids == p_rank
+
+
+async def _async(v):
+    return v

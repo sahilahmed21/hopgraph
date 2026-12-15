@@ -162,6 +162,22 @@ Dense-only is a weak opponent for multi-hop questions, so we pre-registered a se
 - **What the graph does win is price and time.** It reaches the second hop with no model call at query time: 0.00055 against 0.00100 dollars per question (the extra call nearly doubles it), and about 1.7 s against 4.6 to 4.7 s end to end. Retrieval is 15 to 20 ms in memory against 3 s with the model call. Latency is from a live run at concurrency 4 on Azure, so read it as an order of magnitude. Graph retrieval on HydraDB itself is 160 ms (see Honest limits).
 - Cost uses the repository's assumed prices ($0.50 per million input and $2.00 per million output tokens). Graph build cost ($4.71 for 3,302 paragraphs) is not in these rows; the vector side has no build cost beyond embeddings.
 
+### Three readers, same retrieval
+
+Retrieval for `dense` and the graph arm does not depend on the reader, so the reader can be swapped and rerun on the same 499 w3 questions ([gpt-4o-mini](bench/report-b3-4omini.md), [gpt-5.4-nano](bench/report-b3-nano.md), and gpt-5.4-mini above). For `dense-2hop` the same reader also writes the follow-up query. Answer files are in [`bench/answers/`](bench/answers/) and `python scripts/answers_bundle.py verify bench/answers/b3-nano.json.gz data2wiki-c dense-2hop` re-scores them with no key.
+
+| reader | dense F1 | dense-2hop F1 | graph F1 | graph minus dense | graph minus dense-2hop |
+|---|---|---|---|---|---|
+| gpt-5.4-mini | 0.527 | 0.568 | 0.598 | +0.071 [+0.039, +0.106] | +0.030 [-0.007, +0.068] |
+| gpt-4o-mini | 0.473 | 0.456 | 0.539 | +0.066 [+0.037, +0.095] | **+0.082 [+0.040, +0.125]** |
+| gpt-5.4-nano | 0.396 | 0.443 | 0.480 | **+0.084 [+0.054, +0.116]** | +0.038 [+0.000, +0.075] |
+
+The graph beats dense under all three readers. Against the model-assisted baseline it is clearly ahead for two of three readers and tied for the strongest, because a weaker model writes worse follow-up queries and the graph does not depend on one. Prices for the two extra readers are assumptions, so cost is comparable only inside one reader (the graph arm is about 55% of `dense-2hop` each time). `gpt-5.6-luna` could not be used: it rejects temperature 0, which every arm sets.
+
+### A question-to-graph link: tried, not a practical gain
+
+We pre-registered a link that matches the question to SelfGraph relation facts and seeds the expansion with the passages that mention them ([`bench/prereg-link.md`](bench/prereg-link.md)). It was tuned on w2 only, then run once on w3. It meets the written rule against `dense-2hop` on all-gold (+0.050 [+0.004, +0.096]) by a lower bound of 0.004, but it adds 4 questions of 499 over plain graph expansion and nothing on F1 (-0.003), so we do not claim it. Same arm on HydraDB: identical passages for 496 of 499 questions, retrieval p50 475 ms against 46 ms on dicts, one query at a time ([report](bench/report-b5-w3-hydra.md)).
+
 ## Why the graph helps on 2Wiki and not on MuSiQue
 
 `scripts/mechanism.py` compares, question by question, the passages each arm packed (`bench/mechanism-w2-eval-1.md`, `bench/mechanism-eval-final-2.md`).

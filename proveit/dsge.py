@@ -11,10 +11,14 @@ target_id = entity id): HydraIndex (HydraDB Cypher, the product) and DictIndex (
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import re
 import time
 from collections import defaultdict
+from pathlib import Path
 from typing import Any, Awaitable, Callable, Iterable, Protocol
+
+import numpy as np
 
 from .pack import Context, Passage, pack
 
@@ -117,10 +121,66 @@ class HydraIndex:
         return dict(await asyncio.gather(*[one(e) for e in lits]))
 
 
+def link_items(snapshot, unit: str) -> list[tuple[str, list[str]]]:
+    """(text, entity ids) of every item a question can be matched to, from a SelfGraph snapshot JSONL: entity names
+    (`entity`) or "subject predicate object" per entity-to-entity relation (`fact`). Sorted, so runs are deterministic."""
+    import json
+
+    if unit not in ("entity", "fact"):
+        raise ValueError(f"unit must be 'entity' or 'fact', got {unit!r}")
+    names: dict[str, str] = {}
+    edges: list[tuple[str, str, str]] = []
+    with open(snapshot, encoding="utf-8") as f:
+        for line in f:
+            r = json.loads(line)
+            if r.get("kind") == "node" and r.get("label") == "Entity":
+                names[r["props"]["id"]] = r["props"].get("name") or r["props"]["id"]
+            elif r.get("kind") == "edge" and r.get("from_label") == "Entity" and r.get("to_label") == "Entity":
+                edges.append((r["from_id"], r["type"], r["to_id"]))
+    if unit == "entity":
+        return sorted((n, [i]) for i, n in names.items())
+    return sorted((f"{names.get(a, a)} {t.replace('_', ' ').lower()} {names.get(b, b)}", [a, b]) for a, t, b in edges)
+
+
+class FactLink:
+    """Question-to-graph link: embeds the question, finds the `k` closest items (entity names or facts) and returns
+    (cosine, entity ids) for each. Item vectors are computed once and kept in an npz file keyed by their text."""
+
+    def __init__(self, items: list[tuple[str, list[str]]], vectors: np.ndarray, gateway, embedder, k: int):
+        self.items, self.gw, self.emb, self.k = items, gateway, embedder, k
+        norm = np.linalg.norm(vectors, axis=1, keepdims=True)
+        self.m = vectors / np.where(norm == 0, 1, norm)
+
+    @classmethod
+    async def build(cls, items, gateway, embedder, k: int, cache: Path | None = None, chunk: int = 512) -> "FactLink":
+        texts = [t for t, _ in items]
+        key = hashlib.sha256(("\n".join(texts) + f"|{embedder.name}:{embedder.model}").encode()).hexdigest()
+        if cache is not None and Path(cache).exists():
+            d = np.load(cache)
+            if str(d["key"]) == key:
+                return cls(items, d["vectors"], gateway, embedder, k)
+        parts = await asyncio.gather(*[gateway.embed(embedder, texts[i:i + chunk], persist=False)
+                                       for i in range(0, len(texts), chunk)])
+        vectors = np.asarray([v for p in parts for v in p], dtype=np.float32)
+        if cache is not None:
+            Path(cache).parent.mkdir(parents=True, exist_ok=True)
+            np.savez(cache, key=np.array(key), vectors=vectors)
+        return cls(items, vectors, gateway, embedder, k)
+
+    async def top(self, question: str) -> list[tuple[float, list[str]]]:
+        if not self.k:
+            return []
+        q = np.asarray((await self.gw.embed(self.emb, [question]))[0], dtype=np.float32)
+        q = q / (np.linalg.norm(q) or 1.0)
+        sims = self.m @ q
+        return [(float(sims[i]), self.items[i][1]) for i in np.argsort(-sims, kind="stable")[: self.k]]
+
+
 class DSGE:
     def __init__(self, dense: Any, index: GraphIndex, *, seeds: int = 5, lam: float = 0.6, hub_cap: int = 10,
-                 name: str = "dsge"):
+                 name: str = "dsge", link: FactLink | None = None):
         self.dense, self.index, self.seeds, self.lam, self.hub_cap, self.name = dense, index, seeds, lam, hub_cap, name
+        self.link = link  # optional question-to-graph seeds (bench/prereg-link.md); None = plain DSGE
 
     async def prepare(self, questions: list[dict]) -> None:
         await self.dense.prepare(questions)
@@ -145,7 +205,16 @@ class DSGE:
                     b = sim[s] * sim[p]
                     if b > boost.get(p, 0.0):
                         boost[p], via[p] = b, (s, e)
-        scored = [Passage(p.pid, p.text, p.score + self.lam * boost.get(p.pid, 0.0),
+        if self.link is not None:  # same gate as a seed boost: the item's cosine times the passage's own cosine
+            hits = await self.link.top(question)
+            leids = sorted({e for _, es in hits for e in es})
+            lnbrs = await self.index.passages(leids, self.hub_cap) if leids else {}
+            for s_item, es in hits:
+                for e in es:
+                    for p in lnbrs.get(e) or []:
+                        if p in sim and s_item * sim[p] > boost.get(p, 0.0):
+                            boost[p], via[p] = s_item * sim[p], ("link", e)
+        scored =[Passage(p.pid, p.text, p.score + self.lam * boost.get(p.pid, 0.0),
                           f"graph: seed {via[p.pid][0]} -{via[p.pid][1]}-> {p.pid}" if p.pid in via else "dense")
                   for p in ranked]
         scored.sort(key=lambda p: (-p.score, p.pid))

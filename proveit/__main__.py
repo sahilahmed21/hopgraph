@@ -246,7 +246,7 @@ async def _eval(a) -> str:
         arms["hybrid"] = Hybrid(arms["bm25"], arms["dense"])
         arms["dense-2hop"] = Dense2Hop(arms["dense"], gw, reader)
     graph_arms ={"graph", "graph+dense", "plain", "plain+dense"}
-    dsge_names = {"dsge", "dsge-dict"} & set(names)
+    dsge_names = {"dsge", "dsge-dict", "dsge-fact", "dsge-fact-hydra"} & set(names)
     store = None
     if dsge_names:
         from .dsge import DSGE, DictIndex, HydraIndex, evidence_rows
@@ -259,14 +259,27 @@ async def _eval(a) -> str:
         kw = dict(seeds=fz["seeds"], lam=fz["lam"], hub_cap=fz["hub_cap"])
         if "dsge-dict" in dsge_names:
             arms["dsge-dict"] = DSGE(arms["dense"], DictIndex(evidence_rows(a.snapshot)), name="dsge-dict", **kw)
-        if "dsge" in dsge_names:
+        link = None
+        if {"dsge-fact", "dsge-fact-hydra"} & dsge_names:  # question-to-graph link, setting frozen on w2 (bench/prereg-link.md)
+            from .dsge import FactLink, link_items
+
+            fl = json.loads(Path("bench/frozen-link.json").read_text(encoding="utf-8"))
+            link = await FactLink.build(link_items(a.snapshot, fl["unit"]), gw, emb, fl["k"],
+                                        cache=Path(f"results/link-{a.namespace}-{fl['unit']}.npz"))
+        if "dsge-fact" in dsge_names:
+            arms["dsge-fact"] = DSGE(arms["dense"], DictIndex(evidence_rows(a.snapshot)), name="dsge-fact", link=link, **kw)
+        if {"dsge", "dsge-fact-hydra"} & dsge_names:
             if not a.hydra_uri:
-                raise SystemExit("the dsge arm reads HydraDB: pass --hydra-uri")
+                raise SystemExit("the HydraDB arms read HydraDB: pass --hydra-uri")
             from selfgraph import HydraDBStore, SelfGraph
 
             store = SelfGraph(store=HydraDBStore(a.hydra_uri, auth=os.environ["PROVEIT_HYDRA_TOKEN"]), namespace=a.namespace)
             await store.__aenter__()
-            arms["dsge"] = DSGE(arms["dense"], HydraIndex(store.run_cypher, a.namespace), name="dsge", **kw)
+            if "dsge" in dsge_names:
+                arms["dsge"] = DSGE(arms["dense"], HydraIndex(store.run_cypher, a.namespace), name="dsge", **kw)
+            if "dsge-fact-hydra" in dsge_names:
+                arms["dsge-fact-hydra"] = DSGE(arms["dense"], HydraIndex(store.run_cypher, a.namespace),
+                                               name="dsge-fact-hydra", link=link, **kw)
     unknown = [n for n in names if n not in arms and n not in graph_arms]
     if unknown:
         raise SystemExit(f"unknown or unavailable arms: {unknown}")
