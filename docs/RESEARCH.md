@@ -174,3 +174,7 @@ The live Q&A asks `check_answerable` whether `<project> <version>` exists before
 ## 22. Graph expansion on the follow-up query (Executed, w3, 499 paired questions; `bench/prereg-2hop.md`, `bench/report-b6-w3.md`)
 
 Pooled per-type check: plain DSGE beats `dense-2hop` on comparison questions (all-gold +0.295) and loses on compositional ones (-0.097). `dsge-2hop` (variant B, chosen on w2 retrieval only: all-gold 0.702 vs 0.618 and 0.626) gives on w3 F1 0.600, all-gold 0.655 against 0.568 / 0.565 for `dense-2hop` and 0.598 / 0.607 for plain DSGE. Paired: F1 +0.031 [+0.001, +0.062] and all-gold +0.090 [+0.060, +0.122] over `dense-2hop`; F1 +0.001 [-0.036, +0.037] and all-gold +0.048 [+0.002, +0.094] over plain DSGE. The pre-registered rule needed the F1 lower bound above 0 against both; it failed against plain DSGE, so Part C (fresh sample) was not run. It loses on comparison questions (all-gold 0.581 vs 0.935). Spend $0.26.
+
+## 23. Question-text router (Exploratory; `bench/prereg-router.md`, `bench/report-router.md`)
+
+Rule `\b(or|both|same)\b` -> plain graph expansion, else `dsge-2hop`. w2 retrieval only: all-gold 0.740 vs 0.702 (`dsge-2hop`), 0.626, 0.618. w3 replay from stored answers: F1 0.638 vs 0.600, 0.598, 0.568; paired F1 +0.039 [+0.013, +0.065] over `dsge-2hop`, +0.040 [+0.015, +0.066] over plain graph expansion, +0.070 [+0.037, +0.103] over `dense-2hop`. Not a claim: the per-type split was read on both samples before the rule was fixed, so a fresh sample (about $5 to $7) is the confirmation. No spend.

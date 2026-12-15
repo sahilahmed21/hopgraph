@@ -272,6 +272,24 @@ class DSGE2Hop:
         return ctx
 
 
+class DSGERoute:
+    """Question-text router (bench/prereg-router.md): two named things being compared go to plain graph expansion,
+    everything else to graph expansion on the follow-up query. No gold label is used."""
+    RX = re.compile(r"\b(or|both|same)\b", re.I)
+
+    def __init__(self, plain: DSGE, combined: DSGE2Hop, name: str = "dsge-route"):
+        self.plain, self.combined, self.name = plain, combined, name
+
+    async def prepare(self, questions: list[dict]) -> None:
+        await self.plain.prepare(questions)
+
+    async def retrieve(self, question: str, budget_tokens: int) -> Context:
+        compare = bool(self.RX.search(question))
+        ctx = await (self.plain if compare else self.combined).retrieve(question, budget_tokens)
+        ctx.trace = {**ctx.trace, "route": "dsge-dict" if compare else "dsge-2hop"}
+        return ctx
+
+
 def evidence_rows(snapshot) -> list[tuple[str, str]]:
     """(pid, target id) for every Evidence node of a SelfGraph snapshot JSONL (`export_snapshot_file`)."""
     import json

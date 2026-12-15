@@ -76,3 +76,11 @@ def test_dsge_2hop_empty_follow_up_falls_back_to_plain_graph_ranking():
     ctx = asyncio.run(graph_arm("B", "  ").retrieve("q", 10_000))
     plain = asyncio.run(DSGE(FakeDense(), FakeIndex(), seeds=2, lam=0.6, hub_cap=10).retrieve("q", 10_000))
     assert ctx.pids == plain.pids and ctx.trace["empty_follow_up"] is True
+
+
+def test_router_sends_comparisons_to_plain_graph_and_the_rest_to_the_follow_up_arm():
+    from proveit.dsge import DSGE, DSGERoute
+    RANK["Which came first, A or B?"] = RANK["q"]
+    arm = DSGERoute(DSGE(FakeDense(), FakeIndex(), seeds=2, lam=0.6, hub_cap=10), graph_arm("B"))
+    assert asyncio.run(arm.retrieve("Which came first, A or B?", 10_000)).trace["route"] == "dsge-dict"
+    assert asyncio.run(arm.retrieve("q", 10_000)).trace["route"] == "dsge-2hop"

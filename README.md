@@ -191,6 +191,19 @@ Per question type, plain graph expansion beats `dense-2hop` on comparison questi
 
 Against `dense-2hop`: F1 +0.031 [+0.001, +0.062], all-gold +0.090 [+0.060, +0.122]. Against plain graph expansion: F1 +0.001 [-0.036, +0.037] (a tie), all-gold +0.048 [+0.002, +0.094]. Our pre-registered rule needed the F1 interval above zero against both, so we do **not** claim it is ahead of both; it finds all the gold passages more often, and costs about twice as much as plain graph expansion. It loses on comparison questions (all-gold 0.581 vs 0.935 for plain graph expansion). The fresh-sample confirmation was not run because the stop rule was not met.
 
+### A question-text router: exploratory, not yet a claim
+
+The two graph arms win on different questions, and a rule on the question text alone (`\b(or|both|same)\b`: two named things compared go to plain graph expansion, the rest to `dsge-2hop`) separates them almost perfectly (219 of 222 comparison questions on w3, 1 of 277 others). The rule was fixed in [`bench/prereg-router.md`](bench/prereg-router.md) before it was scored, from reading w2 questions only; no gold label or answer is used. Scored for free, from retrieval on w2 and from the stored answers on w3 ([report](bench/report-router.md)):
+
+| | w2 all-gold (retrieval only) | w3 F1 | w3 all-gold |
+|---|---|---|---|
+| dense-2hop | 0.618 | 0.568 | 0.565 |
+| dsge-dict (graph) | 0.626 | 0.598 | 0.607 |
+| dsge-2hop | 0.702 | 0.600 | 0.655 |
+| **dsge-route** | **0.740** | **0.638** | **0.725** |
+
+On w3, routed minus `dsge-dict`: F1 +0.040 [+0.015, +0.066]; minus `dsge-2hop`: F1 +0.039 [+0.013, +0.065]; minus `dense-2hop`: F1 +0.070 [+0.037, +0.103]. **This is not our claim.** We had already read the per-type results on w2 and w3 before fixing the rule, so both samples are exploratory. The claim needs one run on a fresh sample with the rule unchanged (about $5 to $7, not run).
+
 ## Why the graph helps on 2Wiki and not on MuSiQue
 
 `scripts/mechanism.py` compares, question by question, the passages each arm packed (`bench/mechanism-w2-eval-1.md`, `bench/mechanism-eval-final-2.md`).
