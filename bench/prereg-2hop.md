@@ -4,7 +4,7 @@ Written before any run of the arm. Spend cap for the whole plan: $8 (ledger pric
 
 ## Why
 
-Pooled over w2 and w3 (n = 931 paired questions with no error), DSGE minus `dense-2hop` by 2Wiki question type
+Pooled over w2 and w3 (n = 995 paired questions), DSGE minus `dense-2hop` by 2Wiki question type
 (scored from `bench/answers/b2-w2.json.gz` and `b2-w3.json.gz`, exploratory, after seeing the data):
 
 | Type | n | F1 | all-gold |

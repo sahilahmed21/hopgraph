@@ -246,7 +246,7 @@ async def _eval(a) -> str:
         arms["hybrid"] = Hybrid(arms["bm25"], arms["dense"])
         arms["dense-2hop"] = Dense2Hop(arms["dense"], gw, reader)
     graph_arms ={"graph", "graph+dense", "plain", "plain+dense"}
-    dsge_names = {"dsge", "dsge-dict", "dsge-fact", "dsge-fact-hydra"} & set(names)
+    dsge_names = {"dsge", "dsge-dict", "dsge-fact", "dsge-fact-hydra", "dsge-2hop"} & set(names)
     store = None
     if dsge_names:
         from .dsge import DSGE, DictIndex, HydraIndex, evidence_rows
@@ -266,6 +266,11 @@ async def _eval(a) -> str:
             fl = json.loads(Path("bench/frozen-link.json").read_text(encoding="utf-8"))
             link = await FactLink.build(link_items(a.snapshot, fl["unit"]), gw, emb, fl["k"],
                                         cache=Path(f"results/link-{a.namespace}-{fl['unit']}.npz"))
+        if "dsge-2hop" in dsge_names:  # graph expansion on the follow-up query, variant frozen on w2 (bench/prereg-2hop.md)
+            from .dsge import DSGE2Hop
+
+            v = json.loads(Path("bench/frozen-2hop.json").read_text(encoding="utf-8"))["variant"]
+            arms["dsge-2hop"] = DSGE2Hop(arms["dense-2hop"], DSGE(arms["dense"], DictIndex(evidence_rows(a.snapshot)), **kw), v)
         if "dsge-fact" in dsge_names:
             arms["dsge-fact"] = DSGE(arms["dense"], DictIndex(evidence_rows(a.snapshot)), name="dsge-fact", link=link, **kw)
         if {"dsge", "dsge-fact-hydra"} & dsge_names:

@@ -185,9 +185,8 @@ class DSGE:
     async def prepare(self, questions: list[dict]) -> None:
         await self.dense.prepare(questions)
 
-    async def retrieve(self, question: str, budget_tokens: int) -> Context:
-        t = time.perf_counter()
-        ranked = await self.dense.passages(question)  # best first, score = cosine similarity
+    async def score(self, question: str, ranked: list[Passage]) -> tuple[list[Passage], dict]:
+        """Expand from the top `seeds` of `ranked` (best first, score = cosine) and return the rescored ranking and trace."""
         sim = {p.pid: p.score for p in ranked}
         seeds = [p.pid for p in ranked[: self.seeds]]
         g0 = time.perf_counter()
@@ -214,18 +213,61 @@ class DSGE:
                     for p in lnbrs.get(e) or []:
                         if p in sim and s_item * sim[p] > boost.get(p, 0.0):
                             boost[p], via[p] = s_item * sim[p], ("link", e)
-        scored =[Passage(p.pid, p.text, p.score + self.lam * boost.get(p.pid, 0.0),
+        scored = [Passage(p.pid, p.text, p.score + self.lam * boost.get(p.pid, 0.0),
                           f"graph: seed {via[p.pid][0]} -{via[p.pid][1]}-> {p.pid}" if p.pid in via else "dense")
                   for p in ranked]
         scored.sort(key=lambda p: (-p.score, p.pid))
+        trace = {"seeds": seeds, "entities": eids, "graph_ms": graph_ms, "boost": boost,
+                 "hubs_skipped": [e for e, ps in nbrs.items() if ps is None],
+                 "no_seeds": not seeds, "fallback": False, "via": via}
+        return scored, trace
+
+    async def retrieve(self, question: str, budget_tokens: int) -> Context:
+        t = time.perf_counter()
+        ranked = await self.dense.passages(question)  # best first, score = cosine similarity
+        scored, tr = await self.score(question, ranked)
         ctx = pack(scored, budget_tokens)
-        packed = set(ctx.pids)
-        ctx.trace = {
-            "seeds": seeds, "entities": eids, "graph_ms": graph_ms,
-            "hubs_skipped": [e for e, ps in nbrs.items() if ps is None],
-            "path": [{"seed_pid": via[p][0], "entity": via[p][1], "pid": p} for p in boost if p in packed and p not in seeds],
-            "no_seeds": not seeds, "fallback": False,
-        }
+        packed, boost, via = set(ctx.pids), tr.pop("boost"), tr.pop("via")
+        ctx.trace = {**tr, "path": [{"seed_pid": via[p][0], "entity": via[p][1], "pid": p}
+                                    for p in boost if p in packed and p not in tr["seeds"]]}
+        ctx.latency_ms = (time.perf_counter() - t) * 1000
+        return ctx
+
+
+class DSGE2Hop:
+    """Graph expansion on top of the `dense-2hop` follow-up query (bench/prereg-2hop.md).
+    Variant A: RRF of dense(question), dense(follow-up), DSGE(question). Variant B: RRF of DSGE(question), DSGE(follow-up)."""
+    RRF_K = 60
+
+    def __init__(self, twohop: Any, graph: DSGE, variant: str = "A", depth: int = 100, name: str = "dsge-2hop"):
+        self.twohop, self.graph, self.variant, self.depth, self.name = twohop, graph, variant, depth, name
+
+    async def prepare(self, questions: list[dict]) -> None:
+        await self.graph.prepare(questions)
+
+    async def retrieve(self, question: str, budget_tokens: int) -> Context:
+        t = time.perf_counter()
+        dense = self.graph.dense
+        first = await dense.passages(question)
+        follow, usd = await self.twohop.follow_up(question, first)
+        second = await dense.passages(follow) if follow else []
+        g1, tr = await self.graph.score(question, first)
+        rankings = [g1, second] if self.variant == "A" else [g1]
+        if self.variant == "A":
+            rankings.append(first)
+        elif second:
+            rankings.append((await self.graph.score(follow, second))[0])
+        fused: dict[str, float] = {}
+        by_pid: dict[str, Passage] = {}
+        for ranking in rankings:
+            for rank, p in enumerate(ranking[: self.depth]):
+                fused[p.pid] = fused.get(p.pid, 0.0) + 1.0 / (self.RRF_K + rank + 1)
+                by_pid.setdefault(p.pid, p)
+        order = sorted(fused, key=lambda k: (-fused[k], k))
+        ctx = pack([Passage(k, by_pid[k].text, fused[k], by_pid[k].why) for k in order], budget_tokens)
+        ctx.extra_usd = usd
+        ctx.trace = {"follow_up": follow, "empty_follow_up": not follow, "variant": self.variant,
+                     "seeds": tr["seeds"], "graph_ms": tr["graph_ms"], "path": []}
         ctx.latency_ms = (time.perf_counter() - t) * 1000
         return ctx
 

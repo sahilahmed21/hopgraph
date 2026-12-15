@@ -47,3 +47,32 @@ def test_cost_of_the_extra_call_is_reported_not_hidden():
 def test_empty_reply_degrades_to_dense_order_and_says_so():
     ctx, _ = run("   ")
     assert ctx.pids == RANK["q"] and ctx.trace["empty_follow_up"] is True
+
+
+class FakeIndex:
+    """a1 mentions entity e; e is also in b2, so a seed `a1` boosts `b2`."""
+    async def mentions(self, pids):
+        return {"a1": ["e"]} if "a1" in pids else {}
+
+    async def passages(self, eids, cap):
+        return {"e": ["a1", "b2"]}
+
+
+def graph_arm(variant, reply="who is X?"):
+    from proveit.dsge import DSGE, DSGE2Hop
+    two = Dense2Hop(FakeDense(), FakeGateway(reply), object(), seeds=2)
+    return DSGE2Hop(two, DSGE(FakeDense(), FakeIndex(), seeds=2, lam=0.6, hub_cap=10), variant)
+
+
+def test_dsge_2hop_variants_use_the_follow_up_and_bill_it():
+    for v in "AB":
+        ctx = asyncio.run(graph_arm(v).retrieve("q", 10_000))
+        assert set(ctx.pids) == set(TEXT) and ctx.extra_usd == 0.0004
+        assert ctx.trace["follow_up"] == "who is X?" and ctx.trace["variant"] == v
+
+
+def test_dsge_2hop_empty_follow_up_falls_back_to_plain_graph_ranking():
+    from proveit.dsge import DSGE
+    ctx = asyncio.run(graph_arm("B", "  ").retrieve("q", 10_000))
+    plain = asyncio.run(DSGE(FakeDense(), FakeIndex(), seeds=2, lam=0.6, hub_cap=10).retrieve("q", 10_000))
+    assert ctx.pids == plain.pids and ctx.trace["empty_follow_up"] is True

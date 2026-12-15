@@ -103,14 +103,18 @@ class Dense2Hop:
     async def prepare(self, questions: list[dict]) -> None:
         await self.dense.prepare(questions)
 
-    async def retrieve(self, question: str, budget_tokens: int) -> Context:
-        t = time.perf_counter()
-        first = await self.dense.passages(question)
+    async def follow_up(self, question: str, first: list[Passage]) -> tuple[str, float]:
+        """The follow-up search query (empty if the reader returned nothing) and what it cost."""
         shown = "\n\n".join(f"[{i}] {p.text}" for i, p in enumerate(first[: self.seeds], 1))
         r = await self.gw.chat_full(self.reader, self.SYSTEM,
                                     f"Question: {question}\n\nPassages:\n{shown}\n\nSearch query:", temperature=0.0)
         lines = r["text"].strip().splitlines()
-        follow = lines[0].strip().strip('"') if lines else ""
+        return (lines[0].strip().strip('"') if lines else ""), r["usd"]
+
+    async def retrieve(self, question: str, budget_tokens: int) -> Context:
+        t = time.perf_counter()
+        first = await self.dense.passages(question)
+        follow, usd = await self.follow_up(question, first)
         second = await self.dense.passages(follow) if follow else []
         fused: dict[str, float] = {}
         by_pid: dict[str, Passage] = {}
@@ -120,7 +124,7 @@ class Dense2Hop:
                 by_pid.setdefault(p.pid, p)
         order = sorted(fused, key=lambda k: (-fused[k], k))
         ctx = pack([Passage(k, by_pid[k].text, fused[k], "dense-2hop") for k in order], budget_tokens)
-        ctx.extra_usd = r["usd"]
+        ctx.extra_usd = usd
         ctx.trace = {"follow_up": follow, "empty_follow_up": not follow}
         ctx.latency_ms = (time.perf_counter() - t) * 1000
         return ctx
