@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 22, but ESLint v10 only supports Node 22.13.0+ (and 20.19+, 24+). The migration notes explicitly drop support for older 22.x releases, so CI is likely to fail on the current Node pin if it is below 22.13.0. No peer-dependency break is indicated by the listed plugins, which already support eslint ^10 where relevant."}

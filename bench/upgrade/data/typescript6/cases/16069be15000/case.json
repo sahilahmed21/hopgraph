@@ -1,0 +1,91 @@
+{
+ "id": "16069be15000",
+ "repo": "CMaintz/jev-tools",
+ "number": 37,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-12T01:47:06Z",
+ "head_sha": "0642f050f5a53a4cb04b0ccaee0d49978e7bcc08",
+ "base_sha": "dc85fd81983d6c8ce9eaab062c25bda4698b6da2",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "packages/triage/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 121614232404,
+   "name": "security / security-ok",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121614023747,
+   "name": "security / sast / SAST",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121614023682,
+   "name": "security / guards / Secret scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121614023330,
+   "name": "security / guards / Ruleset guard",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121614018561,
+   "name": "Gate (lint, typecheck, test, audit, build)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 121613524829,
+   "name": "security / security-ok",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121613258714,
+   "name": "security / guards / Ruleset guard",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121613256573,
+   "name": "security / guards / Secret scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121613256132,
+   "name": "security / sast / SAST",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121613249264,
+   "name": "Gate (lint, typecheck, test, audit, build)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

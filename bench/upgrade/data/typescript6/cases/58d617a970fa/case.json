@@ -1,0 +1,62 @@
+{
+ "id": "58d617a970fa",
+ "repo": "DeruiDENG/playground",
+ "number": 83,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-01T07:53:45Z",
+ "head_sha": "7e2c0435346ac71382792423db0b096122c5114e",
+ "base_sha": "e3c5e42c0fe59943337324602b442d89f9548e7d",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 127592443524,
+   "name": "build (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 149065967489,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 145773219908,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142340648217,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125325685208,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 125257037405,
+   "name": "build (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

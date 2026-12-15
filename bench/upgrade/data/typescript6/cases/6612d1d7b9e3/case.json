@@ -1,0 +1,316 @@
+{
+ "id": "6612d1d7b9e3",
+ "repo": "amezin/js-actions-common",
+ "number": 213,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-16T05:05:27Z",
+ "head_sha": "1e73f3eddeedb9a6f18980c92cbdaa0918a4217a",
+ "base_sha": "19de81c2f85d1349234c09a4a41a68b43d93e535",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "packages/octokit/package.json",
+  "packages/octokit/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 82040301488,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82040192191,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82040020617,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 82039954404,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039954389,
+   "name": "version-sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039954383,
+   "name": "octokit-smoke-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039954374,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039954373,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039954367,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039954364,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039954362,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82039952399,
+   "name": "shared / dependency-review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 82027146861,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82027097152,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026931713,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026931682,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026913548,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026913531,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026913496,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026913480,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026913471,
+   "name": "octokit-smoke-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82026913467,
+   "name": "version-sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790945088,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790897558,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790751582,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790751527,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790750576,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790750557,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790750533,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790750531,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790750504,
+   "name": "octokit-smoke-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81790750490,
+   "name": "version-sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81761282788,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81761187837,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925671,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925484,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925373,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925329,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925308,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925288,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925271,
+   "name": "octokit-smoke-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81760925218,
+   "name": "version-sync",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

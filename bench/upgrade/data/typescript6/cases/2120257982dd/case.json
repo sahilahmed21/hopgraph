@@ -1,0 +1,251 @@
+{
+ "id": "2120257982dd",
+ "repo": "amezin/create-or-update-git-ref-action",
+ "number": 69,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-26T17:18:21Z",
+ "head_sha": "fd9a579c22fb1eadb14f9a6d32a64559bbcf39ff",
+ "base_sha": "7e499daaba62390b11a6a9ee131d258060141f5a",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 82076334602,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076230893,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076186953,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076028871,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076028830,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076028824,
+   "name": "shared / zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076028791,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076028787,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076028779,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82076028776,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075885337,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075745720,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075714280,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075647247,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 82075623017,
+   "name": "zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 82075572606,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075572536,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075572530,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075572481,
+   "name": "shared / zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075572423,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075572382,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075572373,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075568288,
+   "name": "shared / dependency-review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 82075625776,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075577432,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075530644,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075209971,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075209961,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075209911,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075209898,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075209863,
+   "name": "shared / zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075209855,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82075209838,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

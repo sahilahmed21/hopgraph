@@ -1,0 +1,356 @@
+{
+ "id": "dbccff69aadd",
+ "repo": "amezin/create-commit-action",
+ "number": 124,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-26T17:34:55Z",
+ "head_sha": "2b64a920fe2c027f774ff32839173838aaf1c1dc",
+ "base_sha": "d889ba073ba343b9dc1687a68ca77d12a17af66b",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 82110432827,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110359641,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110284847,
+   "name": "test (ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110284833,
+   "name": "test (windows-2025)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110284830,
+   "name": "test (windows-2022)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110284819,
+   "name": "test (macos-15)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110284803,
+   "name": "test (ubuntu-22.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110284791,
+   "name": "test (macos-14)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110110715,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110110706,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110110690,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110110655,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110110578,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110110545,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82110110533,
+   "name": "shared / zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109699995,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109619769,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109534088,
+   "name": "test (ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109534069,
+   "name": "test (windows-2022)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109534059,
+   "name": "test (macos-15)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109534058,
+   "name": "test (macos-14)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109534053,
+   "name": "test (ubuntu-22.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109534050,
+   "name": "test (windows-2025)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109508591,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 82109463765,
+   "name": "zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 82109388816,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109388771,
+   "name": "shared / zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109388673,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109388613,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109388578,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109388577,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109388564,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109385885,
+   "name": "shared / dependency-review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 82109461527,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109371002,
+   "name": "release / need-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109282175,
+   "name": "test (windows-2025)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109282150,
+   "name": "test (macos-14)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109282141,
+   "name": "test (ubuntu-22.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109282130,
+   "name": "test (ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109282120,
+   "name": "test (windows-2022)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82109282115,
+   "name": "test (macos-15)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82108987857,
+   "name": "shared / eslint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82108987814,
+   "name": "shared / actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82108987783,
+   "name": "shared / dist-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82108987778,
+   "name": "shared / prettier",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82108987614,
+   "name": "shared / codeql-analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82108987604,
+   "name": "shared / codeql-analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82108987554,
+   "name": "shared / zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

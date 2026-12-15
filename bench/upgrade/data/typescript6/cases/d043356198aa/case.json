@@ -1,0 +1,222 @@
+{
+ "id": "d043356198aa",
+ "repo": "ampcode/amp-contrib-2",
+ "number": 15,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-01T11:37:50Z",
+ "head_sha": "d6c8a8a9887cdc1b45ca3f1f45d6f3e756973275",
+ "base_sha": "73d292453f5aa7d78decc7f55c177175e659eb5a",
+ "files": [
+  "linear/bun.lock",
+  "linear/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 107752494819,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 107752494297,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 105300438389,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 105300437987,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103011348831,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 103011348577,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 101122011502,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 101122011288,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99127844876,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99127844739,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96510610083,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96510609673,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 94526606073,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 94526606042,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92695456089,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92695455951,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90944442043,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90944441929,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89276051668,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89276051615,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89276049008,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89276048975,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87687981997,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87687981996,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 86179435061,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 86179435053,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 86102935756,
+   "name": "Adjust Configuration",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 86102503801,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 86102503758,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < 20.19, and the repo only shows @types/node pinned to 20.19.43 with no explicit Node engine/CI version. This upgrade can fail CI if the runner/editor is still on an unsupported Node version. The lockfile change is present, but the strongest migration-note risk here is the engine floor."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node.js >=20.19.0, but the repo is pinned to Node 20.9.0. That is below the supported engine floor, so CI/lint install is likely to fail. The lockfile change is present, but the clear failure class from the notes is ENGINE."}

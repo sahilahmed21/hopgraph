@@ -1,0 +1,276 @@
+{
+ "id": "4d451900f314",
+ "repo": "andreasnicklaus/cheer-choreo-tool",
+ "number": 88,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-05-15T14:16:24Z",
+ "head_sha": "1fb77d3175495687f6a5517ef0b51e5b79cd85fd",
+ "base_sha": "87567df5c1aab743111d522d375f2dbc2bdce9d9",
+ "files": [
+  "app/package-lock.json",
+  "app/package.json",
+  "app/tsconfig.json",
+  "server/jest.config.ts",
+  "server/package-lock.json",
+  "server/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 76332004576,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331461141,
+   "name": "test-integration (4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331461140,
+   "name": "test-integration (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331461133,
+   "name": "test-integration (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331461131,
+   "name": "test-integration (7)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331461127,
+   "name": "test-integration (3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331461123,
+   "name": "test-integration (5)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331461116,
+   "name": "test-integration (6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331415016,
+   "name": "deployment-trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331377938,
+   "name": "nodejsscan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 76331374812,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331374804,
+   "name": "test-unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331359611,
+   "name": "test-unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331359609,
+   "name": "docker-build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331358133,
+   "name": "install",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331350768,
+   "name": "detect-changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331350750,
+   "name": "detect-changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76331350722,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 76259587681,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258373962,
+   "name": "test-integration (3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258373959,
+   "name": "test-integration (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258373944,
+   "name": "test-integration (5)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258373941,
+   "name": "test-integration (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258373940,
+   "name": "test-integration (7)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258373935,
+   "name": "test-integration (6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258373921,
+   "name": "test-integration (4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258306568,
+   "name": "deployment-trigger",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258238132,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258238128,
+   "name": "test-unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258193978,
+   "name": "nodejsscan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 76258148678,
+   "name": "docker-build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258148664,
+   "name": "test-unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258144919,
+   "name": "install",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258127890,
+   "name": "njsscan code scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258127882,
+   "name": "detect-changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76258127818,
+   "name": "detect-changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

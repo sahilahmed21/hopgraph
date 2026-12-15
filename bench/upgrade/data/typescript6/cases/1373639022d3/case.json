@@ -1,0 +1,42 @@
+{
+ "id": "1373639022d3",
+ "repo": "EvHaus/react-pdf-charts",
+ "number": 719,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-31T20:33:41Z",
+ "head_sha": "336af26f37347320296d9fb937f845d4508dd844",
+ "base_sha": "78a5872ce75bbd5224767a0f041d19392af5111c",
+ "files": [
+  "bun.lock",
+  "package.json",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 69851279611,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69851279553,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 69423065929,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

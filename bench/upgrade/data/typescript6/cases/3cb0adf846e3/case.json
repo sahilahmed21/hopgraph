@@ -1,0 +1,502 @@
+{
+ "id": "3cb0adf846e3",
+ "repo": "baseballyama/rsvelte",
+ "number": 1045,
+ "title": "fix(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-16T15:50:52Z",
+ "head_sha": "c1e7696e4ac13e451cb298e92d31278abdd0f277",
+ "base_sha": "40b683f3faca2a13ded7ca225411aaca070772ac",
+ "files": [
+  "scripts/compat-corpus/lint-oracle/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 82575805570,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575581504,
+   "name": "Code coverage",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575572219,
+   "name": "Criterion benchmarks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575572041,
+   "name": "Documentation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571977,
+   "name": "Run CodSpeed benchmarks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571945,
+   "name": "Test (ubuntu-latest, 3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571910,
+   "name": "Clippy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571874,
+   "name": "Format",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571858,
+   "name": "Test fmt corpus",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571854,
+   "name": "Lint parity (eslint-plugin-svelte)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571844,
+   "name": "Corpus compatibility",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571843,
+   "name": "Formatter parity",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571840,
+   "name": "Test unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571837,
+   "name": "Changeset",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571834,
+   "name": "Test (ubuntu-latest, 2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571819,
+   "name": "Test thread-safety",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571817,
+   "name": "Test (ubuntu-latest, 1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571816,
+   "name": "Compatibility Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575571807,
+   "name": "Test runtime",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575448309,
+   "name": "Compatibility Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575447447,
+   "name": "Test (ubuntu-latest, 3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575446131,
+   "name": "Documentation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575445831,
+   "name": "Clippy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575445544,
+   "name": "Format",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575445030,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575444821,
+   "name": "Test runtime",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575444494,
+   "name": "Test fmt corpus",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575444368,
+   "name": "Test (ubuntu-latest, 1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575444298,
+   "name": "Test thread-safety",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575444015,
+   "name": "Test unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575436154,
+   "name": "Test (ubuntu-latest, 2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575435683,
+   "name": "Changeset",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575397194,
+   "name": "Code coverage",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575397190,
+   "name": "Run CodSpeed benchmarks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575397157,
+   "name": "Criterion benchmarks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82545535291,
+   "name": "Code coverage",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82545527640,
+   "name": "Run CodSpeed benchmarks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82545527526,
+   "name": "Criterion benchmarks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82545527393,
+   "name": "Formatter parity",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82545527384,
+   "name": "Lint parity (eslint-plugin-svelte)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82545527383,
+   "name": "Corpus compatibility",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 82575488388,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82575040270,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574475817,
+   "name": "Changeset",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464977,
+   "name": "Build rsvelte-fmt (${{ matrix.triple }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464962,
+   "name": "Build svelte-check (${{ matrix.triple }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464949,
+   "name": "Build vps-native (${{ matrix.triple }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464945,
+   "name": "Publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464829,
+   "name": "Test (macos-latest, 3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464751,
+   "name": "Test (ubuntu-latest, 2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464733,
+   "name": "Test (ubuntu-latest, 3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464729,
+   "name": "Test thread-safety",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464719,
+   "name": "Test (macos-latest, 2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464716,
+   "name": "Test (macos-latest, 1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464695,
+   "name": "Compatibility Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464694,
+   "name": "Test (ubuntu-latest, 1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464691,
+   "name": "Test runtime",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464682,
+   "name": "Documentation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464680,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464679,
+   "name": "Format",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464674,
+   "name": "Corpus compatibility",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464673,
+   "name": "Test unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464670,
+   "name": "Code coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464662,
+   "name": "Formatter parity",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464660,
+   "name": "Lint parity (eslint-plugin-svelte)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464658,
+   "name": "Test fmt corpus",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464652,
+   "name": "Clippy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464640,
+   "name": "Version PR",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82574464515,
+   "name": "Run CodSpeed benchmarks",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ]
+}

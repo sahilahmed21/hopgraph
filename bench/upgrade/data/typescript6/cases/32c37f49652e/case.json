@@ -1,0 +1,132 @@
+{
+ "id": "32c37f49652e",
+ "repo": "SavageCore/RoNModManager",
+ "number": 71,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-09-16T14:00:48Z",
+ "head_sha": "a538322fddd568e324a5d9e6602d0ad5b293fdd5",
+ "base_sha": "881d16aedcc3523ddb8c2d5d37ef5fb529a5c3b6",
+ "files": [
+  "userscript/package-lock.json",
+  "userscript/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 104826339528,
+   "name": "lint-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826339491,
+   "name": "build (ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826339430,
+   "name": "coverage-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826339316,
+   "name": "build (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826339148,
+   "name": "lint-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826042170,
+   "name": "build (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826041743,
+   "name": "build (ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826039358,
+   "name": "coverage-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826039337,
+   "name": "lint-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104826038982,
+   "name": "lint-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 104822541821,
+   "name": "flatpak",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104822357524,
+   "name": "build (ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104822357381,
+   "name": "lint-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104822357098,
+   "name": "coverage-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104822357076,
+   "name": "build (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104822356918,
+   "name": "lint-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

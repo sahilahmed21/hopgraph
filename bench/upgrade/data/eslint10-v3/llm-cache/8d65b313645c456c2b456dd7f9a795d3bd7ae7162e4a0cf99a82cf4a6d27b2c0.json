@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade is to eslint v10. The repo facts show TypeScript/Node-related tooling pinned around Node 22.9.0 in devDependencies, while ESLint v10 requires Node.js >=20.19.0 and >=22.13.0 for Node 22. If CI runs on the pinned 22.9.0 environment, ESLint will fail to start due to unsupported Node version. No lockfile issue is indicated."}

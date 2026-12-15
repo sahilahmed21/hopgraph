@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade moves eslint to 10.17.0, whose engine requires Node ^20.19.0 || ^22.13.0 || >=24. The repo facts do not show a compatible Node pin/engine, so CI will most likely fail if it runs on an older Node version. Peer deps for the listed eslint plugins are compatible, and no other migration-note issue is clearly triggered."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped to 10.16.0, whose supported Node versions are ^20.19.0 || ^22.13.0 || >=24. The repo engine is package.json >=v18, so CI on Node 18 will fail. No peer-range conflict is shown for eslint itself, and the lockfile is updated."}

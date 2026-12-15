@@ -1,0 +1,159 @@
+{
+ "id": "c3231e4ba732",
+ "repo": "NX1X/OpenCarIL",
+ "number": 35,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-07-28T21:58:42Z",
+ "head_sha": "ca5697c9400b6f8cc610d55a4439e6f5079b546b",
+ "base_sha": "87ea3d982c9c9b6011fe36771b0ab2c6cb6081bf",
+ "files": [
+  "web/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 90475220682,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 90475130253,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 90475127479,
+   "name": "DuckDB wasm in R2 matches the pinned package",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90475127452,
+   "name": "SvelteKit type-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 90475127402,
+   "name": "Repo hygiene",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90475127388,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90475127381,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 90475127378,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90475127353,
+   "name": "Dependency cooldown",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 90475778834,
+   "name": "Adjust Configuration",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 90475606367,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90475605775,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90474976370,
+   "name": "Workers Builds: opencaril-website",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 90474767823,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 90474766001,
+   "name": "DuckDB wasm in R2 matches the pinned package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90474765959,
+   "name": "Repo hygiene",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90474765957,
+   "name": "SvelteKit type-check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90474765857,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90474765807,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 90474765633,
+   "name": "Scorecard analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

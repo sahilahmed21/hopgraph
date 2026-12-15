@@ -1,0 +1,33 @@
+{
+ "id": "6ee214decf92",
+ "repo": "Notifycal/shared",
+ "number": 520,
+ "title": "fix(deps): Update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T17:59:54Z",
+ "head_sha": "6db9daa2b3e512937e7e975253955fed3a1ed2db",
+ "base_sha": "78162409d203b269f85036b1ee8e04efff99a9e7",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 66336135292,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66336010787,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

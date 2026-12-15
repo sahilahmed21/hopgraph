@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already declares eslint ^10.0.0 in devDependencies, so this is not a v9->v10 bump that the notes would make fail. Nothing in the provided facts shows an ESLint v10 migration issue, and the other missing-module facts are unrelated imports from local aliases (@/lib, @/components), not dependency breakage."}

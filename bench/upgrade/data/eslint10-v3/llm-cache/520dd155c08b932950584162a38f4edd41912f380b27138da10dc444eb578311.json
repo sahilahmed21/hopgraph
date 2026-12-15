@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 20, but ESLint 10.17.0 requires Node ^20.19.0 || ^22.13.0 || >=24. CI uses frozen install, so the package upgrade itself is fine, but the test/lint job will fail on the unsupported Node runtime before or when running ESLint."}

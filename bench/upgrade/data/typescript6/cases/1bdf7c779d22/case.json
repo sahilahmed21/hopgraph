@@ -1,0 +1,202 @@
+{
+ "id": "1bdf7c779d22",
+ "repo": "Ariestar/sivtr",
+ "number": 624,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-12-02T05:27:51Z",
+ "head_sha": "4d6d5a7d5f074ee3720affd65fbf67f7ddda2518",
+ "base_sha": "051d66b84300e963f76769bbc28908fb1347b011",
+ "files": [
+  "web/bun.lock",
+  "web/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 143275687369,
+   "name": "Tag release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274620944,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 143274361676,
+   "name": "Fast checks",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274359314,
+   "name": "ci (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274359313,
+   "name": "ci (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274359306,
+   "name": "MSRV",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274359280,
+   "name": "ci (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274212297,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 143274196355,
+   "name": "Slow tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274193961,
+   "name": "PR title",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274193655,
+   "name": "Detect changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274176662,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274176565,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274176541,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274176212,
+   "name": "Analyze (rust)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 143275709080,
+   "name": "review",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274624747,
+   "name": "review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274588217,
+   "name": "review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274485660,
+   "name": "review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274421588,
+   "name": "review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143274211784,
+   "name": "review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143273701658,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143273701595,
+   "name": "Analyze (rust)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143273701509,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143273701239,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143273696294,
+   "name": "Release PR",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

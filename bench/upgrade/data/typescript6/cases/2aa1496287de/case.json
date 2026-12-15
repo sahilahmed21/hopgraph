@@ -1,0 +1,82 @@
+{
+ "id": "2aa1496287de",
+ "repo": "PaulWoitaschek/Voice",
+ "number": 3579,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-06T04:43:52Z",
+ "head_sha": "bbddc127799f1e32978ea303f7483eb003146ee6",
+ "base_sha": "ccc8ef29f6b03e7bf7acbe2289bf48f8c35261d8",
+ "files": [
+  "artwork/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 79852153971,
+   "name": "Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79852053662,
+   "name": "weblate-automerge",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 79852045325,
+   "name": "instrumentation",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 79852044956,
+   "name": "unit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79852044952,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 79852104985,
+   "name": "Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79852026272,
+   "name": "instrumentation",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 79852026083,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 79852026082,
+   "name": "unit",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ]
+}

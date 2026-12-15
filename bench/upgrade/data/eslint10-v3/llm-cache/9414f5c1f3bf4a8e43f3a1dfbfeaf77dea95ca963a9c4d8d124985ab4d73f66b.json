@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 22, but ESLint v10 only supports Node.js v22.13.0 and above. A Node 22 pin without a patch version is likely below that minimum in CI, so install/lint can fail under the new engine requirement. The lockfile was updated, so this is not a lockfile-only issue."}

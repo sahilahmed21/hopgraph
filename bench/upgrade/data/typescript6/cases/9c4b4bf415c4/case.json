@@ -1,0 +1,42 @@
+{
+ "id": "9c4b4bf415c4",
+ "repo": "CodeForBreakfast/commy",
+ "number": 88,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-27T01:32:30Z",
+ "head_sha": "a3bbc14bf56bf4af38d2ac019a40ce16500d1495",
+ "base_sha": "c7d42761e4f47422b851497ccdb098b184acdf86",
+ "files": [
+  "bun.lock",
+  "clients/claude-code/package.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 83778559153,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83778555051,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83662242640,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

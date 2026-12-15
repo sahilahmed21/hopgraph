@@ -1,0 +1,55 @@
+{
+ "id": "7f8fcb949391",
+ "repo": "JaroslavRusanov/Chat-Slack-like",
+ "number": 26,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-10T07:40:03Z",
+ "head_sha": "d93640b63219454640af3baf4012dd20088e4e7f",
+ "base_sha": "e879962a81b747f7f9c6391df07c73ba6e012799",
+ "files": [
+  "frontend-ts/package-lock.json",
+  "frontend-ts/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 148983667728,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148983641513,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148983640961,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 148975756891,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148975694117,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24 and its engine is ^24.0.0, which satisfies ESLint 10.16.0\u2019s engine range. The listed ESLint-related peers are compatible with eslint 10, and the lockfile was updated under frozen install. No migration-note issue here implies an install or CI failure from this bump."}

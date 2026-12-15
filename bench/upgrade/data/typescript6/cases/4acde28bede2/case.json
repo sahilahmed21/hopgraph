@@ -1,0 +1,257 @@
+{
+ "id": "4acde28bede2",
+ "repo": "beliq-eu/beliq-mcp",
+ "number": 100,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-07T05:57:00Z",
+ "head_sha": "caffaed80633064c88a07f27cce6f7e9caf7e1b4",
+ "base_sha": "24a83f4116318d2a9cbb04e886db30a83b7227bd",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151802516367,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151802304950,
+   "name": "ci-ok",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802171041,
+   "name": "live",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802169507,
+   "name": "guard / no-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802167998,
+   "name": "preflight",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802166951,
+   "name": "guard / workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802166850,
+   "name": "guard / secrets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802166838,
+   "name": "publisher-pin",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802166754,
+   "name": "guard / dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802166316,
+   "name": "guard / lockfile-age",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802165920,
+   "name": "test (26)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802165649,
+   "name": "guard / content",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802165529,
+   "name": "test (24)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802163787,
+   "name": "drift",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802122128,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802121586,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151802079400,
+   "name": "bundle",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802078617,
+   "name": "registry",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151802067722,
+   "name": "ci-ok",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801506506,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801494084,
+   "name": "live",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801395788,
+   "name": "guard / lockfile-age",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801394655,
+   "name": "guard / dependencies",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801393736,
+   "name": "guard / no-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801391947,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801391380,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801390296,
+   "name": "test (24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801390176,
+   "name": "guard / secrets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801390150,
+   "name": "guard / workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801389765,
+   "name": "test (26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801389750,
+   "name": "preflight",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801389706,
+   "name": "guard / content",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801389096,
+   "name": "publisher-pin",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151801386121,
+   "name": "drift",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo pins eslint ^10.0.0 but devDependencies include @typescript-eslint/parser@7.18.0, whose peer dependency only accepts eslint ^8.56.0. ESLint v10 itself is compatible with Node 24, so the likely CI failure is a peer-dependency resolution/install issue (especially under frozen install)."}

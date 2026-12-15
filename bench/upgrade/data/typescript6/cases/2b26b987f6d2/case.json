@@ -1,0 +1,41 @@
+{
+ "id": "2b26b987f6d2",
+ "repo": "Nanopublication/nanopub-js",
+ "number": 31,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-08-12T07:52:29Z",
+ "head_sha": "9ced867cc0138f85f30028312d3821f2c962bc7a",
+ "base_sha": "0e4131ea064be6ff6682049abf820096317b55e8",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 102924222620,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 102923601950,
+   "name": "release-please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 102923601406,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

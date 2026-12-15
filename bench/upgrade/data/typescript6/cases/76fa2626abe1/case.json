@@ -1,0 +1,49 @@
+{
+ "id": "76fa2626abe1",
+ "repo": "NoZiL/openapi-versions",
+ "number": 49,
+ "title": "fix(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-08T12:21:26Z",
+ "head_sha": "770185d4ba9105b3ac3611a3422bee8c7531760d",
+ "base_sha": "84e7123fb523291caddd1ca7ca75e95cc8011313",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 128745831658,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 128731177313,
+   "name": "snapshot",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128731176438,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 128731176077,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

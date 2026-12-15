@@ -1,0 +1,104 @@
+{
+ "id": "acaafafa184e",
+ "repo": "blck-snwmn/content-extraction-playground",
+ "number": 21,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-13T16:16:53Z",
+ "head_sha": "589ca420e6b16f42245817801aff5e4b8c253255",
+ "base_sha": "fbcb5c4fb8e40a05335bf634ad673800ee4a32b7",
+ "files": [
+  "mdconv-cfwk/package.json",
+  "mdconv-cfwk/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 83906919342,
+   "name": "readability-js",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906919331,
+   "name": "python (trafilatura-py)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906919324,
+   "name": "mdconv-cfwk",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906919318,
+   "name": "python (readability-py)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906916636,
+   "name": "mdconv-cfwk",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906916633,
+   "name": "readability-js",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906916631,
+   "name": "python (readability-py)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906916630,
+   "name": "python (trafilatura-py)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83906837351,
+   "name": "python (readability-py)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906837291,
+   "name": "python (trafilatura-py)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906837288,
+   "name": "readability-js",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83906837283,
+   "name": "mdconv-cfwk",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

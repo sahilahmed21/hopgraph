@@ -1,0 +1,40 @@
+{
+ "id": "1130691a0df8",
+ "repo": "Pantrist-dev/pantrist-mcp",
+ "number": 33,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-01T11:14:05Z",
+ "head_sha": "e7cc2d4a5bd5620506d709c1b53ddb258a59897d",
+ "base_sha": "867b7b39f923204a4a34762314e25b52838ccd86",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 99835441647,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 99835440594,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 99834267032,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

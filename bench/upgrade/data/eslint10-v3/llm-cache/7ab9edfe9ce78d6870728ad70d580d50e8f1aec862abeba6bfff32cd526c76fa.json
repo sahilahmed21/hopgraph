@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo is pinned to ESLint ^10.0.0 but has no Node engine constraints. ESLint v10 drops support for Node <20.19 / 21 / 23, so CI can fail if the runner/editor uses an unsupported Node version. No lockfile change is needed for this kind of failure."}

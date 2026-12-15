@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already declares eslint 10.14.0 in package.json, and all listed eslint-related plugins/parsers have peer ranges that include ESLint 10. The pinned Node 26.13.0 satisfies ESLint 10's engine requirement, and no repo facts indicate use of removed ESLint APIs, old eslintrc config, or other v10-breaking features that would fail CI."}

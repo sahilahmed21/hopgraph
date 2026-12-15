@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The PR bumps ESLint to v10.0.0, which drops support for Node.js < v20.19 (and v21/v23). The repository facts do not show a Node engine pin, but CI could still be on an unsupported Node version, which would fail ESLint install/runtime. No other definite break is shown by the repo facts."}

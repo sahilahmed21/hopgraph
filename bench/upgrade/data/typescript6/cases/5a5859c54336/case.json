@@ -1,0 +1,124 @@
+{
+ "id": "5a5859c54336",
+ "repo": "Tietokilta/web",
+ "number": 985,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-02T00:58:05Z",
+ "head_sha": "1bdef90e157cdb70b9a1516523335a6f599fe188",
+ "base_sha": "df7180e9617a90e514751cf5e108236e61feb4a2",
+ "files": [
+  "pnpm-workspace.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 128419287796,
+   "name": "Deploy to Azure",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128419287508,
+   "name": "Publish tested Docker image",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128419287167,
+   "name": "Publish @tietokilta/ui to npm",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416842827,
+   "name": "E2E (chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416842810,
+   "name": "Format, lint & typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416842760,
+   "name": "Build Docker image & smoke test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416842610,
+   "name": "E2E (firefox)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 128417470367,
+   "name": "Check caching through Cloudflare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128417136719,
+   "name": "Deploy to Azure",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128417086581,
+   "name": "Publish tested Docker image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128417086566,
+   "name": "Publish @tietokilta/ui to npm",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416517684,
+   "name": "E2E (firefox)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416517651,
+   "name": "Format, lint & typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416517571,
+   "name": "E2E (chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128416517385,
+   "name": "Build Docker image & smoke test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

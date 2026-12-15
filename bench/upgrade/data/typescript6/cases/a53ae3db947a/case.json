@@ -1,0 +1,26 @@
+{
+ "id": "a53ae3db947a",
+ "repo": "HotariTobu/1minX",
+ "number": 35,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T17:04:06Z",
+ "head_sha": "e898a0b7307b66b4f9897c380acdcca904669206",
+ "base_sha": "5afc15e76d43bdae346528a16a6e5930ad9fcd0f",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 68223754285,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

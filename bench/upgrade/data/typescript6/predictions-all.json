@@ -1,0 +1,2884 @@
+{
+ "03af5cf8bc43": {
+  "findings": [],
+  "reason": "",
+  "repo": "BacLuc/prettier-image",
+  "state": "no_finding"
+ },
+ "043b8b54de10": {
+  "findings": [],
+  "reason": "",
+  "repo": "EnergyConsumptionOptimizer/user-service",
+  "state": "no_finding"
+ },
+ "049298fdd359": {
+  "findings": [],
+  "reason": "",
+  "repo": "Tchoupinax/helm-viewer",
+  "state": "no_finding"
+ },
+ "051cd72b96ae": {
+  "findings": [],
+  "reason": "",
+  "repo": "Ambient-Computer/woodland",
+  "state": "no_finding"
+ },
+ "060802cf867b": {
+  "findings": [],
+  "reason": "",
+  "repo": "bigpixeldotcom/charitable-app",
+  "state": "no_finding"
+ },
+ "06ae33d51238": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "blck-snwmn/bunjy",
+  "state": "cannot_determine"
+ },
+ "078ec615e248": {
+  "findings": [],
+  "reason": "",
+  "repo": "apitally/apitally-js-serverless",
+  "state": "no_finding"
+ },
+ "0ef1be13fad8": {
+  "findings": [],
+  "reason": "",
+  "repo": "beliq-eu/activepieces-beliq",
+  "state": "no_finding"
+ },
+ "0f06ee104213": {
+  "findings": [],
+  "reason": "",
+  "repo": "IodeSystems/hl-leaflet",
+  "state": "no_finding"
+ },
+ "0fb2ed4c119e": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Apitomy/apitomy-data-models",
+  "state": "cannot_determine"
+ },
+ "1130691a0df8": {
+  "findings": [
+   {
+    "detail": "openapi-typescript@7.13.0 peer-requires typescript ^5.x; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:openapi-typescript@7.13.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "openapi-typescript"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Pantrist-dev/pantrist-mcp",
+  "state": "breaks"
+ },
+ "1200b62e692c": {
+  "findings": [],
+  "reason": "",
+  "repo": "benbalter/gmail-and-google-calendar-stats",
+  "state": "no_finding"
+ },
+ "12637046ddf0": {
+  "findings": [
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "apify/fingerprint-suite",
+  "state": "breaks"
+ },
+ "12e53bf510ce": {
+  "findings": [],
+  "reason": "",
+  "repo": "OidaTiftla/microsoft-upgrade-agent-plugins-opencode",
+  "state": "no_finding"
+ },
+ "1373639022d3": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "EvHaus/react-pdf-charts",
+  "state": "cannot_determine"
+ },
+ "151a2e42a441": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "AdrienADV/capstart",
+  "state": "cannot_determine"
+ },
+ "15ced6873189": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Cap-go/autobrowse",
+  "state": "cannot_determine"
+ },
+ "15e1c46a0a03": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "DrTuup/stitchify",
+  "state": "cannot_determine"
+ },
+ "15ec196ed1d7": {
+  "findings": [],
+  "reason": "",
+  "repo": "ad-coop/processus-decision",
+  "state": "no_finding"
+ },
+ "16069be15000": {
+  "findings": [],
+  "reason": "",
+  "repo": "CMaintz/jev-tools",
+  "state": "no_finding"
+ },
+ "16371c5a6b0d": {
+  "findings": [],
+  "reason": "",
+  "repo": "FinnPL/Homelab-Setup",
+  "state": "no_finding"
+ },
+ "17ae4e51e536": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "BakArchive/wordcraft",
+  "state": "cannot_determine"
+ },
+ "18285d09ea9c": {
+  "findings": [],
+  "reason": "",
+  "repo": "EnergyConsumptionOptimizer/monitoring-service",
+  "state": "no_finding"
+ },
+ "18ef12f87f04": {
+  "findings": [],
+  "reason": "",
+  "repo": "OneLiteFeatherNET/launchpad",
+  "state": "no_finding"
+ },
+ "1b64c81226a3": {
+  "findings": [],
+  "reason": "",
+  "repo": "NaoyaTatetsu/portfolio",
+  "state": "no_finding"
+ },
+ "1bdf7c779d22": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Ariestar/sivtr",
+  "state": "cannot_determine"
+ },
+ "1c39a3faa7dc": {
+  "findings": [],
+  "reason": "",
+  "repo": "LightInn/readly-proxy",
+  "state": "no_finding"
+ },
+ "1f24149404ce": {
+  "findings": [],
+  "reason": "",
+  "repo": "1ARdotNO/Rahoot",
+  "state": "no_finding"
+ },
+ "2120257982dd": {
+  "findings": [],
+  "reason": "",
+  "repo": "amezin/create-or-update-git-ref-action",
+  "state": "no_finding"
+ },
+ "223b8e332fa1": {
+  "findings": [],
+  "reason": "",
+  "repo": "Altinn/altinn-studio",
+  "state": "no_finding"
+ },
+ "23017db85235": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "arrow2nd/vv-mcp",
+  "state": "cannot_determine"
+ },
+ "241db73ea6cd": {
+  "findings": [],
+  "reason": "",
+  "repo": "SoF-MC/api",
+  "state": "no_finding"
+ },
+ "26f58d29009d": {
+  "findings": [],
+  "reason": "",
+  "repo": "PatrykWalach/wavesdb",
+  "state": "no_finding"
+ },
+ "270e8928934a": {
+  "findings": [],
+  "reason": "",
+  "repo": "TheGeb/BLT-Volume-Manager",
+  "state": "no_finding"
+ },
+ "27ca4143624a": {
+  "findings": [],
+  "reason": "",
+  "repo": "apollo-server-integrations/apollo-server-integration-koa",
+  "state": "no_finding"
+ },
+ "282a92849b8a": {
+  "findings": [],
+  "reason": "",
+  "repo": "beliq-eu/zapier-beliq",
+  "state": "no_finding"
+ },
+ "2955350cff87": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.45.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.45.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.45.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.45.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.45.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.45.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.45.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.45.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.45.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.45.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.45.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.45.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.45.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.45.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   }
+  ],
+  "reason": "",
+  "repo": "Keburichi/ExcelBotCs",
+  "state": "breaks"
+ },
+ "2aa1496287de": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "PaulWoitaschek/Voice",
+  "state": "cannot_determine"
+ },
+ "2b26b987f6d2": {
+  "findings": [],
+  "reason": "",
+  "repo": "Nanopublication/nanopub-js",
+  "state": "no_finding"
+ },
+ "2f5feae43785": {
+  "findings": [],
+  "reason": "snapshot: Refused",
+  "repo": "bible-on-site/bible-on-site",
+  "state": "cannot_determine"
+ },
+ "2f7d2cbdc953": {
+  "findings": [],
+  "reason": "",
+  "repo": "beliq-eu/beliq-cli",
+  "state": "no_finding"
+ },
+ "2fbae796225f": {
+  "findings": [],
+  "reason": "",
+  "repo": "Altinn/altinn-authorization-utils",
+  "state": "no_finding"
+ },
+ "2fe63c012d59": {
+  "findings": [],
+  "reason": "",
+  "repo": "Crossbell-Box/crossbell.js",
+  "state": "no_finding"
+ },
+ "304f8e802d32": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "apify/apify-shared-js",
+  "state": "breaks"
+ },
+ "30d61ccad660": {
+  "findings": [],
+  "reason": "",
+  "repo": "PayFit/multi-semantic-release",
+  "state": "no_finding"
+ },
+ "326d56ba8c1f": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "DrTuup/portfolio",
+  "state": "cannot_determine"
+ },
+ "32c37f49652e": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "SavageCore/RoNModManager",
+  "state": "cannot_determine"
+ },
+ "3327a4e2febc": {
+  "findings": [],
+  "reason": "",
+  "repo": "BacLuc/opencode-keep-running",
+  "state": "no_finding"
+ },
+ "36b82c5fc4d8": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.44.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.44.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "HarperFast/vite",
+  "state": "breaks"
+ },
+ "38f06fd2b5d8": {
+  "findings": [],
+  "reason": "",
+  "repo": "KeesTucker/dashdot",
+  "state": "no_finding"
+ },
+ "3b7403e618e7": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.54.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.54.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "amezin/detect-changes-action",
+  "state": "breaks"
+ },
+ "3bd58e0c24d8": {
+  "findings": [],
+  "reason": "",
+  "repo": "FRSOURCE/base64",
+  "state": "no_finding"
+ },
+ "3cb0adf846e3": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "baseballyama/rsvelte",
+  "state": "cannot_determine"
+ },
+ "3d59370f9b0c": {
+  "findings": [],
+  "reason": "",
+  "repo": "FRSOURCE/is-animated",
+  "state": "no_finding"
+ },
+ "3ea0f1b83bc5": {
+  "findings": [],
+  "reason": "",
+  "repo": "ANcpLua/atelier-bella",
+  "state": "no_finding"
+ },
+ "405a8c0ec660": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "blck-snwmn/hello-inertia",
+  "state": "cannot_determine"
+ },
+ "408d473a1e90": {
+  "findings": [],
+  "reason": "",
+  "repo": "Seklfreak/lab-tracker",
+  "state": "no_finding"
+ },
+ "410736ea54c0": {
+  "findings": [],
+  "reason": "",
+  "repo": "CUBETIQ/verifyme-sdk-node",
+  "state": "no_finding"
+ },
+ "41f9ca3623b6": {
+  "findings": [],
+  "reason": "",
+  "repo": "CMaintz/productivity-os",
+  "state": "no_finding"
+ },
+ "4272e4426fbe": {
+  "findings": [],
+  "reason": "",
+  "repo": "Simple-With-Us/DealDex",
+  "state": "no_finding"
+ },
+ "44deb77f1f1e": {
+  "findings": [],
+  "reason": "",
+  "repo": "Lolle2000la/Media-Sort",
+  "state": "no_finding"
+ },
+ "454f12aab15a": {
+  "findings": [],
+  "reason": "",
+  "repo": "CUBETIQ/hookme-sdk-node",
+  "state": "no_finding"
+ },
+ "45f367778b6c": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "TegroTON/ton3-contracts",
+  "state": "cannot_determine"
+ },
+ "480b5c304cae": {
+  "findings": [],
+  "reason": "",
+  "repo": "benbalter/emdash-document-revisions",
+  "state": "no_finding"
+ },
+ "49c683450551": {
+  "findings": [],
+  "reason": "",
+  "repo": "Jaydee94/home-server",
+  "state": "no_finding"
+ },
+ "4aaef66a9fce": {
+  "findings": [],
+  "reason": "",
+  "repo": "Yang-33/line-bot-sdk-nodejs",
+  "state": "no_finding"
+ },
+ "4acde28bede2": {
+  "findings": [
+   {
+    "detail": "openapi-typescript@7.13.0 peer-requires typescript ^5.x; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:openapi-typescript@7.13.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "openapi-typescript"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "beliq-eu/beliq-mcp",
+  "state": "breaks"
+ },
+ "4b4c8e2fcd83": {
+  "findings": [],
+  "reason": "",
+  "repo": "aclemons/sbo-bot",
+  "state": "no_finding"
+ },
+ "4ccc78563489": {
+  "findings": [],
+  "reason": "",
+  "repo": "X-oss-byte/blog-nextjs-sanity",
+  "state": "no_finding"
+ },
+ "4d451900f314": {
+  "findings": [],
+  "reason": "",
+  "repo": "andreasnicklaus/cheer-choreo-tool",
+  "state": "no_finding"
+ },
+ "4d7c39d58cd2": {
+  "findings": [],
+  "reason": "",
+  "repo": "TheThreeQuackInn/site",
+  "state": "no_finding"
+ },
+ "4dfffe166e9d": {
+  "findings": [],
+  "reason": "",
+  "repo": "benbalter/last-run-action",
+  "state": "no_finding"
+ },
+ "4e1833e5f8cf": {
+  "findings": [],
+  "reason": "",
+  "repo": "beliq-eu/directus-extension-beliq",
+  "state": "no_finding"
+ },
+ "4e44dda6ef49": {
+  "findings": [],
+  "reason": "",
+  "repo": "HotariTobu/Test-PHP",
+  "state": "no_finding"
+ },
+ "4e6e882d222b": {
+  "findings": [],
+  "reason": "",
+  "repo": "GENIEMARKETING/touchvodka",
+  "state": "no_finding"
+ },
+ "4fa042b656cd": {
+  "findings": [],
+  "reason": "",
+  "repo": "ANcpLua/yt-transcript",
+  "state": "no_finding"
+ },
+ "51564d8f5b6f": {
+  "findings": [],
+  "reason": "",
+  "repo": "Simple-With-Us/Personal-Site",
+  "state": "no_finding"
+ },
+ "52489f8f90d5": {
+  "findings": [],
+  "reason": "",
+  "repo": "PhilippHeuer/docusaurus-components",
+  "state": "no_finding"
+ },
+ "532733a757c0": {
+  "findings": [],
+  "reason": "",
+  "repo": "AlexanderBabel/mail-parser",
+  "state": "no_finding"
+ },
+ "532e4d523d66": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "aonyx-ai/inference-hackathon",
+  "state": "cannot_determine"
+ },
+ "5356e9908620": {
+  "findings": [],
+  "reason": "",
+  "repo": "alchemmist/lazy-tmux",
+  "state": "no_finding"
+ },
+ "536b126775e5": {
+  "findings": [],
+  "reason": "",
+  "repo": "Ninja-Squad/faidare",
+  "state": "no_finding"
+ },
+ "547701ad06b5": {
+  "findings": [],
+  "reason": "",
+  "repo": "ahmedavais/streamdeck-ahmed-toolkit",
+  "state": "no_finding"
+ },
+ "55244594ead0": {
+  "findings": [],
+  "reason": "",
+  "repo": "SvenKirschbaum/cdk-cross-account-route53",
+  "state": "no_finding"
+ },
+ "55c1002e8ec8": {
+  "findings": [],
+  "reason": "",
+  "repo": "betagouv/mon-service-securise",
+  "state": "no_finding"
+ },
+ "5731f87a6a6d": {
+  "findings": [],
+  "reason": "",
+  "repo": "Airfooox/cron-validate",
+  "state": "no_finding"
+ },
+ "573272ab4a9d": {
+  "findings": [],
+  "reason": "",
+  "repo": "ANcpLua/portfolio",
+  "state": "no_finding"
+ },
+ "58d15b432270": {
+  "findings": [],
+  "reason": "",
+  "repo": "FRSOURCE/frs-replace",
+  "state": "no_finding"
+ },
+ "58d617a970fa": {
+  "findings": [],
+  "reason": "",
+  "repo": "DeruiDENG/playground",
+  "state": "no_finding"
+ },
+ "5911f47c766d": {
+  "findings": [],
+  "reason": "",
+  "repo": "Yusuke4869/mahjong-test-generator",
+  "state": "no_finding"
+ },
+ "5a5859c54336": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Tietokilta/web",
+  "state": "cannot_determine"
+ },
+ "5c12862ac153": {
+  "findings": [],
+  "reason": "",
+  "repo": "Busshoff/onedash-react-input-form",
+  "state": "no_finding"
+ },
+ "5ebbbcd59e45": {
+  "findings": [],
+  "reason": "",
+  "repo": "Myxogastria0808/zod-openapi-share",
+  "state": "no_finding"
+ },
+ "5f886072138c": {
+  "findings": [],
+  "reason": "",
+  "repo": "atomly/journl",
+  "state": "no_finding"
+ },
+ "5fbb98aedfb0": {
+  "findings": [],
+  "reason": "",
+  "repo": "Justineo/vibe-hand-off",
+  "state": "no_finding"
+ },
+ "60829d6151ec": {
+  "findings": [],
+  "reason": "",
+  "repo": "CSFX-cloud/CSFX-Core",
+  "state": "no_finding"
+ },
+ "61584934388f": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "MarioMH8/moxfield-api",
+  "state": "cannot_determine"
+ },
+ "6324a2fa8984": {
+  "findings": [],
+  "reason": "",
+  "repo": "algolia/eslint-config-algolia",
+  "state": "no_finding"
+ },
+ "635fda28ada9": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "Unleash/unleash-sdk-examples",
+  "state": "cannot_determine"
+ },
+ "649a93eca62c": {
+  "findings": [],
+  "reason": "",
+  "repo": "algoan/nestjs-openapi-generation-benchmark",
+  "state": "no_finding"
+ },
+ "64cb2b2e9054": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "HorusGoul/trizum",
+  "state": "cannot_determine"
+ },
+ "65c57d9d5f97": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "DrTuup/kilometerweter-frontend",
+  "state": "cannot_determine"
+ },
+ "65cb53c4d700": {
+  "findings": [],
+  "reason": "",
+  "repo": "bjorntirsen/will-my-tokens-last",
+  "state": "no_finding"
+ },
+ "6612d1d7b9e3": {
+  "findings": [],
+  "reason": "",
+  "repo": "amezin/js-actions-common",
+  "state": "no_finding"
+ },
+ "68ebf76a6879": {
+  "findings": [],
+  "reason": "",
+  "repo": "00o-sh/nodewarden",
+  "state": "no_finding"
+ },
+ "6a24a1996a6f": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "LetPeopleWork/website",
+  "state": "cannot_determine"
+ },
+ "6adc1f85afc4": {
+  "findings": [],
+  "reason": "snapshot: Refused",
+  "repo": "GoogleCloudPlatform/genmedia-creative-studio",
+  "state": "cannot_determine"
+ },
+ "6ecdf886c8b5": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "blck-snwmn/hello-remotion",
+  "state": "cannot_determine"
+ },
+ "6ee214decf92": {
+  "findings": [],
+  "reason": "",
+  "repo": "Notifycal/shared",
+  "state": "no_finding"
+ },
+ "6f45a2ab1f30": {
+  "findings": [],
+  "reason": "",
+  "repo": "benbalter/copy-issue-link-bookmarklet",
+  "state": "no_finding"
+ },
+ "6f89fc20068a": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "AKhozya/claude-telegram-bot",
+  "state": "cannot_determine"
+ },
+ "7032fe7cf06e": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "benbalter/comment-rollup",
+  "state": "cannot_determine"
+ },
+ "723fba1c354c": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Cap-go/capacitor-transitions",
+  "state": "cannot_determine"
+ },
+ "7368e7732c49": {
+  "findings": [],
+  "reason": "",
+  "repo": "Altinn/oed-admin",
+  "state": "no_finding"
+ },
+ "75ac4e3d4eea": {
+  "findings": [],
+  "reason": "",
+  "repo": "Asutorufa/Asutorufa.github.io",
+  "state": "no_finding"
+ },
+ "76fa2626abe1": {
+  "findings": [],
+  "reason": "",
+  "repo": "NoZiL/openapi-versions",
+  "state": "no_finding"
+ },
+ "782e34624666": {
+  "findings": [],
+  "reason": "",
+  "repo": "ShotaKitazawa/korpus",
+  "state": "no_finding"
+ },
+ "791280afbe05": {
+  "findings": [],
+  "reason": "",
+  "repo": "JimmyMtl/n8n-nodes-wkhtmltopdf",
+  "state": "no_finding"
+ },
+ "798ade66ee71": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.32.1 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.32.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.32.1 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.32.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.32.1 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.32.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.32.1 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.32.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.32.1 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.32.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.32.1 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.32.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "benbalter/alt-text-generator-action",
+  "state": "breaks"
+ },
+ "7a4474ca1bc7": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Simple-With-Us/ContactLogo",
+  "state": "cannot_determine"
+ },
+ "7abd9a241390": {
+  "findings": [],
+  "reason": "",
+  "repo": "Miragon/docker-cloud-build",
+  "state": "no_finding"
+ },
+ "7d650a907ccb": {
+  "findings": [],
+  "reason": "",
+  "repo": "JayYa/fntv-electron",
+  "state": "no_finding"
+ },
+ "7f604932faa0": {
+  "findings": [],
+  "reason": "",
+  "repo": "DanielMSchmidt/ballroom-flow",
+  "state": "no_finding"
+ },
+ "7f8fcb949391": {
+  "findings": [],
+  "reason": "",
+  "repo": "JaroslavRusanov/Chat-Slack-like",
+  "state": "no_finding"
+ },
+ "808676afe534": {
+  "findings": [],
+  "reason": "",
+  "repo": "0xWelt/legion",
+  "state": "no_finding"
+ },
+ "81e5476c0430": {
+  "findings": [],
+  "reason": "",
+  "repo": "CMaintz/leash",
+  "state": "no_finding"
+ },
+ "82d32c625c0e": {
+  "findings": [],
+  "reason": "",
+  "repo": "bendrucker/claude",
+  "state": "no_finding"
+ },
+ "8346cd11d1cf": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "US-Trustee-Program/Bankruptcy-Oversight-Support-Systems",
+  "state": "cannot_determine"
+ },
+ "836678c9adba": {
+  "findings": [],
+  "reason": "",
+  "repo": "beliq-eu/n8n-nodes-beliq",
+  "state": "no_finding"
+ },
+ "84e567daef94": {
+  "findings": [],
+  "reason": "",
+  "repo": "X-oss-byte/nextjs-blog-cms-sanity-v3",
+  "state": "no_finding"
+ },
+ "851bab766f3c": {
+  "findings": [],
+  "reason": "",
+  "repo": "TeamBerry/muscadine",
+  "state": "no_finding"
+ },
+ "85f1aa415d51": {
+  "findings": [],
+  "reason": "",
+  "repo": "TimKolberger/skor",
+  "state": "no_finding"
+ },
+ "869dcce898da": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "Project-Emerge/Project-Emerge-system",
+  "state": "cannot_determine"
+ },
+ "877a5d3e2592": {
+  "findings": [
+   {
+    "detail": "openapi-typescript@7.13.0 peer-requires typescript ^5.x; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:openapi-typescript@7.13.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "openapi-typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Malmo-Skyttegille-Pistolsektionen/revolve_now",
+  "state": "breaks"
+ },
+ "880dabed1399": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "blck-snwmn/frontend-lab",
+  "state": "cannot_determine"
+ },
+ "88aa4facb5c0": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Notifycal/static-landing",
+  "state": "breaks"
+ },
+ "8a1bd417f5a3": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "GaseousIce/Fridge-Feast",
+  "state": "cannot_determine"
+ },
+ "8c511ca5ed42": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-typescript-sort-keys@1.7.0 peer-requires typescript ^3 || ^4; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-typescript-sort-keys@1.7.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-typescript-sort-keys"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Sonia-corporation/achievements",
+  "state": "breaks"
+ },
+ "8ca225c69f7c": {
+  "findings": [],
+  "reason": "",
+  "repo": "Yusuke4869/og.yusuke4869.dev",
+  "state": "no_finding"
+ },
+ "8d6ad0e415b8": {
+  "findings": [],
+  "reason": "snapshot: Refused",
+  "repo": "Simple-With-Us/Congress.Trade",
+  "state": "cannot_determine"
+ },
+ "8d98628585b0": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "adrianvillanueva997/telegrambot-reminders",
+  "state": "cannot_determine"
+ },
+ "8dec230ba2ea": {
+  "findings": [],
+  "reason": "",
+  "repo": "Euro-Office/DocumentServer",
+  "state": "no_finding"
+ },
+ "8ee94607bec6": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "GSTJ/safe-jsx",
+  "state": "cannot_determine"
+ },
+ "8f61591908c2": {
+  "findings": [],
+  "reason": "",
+  "repo": "271u/alliance-management",
+  "state": "no_finding"
+ },
+ "90eba7f22cf0": {
+  "findings": [],
+  "reason": "",
+  "repo": "JanWelker/advent.wollbi.ch",
+  "state": "no_finding"
+ },
+ "9176780de29c": {
+  "findings": [],
+  "reason": "",
+  "repo": "Yusuke4869/exchange-rate-bot",
+  "state": "no_finding"
+ },
+ "921a98e32957": {
+  "findings": [],
+  "reason": "",
+  "repo": "apify/apify-actor-docker",
+  "state": "no_finding"
+ },
+ "921b27110cc3": {
+  "findings": [],
+  "reason": "",
+  "repo": "EnergyConsumptionOptimizer/notification-service",
+  "state": "no_finding"
+ },
+ "92a58b8cf94d": {
+  "findings": [],
+  "reason": "",
+  "repo": "Busshoff/onedash-react-table",
+  "state": "no_finding"
+ },
+ "95b68ae6aff1": {
+  "findings": [],
+  "reason": "",
+  "repo": "SAP/abap-cleaner",
+  "state": "no_finding"
+ },
+ "95e6fd6dbd94": {
+  "findings": [],
+  "reason": "",
+  "repo": "Airfordable/mgdb-migrator",
+  "state": "no_finding"
+ },
+ "977b35c58012": {
+  "findings": [],
+  "reason": "snapshot: Refused",
+  "repo": "PhyberApex/lightning-talks",
+  "state": "cannot_determine"
+ },
+ "98d947382ef0": {
+  "findings": [],
+  "reason": "",
+  "repo": "NCI-Agency/anet",
+  "state": "no_finding"
+ },
+ "991f04d6c63c": {
+  "findings": [],
+  "reason": "",
+  "repo": "beliq-eu/beliq-sevdesk",
+  "state": "no_finding"
+ },
+ "9972760eb7e9": {
+  "findings": [],
+  "reason": "",
+  "repo": "REVREBEL/Metrics-Core-Dep",
+  "state": "no_finding"
+ },
+ "9a5d8f2a1d26": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "detective-typescript@14.0.0 peer-requires typescript ^5.4.4; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:detective-typescript@14.0.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "detective-typescript"
+   },
+   {
+    "detail": "typescript-eslint@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Notifycal/backend",
+  "state": "breaks"
+ },
+ "9c4b4bf415c4": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "CodeForBreakfast/commy",
+  "state": "cannot_determine"
+ },
+ "9c775fe20e2f": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "aperturerobotics/protobuf-es-lite",
+  "state": "cannot_determine"
+ },
+ "9f02a8953d60": {
+  "findings": [
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Seenivers/App",
+  "state": "breaks"
+ },
+ "9f2caae1fcf7": {
+  "findings": [],
+  "reason": "",
+  "repo": "X-oss-byte/sanity-visual-editing-demo",
+  "state": "no_finding"
+ },
+ "a234737fabb5": {
+  "findings": [],
+  "reason": "",
+  "repo": "PinguApps/Aspire.Hosting.Upstash.Redis",
+  "state": "no_finding"
+ },
+ "a4129e0c3905": {
+  "findings": [],
+  "reason": "",
+  "repo": "Nanopublication/nanopub-elements",
+  "state": "no_finding"
+ },
+ "a479bc13dc71": {
+  "findings": [],
+  "reason": "",
+  "repo": "Asia-Loop-GmbH/epson-epos",
+  "state": "no_finding"
+ },
+ "a483e676199b": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Lucasgeg/CetExtraV2",
+  "state": "cannot_determine"
+ },
+ "a53ae3db947a": {
+  "findings": [],
+  "reason": "",
+  "repo": "HotariTobu/1minX",
+  "state": "no_finding"
+ },
+ "a5db7a12e60c": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "alpic-ai/skybridge",
+  "state": "cannot_determine"
+ },
+ "a5f2d62ff1e6": {
+  "findings": [],
+  "reason": "",
+  "repo": "8f4e/8f4e",
+  "state": "no_finding"
+ },
+ "a6f82ba6796d": {
+  "findings": [],
+  "reason": "",
+  "repo": "MarkIsMyNames/Personal-Website",
+  "state": "no_finding"
+ },
+ "aa969adc0174": {
+  "findings": [],
+  "reason": "",
+  "repo": "MarlonPassos-git/marlon-passos-toolkit",
+  "state": "no_finding"
+ },
+ "aacbdd295fb5": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "ANcpLua/Paperless",
+  "state": "cannot_determine"
+ },
+ "ab479d871bf6": {
+  "findings": [
+   {
+    "detail": "eslint-plugin-typescript-sort-keys@1.5.0 peer-requires typescript ^3 || ^4; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:eslint-plugin-typescript-sort-keys@1.5.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "eslint-plugin-typescript-sort-keys"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Sonia-corporation/yokai",
+  "state": "breaks"
+ },
+ "ac43417acad1": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.27.0 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.27.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.27.0 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.27.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.27.0 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.27.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.27.0 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.27.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.27.0 peer-requires typescript >=4.8.4 <5.9.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.27.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   }
+  ],
+  "reason": "",
+  "repo": "Loonz206/lennypeters",
+  "state": "breaks"
+ },
+ "acaafafa184e": {
+  "findings": [],
+  "reason": "",
+  "repo": "blck-snwmn/content-extraction-playground",
+  "state": "no_finding"
+ },
+ "ad1352a4a51f": {
+  "findings": [],
+  "reason": "",
+  "repo": "FiligranHQ/filigran-ui",
+  "state": "no_finding"
+ },
+ "adecb8378b98": {
+  "findings": [],
+  "reason": "",
+  "repo": "Automaat/drafts-mcp",
+  "state": "no_finding"
+ },
+ "af73c4571346": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "blck-snwmn/chex-garage",
+  "state": "cannot_determine"
+ },
+ "af9bf51393ce": {
+  "findings": [],
+  "reason": "",
+  "repo": "amezin/container-registry-prune-action",
+  "state": "no_finding"
+ },
+ "afb60722f873": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "SpechtLabs/sigil",
+  "state": "cannot_determine"
+ },
+ "afea113633f3": {
+  "findings": [],
+  "reason": "",
+  "repo": "alien-id/sso-sdk-js",
+  "state": "no_finding"
+ },
+ "b00b544efa3d": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Cap-go/capacitor-audiosession",
+  "state": "cannot_determine"
+ },
+ "b20f3823099b": {
+  "findings": [],
+  "reason": "",
+  "repo": "bcgov/nr-csp",
+  "state": "no_finding"
+ },
+ "b28b17c3c80e": {
+  "findings": [],
+  "reason": "",
+  "repo": "apollographql/apollo-server",
+  "state": "no_finding"
+ },
+ "b64a12445fb5": {
+  "findings": [],
+  "reason": "",
+  "repo": "bahmutov/local-cypress-and-jest-typescript-example",
+  "state": "no_finding"
+ },
+ "b7b220a6827e": {
+  "findings": [],
+  "reason": "",
+  "repo": "blck-snwmn/discordworker",
+  "state": "no_finding"
+ },
+ "b9f14d1cc5bd": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "SlimefunGuguProject/gugu-forks",
+  "state": "cannot_determine"
+ },
+ "bb0e9ef10f23": {
+  "findings": [],
+  "reason": "",
+  "repo": "blck-snwmn/browser-share",
+  "state": "no_finding"
+ },
+ "bb15160ba44b": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "FOTC-org/candidate-workspace",
+  "state": "cannot_determine"
+ },
+ "bc28a114da17": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "SpechtLabs/StaticPages",
+  "state": "cannot_determine"
+ },
+ "bcc7cb63dd10": {
+  "findings": [],
+  "reason": "",
+  "repo": "EpicStep/gdatum",
+  "state": "no_finding"
+ },
+ "bdea59f80066": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "attakei-lab/bulma-themes",
+  "state": "cannot_determine"
+ },
+ "be4f822e92ad": {
+  "findings": [],
+  "reason": "",
+  "repo": "adampoit/patchlane",
+  "state": "no_finding"
+ },
+ "bf12cb103f76": {
+  "findings": [],
+  "reason": "",
+  "repo": "blck-snwmn/hello-typespec",
+  "state": "no_finding"
+ },
+ "bf6f009bbdca": {
+  "findings": [],
+  "reason": "",
+  "repo": "benbalter/situation-clock",
+  "state": "no_finding"
+ },
+ "c00eed8addb1": {
+  "findings": [],
+  "reason": "",
+  "repo": "MH4GF/shared-config",
+  "state": "no_finding"
+ },
+ "c2947a88cd27": {
+  "findings": [
+   {
+    "detail": "1 file(s) import @docusaurus/plugin-content-docs; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:website/sidebars.js",
+     "IMPORTS",
+     "package:@docusaurus/plugin-content-docs",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "@docusaurus/plugin-content-docs"
+   }
+  ],
+  "reason": "",
+  "repo": "algolia/api-clients-automation",
+  "state": "breaks"
+ },
+ "c3231e4ba732": {
+  "findings": [
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "NX1X/OpenCarIL",
+  "state": "breaks"
+ },
+ "c721e43ed28c": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "Elindorath/eslint-plugin",
+  "state": "cannot_determine"
+ },
+ "c7cd25620c22": {
+  "findings": [
+   {
+    "detail": "openapi-typescript@7.13.0 peer-requires typescript ^5.x; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:openapi-typescript@7.13.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "openapi-typescript"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "benbalter/bulk-issue-creator",
+  "state": "breaks"
+ },
+ "c93387929ce0": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Cap-go/capacitor-fast-sql",
+  "state": "cannot_determine"
+ },
+ "ca5a7f3563a0": {
+  "findings": [],
+  "reason": "",
+  "repo": "EnergyConsumptionOptimizer/threshold-service",
+  "state": "no_finding"
+ },
+ "ccf42001a800": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "alunduil/woodland-generators",
+  "state": "cannot_determine"
+ },
+ "cd8df62fff29": {
+  "findings": [],
+  "reason": "",
+  "repo": "SpiralP/github-reusable-workflows-example",
+  "state": "no_finding"
+ },
+ "ce7734b9991a": {
+  "findings": [
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "benbalter/interforge",
+  "state": "breaks"
+ },
+ "cf1cf6dc57a8": {
+  "findings": [],
+  "reason": "",
+  "repo": "EnergyConsumptionOptimizer/Template-for-TypeScript-projects",
+  "state": "no_finding"
+ },
+ "cf63736aeafb": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "blck-snwmn/bg-transparent",
+  "state": "cannot_determine"
+ },
+ "d043356198aa": {
+  "findings": [],
+  "reason": "",
+  "repo": "ampcode/amp-contrib-2",
+  "state": "no_finding"
+ },
+ "d1ea9aa4788e": {
+  "findings": [],
+  "reason": "",
+  "repo": "Japan7/karaberus",
+  "state": "no_finding"
+ },
+ "d23c991f4338": {
+  "findings": [],
+  "reason": "snapshot: Transient",
+  "repo": "EB-Avocat/eb-avocat",
+  "state": "cannot_determine"
+ },
+ "d3cbe0df85d9": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "argon-chat/server",
+  "state": "cannot_determine"
+ },
+ "d43a28e9d56c": {
+  "findings": [],
+  "reason": "",
+  "repo": "JanWelker/fest.wollbi.ch",
+  "state": "no_finding"
+ },
+ "d4b386fc3645": {
+  "findings": [],
+  "reason": "",
+  "repo": "LOSRET/Rustracker",
+  "state": "no_finding"
+ },
+ "d4f4f4e8a54d": {
+  "findings": [],
+  "reason": "",
+  "repo": "Nanopublication/nanopub-website",
+  "state": "no_finding"
+ },
+ "d5bae83ef546": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.57.2 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.57.2",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.57.2 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.57.2",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.57.2 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.57.2",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.57.2 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.57.2",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.57.2 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.57.2",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.57.2 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.57.2",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.57.2 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.57.2",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "apify/mcpc",
+  "state": "breaks"
+ },
+ "d619e661a4b2": {
+  "findings": [],
+  "reason": "",
+  "repo": "AmbuTwente/PCE-Visualizer",
+  "state": "no_finding"
+ },
+ "d639d1253f68": {
+  "findings": [],
+  "reason": "",
+  "repo": "akdombrowski/music-tool",
+  "state": "no_finding"
+ },
+ "d67f2b88ca31": {
+  "findings": [
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Notifycal/docs-internal",
+  "state": "breaks"
+ },
+ "da303f31832a": {
+  "findings": [],
+  "reason": "",
+  "repo": "anolilab/ai-models",
+  "state": "no_finding"
+ },
+ "da4fe5bba5ed": {
+  "findings": [],
+  "reason": "",
+  "repo": "apify/actor-email-signature-generator",
+  "state": "no_finding"
+ },
+ "dab2cc51b13e": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "Commencis/starter-react-vite",
+  "state": "cannot_determine"
+ },
+ "db522a2548d5": {
+  "findings": [],
+  "reason": "typescript does not resolve to a new version at head",
+  "repo": "benbalter/schedule-discussion-posts-action",
+  "state": "cannot_determine"
+ },
+ "dbc6f12c97ad": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "WillBooster/calc-ai-contrib",
+  "state": "cannot_determine"
+ },
+ "dbccff69aadd": {
+  "findings": [],
+  "reason": "",
+  "repo": "amezin/create-commit-action",
+  "state": "no_finding"
+ },
+ "dc1efe754508": {
+  "findings": [],
+  "reason": "",
+  "repo": "OpenAyame/ayame-web-sdk-examples",
+  "state": "no_finding"
+ },
+ "dc6563946447": {
+  "findings": [],
+  "reason": "",
+  "repo": "CMaintz/tech-atlas",
+  "state": "no_finding"
+ },
+ "dc7fd90eee90": {
+  "findings": [],
+  "reason": "",
+  "repo": "LilyCloudRust/LilyCloudWeb",
+  "state": "no_finding"
+ },
+ "dc98a1b81bd5": {
+  "findings": [],
+  "reason": "",
+  "repo": "alexrudd2/saxi",
+  "state": "no_finding"
+ },
+ "de0dde9319a2": {
+  "findings": [],
+  "reason": "",
+  "repo": "EnergyConsumptionOptimizer/map-service",
+  "state": "no_finding"
+ },
+ "dee2544ed65c": {
+  "findings": [],
+  "reason": "",
+  "repo": "DucCuong159/AI-Job-Application-Interview",
+  "state": "no_finding"
+ },
+ "df60d03a5c8f": {
+  "findings": [],
+  "reason": "",
+  "repo": "IPS-Hosting/node-typescript-starter",
+  "state": "no_finding"
+ },
+ "dfa36514b350": {
+  "findings": [],
+  "reason": "snapshot: Refused",
+  "repo": "EternalCodeTeam/website",
+  "state": "cannot_determine"
+ },
+ "dfdf71c0ffe0": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "detective-typescript@14.0.0 peer-requires typescript ^5.4.4; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:detective-typescript@14.0.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "detective-typescript"
+   },
+   {
+    "detail": "typescript-eslint@8.57.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.3",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.57.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   },
+   {
+    "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+    "klass": "LOCKFILE",
+    "path": [
+     "file:package.json",
+     "CHANGED",
+     "package:typescript",
+     "lockfile unchanged",
+     "install frozen"
+    ],
+    "rule": "R6",
+    "subject": "typescript"
+   }
+  ],
+  "reason": "",
+  "repo": "Notifycal/frontend",
+  "state": "breaks"
+ },
+ "e0d91d1d6df1": {
+  "findings": [],
+  "reason": "",
+  "repo": "P4suta/OComment",
+  "state": "no_finding"
+ },
+ "e37a665a5224": {
+  "findings": [],
+  "reason": "",
+  "repo": "Fkinds/python_template",
+  "state": "no_finding"
+ },
+ "e3ae1cafa8a9": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "WillBooster/gen-pr",
+  "state": "cannot_determine"
+ },
+ "e5a63e66cc91": {
+  "findings": [],
+  "reason": "",
+  "repo": "Atypical-Consulting/Koine",
+  "state": "no_finding"
+ },
+ "e5d34d900ed4": {
+  "findings": [],
+  "reason": "",
+  "repo": "BreizhHardware/justif",
+  "state": "no_finding"
+ },
+ "e6adc8669e5c": {
+  "findings": [],
+  "reason": "",
+  "repo": "Smana/cloud-native-ref",
+  "state": "no_finding"
+ },
+ "e728161d199a": {
+  "findings": [],
+  "reason": "",
+  "repo": "bearyjd/meute-fleet-plugin",
+  "state": "no_finding"
+ },
+ "ea2b398f1007": {
+  "findings": [],
+  "reason": "",
+  "repo": "KenCir/GitHubAssistantBot",
+  "state": "no_finding"
+ },
+ "eacea4515ca7": {
+  "findings": [],
+  "reason": "snapshot: Refused",
+  "repo": "AlexandreMonchein/Webtrine",
+  "state": "cannot_determine"
+ },
+ "ecc4744706d6": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "TanNhatCMS/dvhc-rag",
+  "state": "cannot_determine"
+ },
+ "ed3c57b1d3ef": {
+  "findings": [],
+  "reason": "",
+  "repo": "1natsu172/Outside-YouTube-Player-Bar",
+  "state": "no_finding"
+ },
+ "ed482a64ff88": {
+  "findings": [],
+  "reason": "",
+  "repo": "FlandreXXX/anki-toolkit",
+  "state": "no_finding"
+ },
+ "ed489937addd": {
+  "findings": [],
+  "reason": "",
+  "repo": "ECLTeam/EuoraCraft-Launcher.Docs",
+  "state": "no_finding"
+ },
+ "ee300e1b443a": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "blck-snwmn/hello-gen-ai",
+  "state": "cannot_determine"
+ },
+ "ee5b5f60b9bb": {
+  "findings": [],
+  "reason": "",
+  "repo": "BacLuc/opencode-completion-check-command",
+  "state": "no_finding"
+ },
+ "f1e6733c3e5c": {
+  "findings": [],
+  "reason": "",
+  "repo": "Jujulego/raphael",
+  "state": "no_finding"
+ },
+ "f2441aaa5d75": {
+  "findings": [],
+  "reason": "",
+  "repo": "bdew/nothing",
+  "state": "no_finding"
+ },
+ "f25a30a955ad": {
+  "findings": [],
+  "reason": "",
+  "repo": "blck-snwmn/book-launch-notifier",
+  "state": "no_finding"
+ },
+ "f33b5dc6503a": {
+  "findings": [],
+  "reason": "",
+  "repo": "EnergyConsumptionOptimizer/smart-furniture-hookup-service",
+  "state": "no_finding"
+ },
+ "f41785841e22": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "Cap-go/CLI",
+  "state": "cannot_determine"
+ },
+ "f517b1141027": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "JaykeOps/TypeHass",
+  "state": "cannot_determine"
+ },
+ "f53ebf5aa473": {
+  "findings": [],
+  "reason": "",
+  "repo": "andrea-acampora/nestjs-ddd-devops",
+  "state": "no_finding"
+ },
+ "f667e9e79083": {
+  "findings": [
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.46.0 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.46.0",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "JeffResc/raycast-extension-uds-registry",
+  "state": "breaks"
+ },
+ "f70bc61ca252": {
+  "findings": [],
+  "reason": "",
+  "repo": "400f/action-assign-pr-author",
+  "state": "no_finding"
+ },
+ "f86656e377bd": {
+  "findings": [],
+  "reason": "",
+  "repo": "blck-snwmn/example-vite-react-spa-wk",
+  "state": "no_finding"
+ },
+ "f936642ec568": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "MarioMH8/terminal.mariomh.com",
+  "state": "cannot_determine"
+ },
+ "fc103b592772": {
+  "findings": [
+   {
+    "detail": "1 file(s) import sharp; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:tests/e2e/generate-grid-screenshots.spec.ts",
+     "IMPORTS",
+     "package:sharp",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "sharp"
+   },
+   {
+    "detail": "2 file(s) import typedoc; undeclared and no longer resolved",
+    "klass": "MISSING_MODULE",
+    "path": [
+     "file:scripts/typedoc-plugin-fix-mermaid-entities.mjs",
+     "IMPORTS",
+     "package:typedoc",
+     "RESOLVES_TO(base) retired at head"
+    ],
+    "rule": "R1",
+    "subject": "typedoc"
+   },
+   {
+    "detail": "@typescript-eslint/eslint-plugin@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/eslint-plugin@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/eslint-plugin"
+   },
+   {
+    "detail": "@typescript-eslint/parser@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/parser@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/parser"
+   },
+   {
+    "detail": "@typescript-eslint/project-service@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/project-service@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/project-service"
+   },
+   {
+    "detail": "@typescript-eslint/tsconfig-utils@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/tsconfig-utils@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/tsconfig-utils"
+   },
+   {
+    "detail": "@typescript-eslint/type-utils@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/type-utils@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/type-utils"
+   },
+   {
+    "detail": "@typescript-eslint/typescript-estree@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/typescript-estree@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/typescript-estree"
+   },
+   {
+    "detail": "@typescript-eslint/utils@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:@typescript-eslint/utils@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "@typescript-eslint/utils"
+   },
+   {
+    "detail": "typescript-eslint@8.56.1 peer-requires typescript >=4.8.4 <6.0.0; PR resolves typescript@6.0.2",
+    "klass": "PEER",
+    "path": [
+     "packageversion:typescript-eslint@8.56.1",
+     "PEER_REQUIRES",
+     "package:typescript"
+    ],
+    "rule": "R3",
+    "subject": "typescript-eslint"
+   }
+  ],
+  "reason": "",
+  "repo": "Ditto190/mcapp-ai-starter",
+  "state": "breaks"
+ },
+ "fc17ef99c81a": {
+  "findings": [],
+  "reason": "",
+  "repo": "apify/camoufox-js",
+  "state": "no_finding"
+ },
+ "ffe330fd4196": {
+  "findings": [],
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "GoogleCloudPlatform/pgadapter",
+  "state": "cannot_determine"
+ }
+}

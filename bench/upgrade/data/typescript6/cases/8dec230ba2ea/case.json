@@ -1,0 +1,300 @@
+{
+ "id": "8dec230ba2ea",
+ "repo": "Euro-Office/DocumentServer",
+ "number": 193,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-16T13:15:16Z",
+ "head_sha": "fbe17aa536c1502b9027c064706eee8d3fa26e51",
+ "base_sha": "e3b89b30a6a0d0ce2a08401759b599b6b36f9c36",
+ "files": [
+  "e2e/package-lock.json",
+  "e2e/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81993075456,
+   "name": "delete-pr-image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81686970413,
+   "name": "manifest",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81686968474,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81667247577,
+   "name": "build (arm64, nextcloud-office, nextcloud-office-documentserver, nextcloud-office-cluster-docs, n...",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81667247568,
+   "name": "build (arm64, euro-office, documentserver, cluster-docs, cluster-example, cluster-utils)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81667247558,
+   "name": "build (amd64, euro-office, documentserver, cluster-docs, cluster-example, cluster-utils)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81667247494,
+   "name": "build (amd64, nextcloud-office, nextcloud-office-documentserver, nextcloud-office-cluster-docs, n...",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81666793554,
+   "name": "clone",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81666778372,
+   "name": "DCO",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dco"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81870274706,
+   "name": "build (ONLYOFFICE/onlyoffice-nextcloud)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274520,
+   "name": "build (ONLYOFFICE/DesktopEditors)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274278,
+   "name": "build (ONLYOFFICE/sdkjs)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274251,
+   "name": "build (ONLYOFFICE/server)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274210,
+   "name": "build (ONLYOFFICE/document-templates)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274156,
+   "name": "build (ONLYOFFICE/document-server-integration)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274128,
+   "name": "build (ONLYOFFICE/desktop-sdk)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274060,
+   "name": "build (ONLYOFFICE-data/build_tools_data)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870274022,
+   "name": "build (ONLYOFFICE/onlyoffice.github.io)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273979,
+   "name": "build (ONLYOFFICE/document-server-package)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273975,
+   "name": "build (ONLYOFFICE/sdkjs-forms)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273950,
+   "name": "build (ONLYOFFICE/document-formats)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273943,
+   "name": "build (ONLYOFFICE/web-apps)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273912,
+   "name": "build (ONLYOFFICE/build_tools)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273877,
+   "name": "build (ONLYOFFICE/desktop-apps)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273876,
+   "name": "build (ONLYOFFICE/core-fonts)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273847,
+   "name": "build (ONLYOFFICE/Docker-DocumentServer)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273841,
+   "name": "build (ONLYOFFICE/core)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81870273825,
+   "name": "build (ONLYOFFICE/dictionaries)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81681864298,
+   "name": "build (ONLYOFFICE/server)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81681864205,
+   "name": "build (ONLYOFFICE/core-fonts)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81681863881,
+   "name": "build (ONLYOFFICE/core)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81681863822,
+   "name": "build (ONLYOFFICE/web-apps)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81681863685,
+   "name": "build (ONLYOFFICE/sdkjs)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81666269016,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81666268287,
+   "name": "manifest",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81664973854,
+   "name": "build (arm64, nextcloud-office, nextcloud-office-documentserver, nextcloud-office-cluster-docs, n...",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81664973617,
+   "name": "build (amd64, nextcloud-office, nextcloud-office-documentserver, nextcloud-office-cluster-docs, n...",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81664973608,
+   "name": "build (amd64, euro-office, documentserver, cluster-docs, cluster-example, cluster-utils)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81664973604,
+   "name": "build (arm64, euro-office, documentserver, cluster-docs, cluster-example, cluster-utils)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81664632731,
+   "name": "clone",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

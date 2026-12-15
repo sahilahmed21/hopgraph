@@ -1,0 +1,53 @@
+{
+ "id": "d67f2b88ca31",
+ "repo": "Notifycal/docs-internal",
+ "number": 385,
+ "title": "fix(deps): Update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-10T13:18:56Z",
+ "head_sha": "ef916c2300ccdc4c65b68f3e5dd7e1ce7ac28646",
+ "base_sha": "7fbd67c288a7aac962bab6546e4f3efe5ea86c20",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 66513222715,
+   "name": "info",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66513102857,
+   "name": "cd",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66512942649,
+   "name": "plan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66512942626,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66512921341,
+   "name": "changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

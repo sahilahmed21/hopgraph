@@ -1,0 +1,18 @@
+{
+ "id": "241db73ea6cd",
+ "repo": "SoF-MC/api",
+ "number": 18,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T09:35:12Z",
+ "head_sha": "550dec7f184f5fad476fe7065aa6a65d71e0c68f",
+ "base_sha": "3d464e2e17eac62453ac9a7a803628f174da6fa5",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

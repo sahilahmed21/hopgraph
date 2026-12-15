@@ -1,0 +1,25 @@
+{
+ "id": "573272ab4a9d",
+ "repo": "ANcpLua/portfolio",
+ "number": 16,
+ "title": "deps: Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-25T15:31:57Z",
+ "head_sha": "a59cca44f4018d606693c6d1b3ca418a185f6e16",
+ "base_sha": "a98c756136e4fc973f7f63015d2fa63e035b2136",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 84308257770,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "MISSING_MODULE", "why": "The PR bumps eslint to 10.17.0, but the repo imports @eslint/js in eslint.config.mjs and that package is not declared in any manifest. With CI using frozen install and a changed npm lockfile, the most likely failure is install/lint startup failing because the config\u2019s module is missing from dependencies."}

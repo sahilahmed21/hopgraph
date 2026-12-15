@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped from 8.57.1 to 10.14.0, and ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24. The repository facts show no Node pin/engine override, so CI will fail if it runs on an older Node version. No peer-dep conflict is shown: the listed plugins/parsers all accept eslint 10 or >=8."}

@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already targets Node 24 (engines >=24, node pin 24), which satisfies ESLint v10's supported Node range. No legacy eslintrc/flag usage, missing imports, or lockfile issues are shown in the provided facts. Nothing here indicates CI will fail from the eslint upgrade."}

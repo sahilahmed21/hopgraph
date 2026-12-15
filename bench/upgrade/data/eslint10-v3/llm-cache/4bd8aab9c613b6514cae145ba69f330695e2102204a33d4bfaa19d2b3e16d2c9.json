@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins eslint ^10.17.0, and ESLint v10 drops support for Node.js <20.19.0, v21, and v23. The repository facts provide no Node/engine pin, so if CI runs on an older default Node version the install/lint step can fail. No lockfile or missing-module issue is indicated."}

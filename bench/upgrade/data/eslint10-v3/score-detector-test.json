@@ -1,0 +1,549 @@
+{
+ "n": 188,
+ "red": 98,
+ "green": 90,
+ "recall": [
+  62,
+  98,
+  0.633,
+  [
+   0.534,
+   0.721
+  ]
+ ],
+ "false_positive_rate": [
+  37,
+  90,
+  0.411,
+  [
+   0.315,
+   0.514
+  ]
+ ],
+ "precision": [
+  62,
+  99,
+  0.626
+ ],
+ "abstained": 19,
+ "per_class_recall": {
+  "CONFIG": [
+   0,
+   8
+  ],
+  "ENGINE": [
+   9,
+   12
+  ],
+  "LOCKFILE": [
+   0,
+   11
+  ],
+  "MISSING_MODULE": [
+   7,
+   9
+  ],
+  "PEER": [
+   30,
+   37
+  ],
+  "PLUGIN_API": [
+   0,
+   14
+  ],
+  "RULE_VIOLATION": [
+   0,
+   1
+  ],
+  "UNKNOWN": [
+   0,
+   6
+  ]
+ },
+ "missed": [
+  {
+   "repo": "RichDom2185/glam-mailer",
+   "klass": "LOCKFILE",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "IgorKowalczyk/is-browser",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "mariosknl/portfolio_new",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "IgorKowalczyk/majo.exe",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "celo-org/mondeto",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "faergeek/violette",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "pubkey/async-test-util",
+   "klass": "CONFIG",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "repobuddy/eslint-plugin-harmony",
+   "klass": "UNKNOWN",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "LumenWipe/lumenwipe",
+   "klass": "LOCKFILE",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "GW2Treasures/gw2.me",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "proeco/proeco-ogp",
+   "klass": "PEER",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "nethesis/nethvoice-cti",
+   "klass": "PEER",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "SlashNephy/arm-supplementary",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "curiousgeorgios/linear-gratis",
+   "klass": "PLUGIN_API",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "pubkey/array-push-at-sort-position",
+   "klass": "CONFIG",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "croutonn/graphql-codegen-plugin-typescript-swr",
+   "klass": "PEER",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "km-tr/pr.kumata.ro",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "OpenBookings/OpenBookings",
+   "klass": "UNKNOWN",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "catppuccin/jupyterlab",
+   "klass": "CONFIG",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "KenCir/vrc-profile",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "Platypuschan/ns8-organizr-reworked",
+   "klass": "CONFIG",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "mastodon/mastodon",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "polydoc-tech/polydoc-mcp",
+   "klass": "PEER",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "TryGhost/NQL",
+   "klass": "CONFIG",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "Dehoist/Open-Source",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "TryGhost/eslint-plugin-ghost",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "seongilp/clickpower",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "peter50216/vue-template",
+   "klass": "MISSING_MODULE",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "pmcelhaney/element-test-harness",
+   "klass": "PEER",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "Commencis/starter-nextjs",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "jdwillmsen/countdown-app",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "Turbo87/semver-cargo",
+   "klass": "PEER",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "sapphiredev/framework",
+   "klass": "CONFIG",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "Recodive/Recodive",
+   "klass": "PLUGIN_API",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "Crafter-Y/dhbw-app-wrapper",
+   "klass": "PLUGIN_API",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "jo3-l/obscenity",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  }
+ ],
+ "false_alarms": [
+  {
+   "repo": "Generation-D/application-platform",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "bagussatoto/GusBio",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "seongilp/kr-events-now",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "isBatak/ikona",
+   "rules": [
+    "R2"
+   ]
+  },
+  {
+   "repo": "AnasHafsi/MSBH",
+   "rules": [
+    "R2",
+    "R6"
+   ]
+  },
+  {
+   "repo": "Malek-Zaag/CloudiVops",
+   "rules": [
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "seongilp/kr-finance-now",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "Elieez/Portfolio",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "BonnierNews/logger",
+   "rules": [
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "ShaddyDC/tinytools",
+   "rules": [
+    "R2",
+    "R3"
+   ]
+  },
+  {
+   "repo": "platformatic/memcached",
+   "rules": [
+    "R2"
+   ]
+  },
+  {
+   "repo": "TaurusSoft/n8n-billomat",
+   "rules": [
+    "R3"
+   ]
+  },
+  {
+   "repo": "CodeforLeipzig/weihnachtsmarktkarte",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "RasimAghayev/nestjs-task-management",
+   "rules": [
+    "R3",
+    "R3",
+    "R6"
+   ]
+  },
+  {
+   "repo": "datacrew-space/app-baseline",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "lousy-agents/coach",
+   "rules": [
+    "R6"
+   ]
+  },
+  {
+   "repo": "p4443/green-beat-navi",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "getsequence/n8n-nodes-getsequence",
+   "rules": [
+    "R2",
+    "R3"
+   ]
+  },
+  {
+   "repo": "FaserF/Solumati",
+   "rules": [
+    "R3",
+    "R6"
+   ]
+  },
+  {
+   "repo": "jest-community/eslint-plugin-jest",
+   "rules": [
+    "R2"
+   ]
+  },
+  {
+   "repo": "DavidOsipov/Vision-ui",
+   "rules": [
+    "R2",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R6"
+   ]
+  },
+  {
+   "repo": "Ronus922/almogbilling",
+   "rules": [
+    "R2",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "r3mcos3/klat",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "gianpaj/walnut.tv",
+   "rules": [
+    "R1"
+   ]
+  },
+  {
+   "repo": "bradwindy/dev-blog",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "mairie360/Mairie360_Web_Service",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "ashcoft/psa-tool",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "cchurctrip/verity-mcp",
+   "rules": [
+    "R2"
+   ]
+  },
+  {
+   "repo": "pinefile/pinex",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "blimmbamm/nextjs-sanity-template",
+   "rules": [
+    "R2",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "clemlatz/microstory",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "seongilp/kr-airport-now",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "piro0919/parari",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "MillCloud/wechat-token-server",
+   "rules": [
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "TresSims/cardboard-companion",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "pesto-students/safar-saathi-fe-n13-delta-2",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "aiti-ai/aiti-demos",
+   "rules": [
+    "R6"
+   ]
+  }
+ ]
+}

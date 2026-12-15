@@ -1,0 +1,41 @@
+{
+ "id": "ac43417acad1",
+ "repo": "Loonz206/lennypeters",
+ "number": 80,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-08-07T02:54:52Z",
+ "head_sha": "d471bf9a3003e29f67e9af6a439f9bda4dad713b",
+ "base_sha": "ee868280f6d2d5ef4309ff32d3fe1c70ae81b819",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 92763763681,
+   "name": "copilot-pull-request-reviewer",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92762677686,
+   "name": "lint-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 92762490489,
+   "name": "lint-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

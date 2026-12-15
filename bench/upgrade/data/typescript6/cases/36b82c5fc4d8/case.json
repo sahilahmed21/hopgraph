@@ -1,0 +1,92 @@
+{
+ "id": "36b82c5fc4d8",
+ "repo": "HarperFast/vite",
+ "number": 15,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-17T18:00:54Z",
+ "head_sha": "c303812cf64a06fa7848d1ead2c72cf380cfc3e9",
+ "base_sha": "f1d473e7478110d3afe913bd9f77d404f963d479",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "test-fixture/package-lock.json",
+  "test-fixture/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 83277988521,
+   "name": "commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277984306,
+   "name": "commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277983940,
+   "name": "Verify (Node 26, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277983833,
+   "name": "Integration (Node 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277983773,
+   "name": "Integration (Node 24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277983728,
+   "name": "Verify (Node 22, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277983680,
+   "name": "Integration (Node 26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277983663,
+   "name": "Verify (Node 24, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83277494196,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83277455754,
+   "name": "commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js <20.19, but the repo is pinned to Node 16. CI with frozen install will likely fail when running/installing eslint 10.16.0 under that engine. No lockfile change is needed to see this compatibility break."}

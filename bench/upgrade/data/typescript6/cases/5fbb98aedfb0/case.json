@@ -1,0 +1,26 @@
+{
+ "id": "5fbb98aedfb0",
+ "repo": "Justineo/vibe-hand-off",
+ "number": 18,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-12T09:15:44Z",
+ "head_sha": "66f89e08f3b88d66049a68e243470eb1fb3efc7b",
+ "base_sha": "f2674c9d83305db5f3a741e01541cd223fdc7ff9",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 133933170728,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

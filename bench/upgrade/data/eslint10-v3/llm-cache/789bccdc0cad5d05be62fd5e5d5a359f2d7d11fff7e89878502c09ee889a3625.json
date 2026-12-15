@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node.js ^20.19.0, ^22.13.0, or >=24. The repo facts show no Node engine/pin in package.json, .npmrc, or CI, so CI can fail if the runner is still on an unsupported Node version. No peer or lockfile conflict is indicated by the provided facts."}

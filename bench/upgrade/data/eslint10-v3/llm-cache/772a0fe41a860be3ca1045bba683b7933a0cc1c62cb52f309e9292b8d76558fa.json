@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node to 21, but ESLint v10.13.0 only supports Node ^20.19.0, ^22.13.0, or >=24. The migration notes say Node 21 is no longer supported, so CI is likely to fail before or during install/test under the pinned runtime."}

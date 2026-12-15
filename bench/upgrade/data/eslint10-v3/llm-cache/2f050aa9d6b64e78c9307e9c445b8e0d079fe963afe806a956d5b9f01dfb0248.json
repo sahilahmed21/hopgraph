@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades eslint to v10, but the registered peer range for @typescript-eslint/* 7.18.0 is eslint ^8.56.0, which excludes v10. That makes the install/CI dependency resolution likely fail under frozen lockfile, even though other plugins like eslint-plugin-vue and eslint-config-prettier accept v10."}

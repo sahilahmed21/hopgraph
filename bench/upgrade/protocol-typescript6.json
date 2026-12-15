@@ -1,0 +1,23 @@
+{
+ "name": "upgrade-impact-typescript-6-transfer",
+ "frozen_before_scoring": true,
+ "question": "Does the frozen eslint-10 detector transfer, unchanged, to a different package: Renovate 'Update dependency typescript to v6' PRs?",
+ "pair_choice": "Chosen before looking at any typescript outcome: the first entry of an a-priori list (typescript 6, vite 8) with enough Renovate PRs; vite 8 was dropped for time, not for results.",
+ "changes_to_detector_or_labeler": "none; every case is scored as test. No dev split, no tuning.",
+ "arms": [
+  "detector",
+  "flag_major"
+ ],
+ "llm_arms": "not run (no spend; no migration notes prepared)",
+ "gold": "same labeler (label.py) as the eslint run",
+ "decision_rules": [
+  "T1 detector false-positive rate is below flag_major's with the paired interval excluding 0.",
+  "Recall is reported with its interval and is not claimed if red cases are few."
+ ],
+ "hashes": {
+  "detector_sha256": "3fc58cf811ccd7a53f54996336a0931fdf46ca6b9dd1dcdb298eb5de4bd512ae",
+  "labeler_sha256": "f45521e9e41e98b5dce32c222fb6959d86e553731f1e7bcf74235e33d9da0dbb",
+  "migration_notes_sha256": "a2cfe1adf08acaedb93a7d445cf2c902a8dff5d8c8b0ab97d26866518e13a40b",
+  "baselines_sha256": "78010157bdbd7ea14913eed5f476eb75fc7593925461d0c6285526acf8e51de8"
+ }
+}

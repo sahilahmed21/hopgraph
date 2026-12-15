@@ -92,6 +92,42 @@ def build_app(hydra_ready: Callable[[], Awaitable[bool]] | None = None):
                 log.warning("upgrade_trace_unavailable error_type=%s", type(error).__name__)
         return JSONResponse({"detail": "Live graph trace unavailable."}, status_code=503, headers=headers)
 
+    analyze_rate = RateLimit(int(os.environ.get("UPGRADE_RATE_PER_MIN", "3")))
+    analyze_gate = asyncio.Semaphore(1)  # one analysis at a time: a repo tarball is held in memory and the host has 512 MiB
+    upgrade_http = None
+
+    @app.post("/api/upgrade/analyze")
+    async def upgrade_analyze(request: Request):
+        nonlocal upgrade_http
+        from .upgrade import analyze as ua
+        from .upgrade.http import Http
+        headers = {"Cache-Control": "no-store"}
+        if not analyze_rate.allow(request.client.host if request.client else "?"):
+            return JSONResponse({"detail": "Too many checks; wait a minute."}, status_code=429, headers=headers)
+        try:
+            url = str((await request.json()).get("url", ""))[:300]
+            ua.parse(url)
+        except ua.Rejected as e:
+            return JSONResponse({"detail": str(e)}, status_code=400, headers=headers)
+        except Exception:  # noqa: BLE001 - malformed body
+            return JSONResponse({"detail": "Send JSON like {\"url\": \"https://github.com/owner/repo/pull/1\"}."}, status_code=400, headers=headers)
+        if analyze_gate.locked():
+            return JSONResponse({"detail": "Another check is running; try again in a few seconds."}, status_code=503, headers=headers)
+        await analyze_gate.acquire()
+        upgrade_http = upgrade_http or Http(None)  # no disk cache on the host; token from GITHUB_TOKEN if the operator set one
+        job = asyncio.ensure_future(asyncio.to_thread(ua.analyze, url, upgrade_http))
+        job.add_done_callback(lambda _: analyze_gate.release())  # a timed-out thread keeps running, so the gate opens only when it ends
+        try:
+            result = await asyncio.wait_for(asyncio.shield(job), timeout=90)
+        except ua.Rejected as e:
+            return JSONResponse({"detail": str(e)}, status_code=422, headers=headers)
+        except asyncio.TimeoutError:
+            return JSONResponse({"detail": "The check took too long (over 90 s)."}, status_code=504, headers=headers)
+        except Exception as error:  # noqa: BLE001
+            log.warning("upgrade_analyze_failed error_type=%s", type(error).__name__)
+            return JSONResponse({"detail": "The check failed."}, status_code=500, headers=headers)
+        return JSONResponse(result, headers=headers)
+
     @app.middleware("http")
     async def client_ip_from_proxy(request, call_next):
         # The proxy appends the address it saw to the right of X-Forwarded-For; anything to the left is client-supplied.

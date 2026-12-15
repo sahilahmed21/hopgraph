@@ -1,0 +1,48 @@
+{
+ "id": "e5a63e66cc91",
+ "repo": "Atypical-Consulting/Koine",
+ "number": 10,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-16T17:36:37Z",
+ "head_sha": "79b701f02c160c5794a4a987ae0cd3bdd419fd7c",
+ "base_sha": "0a9e1109602d6a88575ef5f030aeaee2e1d46b2c",
+ "files": [
+  "tooling/koine-textmate/package-lock.json",
+  "tooling/koine-textmate/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81724464464,
+   "name": "build-and-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81706007858,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81705908700,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81705907661,
+   "name": "build-and-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

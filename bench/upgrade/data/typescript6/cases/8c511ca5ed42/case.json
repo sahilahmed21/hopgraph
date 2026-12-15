@@ -1,0 +1,67 @@
+{
+ "id": "8c511ca5ed42",
+ "repo": "Sonia-corporation/achievements",
+ "number": 294,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T18:14:56Z",
+ "head_sha": "6e89ca5657b5fa8e0c047ec67f38c35dc00120b0",
+ "base_sha": "38a7c8fcde471778cae9e96c2dbb5ec4db05ef46",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150894842750,
+   "name": "dpulls",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "dpulls"
+  },
+  {
+   "id": 71991443409,
+   "name": "CodeFactor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codefactor-io"
+  },
+  {
+   "id": 71991443133,
+   "name": "Build (14.7.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 71991443130,
+   "name": "Lint (14.7.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 71991443121,
+   "name": "Labeler",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 71991443108,
+   "name": "Greetings",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 71991442276,
+   "name": "WIP",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "wip"
+  }
+ ],
+ "base_checks": []
+}

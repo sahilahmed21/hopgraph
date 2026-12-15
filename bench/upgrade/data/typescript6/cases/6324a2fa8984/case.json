@@ -1,0 +1,26 @@
+{
+ "id": "6324a2fa8984",
+ "repo": "algolia/eslint-config-algolia",
+ "number": 458,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-28T18:28:42Z",
+ "head_sha": "55f447710278812d47a0d8376be606f4e330d287",
+ "base_sha": "b44d0cccaca81c1af2eebda8c9f5c5acb0d4359c",
+ "files": [
+  "packages/eslint-config-algolia/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 95129860938,
+   "name": "Codacy Static Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codacy-production"
+  }
+ ],
+ "base_checks": []
+}

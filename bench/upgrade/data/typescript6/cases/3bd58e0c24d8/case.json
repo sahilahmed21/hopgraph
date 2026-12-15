@@ -1,0 +1,48 @@
+{
+ "id": "3bd58e0c24d8",
+ "repo": "FRSOURCE/base64",
+ "number": 243,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-04-06T02:03:14Z",
+ "head_sha": "e66eeb1442b4c78dfed2c7b779d3d24921631aee",
+ "base_sha": "3446caad79321a0ec734e78b7d10f418412ed3f5",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 83618159244,
+   "name": "build and release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83618089357,
+   "name": "Check linting",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83618089325,
+   "name": "Run tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83618038947,
+   "name": "CI cache",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

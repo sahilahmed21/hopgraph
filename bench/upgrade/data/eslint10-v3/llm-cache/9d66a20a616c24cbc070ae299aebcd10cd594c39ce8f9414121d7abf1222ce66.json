@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo is pinned to Node 22, but its declared engine range is >=22.11 and npm engine-strict is enabled. ESLint v10 only supports Node 22.13+ (or 20.19+/24+), so CI on Node 22.0\u201322.10 would fail during install/runtime due to an unsupported engine."}

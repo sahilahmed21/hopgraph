@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped to 10.17.0, which requires Node ^20.19.0 || ^22.13.0 || >=24, but the repo pins Node 20.9.0. CI is likely to fail on install/runtime due to unsupported Node version. The lockfile changed too, but the clearest break is the engine mismatch."}

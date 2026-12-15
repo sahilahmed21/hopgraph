@@ -1,0 +1,18 @@
+{
+ "id": "c93387929ce0",
+ "repo": "Cap-go/capacitor-fast-sql",
+ "number": 79,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-12T02:55:45Z",
+ "head_sha": "aeb5f0728bf5235f356876cf5c66000323a3f1b7",
+ "base_sha": "68f7c136bb19e4c5baee6fe53d57d90c9c3fa4d0",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

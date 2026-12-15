@@ -1,0 +1,58 @@
+{
+ "id": "880dabed1399",
+ "repo": "blck-snwmn/frontend-lab",
+ "number": 68,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-13T12:59:53Z",
+ "head_sha": "6f20b4313331f9a5834c78094b64f02f80e6d54c",
+ "base_sha": "a4ad140701230922819983281bc53060179ac4df",
+ "files": [
+  "apps/bun-markdown/package.json",
+  "apps/haptics/package.json",
+  "apps/react-bits/package.json",
+  "apps/ripple/package.json",
+  "apps/shadcn/lyra/package.json",
+  "apps/shadcn/maia/package.json",
+  "apps/shadcn/mira/package.json",
+  "apps/shadcn/nova/package.json",
+  "apps/shadcn/vega/package.json",
+  "apps/tanstack-start/package.json",
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81192711893,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81192711881,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81192482294,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81192482239,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

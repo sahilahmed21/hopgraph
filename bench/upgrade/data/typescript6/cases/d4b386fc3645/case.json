@@ -1,0 +1,18 @@
+{
+ "id": "d4b386fc3645",
+ "repo": "LOSRET/Rustracker",
+ "number": 25,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-30T08:00:30Z",
+ "head_sha": "9452f2de351d72e2e46aa427735e9e13296ff1dd",
+ "base_sha": "2b7329b7bc7fa5bdb8a9fc21fa3a9c0b778c2f6c",
+ "files": [
+  "frontend/package-lock.json",
+  "frontend/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

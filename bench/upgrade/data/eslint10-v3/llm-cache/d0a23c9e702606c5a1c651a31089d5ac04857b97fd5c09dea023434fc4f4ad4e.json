@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node to 22 and declares engines >=22.0.0, which satisfies ESLint v10\u2019s Node requirement. The bump is to eslint ^10.0.0 with no lockfile change and no facts showing use of removed eslintrc/flags, custom rules, RuleTester, or ESLint API internals. Nothing in the provided notes/repo facts indicates CI failure."}

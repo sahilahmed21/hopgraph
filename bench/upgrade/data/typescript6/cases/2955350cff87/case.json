@@ -1,0 +1,62 @@
+{
+ "id": "2955350cff87",
+ "repo": "Keburichi/ExcelBotCs",
+ "number": 25,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-07T15:17:34Z",
+ "head_sha": "ec79a465ee6c0941556530625cb6681286d74ef3",
+ "base_sha": "0d31b5162a650fa4a09531a280523f906d289f08",
+ "files": [
+  "ExcelBotCs/ClientApp/package-lock.json",
+  "ExcelBotCs/ClientApp/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 78333647404,
+   "name": "Release & Push Image",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 78333646571,
+   "name": "Build & Push PR Image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78333294491,
+   "name": "Build & Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 78172249577,
+   "name": "Build & Push PR Image",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 78172248798,
+   "name": "Release & Push Image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78172009964,
+   "name": "Build & Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

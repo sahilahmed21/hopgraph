@@ -1,0 +1,50 @@
+{
+ "id": "dab2cc51b13e",
+ "repo": "Commencis/starter-react-vite",
+ "number": 460,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-30T05:11:02Z",
+ "head_sha": "0ca2165b1597d0c709c21764b26f279ea7feddf5",
+ "base_sha": "d80750ff1bf5830478a471cf9e900bd3a6e476ce",
+ "files": [
+  ".changeset/old-ways-yawn.md",
+  "package.json",
+  "pnpm-lock.yaml",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 126000859647,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126000859559,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126000858936,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 125992415109,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

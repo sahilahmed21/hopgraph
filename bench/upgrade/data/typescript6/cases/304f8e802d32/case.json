@@ -1,0 +1,130 @@
+{
+ "id": "304f8e802d32",
+ "repo": "apify/apify-shared-js",
+ "number": 605,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-23T19:06:16Z",
+ "head_sha": "86e9420f2a8ea68868af7b91c852eee5ce2da4e5",
+ "base_sha": "402de01620ae351dd5770a37c6fdd144aa4c7675",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 69342065742,
+   "name": "Publish to NPM",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342046671,
+   "name": "Publish to NPM",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342025955,
+   "name": "apify-pr-toolkit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342025811,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342025736,
+   "name": "Test (20)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342025707,
+   "name": "Test (22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342025680,
+   "name": "Test (18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342025666,
+   "name": "Test (16)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342025655,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342016983,
+   "name": "Check PR title",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342013050,
+   "name": "Test (18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342013004,
+   "name": "Test (16)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342012989,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342012988,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342012979,
+   "name": "Test (20)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69342012976,
+   "name": "Test (22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

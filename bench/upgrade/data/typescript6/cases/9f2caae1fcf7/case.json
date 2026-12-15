@@ -1,0 +1,18 @@
+{
+ "id": "9f2caae1fcf7",
+ "repo": "X-oss-byte/sanity-visual-editing-demo",
+ "number": 10,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-04T04:03:59Z",
+ "head_sha": "75eb0c989b209b7906692a2917c57514775c1c8d",
+ "base_sha": "d0f04bfe7c8fa262cf7ff36eef4d1f2a4cef2210",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

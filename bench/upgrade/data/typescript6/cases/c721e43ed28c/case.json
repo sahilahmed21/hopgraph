@@ -1,0 +1,26 @@
+{
+ "id": "c721e43ed28c",
+ "repo": "Elindorath/eslint-plugin",
+ "number": 351,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-09-18T10:54:46Z",
+ "head_sha": "7440819ecb11a7a65f704fc725fa4acbc00142f2",
+ "base_sha": "723ae66c3202b91521efd67e5cd6bfe94ad39d22",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 105574172544,
+   "name": "test_update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,160 @@
+{
+ "n": 150,
+ "red": 10,
+ "green": 140,
+ "recall": [
+  1,
+  10,
+  0.1,
+  [
+   0.018,
+   0.404
+  ]
+ ],
+ "false_positive_rate": [
+  6,
+  140,
+  0.043,
+  [
+   0.02,
+   0.09
+  ]
+ ],
+ "precision": [
+  1,
+  7,
+  0.143
+ ],
+ "abstained": 36,
+ "per_class_recall": {
+  "CONFIG": [
+   0,
+   1
+  ],
+  "ENGINE": [
+   0,
+   2
+  ],
+  "LOCKFILE": [
+   0,
+   1
+  ],
+  "PEER": [
+   0,
+   3
+  ],
+  "UNKNOWN": [
+   0,
+   3
+  ]
+ },
+ "missed": [
+  {
+   "repo": "1ARdotNO/Rahoot",
+   "klass": "LOCKFILE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "KeesTucker/dashdot",
+   "klass": "UNKNOWN",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "benbalter/copy-issue-link-bookmarklet",
+   "klass": "CONFIG",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "benbalter/comment-rollup",
+   "klass": "PEER",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "Airfordable/mgdb-migrator",
+   "klass": "UNKNOWN",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "benbalter/schedule-discussion-posts-action",
+   "klass": "PEER",
+   "pred": "cannot_determine"
+  },
+  {
+   "repo": "Smana/cloud-native-ref",
+   "klass": "ENGINE",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "1natsu172/Outside-YouTube-Player-Bar",
+   "klass": "UNKNOWN",
+   "pred": "no_finding"
+  },
+  {
+   "repo": "andrea-acampora/nestjs-ddd-devops",
+   "klass": "ENGINE",
+   "pred": "no_finding"
+  }
+ ],
+ "false_alarms": [
+  {
+   "repo": "Keburichi/ExcelBotCs",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "HarperFast/vite",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "amezin/detect-changes-action",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  },
+  {
+   "repo": "Malmo-Skyttegille-Pistolsektionen/revolve_now",
+   "rules": [
+    "R3"
+   ]
+  },
+  {
+   "repo": "Seenivers/App",
+   "rules": [
+    "R6"
+   ]
+  },
+  {
+   "repo": "Loonz206/lennypeters",
+   "rules": [
+    "R3",
+    "R3",
+    "R3",
+    "R3",
+    "R3"
+   ]
+  }
+ ]
+}

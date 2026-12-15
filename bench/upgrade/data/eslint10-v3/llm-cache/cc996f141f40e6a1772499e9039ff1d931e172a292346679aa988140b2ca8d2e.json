@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint 10.x requires Node ^20.19.0 || ^22.13.0 || >=24, but the repo pins Node 16. That is below the supported engine range, so CI is likely to fail before/while installing or running lint."}

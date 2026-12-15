@@ -1,0 +1,181 @@
+{
+ "id": "7d650a907ccb",
+ "repo": "JayYa/fntv-electron",
+ "number": 147,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-09T06:41:30Z",
+ "head_sha": "634b2196a88631015e0317ec1c9550afe532f7ea",
+ "base_sha": "998b1885ae5df59277801ed13eaa9053af115bd1",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 129029215384,
+   "name": "macos / Smoke test darwin-arm64",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129029215272,
+   "name": "macos / Smoke test darwin-x64",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129028049157,
+   "name": "windows / Smoke test win32-x64",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129027723823,
+   "name": "linux / Smoke test linux-arm64",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129027723821,
+   "name": "linux / Smoke test linux-x64",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129027147327,
+   "name": "macos / build / Build on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129027057134,
+   "name": "windows / build / Build on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129027048085,
+   "name": "linux / build / Build on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129026916778,
+   "name": "macos / select-targets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129026916670,
+   "name": "windows / select-targets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129026916391,
+   "name": "linux / select-targets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129026915917,
+   "name": "Test (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129026915767,
+   "name": "Test (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129026915621,
+   "name": "Test (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129026915432,
+   "name": "Conventional Commits",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 129024626048,
+   "name": "Publish release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 129024625196,
+   "name": "matrix.platform",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 129024624660,
+   "name": "select-matrix",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 129024610063,
+   "name": "windows / Build on windows-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129024609986,
+   "name": "macos / Build on macos-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129024609964,
+   "name": "linux / Build on ubuntu-latest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129024565673,
+   "name": "Find missing caches",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129024565618,
+   "name": "release-please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

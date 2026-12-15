@@ -1,0 +1,56 @@
+{
+ "id": "a234737fabb5",
+ "repo": "PinguApps/Aspire.Hosting.Upstash.Redis",
+ "number": 44,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-09T07:19:34Z",
+ "head_sha": "c0215979a7bf90c8351b43e4e6859090d692139d",
+ "base_sha": "b973f56bf07ce3c5e663365360416f474838b342",
+ "files": [
+  "samples/TypeScriptAppHost/package.json",
+  "tests/Aspire.Hosting.Upstash.Redis/Fixtures/TypeScriptAppHost/package-lock.json",
+  "tests/Aspire.Hosting.Upstash.Redis/Fixtures/TypeScriptAppHost/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 80316952250,
+   "name": "Pull Request Test Results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80316712472,
+   "name": "live-upstash",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 80316686584,
+   "name": "TypeScript AppHost package gate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80316686540,
+   "name": "tests / Run test suite",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 80315155300,
+   "name": "update_release_draft",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 26.15.0, which satisfies ESLint 10.17.0\u2019s engine range (^20.19.0 || ^22.13.0 || >=24). No lockfile change, missing peer dependency, or config/plugin incompatibility is shown in the provided facts, so CI should not fail based on the migration notes."}

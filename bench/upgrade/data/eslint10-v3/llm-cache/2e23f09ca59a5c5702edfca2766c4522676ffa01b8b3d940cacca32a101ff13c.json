@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node to 26, which is supported by ESLint v10, so the upgrade itself is fine on engines. However CI uses frozen install and the lockfile was not changed while eslint was bumped to 10.14.0; with npm this can fail install/CI due to lockfile mismatch because package.json and lockfile are out of sync."}

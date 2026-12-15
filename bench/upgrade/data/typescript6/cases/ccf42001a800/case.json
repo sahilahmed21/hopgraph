@@ -1,0 +1,132 @@
+{
+ "id": "ccf42001a800",
+ "repo": "alunduil/woodland-generators",
+ "number": 343,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-19T07:00:05Z",
+ "head_sha": "78ecba28fb7dbce7e530c277ddcf95f0749d04e8",
+ "base_sha": "effec0f77e4f8e0d089c95f64a0feb4c10b2be20",
+ "files": [
+  "packages/foundry-module/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 82830952249,
+   "name": "codecov/patch",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 82830948904,
+   "name": "codecov/project",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 82830906623,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830793886,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830793866,
+   "name": "hooks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830793752,
+   "name": "Test (core, Node lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830793720,
+   "name": "Performance Benchmarks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830793678,
+   "name": "Test (core, Node lts/-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830793650,
+   "name": "Test (core, Node lts/-2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 82830413140,
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830377190,
+   "name": "Performance Benchmarks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830358220,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830327189,
+   "name": "hooks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830277857,
+   "name": "Test (core, Node lts/-1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830277818,
+   "name": "Test (core, Node lts/-2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82830277772,
+   "name": "Test (core, Node lts/*)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

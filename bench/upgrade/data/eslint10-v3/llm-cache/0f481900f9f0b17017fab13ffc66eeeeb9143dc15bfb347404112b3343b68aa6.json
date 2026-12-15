@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint is being bumped to v10.17.0, whose engines require Node ^20.19.0 || ^22.13.0 || >=24. The repo facts show no Node pin/engines override, so CI can fail if the workflow runner or editor uses an older Node version. The lockfile is unchanged, so this is not a lockfile issue."}

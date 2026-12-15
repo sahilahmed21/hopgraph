@@ -162,6 +162,14 @@ Reading the table:
 - Latency: the MuSiQue eval report's "retr p50" column mixes a live query-embedding call into whichever arm ran first (dense 1,286 ms), so do not compare arms from it. That was fixed afterwards (query embeddings are prepared before timing); the 2Wiki report has comparable numbers.
 - Cost is dominated by the reader context (about 990 tokens per question) and is identical across arms. Ingest cost: $4.71 for 3,302 paragraphs at assumed Azure prices (2.64M input and 1.69M output tokens). Prices in the tables are assumptions (`PROVEIT_PRICES`), not our Azure rates.
 
+## Upgrade-impact benchmark: will this dependency-bump PR fail CI?
+
+A separate, outcome-scored test. For Renovate "update dependency X to vN" PRs, the detector joins repo facts (imports, lockfile, Node pin, install settings) with registry facts (peer and engine ranges) in a case graph and flags what would fail the install or build. The gold label is the real CI result, read from check runs and failed-job logs by code the detector never imports. The protocol and code hashes were fixed before the test split was scored.
+
+On 187 sealed test PRs (ESLint 10): the detector's false-positive rate is 0.42 against 1.00 for "flag every major bump" (difference -0.58, interval -0.69 to -0.48), and its precision is 0.63 against 0.52 (+0.10, interval +0.04 to +0.17). **It does not beat an LLM that reads the migration notes: precision 0.63 against 0.63, intervals overlap zero.** Where it differs is the reason: among the red PRs it flags, its finding names the failure class in the CI log 74% of the time, against 20% to 38% for the LLM arms (exploratory, added after scoring). It catches peer-range, engine and undeclared-import failures, and misses plugin crashes, config changes and lint-rule failures. On a second package (TypeScript 6, frozen detector) it stays quiet (false-positive rate 0.04) but finds 1 of 10 red PRs, so it does not transfer for recall.
+
+The case graph is also written to HydraDB through SelfGraph and read back: 21 cases, 0 mismatches against the dict control, one real finding (SelfGraph lowercases entity ids). Paste a public PR URL into the page's "Check any public PR" box to run the same rules live (dict backend, one check at a time). Full numbers, limits and amendments: [bench/upgrade/RESULTS.md](bench/upgrade/RESULTS.md). Replay offline with `make verify-upgrade`.
+
 ## What is built
 
 - `proveit/gateway`: every model call goes through one gateway with a content-addressed cache, ledger, spend cap, retry with backoff, and replay mode. Replay makes reruns free and deterministic.
@@ -187,6 +195,8 @@ print(r["chain"]["paths"][0])                                      # HydraDB alg
 
 
 ## Reproduce
+
+**Replay the upgrade-impact scores offline:** `make verify-upgrade` (about 6 seconds, no network, no key; recomputes rules, labels and scores from the committed 6.3 MB bundle and fails if any prediction differs).
 
 **Redraw the charts:** `make charts` rebuilds `docs/img/*.svg` from the committed reports (no model call).
 

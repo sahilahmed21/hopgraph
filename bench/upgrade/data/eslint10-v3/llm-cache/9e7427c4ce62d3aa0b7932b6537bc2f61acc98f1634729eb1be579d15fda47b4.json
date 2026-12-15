@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo is already pinned to Node 24.15.0, which satisfies ESLint 10.14.0's engine range (^20.19.0 || ^22.13.0 || >=24), and the listed peer dependencies all allow ESLint 10.x. The lockfile changed, but no repository fact shows a guaranteed CI failure from the upgrade."}

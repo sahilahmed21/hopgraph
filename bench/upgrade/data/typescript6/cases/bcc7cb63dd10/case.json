@@ -1,0 +1,83 @@
+{
+ "id": "bcc7cb63dd10",
+ "repo": "EpicStep/gdatum",
+ "number": 44,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-29T22:42:29Z",
+ "head_sha": "1aabe308a8d2f05274873c24cff61608f7cf8d2e",
+ "base_sha": "dcd0d0fc2614a405fc292ceb23c133de83531204",
+ "files": [
+  "web/package.json",
+  "web/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 141526638653,
+   "name": "codecov/patch",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 141526635492,
+   "name": "codecov/project",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 141526473669,
+   "name": "Go tests and lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141526473356,
+   "name": "Web lint, typecheck and build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 141526358121,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 141526333047,
+   "name": "Run Tests and Linter",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 141526331471,
+   "name": "tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141526153220,
+   "name": "Web lint, typecheck and build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141526153000,
+   "name": "Go tests and lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

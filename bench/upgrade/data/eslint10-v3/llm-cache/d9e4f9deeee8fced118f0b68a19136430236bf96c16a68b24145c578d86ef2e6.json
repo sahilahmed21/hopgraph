@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node to 26, which satisfies ESLint v10\u2019s Node requirement, and there\u2019s no evidence here of unsupported legacy config, removed APIs, or other v10-breaking usage. The lockfile was not changed, and no missing dependency/import issues are shown."}

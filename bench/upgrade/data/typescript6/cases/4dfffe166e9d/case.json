@@ -1,0 +1,104 @@
+{
+ "id": "4dfffe166e9d",
+ "repo": "benbalter/last-run-action",
+ "number": 60,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-09-30T21:21:06Z",
+ "head_sha": "bc21c660cdef62dd6b724c54e1e726fbf97daa2f",
+ "base_sha": "7d80c78d84202e4336cff7b4c34bf62acb42ac59",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 110139118180,
+   "name": "commit-dist",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 110138704765,
+   "name": "rebuild-dist",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110138704330,
+   "name": "Test & Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110138704329,
+   "name": "Build & Dist Freshness",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110138704181,
+   "name": "integration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110138704098,
+   "name": "Lint & Format Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 110134136518,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110133790574,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110133753493,
+   "name": "Build & Dist Freshness",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110133753470,
+   "name": "Test & Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110133753443,
+   "name": "integration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110133753207,
+   "name": "Lint & Format Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

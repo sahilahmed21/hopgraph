@@ -1,0 +1,134 @@
+{
+ "id": "18ef12f87f04",
+ "repo": "OneLiteFeatherNET/launchpad",
+ "number": 422,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-05T10:49:57Z",
+ "head_sha": "49b50d6221e5be40a369bc5475d7aae3d364d4d3",
+ "base_sha": "ecc683406d4b7574282a09c4fef75ccc3c0cea5f",
+ "files": [
+  "layers/home/components/CarouselItemPoi.vue",
+  "nuxt.config.ts",
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 116046116935,
+   "name": "Workers Builds: launchpad",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 116045453475,
+   "name": "Colour roles across browsers",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116045453320,
+   "name": "Production build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116045453296,
+   "name": "Lighthouse SEO score",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116045453186,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116045453074,
+   "name": "Lint + typecheck (ratchet)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116045452756,
+   "name": "Meta + sitemap + robots",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116045424746,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 115836770855,
+   "name": "Workers Builds: launchpad",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 115836191576,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115836191440,
+   "name": "Production build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115836191296,
+   "name": "Lint + typecheck (ratchet)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115836190980,
+   "name": "Colour roles across browsers",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115836190616,
+   "name": "release-please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115836188316,
+   "name": "Lighthouse SEO score",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115836187904,
+   "name": "Meta + sitemap + robots",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

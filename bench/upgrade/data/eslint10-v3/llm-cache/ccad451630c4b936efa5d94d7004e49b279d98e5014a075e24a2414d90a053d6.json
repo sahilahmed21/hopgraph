@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node engines to >=24, which satisfies ESLint v10's engine requirement. The installed eslint-config-5app peer range accepts eslint >=7.15.0, so eslint@10 is within range. No manifest or lockfile facts indicate a missing module, config-format, or plugin API incompatibility that would make CI fail."}

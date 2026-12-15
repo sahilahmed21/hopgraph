@@ -1,0 +1,1168 @@
+{
+ "id": "921a98e32957",
+ "repo": "apify/apify-actor-docker",
+ "number": 284,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-23T19:07:34Z",
+ "head_sha": "ba881ecf8d721deff004d914fcf716b85e6cae8a",
+ "base_sha": "337890f634f97f60fecbebe68bbfe73b5942b90f",
+ "files": [
+  ".github/actions/version-matrix/package.json",
+  ".github/actions/version-matrix/yarn.lock",
+  "node-playwright-camoufox/package.json",
+  "node-playwright-chrome/package.json",
+  "node-playwright-firefox/package.json",
+  "node-playwright-webkit/package.json",
+  "node-playwright/package.json",
+  "node-puppeteer-chrome/package.json",
+  "node/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 68242732645,
+   "name": "node: 22, apify: ^3.7.0, crawlee: ^3.16.0, pptr: 24.40.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242732635,
+   "name": "node: 20, apify: ^3.7.0, crawlee: ^3.16.0, pptr: 24.40.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242732581,
+   "name": "node: 24, apify: ^3.7.0, crawlee: ^3.16.0, pptr: 24.40.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242732381,
+   "name": "node: 22 apify: ^3.7.0 crawlee: ^3.16.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242732304,
+   "name": "node: 20 apify: ^3.7.0 crawlee: ^3.16.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242732302,
+   "name": "node: 24 apify: ^3.7.0 crawlee: ^3.16.0",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242730295,
+   "name": "py: 3.12",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242730282,
+   "name": "py: 3.10",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242730267,
+   "name": "py: 3.13",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242730249,
+   "name": "py: 3.11",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242730226,
+   "name": "py: 3.14",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242728013,
+   "name": "img: node-playwright-firefox node: 24, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242728007,
+   "name": "img: node-playwright-camoufox node: 24, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727970,
+   "name": "img: node-playwright-camoufox node: 22, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727954,
+   "name": "img: node-playwright-chrome node: 22, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727952,
+   "name": "img: node-playwright-webkit node: 24, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727951,
+   "name": "img: node-playwright-firefox node: 22, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727931,
+   "name": "img: node-playwright-camoufox node: 20, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727923,
+   "name": "img: node-playwright-webkit node: 20, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727920,
+   "name": "img: node-playwright-chrome node: 24, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727916,
+   "name": "img: node-playwright-chrome node: 20, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727909,
+   "name": "img: node-playwright-firefox node: 20, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727901,
+   "name": "img: node-playwright-webkit node: 22, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727900,
+   "name": "img: node-playwright node: 22, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727897,
+   "name": "img: node-playwright node: 24, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727889,
+   "name": "img: node-playwright node: 20, apify: ^3.7.0, crawlee: ^3.16.0, pw: 1.58.2, cf: ^0.9.3, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727872,
+   "name": "img: python-playwright-chrome py: 3.11, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727800,
+   "name": "img: python-playwright-camoufox py: 3.13, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727797,
+   "name": "img: python-playwright-firefox py: 3.14, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727774,
+   "name": "img: python-playwright-webkit py: 3.13, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727762,
+   "name": "img: python-playwright-webkit py: 3.14, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727761,
+   "name": "img: python-playwright py: 3.14, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727756,
+   "name": "img: python-playwright-chrome py: 3.14, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727745,
+   "name": "img: python-playwright py: 3.13, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727743,
+   "name": "img: python-playwright py: 3.10, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727735,
+   "name": "img: python-playwright-camoufox py: 3.14, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727729,
+   "name": "img: python-playwright-firefox py: 3.12, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727705,
+   "name": "img: python-playwright py: 3.12, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727704,
+   "name": "img: python-playwright-firefox py: 3.13, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727686,
+   "name": "img: python-playwright-webkit py: 3.12, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727683,
+   "name": "img: python-playwright-camoufox py: 3.12, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727667,
+   "name": "img: python-playwright-chrome py: 3.13, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727658,
+   "name": "img: python-playwright-webkit py: 3.10, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727637,
+   "name": "img: python-playwright-webkit py: 3.11, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727631,
+   "name": "img: python-playwright py: 3.11, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727613,
+   "name": "img: python-playwright-chrome py: 3.12, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727609,
+   "name": "img: python-playwright-camoufox py: 3.11, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727604,
+   "name": "img: python-playwright-firefox py: 3.10, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727600,
+   "name": "img: python-playwright-firefox py: 3.11, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727598,
+   "name": "img: python-playwright-camoufox py: 3.10, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242727594,
+   "name": "img: python-playwright-chrome py: 3.10, pw: 1.58.0, cf: 0.4.11, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242726510,
+   "name": "py: 3.13, selenium: 4.41.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242726499,
+   "name": "py: 3.12, selenium: 4.41.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242726492,
+   "name": "py: 3.11, selenium: 4.41.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242726485,
+   "name": "py: 3.14, selenium: 4.41.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242726481,
+   "name": "py: 3.10, selenium: 4.41.0, is-latest: true",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242682866,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242682863,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242682847,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242682835,
+   "name": "apify-pr-toolkit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242682800,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242682779,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68242682761,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 68301152170,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68301150107,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68301123520,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68301123483,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68301020560,
+   "name": "node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pptr: ${{ matrix.puppeteer-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68301019194,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68300999422,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68300670826,
+   "name": "img: ${{ matrix.image-name }} py: ${{ matrix.python-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68300649408,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68300584017,
+   "name": "py: ${{ matrix.python-version }}, selenium: ${{ matrix.selenium-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68300565123,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293977433,
+   "name": "py: ${{ matrix.python-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293957021,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293867135,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293855120,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293844142,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293833074,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293624581,
+   "name": "node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pptr: ${{ matrix.puppeteer-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293609368,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293609156,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293057481,
+   "name": "img: ${{ matrix.image-name }} py: ${{ matrix.python-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68293037280,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68292940973,
+   "name": "py: ${{ matrix.python-version }}, selenium: ${{ matrix.selenium-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68292918481,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68286993014,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68282149686,
+   "name": "py: ${{ matrix.python-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68282126364,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68281950689,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68281927571,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68281899995,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68281879235,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68281283700,
+   "name": "node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pptr: ${{ matrix.puppeteer-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68281262963,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68281177739,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68279664876,
+   "name": "img: ${{ matrix.image-name }} py: ${{ matrix.python-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68279641983,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68279313149,
+   "name": "py: ${{ matrix.python-version }}, selenium: ${{ matrix.selenium-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68279290240,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68274164323,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267966685,
+   "name": "py: ${{ matrix.python-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267937166,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267869561,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267847631,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267831944,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267819758,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267677720,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267676931,
+   "name": "node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pptr: ${{ matrix.puppeteer-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267640839,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267159382,
+   "name": "img: ${{ matrix.image-name }} py: ${{ matrix.python-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68267135679,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68266991988,
+   "name": "py: ${{ matrix.python-version }}, selenium: ${{ matrix.selenium-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68266956405,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68260487823,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252554442,
+   "name": "py: ${{ matrix.python-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252519669,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252460408,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252455198,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252426953,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252413869,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252130210,
+   "name": "node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pptr: ${{ matrix.puppeteer-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252123220,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68252096929,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68251514902,
+   "name": "img: ${{ matrix.image-name }} py: ${{ matrix.python-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68251433494,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68251377596,
+   "name": "py: ${{ matrix.python-version }}, selenium: ${{ matrix.selenium-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68251316682,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68244624018,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68236167506,
+   "name": "py: ${{ matrix.python-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68236133128,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68235955575,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68235951730,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68235918639,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68235905116,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68235642856,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68235614963,
+   "name": "node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pptr: ${{ matrix.puppeteer-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68235584263,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68234737134,
+   "name": "img: ${{ matrix.image-name }} py: ${{ matrix.python-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68234692557,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68234466407,
+   "name": "py: ${{ matrix.python-version }}, selenium: ${{ matrix.selenium-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68234432697,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68226346067,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68217286251,
+   "name": "py: ${{ matrix.python-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68217242261,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68217195013,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68217174159,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68217139506,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68217138339,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68216853082,
+   "name": "node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pptr: ${{ matrix.puppeteer-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68216801212,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68216766491,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68215843022,
+   "name": "img: ${{ matrix.image-name }} py: ${{ matrix.python-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68215802288,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68215642131,
+   "name": "py: ${{ matrix.python-version }}, selenium: ${{ matrix.selenium-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68215590439,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68206872414,
+   "name": "update-certificates",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68197307697,
+   "name": "py: ${{ matrix.python-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68197255887,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68197195094,
+   "name": "node: ${{ matrix.node-version }} apify: ${{ matrix.apify-version }} crawlee: ${{ matrix.crawlee-version }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68197182595,
+   "name": "img: ${{ matrix.image-name }} node: ${{ matrix.node-version }}, apify: ${{ matrix.apify-version }}, crawlee: ${{ matrix.crawlee-version }}, pw: ${{ matrix.playwright-version }}, cf: ${{ matrix.camoufox-version }}, is-latest: ${{ matrix.is-latest }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68197155812,
+   "name": "matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

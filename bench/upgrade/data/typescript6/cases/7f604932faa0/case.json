@@ -1,0 +1,41 @@
+{
+ "id": "7f604932faa0",
+ "repo": "DanielMSchmidt/ballroom-flow",
+ "number": 227,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-07-14T02:34:43Z",
+ "head_sha": "223b2bf91fa9475a64994834b3984128d7109e78",
+ "base_sha": "95fd5147e4e3c73df6f308aa4cba03c0c839c0a1",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 86986305996,
+   "name": "full-e2e",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 86985780197,
+   "name": "fast-gate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 86936302928,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

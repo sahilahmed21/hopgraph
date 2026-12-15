@@ -1,0 +1,251 @@
+{
+ "id": "60829d6151ec",
+ "repo": "CSFX-cloud/CSFX-Core",
+ "number": 172,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-12T10:51:52Z",
+ "head_sha": "b593caca1d8cc32c7a2443025ae50dccf2feff01",
+ "base_sha": "05c722daa4697dd2eb9b31bb3118d5b8a981b6aa",
+ "files": [
+  "frontend/package-lock.json",
+  "frontend/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81097102432,
+   "name": "delete-branch",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81012439908,
+   "name": "cargo audit",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81012439879,
+   "name": "Clippy",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 81012439859,
+   "name": "rustfmt",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 80061536798,
+   "name": "Renovate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 78831472928,
+   "name": "Renovate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 77684558500,
+   "name": "Renovate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 76488756930,
+   "name": "Renovate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342608653,
+   "name": "Update CSFX-Infra versions.nix",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342591690,
+   "name": "Attach binaries to release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252486,
+   "name": "Build CP scheduler (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252485,
+   "name": "Build CP sdn-controller (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252483,
+   "name": "Build CP csfx-migrate (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252482,
+   "name": "Build CP volume-manager (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252481,
+   "name": "Build CP failover-controller (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252478,
+   "name": "Build CP csfx-migrate (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252476,
+   "name": "Build CP api-gateway (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252474,
+   "name": "Build CP sdn-controller (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252473,
+   "name": "Build CP registry (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252472,
+   "name": "Build CP volume-manager (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252471,
+   "name": "Build CP scheduler (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252469,
+   "name": "Build CP failover-controller (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252464,
+   "name": "Build CP api-gateway (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252458,
+   "name": "Build CP registry (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252402,
+   "name": "Build csfx-updater (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252394,
+   "name": "Build csfx-agent (arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252385,
+   "name": "Build csfx-updater (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342252383,
+   "name": "Build csfx-agent (amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76342245721,
+   "name": "Prepare Build Context",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76341997883,
+   "name": "Release Please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76341997855,
+   "name": "rustfmt",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 76341997842,
+   "name": "Clippy",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 76341997840,
+   "name": "cargo audit",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

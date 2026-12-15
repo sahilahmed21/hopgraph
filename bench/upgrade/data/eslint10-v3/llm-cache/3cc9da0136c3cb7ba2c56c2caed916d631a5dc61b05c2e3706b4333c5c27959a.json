@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint 10.17.0 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repo is pinned to Node 22.12.0 in both package.json and the engine setting, and .npmrc has engine-strict=true, so install/CI will fail on the engine check."}

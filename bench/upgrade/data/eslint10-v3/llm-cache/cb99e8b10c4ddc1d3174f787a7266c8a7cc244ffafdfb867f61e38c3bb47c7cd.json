@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The PR upgrades eslint to 10.17.0, which requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo facts show no Node pin or engine override, so if CI runs on an older Node version it will fail before linting. The peer dependency ranges for the listed plugins are also compatible enough to not be the main blocker."}

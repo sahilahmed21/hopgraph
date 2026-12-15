@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19. The repo is pinned to Node 16, so CI will fail when installing/running eslint@10.16.0. The lockfile change is present, but the primary failure class is engine incompatibility."}

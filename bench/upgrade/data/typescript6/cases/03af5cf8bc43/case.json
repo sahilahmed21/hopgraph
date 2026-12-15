@@ -1,0 +1,96 @@
+{
+ "id": "03af5cf8bc43",
+ "repo": "BacLuc/prettier-image",
+ "number": 26,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-07-15T19:00:38Z",
+ "head_sha": "06eb5404ee5e49232470f011763731237fdc6930",
+ "base_sha": "3e43a3f5527eff03524b3fb3e70f1c7c2bda0be7",
+ "files": [
+  "test-files/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 87449965973,
+   "name": "create-release-tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87446170279,
+   "name": "build-image (/home/runner/work/prettier-image/prettier-image, /home/runner/work/prettier-image/pr...",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87446077623,
+   "name": "build-info",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87445929844,
+   "name": "create-release-tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87445917062,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 87445997162,
+   "name": "build-image (/home/runner/work/prettier-image/prettier-image, /home/runner/work/prettier-image/pr...",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87445908068,
+   "name": "build-image (/home/runner/work/prettier-image/prettier-image, /home/runner/work/prettier-image/pr...",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87445850709,
+   "name": "build-info",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87445820941,
+   "name": "build-info",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87445694488,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87445659218,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

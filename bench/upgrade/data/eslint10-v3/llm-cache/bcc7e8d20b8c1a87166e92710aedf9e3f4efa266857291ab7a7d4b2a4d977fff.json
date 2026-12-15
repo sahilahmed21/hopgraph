@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo uses @typescript-eslint/eslint-plugin@6.21.0 and @typescript-eslint/parser@6.21.0, both of which declare peer support only for eslint ^7 || ^8. Upgrading eslint to 10.17.0 violates those peer ranges and is the most likely CI failure class. The Node engine requirement is also stricter in v10, but no repo Node pin was provided."}

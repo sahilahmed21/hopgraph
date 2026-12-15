@@ -1,0 +1,22 @@
+{
+ "id": "bb15160ba44b",
+ "repo": "FOTC-org/candidate-workspace",
+ "number": 53,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-30T09:26:00Z",
+ "head_sha": "2b63940fcdf4c29d54b8976420049b21786cda41",
+ "base_sha": "5c5a62ca6638067673b164b85a77ff5a5e29567e",
+ "files": [
+  "apps/api/package.json",
+  "apps/api/tsconfig.json",
+  "apps/mock-analytics/package.json",
+  "apps/web/package.json",
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

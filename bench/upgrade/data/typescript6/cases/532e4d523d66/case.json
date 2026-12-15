@@ -1,0 +1,132 @@
+{
+ "id": "532e4d523d66",
+ "repo": "aonyx-ai/inference-hackathon",
+ "number": 2,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-13T09:29:15Z",
+ "head_sha": "d332ab4eeb7a61f9e12d3a8a07417d54c16a2cf0",
+ "base_sha": "c2c92ddb91ea9d7660341cf0bab89ad95fe52381",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81180054759,
+   "name": "All checks succeeded",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011622,
+   "name": "lint-github-actions",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011618,
+   "name": "test-ts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011614,
+   "name": "lint-ts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011613,
+   "name": "lint-toml",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011609,
+   "name": "lint-yaml",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011604,
+   "name": "format-toml",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011600,
+   "name": "lint-markdown",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011598,
+   "name": "format-ts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011596,
+   "name": "format-yaml",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011595,
+   "name": "format-markdown",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011593,
+   "name": "check-types",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180011592,
+   "name": "format-json",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180002456,
+   "name": "Enumerate Just recipes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81180002418,
+   "name": "Sync labels",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81179953962,
+   "name": "Sync labels",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

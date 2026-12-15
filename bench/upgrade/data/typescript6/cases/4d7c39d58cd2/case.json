@@ -1,0 +1,40 @@
+{
+ "id": "4d7c39d58cd2",
+ "repo": "TheThreeQuackInn/site",
+ "number": 479,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-28T00:33:33Z",
+ "head_sha": "c9293787ac3a8cc13330874bce4d6db8d096d17f",
+ "base_sha": "f901508e2205788a03e2755efa35e6598da5246a",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 71751816495,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 71751816480,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 71751816458,
+   "name": "runner / shellcheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

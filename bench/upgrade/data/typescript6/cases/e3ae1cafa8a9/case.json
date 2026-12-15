@@ -1,0 +1,97 @@
+{
+ "id": "e3ae1cafa8a9",
+ "repo": "WillBooster/gen-pr",
+ "number": 343,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-04T02:46:32Z",
+ "head_sha": "21dc9655f3ac23e3a592806555ded1fe1265c808",
+ "base_sha": "b29b32654f5cf30309677fd2c13ed616de0033e7",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 70023655704,
+   "name": "test / test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70023650895,
+   "name": "test / detect-node-version-matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70023642974,
+   "name": "test / pre",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70023642720,
+   "name": "autofix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70023642286,
+   "name": "semantic-pr / semantic-pr",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70023641774,
+   "name": "WIP",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "wip"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 70013035289,
+   "name": "test / test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70013029823,
+   "name": "test / detect-node-version-matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70013023696,
+   "name": "test / pre",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70013023667,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70013023607,
+   "name": "autofix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

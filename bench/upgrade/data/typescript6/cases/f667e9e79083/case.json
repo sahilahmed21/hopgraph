@@ -1,0 +1,18 @@
+{
+ "id": "f667e9e79083",
+ "repo": "JeffResc/raycast-extension-uds-registry",
+ "number": 14,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T17:55:30Z",
+ "head_sha": "4d0e5ea1be2313b5ebfedad3983a8595e6a3d5cc",
+ "base_sha": "3d014a99ffd3405db2a1d6f81e76a3369509d8e7",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

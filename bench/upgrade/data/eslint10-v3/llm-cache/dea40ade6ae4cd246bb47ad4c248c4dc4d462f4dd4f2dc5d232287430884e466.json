@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint@10.17.0 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repository pins Node 12. CI uses frozen install, so the upgrade will fail on engine incompatibility before linting."}

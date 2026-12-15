@@ -1,0 +1,104 @@
+{
+ "id": "aacbdd295fb5",
+ "repo": "ANcpLua/Paperless",
+ "number": 145,
+ "title": "deps: Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-14T04:50:13Z",
+ "head_sha": "212c138c7444cbe27b96309094c74c799d43c717",
+ "base_sha": "95184ebcbdf041f7150c552a72ca9b73ccdec721",
+ "files": [
+  "PaperlessUI.Angular/bun.lock",
+  "PaperlessUI.Angular/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151442808358,
+   "name": "Build & Test (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442808357,
+   "name": "Warnings (build + Rider)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442808325,
+   "name": "E2E Contract (Angular, React, Blazor)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442808318,
+   "name": "Build & Test (PaperlessUI.React)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442808260,
+   "name": "Build & Test (PaperlessUI.Angular)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442807960,
+   "name": "Container images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151442708059,
+   "name": "Build & Test (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442707992,
+   "name": "Build & Test (PaperlessUI.Angular)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442707915,
+   "name": "Warnings (build + Rider)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442707886,
+   "name": "Container images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442707869,
+   "name": "Build & Test (PaperlessUI.React)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151442707488,
+   "name": "E2E Contract (Angular, React, Blazor)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

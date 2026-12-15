@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24, which satisfies ESLint v10\u2019s engine requirement, and the resolved ecosystem packages listed all support eslint ^10.0.0 or are permissive. The lockfile was updated and CI uses frozen install, so there is no evidence here of a peer/engine/config break from the bump."}

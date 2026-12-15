@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins eslint 10.14.0, so the v10 migration notes do not indicate a version-mismatch break here. The only clear repo issues shown are unresolved local path imports like \"@/lib\" and \"@/words\", but those are unrelated to the eslint upgrade and the notes do not show a CI failure from them."}

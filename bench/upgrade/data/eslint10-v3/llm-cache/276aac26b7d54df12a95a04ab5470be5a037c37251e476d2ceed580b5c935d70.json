@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint@10 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repo pins Node 25, which is not explicitly supported by the migration notes/registry engines shown. CI with frozen install is also upgrading eslint to 10.x, so the most likely failure is an engine/version compatibility check."}

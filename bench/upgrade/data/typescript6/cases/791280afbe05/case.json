@@ -1,0 +1,18 @@
+{
+ "id": "791280afbe05",
+ "repo": "JimmyMtl/n8n-nodes-wkhtmltopdf",
+ "number": 17,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-14T05:35:36Z",
+ "head_sha": "70fcf91695e7c9c6026bc07f0f0831e972789631",
+ "base_sha": "bab52e3acf6697e4a4dbdd129dc166742723a218",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is being bumped to v10, but the repo has eslint-config-next@15.5.26 which peers eslint ^7.23.0 || ^8.0.0 || ^9.0.0 and does not accept v10. The Node pin is 22, which is fine for eslint v10, so the most likely CI failure is an npm peer-dependency/install failure under frozen install."}

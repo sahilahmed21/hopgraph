@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24, which satisfies ESLint 10's engine requirement, and the upgraded eslint 10.17.0 is compatible with the listed ESLint-related peers. The lockfile was updated, so no frozen-install mismatch is indicated. No repository fact shows use of removed legacy config flags, eslintrc, or other v10-breaking patterns."}

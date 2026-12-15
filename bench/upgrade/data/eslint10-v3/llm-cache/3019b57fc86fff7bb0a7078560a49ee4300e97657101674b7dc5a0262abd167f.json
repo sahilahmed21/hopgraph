@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo\u2019s package.json still declares engines.node >=12.16.1, but ESLint v10 drops support for Node.js versions below 20.19.0 (and also requires 22.13.0+ or 24+). With CI using frozen install, upgrading eslint to 10.17.0 will likely fail in the current Node environment if it is below the new minimum."}

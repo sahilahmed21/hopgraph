@@ -1,0 +1,48 @@
+{
+ "id": "ca5a7f3563a0",
+ "repo": "EnergyConsumptionOptimizer/threshold-service",
+ "number": 183,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-26T18:01:38Z",
+ "head_sha": "bba12ffe5d1656852be0de29c850ec3d4bd6d7ba",
+ "base_sha": "3f1772878e9840c79c58e09414ab2294a17efab2",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 102069397611,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 102069323894,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 102068847172,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 102068782175,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

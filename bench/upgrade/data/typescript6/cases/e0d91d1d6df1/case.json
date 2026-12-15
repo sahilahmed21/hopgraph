@@ -1,0 +1,161 @@
+{
+ "id": "e0d91d1d6df1",
+ "repo": "P4suta/OComment",
+ "number": 97,
+ "title": "build(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-15T21:41:01Z",
+ "head_sha": "68eadeebc543f0930696308711379e966a6ecde3",
+ "base_sha": "58a35dd853657137e5f5f0901fdf1d3c1a8a8a18",
+ "files": [
+  "editors/vscode/package-lock.json",
+  "editors/vscode/package.json",
+  "editors/vscode/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 137713048004,
+   "name": "required",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711935495,
+   "name": "dogfood",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711935280,
+   "name": "msrv",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711934967,
+   "name": "rust",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711934940,
+   "name": "reference",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711934883,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711934769,
+   "name": "action-smoke",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711932334,
+   "name": "vscode",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711928467,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 137711698339,
+   "name": "deploy-pages",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711652987,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 137711627761,
+   "name": "docs",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711627557,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711627407,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711627362,
+   "name": "Analyze (rust)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711627206,
+   "name": "Workflow checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137711626895,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 137651690726,
+   "name": "dispatch-checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137650953302,
+   "name": "update-pip-graph",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137650907889,
+   "name": "prepare",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

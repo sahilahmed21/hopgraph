@@ -99,8 +99,8 @@ def read_head(http: Http, repo: str, sha: str, changed: list[str]) -> dict:
     return {"manifests": sorted(manifests, key=lambda m: m["path"]), "locks": locks, "unreadable": missing}
 
 
-def snapshot(http: Http, repo: str, base_sha: str, head_sha: str, changed: list[str]) -> dict:
+def snapshot(http: Http, repo: str, base_sha: str, head_sha: str, changed: list[str], tarball_max: int = TARBALL_MAX) -> dict:
     tarball = http.get_bytes(f"https://codeload.github.com/{repo}/tar.gz/{base_sha}", accept="application/x-gzip",
-                             max_bytes=TARBALL_MAX, cache=False)
+                             max_bytes=tarball_max, cache=False)
     return {"repo": repo, "base_sha": base_sha, "head_sha": head_sha, "base": read_base(tarball),
             "head": read_head(http, repo, head_sha, changed)}

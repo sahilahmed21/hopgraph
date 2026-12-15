@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint was bumped to 10.17.0, but eslint-config-next@15.3.4 only declares peer support for eslint ^7.23.0 || ^8.0.0 || ^9.0.0. The repo also uses several eslint plugins that only peer to eslint 9 or earlier, so CI is likely to fail on peer dependency resolution or lint setup."}

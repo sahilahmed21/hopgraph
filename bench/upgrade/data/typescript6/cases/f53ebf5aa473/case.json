@@ -1,0 +1,62 @@
+{
+ "id": "f53ebf5aa473",
+ "repo": "andrea-acampora/nestjs-ddd-devops",
+ "number": 627,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T11:57:55Z",
+ "head_sha": "86b48755fb2d8f213a088c85885bb85558284b3f",
+ "base_sha": "4f10e7305d3a92c22bb37cfae2cc81d18bcfa554",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151889963098,
+   "name": "Build (20.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151889962412,
+   "name": "Build (22.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151889926915,
+   "name": "Build (20.x)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151889926328,
+   "name": "Build (22.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151887322575,
+   "name": "Build (20.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151887322484,
+   "name": "Build (22.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

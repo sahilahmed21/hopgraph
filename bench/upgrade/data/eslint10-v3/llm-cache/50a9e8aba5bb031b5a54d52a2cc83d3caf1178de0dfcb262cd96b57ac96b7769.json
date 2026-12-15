@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint 10.x drops support for Node.js <20.19, v21, and v23. The repository facts do not show a Node pin or CI Node version, so this upgrade is likely to fail in environments still using an unsupported Node version. The lockfile was updated, so dependency resolution itself is not the main issue."}

@@ -1,0 +1,17 @@
+{
+ "id": "9a5d8f2a1d26",
+ "repo": "Notifycal/backend",
+ "number": 1484,
+ "title": "chore(dev-deps): Update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T10:50:04Z",
+ "head_sha": "c706055644728526ef86c1cdef853f8499aaaaa3",
+ "base_sha": "0f9c3b4a6d1eb8567042255393eb6915ff2fe6b6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

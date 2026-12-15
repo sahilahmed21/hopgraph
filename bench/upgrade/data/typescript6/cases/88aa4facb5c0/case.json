@@ -1,0 +1,17 @@
+{
+ "id": "88aa4facb5c0",
+ "repo": "Notifycal/static-landing",
+ "number": 785,
+ "title": "chore(dev-deps): Update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T17:38:43Z",
+ "head_sha": "0040863f861901ef6c0f72dc8e5d93580ea91555",
+ "base_sha": "43d6839438a8d85764cf039de8ba34ce6e8a27d4",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

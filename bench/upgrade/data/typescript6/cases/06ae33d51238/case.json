@@ -1,0 +1,18 @@
+{
+ "id": "06ae33d51238",
+ "repo": "blck-snwmn/bunjy",
+ "number": 4,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-05T07:56:17Z",
+ "head_sha": "b2200ac9549c0e777e7e338260b284738aca3ffb",
+ "base_sha": "206ec70caef217ec3eab5002273a30c44bbaa8a0",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

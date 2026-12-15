@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node.js >=20.19.0, but the repo is pinned to Node 20 and package.json only declares engines \">=20\". CI with frozen install will likely run on an older 20.x (or otherwise below 20.19), which will fail ESLint v10 at runtime. The lockfile was updated, so this is not a lockfile issue."}

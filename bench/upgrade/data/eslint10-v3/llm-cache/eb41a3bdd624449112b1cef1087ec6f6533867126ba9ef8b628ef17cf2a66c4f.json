@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The upgraded eslint version (10.17.0) is compatible with the declared plugins/configs by peer range, and no repository facts show an unsupported Node engine pin or use of removed legacy config/API patterns. The lockfile changed and CI is not frozen-install, so resolution should update cleanly."}

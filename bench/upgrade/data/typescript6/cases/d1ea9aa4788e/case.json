@@ -1,0 +1,398 @@
+{
+ "id": "d1ea9aa4788e",
+ "repo": "Japan7/karaberus",
+ "number": 225,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-23T18:35:16Z",
+ "head_sha": "df405e3bbcd18c375a3fbdde309db363e0c78f94",
+ "base_sha": "3e3ca2f9ed60667492f28a98b6eaf8fbc29dae59",
+ "files": [
+  "ui/package-lock.json",
+  "ui/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 85510174734,
+   "name": "push_manifest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509742985,
+   "name": "push_manifest",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509627579,
+   "name": "build-tauri (macos-latest, --target x86_64-apple-darwin, x86_64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509627566,
+   "name": "build-tauri (windows-latest, x86_64-pc-windows-msvc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509627561,
+   "name": "build-tauri (macos-latest, --target aarch64-apple-darwin, aarch64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509627560,
+   "name": "build-tauri (ubuntu-22.04, x86_64-unknown-linux-gnu)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509560702,
+   "name": "build (x86_64, linux/amd64, ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509560675,
+   "name": "test_no_native (windows-2025)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509560673,
+   "name": "test_no_native (ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509560666,
+   "name": "build (aarch64, linux/arm64, ubuntu-24.04-arm)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509560663,
+   "name": "test_no_native (macos-26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509560548,
+   "name": "release-notes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509431237,
+   "name": "build-tauri (windows-latest, x86_64-pc-windows-msvc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509431223,
+   "name": "build-tauri (macos-latest, --target aarch64-apple-darwin, aarch64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509431216,
+   "name": "build-tauri (macos-latest, --target x86_64-apple-darwin, x86_64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85509431211,
+   "name": "build-tauri (ubuntu-22.04, x86_64-unknown-linux-gnu)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508965473,
+   "name": "push_manifest",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508961006,
+   "name": "test_no_native",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508949086,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508948978,
+   "name": "build-tauri",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508948697,
+   "name": "release-notes",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508942700,
+   "name": "release-notes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508942659,
+   "name": "test_no_native (windows-2025)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508942643,
+   "name": "test_no_native (ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508942639,
+   "name": "build (aarch64, linux/arm64, ubuntu-24.04-arm)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508942631,
+   "name": "test_no_native (macos-26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508942630,
+   "name": "build (x86_64, linux/amd64, ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85509357977,
+   "name": "push_manifest",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508859322,
+   "name": "build-tauri (windows-latest, x86_64-pc-windows-msvc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508859311,
+   "name": "build-tauri (macos-latest, --target aarch64-apple-darwin, aarch64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508859290,
+   "name": "build-tauri (macos-latest, --target x86_64-apple-darwin, x86_64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508859284,
+   "name": "build-tauri (ubuntu-22.04, x86_64-unknown-linux-gnu)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508739727,
+   "name": "push_manifest",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508703518,
+   "name": "build (x86_64, linux/amd64, ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508703515,
+   "name": "test_no_native (ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508703508,
+   "name": "test_no_native (windows-2025)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508703507,
+   "name": "test_no_native (macos-26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508703496,
+   "name": "build (aarch64, linux/arm64, ubuntu-24.04-arm)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508703478,
+   "name": "release-notes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508329252,
+   "name": "test_no_native",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508329044,
+   "name": "push_manifest",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508327532,
+   "name": "build-tauri",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508319811,
+   "name": "build-tauri (macos-latest, --target x86_64-apple-darwin, x86_64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508319792,
+   "name": "build-tauri (macos-latest, --target aarch64-apple-darwin, aarch64-apple-darwin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508319791,
+   "name": "build-tauri (ubuntu-22.04, x86_64-unknown-linux-gnu)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508319787,
+   "name": "build-tauri (windows-latest, x86_64-pc-windows-msvc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508316551,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508316545,
+   "name": "release-notes",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508311248,
+   "name": "test_no_native (windows-2025)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508311207,
+   "name": "build (x86_64, linux/amd64, ubuntu-24.04)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508311200,
+   "name": "build (aarch64, linux/arm64, ubuntu-24.04-arm)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508311196,
+   "name": "test_no_native (macos-26)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508311190,
+   "name": "test_no_native (ubuntu-26.04)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85508311055,
+   "name": "release-notes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

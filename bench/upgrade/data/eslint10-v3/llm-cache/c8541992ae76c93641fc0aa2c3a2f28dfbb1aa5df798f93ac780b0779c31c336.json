@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The PR only bumps ESLint to v10. The repo already uses Node >=20.19 in devDeps (@types/node ^20.19.40), and there is no evidence of legacy .eslintrc usage, removed ESLint API usage, custom rule tester code, or lockfile/install issues. Nothing in the provided facts shows CI will fail from the ESLint v10 migration notes."}

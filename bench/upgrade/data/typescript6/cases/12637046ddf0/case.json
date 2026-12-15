@@ -1,0 +1,110 @@
+{
+ "id": "12637046ddf0",
+ "repo": "apify/fingerprint-suite",
+ "number": 531,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-03-23T19:14:50Z",
+ "head_sha": "45b53e65c9b1ae9fde80b10b8ab1a2b73910ffdd",
+ "base_sha": "ee33fa179b0f6ac366d19ddf7578fe1c3bf29321",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 124309226139,
+   "name": "Check PR title",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68243740717,
+   "name": "Build & Test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 68243709081,
+   "name": "apify-pr-toolkit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68243708872,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 68243708826,
+   "name": "Check PR title",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 69451480445,
+   "name": "Commit and push new model",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69451176588,
+   "name": "test_model_py / test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69451176522,
+   "name": "test_model_js",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69450480402,
+   "name": "build_model",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66767471802,
+   "name": "Build & Test (ubuntu-22.04, 20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66767471784,
+   "name": "Build & Test (ubuntu-22.04, 24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66767471783,
+   "name": "Build & Test (ubuntu-22.04, 22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 66767361504,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

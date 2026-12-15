@@ -1,0 +1,34 @@
+{
+ "id": "aa969adc0174",
+ "repo": "MarlonPassos-git/marlon-passos-toolkit",
+ "number": 19,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-07-04T05:46:47Z",
+ "head_sha": "0f5a6d82c8de21195ea61662de26dba1d12fb1b1",
+ "base_sha": "ce09d5ac9dfd52594bdd8cfca978710aa08ccc51",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 96180874476,
+   "name": "Lint and Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 96180519861,
+   "name": "Lint and Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

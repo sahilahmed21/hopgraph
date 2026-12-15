@@ -1,0 +1,47 @@
+{
+ "id": "45f367778b6c",
+ "repo": "TegroTON/ton3-contracts",
+ "number": 17,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T16:59:19Z",
+ "head_sha": "0e27d05d7f9f2a5b00e7fd241afe3892805bad9c",
+ "base_sha": "93974704773af0279544dbc1bc969673b349da19",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 68223111310,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 68222960245,
+   "name": "CodeFactor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codefactor-io"
+  },
+  {
+   "id": 68222954556,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 68671704595,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

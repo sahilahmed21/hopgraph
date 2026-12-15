@@ -1,0 +1,25 @@
+{
+ "id": "798ade66ee71",
+ "repo": "benbalter/alt-text-generator-action",
+ "number": 33,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-30T23:05:06Z",
+ "head_sha": "0df92076b1e41932b7503ec230c9b21ddcc3490a",
+ "base_sha": "a2322135b5c38795eed07f0ad9033a50bd247c06",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 110142512446,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

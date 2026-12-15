@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo depends on @typescript-eslint/eslint-plugin and @typescript-eslint/parser v6.1.0, whose registry peer ranges only allow eslint ^7 || ^8. Upgrading eslint from 8.57.1 to 10.x will violate those peers and is likely to fail CI during install or peer validation."}

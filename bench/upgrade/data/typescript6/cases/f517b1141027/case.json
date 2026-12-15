@@ -1,0 +1,47 @@
+{
+ "id": "f517b1141027",
+ "repo": "JaykeOps/TypeHass",
+ "number": 25,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-02T18:37:08Z",
+ "head_sha": "eaa69ad158567d4da9dbecc0ace2edab52a2629e",
+ "base_sha": "bce34aa024744c2948a5ec8474dc3b13934643e1",
+ "files": [
+  ".dagger/deno.json"
+ ],
+ "head_checks": [
+  {
+   "id": 143750477729,
+   "name": "Check Add-on",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143750476863,
+   "name": "Lint commits against master",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 143750713641,
+   "name": "Tag, update the Store and create the GitHub Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 143750019660,
+   "name": "Build and push images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

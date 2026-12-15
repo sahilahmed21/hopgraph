@@ -1,0 +1,93 @@
+{
+ "id": "38f06fd2b5d8",
+ "repo": "KeesTucker/dashdot",
+ "number": 50,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-29T12:32:34Z",
+ "head_sha": "caea8973b353a0ced480ec6fc53f02974d916a00",
+ "base_sha": "4bd56e96350a216eb3ff18ba588963a928200ba3",
+ "files": [
+  "apps/docs/package.json",
+  "apps/server/package.json",
+  "apps/view/package.json",
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 123898705675,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 123898540610,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 123898540368,
+   "name": "smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123898535769,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123898535439,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123898531322,
+   "name": "smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123898531120,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 123897318569,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123897318375,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123897314086,
+   "name": "build_intel",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ]
+}

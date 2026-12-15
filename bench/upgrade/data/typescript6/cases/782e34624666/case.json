@@ -1,0 +1,62 @@
+{
+ "id": "782e34624666",
+ "repo": "ShotaKitazawa/korpus",
+ "number": 18,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-13T07:51:52Z",
+ "head_sha": "2a097a2a119323751458deb53eea92c43d98ad28",
+ "base_sha": "487c39bc7a2a07279ec8ea09947bf231a7c190a4",
+ "files": [
+  "cmd/server/frontend/package.json",
+  "cmd/server/frontend/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 81190835997,
+   "name": "build-server",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81190835984,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81190832803,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81190743749,
+   "name": "build-server",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81190743744,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81190743740,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

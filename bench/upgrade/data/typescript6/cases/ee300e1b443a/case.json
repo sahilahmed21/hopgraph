@@ -1,0 +1,72 @@
+{
+ "id": "ee300e1b443a",
+ "repo": "blck-snwmn/hello-gen-ai",
+ "number": 18,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-07T14:43:58Z",
+ "head_sha": "c980568f616d8955d21163963841f9b4f8925420",
+ "base_sha": "8e4359e6937dbd7329bfe42e8836e635fa1a21a7",
+ "files": [
+  "bun.lock",
+  "google/diarization/package.json",
+  "google/embedding/package.json",
+  "google/image/package.json",
+  "google/transcription/package.json",
+  "google/tts/package.json",
+  "google/video/package.json",
+  "openai/diarization/package.json",
+  "openai/image/package.json",
+  "openai/transcription/package.json",
+  "openai/video/package.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 79967347114,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79967347102,
+   "name": "fmt",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79967346950,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 79967222783,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79967222708,
+   "name": "fmt",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79967222707,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

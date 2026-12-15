@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, and the repo facts do not show any Node engine pin or CI version guaranteeing a supported runtime. The lockfile was updated, so install should be fine, but CI can fail at runtime if the workflow still runs on an older Node version."}

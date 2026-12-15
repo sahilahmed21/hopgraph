@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo is already pinned to Node 26, which satisfies ESLint 10's engine requirement (^20.19.0 || ^22.13.0 || >=24). The manifests already depend on eslint 10.17.0, and the listed ESLint plugin peer ranges are compatible. Lockfile changes are present, so no clear CI failure is indicated by the provided facts or migration notes."}

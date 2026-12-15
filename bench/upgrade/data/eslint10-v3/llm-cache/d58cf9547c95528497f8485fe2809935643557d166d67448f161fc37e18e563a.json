@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The PR bumps eslint to v10.0.0, but package.json uses eslint-config-next@15.5.26 whose peerDependency only supports eslint ^7.23.0 || ^8.0.0 || ^9.0.0. With CI using frozen installs, this peer range mismatch is the most likely install/lint pipeline failure."}

@@ -1,0 +1,26 @@
+{
+ "id": "17ae4e51e536",
+ "repo": "BakArchive/wordcraft",
+ "number": 108,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-27T17:15:57Z",
+ "head_sha": "589868e813815b0fec6928dcfd55a74b0db71217",
+ "base_sha": "d0fb372fa48902bfb0577a141bd044a226d37288",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 69005778027,
+   "name": "Run Checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

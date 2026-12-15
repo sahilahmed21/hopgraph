@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The PR bumps ESLint to v10, whose published engine requirement is Node ^20.19.0 || ^22.13.0 || >=24. The repository facts show no Node pin/engines in package.json or CI, so if CI is running on an older Node 20/22 line it will fail immediately on install/runtime. No lockfile or peer-dependency issue is shown."}

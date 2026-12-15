@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins eslint to ^10.0.0, and the registry notes for eslint@10.17.0 require Node ^20.19.0 || ^22.13.0 || >=24. The repository facts show no Node engine pin, so CI will fail if it runs on an older Node version than ESLint v10 supports. No lockfile or manifest evidence points to another guaranteed failure mode."}

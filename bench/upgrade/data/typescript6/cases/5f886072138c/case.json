@@ -1,0 +1,70 @@
+{
+ "id": "5f886072138c",
+ "repo": "atomly/journl",
+ "number": 261,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-04-06T01:29:59Z",
+ "head_sha": "8dc126ac9f2648f782a11b5f84635d054d6a33fc",
+ "base_sha": "f4d2c0e45712f31749cbca414385a2c12672c616",
+ "files": [
+  "packages/blocknote/package.json",
+  "packages/db/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 70033237444,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 70033086020,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70033086000,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70033085981,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 69098789613,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69098789605,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69098789602,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

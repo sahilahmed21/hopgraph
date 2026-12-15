@@ -1,0 +1,97 @@
+{
+ "id": "dbc6f12c97ad",
+ "repo": "WillBooster/calc-ai-contrib",
+ "number": 143,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-04T02:50:44Z",
+ "head_sha": "ab89a6e12847006cd3d447203c6c82f0d1e53b57",
+ "base_sha": "272bfe18b65165601590b7832189b6133a21de8b",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 70012921686,
+   "name": "test / test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70012915772,
+   "name": "test / detect-node-version-matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70012910345,
+   "name": "test / pre",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70012910086,
+   "name": "autofix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70012909510,
+   "name": "semantic-pr / semantic-pr",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70012908954,
+   "name": "WIP",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "wip"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 70010353188,
+   "name": "test / test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70010350203,
+   "name": "test / detect-node-version-matrix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70010345088,
+   "name": "test / pre",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70010345085,
+   "name": "release / release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70010345035,
+   "name": "autofix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

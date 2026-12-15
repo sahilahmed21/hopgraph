@@ -1,0 +1,385 @@
+{
+ "id": "b20f3823099b",
+ "repo": "bcgov/nr-csp",
+ "number": 107,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-08-14T10:46:56Z",
+ "head_sha": "0fc88e855ed8a2f7b9cb13bf9803a452a3cce31a",
+ "base_sha": "ae7fa8f5d6f7d92c651a5317d7024c6b96f61a7b",
+ "files": [
+  "frontend/package-lock.json",
+  "frontend/package.json",
+  "renovate.json"
+ ],
+ "head_checks": [
+  {
+   "id": 96131780585,
+   "name": "Cleanup and Image Promotion / Retags (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96131780576,
+   "name": "Cleanup and Image Promotion / Retags (frontend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96131751834,
+   "name": "Cleanup and Image Promotion / OpenShift",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96131751821,
+   "name": "Cleanup and Image Promotion / vars",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96131710491,
+   "name": "Initialize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95994225108,
+   "name": "PR Results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95994131438,
+   "name": "Initialize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95994107925,
+   "name": "Deploys (107) / Deploy (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95994106953,
+   "name": "Deploys (107) / Deploy (init)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95994106393,
+   "name": "Builds (frontend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95994106267,
+   "name": "Deploys (107) / Deploy (frontend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95994106047,
+   "name": "Builds (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95988431669,
+   "name": "Analysis Results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95988395664,
+   "name": "[nr-csp frontend] SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 95988046597,
+   "name": "[csp-backend] SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 95988046573,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 95987992962,
+   "name": "Validate Results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987962843,
+   "name": "Trivy",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 95987961421,
+   "name": "Validate PR / Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987931538,
+   "name": "Initialize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987756335,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 95987715768,
+   "name": "Validate Results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987686316,
+   "name": "Validate PR / Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987632842,
+   "name": "Initialize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987631170,
+   "name": "Frontend Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987631044,
+   "name": "Trivy Security Scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987630825,
+   "name": "Backend Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987626828,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987626592,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95987626399,
+   "name": "Analyze (java-kotlin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 96002619845,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96002619785,
+   "name": "Analyze (java-kotlin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96002619445,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885977560,
+   "name": "Analysis Results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885933692,
+   "name": "[nr-csp frontend] SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 95885684393,
+   "name": "Promote Images (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885684391,
+   "name": "Promote Images (frontend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885684273,
+   "name": "Sysdig Monitor (PROD)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885601798,
+   "name": "[csp-backend] SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 95885456255,
+   "name": "PROD Deploys (111) / Deploy (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885456214,
+   "name": "PROD Deploys (111) / Deploy (frontend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885365782,
+   "name": "PROD Deploys (111) / Deploy (init)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885128026,
+   "name": "TEST Deploys (111) / Deploy (frontend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885127938,
+   "name": "TEST Deploys (111) / Deploy (backend)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885043568,
+   "name": "TEST Deploys (111) / Deploy (init)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885013406,
+   "name": "Initialize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885013071,
+   "name": "Trivy Security Scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885013068,
+   "name": "Backend Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885013034,
+   "name": "Frontend Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885012339,
+   "name": "Analyze (java-kotlin)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885012307,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95885012303,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

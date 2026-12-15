@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 22 and package.json requires >=22.11, which satisfies ESLint v10\u2019s engine floor (^22.13.0 or >=24, plus Node 20.19+). No declared peer dependency conflicts are shown, and the lockfile is updated with a frozen install, so nothing in the provided facts indicates CI will fail."}

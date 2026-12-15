@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo is pinned to Node 26, so engine support is fine, and the lockfile was updated. However, the installed @typescript-eslint/eslint-plugin is 7.18.0, whose peer dependency only supports eslint ^8.56.0, while the PR bumps eslint to 10.16.0. That peer mismatch is the most likely CI failure."}

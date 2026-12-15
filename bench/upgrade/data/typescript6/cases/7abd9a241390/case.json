@@ -1,0 +1,19 @@
+{
+ "id": "7abd9a241390",
+ "repo": "Miragon/docker-cloud-build",
+ "number": 37,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-08T22:00:39Z",
+ "head_sha": "72410ac7461e8fab91f6e0ecabc036c6f4d7e0dd",
+ "base_sha": "1ec99bd6c9e8e0d12f0f10f9adff6ad6c83c6491",
+ "files": [
+  "package.json",
+  "tsconfig.json",
+  "yarn.lock"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

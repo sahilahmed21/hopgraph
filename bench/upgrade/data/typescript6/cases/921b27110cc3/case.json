@@ -1,0 +1,48 @@
+{
+ "id": "921b27110cc3",
+ "repo": "EnergyConsumptionOptimizer/notification-service",
+ "number": 126,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-26T17:59:53Z",
+ "head_sha": "bfdb2e3ec12144cbf92de5905ff93f22a043ac93",
+ "base_sha": "ab521c4d5ec2bf838edaf5959e7920f3a5bec190",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 102041142457,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 102038996444,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 102042077575,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 102038633898,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

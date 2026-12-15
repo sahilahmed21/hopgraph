@@ -1,0 +1,25 @@
+{
+ "id": "ecc4744706d6",
+ "repo": "TanNhatCMS/dvhc-rag",
+ "number": 10,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-31T09:02:48Z",
+ "head_sha": "1685313c6852652c983a76c44cd8474ed29ed538",
+ "base_sha": "8c60bf6135877977b0d972a865b6c0ef8bf89c4d",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 84901335899,
+   "name": "WIP",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "wip"
+  }
+ ],
+ "base_checks": []
+}

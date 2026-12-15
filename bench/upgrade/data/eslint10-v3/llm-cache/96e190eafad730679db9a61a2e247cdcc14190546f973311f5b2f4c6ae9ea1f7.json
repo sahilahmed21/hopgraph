@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo\u2019s root package.json only requires Node >=20.12.2, but ESLint v10.14.0 requires Node ^20.19.0 || ^22.13.0 || >=24. CI uses frozen install, so upgrading eslint to v10 will run under an unsupported Node range and can fail during install or lint/test execution."}

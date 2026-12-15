@@ -1,0 +1,111 @@
+{
+ "id": "723fba1c354c",
+ "repo": "Cap-go/capacitor-transitions",
+ "number": 9,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-30T02:13:04Z",
+ "head_sha": "a0d29c97a84447ea2d58cbf86b36f1ec42e6c7f8",
+ "base_sha": "6c55dd558a662729748d4161901cd293addc345a",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 76503832176,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "socket-security"
+  },
+  {
+   "id": 76503822544,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 76503815047,
+   "name": "Build code and test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 76503811847,
+   "name": "comment",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76503804721,
+   "name": "Build code and test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 76524383374,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76523500095,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76502658258,
+   "name": "github-releases-to-discord",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76502456336,
+   "name": "Bump version and create tag",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76502455624,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 76502454869,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 76502453192,
+   "name": "Build and publish to npm",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76502452961,
+   "name": "Deploy React mobile demo",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

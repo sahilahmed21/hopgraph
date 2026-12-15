@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo now depends on eslint 10.17.0, and at least one declared dev dependency has a conflicting peer range: eslint-config-andrewaylett@4.0.1 peers on eslint ^9.0.0 only, so npm CI with frozen install is likely to fail peer resolution."}

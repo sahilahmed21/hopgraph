@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 26.15.0, which satisfies ESLint 10.17.0's engine requirement (^20.19.0 || ^22.13.0 || >=24). No lockfile change or manifest conflict is shown, and there are no declared peer dependency issues or repo facts indicating use of removed eslintrc/legacy APIs, so CI is not expected to fail from this upgrade."}

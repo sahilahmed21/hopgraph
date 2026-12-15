@@ -1,0 +1,120 @@
+{
+ "id": "55244594ead0",
+ "repo": "SvenKirschbaum/cdk-cross-account-route53",
+ "number": 801,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-26T16:51:21Z",
+ "head_sha": "94b444917cd5527c0d375cf97c6ce718cee13cc3",
+ "base_sha": "0e5a18403a6720f793be37bd71c06ea3277226af",
+ "files": [
+  ".projenrc.js",
+  "package.json",
+  "test/tsconfig.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 83864815979,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 83864814845,
+   "name": "Rule: automatic merge for master/main (queue)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 83864775604,
+   "name": "self-mutation",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83864775473,
+   "name": "package-js",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83864743251,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 83864717206,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83864714908,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83864714894,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83864714887,
+   "name": "Validate PR title",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83864713845,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83863520886,
+   "name": "Create Pull Request",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83863477055,
+   "name": "Upgrade",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83856954171,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83856954170,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint 10.x requires Node >=20.19.0 (or >=22.13.0 / >=24). The repo has no Node pin or engine override, so CI will fail if it runs on an older Node version; this is the most likely failure class from the migration notes."}

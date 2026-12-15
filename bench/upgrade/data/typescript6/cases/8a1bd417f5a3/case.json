@@ -1,0 +1,18 @@
+{
+ "id": "8a1bd417f5a3",
+ "repo": "GaseousIce/Fridge-Feast",
+ "number": 17,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-07-05T07:51:05Z",
+ "head_sha": "413bc30d75fd271ebc900aca00fd499d341b44a0",
+ "base_sha": "4a0962c3867ce8479ab03624827fbf5881ba8ff0",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

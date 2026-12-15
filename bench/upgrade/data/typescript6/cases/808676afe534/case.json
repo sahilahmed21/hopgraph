@@ -1,0 +1,49 @@
+{
+ "id": "808676afe534",
+ "repo": "0xWelt/legion",
+ "number": 14,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-16T04:25:19Z",
+ "head_sha": "38451f2a4b81d661a8036d75fbc5e8222c791599",
+ "base_sha": "2da70440c7e093e6ecf1e8d0b7500aba617a4d01",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "tsconfig.base.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81613602530,
+   "name": "lint-and-test (20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81613602491,
+   "name": "lint-and-test (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81612219720,
+   "name": "lint-and-test (20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81612219600,
+   "name": "lint-and-test (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

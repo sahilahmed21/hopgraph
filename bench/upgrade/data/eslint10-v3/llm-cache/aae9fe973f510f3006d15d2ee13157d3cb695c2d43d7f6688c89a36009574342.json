@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already bumps eslint to 10.17.0, so the v10 migration notes do not indicate a version-mismatch break from this PR. The only repo fact suggesting a CI issue is an undeclared import in app/page.tsx (\"@/app\"), but that is unrelated to the eslint upgrade and not shown to be caused by it."}

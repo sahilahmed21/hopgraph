@@ -1,0 +1,49 @@
+{
+ "id": "af73c4571346",
+ "repo": "blck-snwmn/chex-garage",
+ "number": 51,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-11T14:42:48Z",
+ "head_sha": "cbe65256f07f247a2de5ba80dc62d6f14bab46c4",
+ "base_sha": "cc51321c7b95dc9efad902a0c2e5f94e00615763",
+ "files": [
+  "bun.lock",
+  "extensions/markify/package.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 80826921274,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80826889246,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 80823412597,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80823407078,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

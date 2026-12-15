@@ -1,0 +1,189 @@
+{
+ "id": "4272e4426fbe",
+ "repo": "Simple-With-Us/DealDex",
+ "number": 447,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-11T23:06:56Z",
+ "head_sha": "c2f9b00d9d7540fe2b5747a33e5c62d85ceb9a68",
+ "base_sha": "122a4ad584ba65f37e184b5859d21a9639434b66",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 115668277501,
+   "name": "Kody Code Review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "kody-ai"
+  },
+  {
+   "id": 115665955411,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115665955172,
+   "name": "android",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115665954024,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115665953681,
+   "name": "gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 115669465280,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115669449248,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115669436045,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115668543674,
+   "name": "propose",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115666970435,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115666957195,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115666957165,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115666216989,
+   "name": "propose",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115639748930,
+   "name": "heartbeat",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115614484026,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115613629186,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115613627349,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115613138099,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115613128840,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115613110519,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115612506939,
+   "name": "android",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115612506918,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115612506712,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115612506383,
+   "name": "gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

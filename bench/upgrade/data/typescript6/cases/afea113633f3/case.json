@@ -1,0 +1,129 @@
+{
+ "id": "afea113633f3",
+ "repo": "alien-id/sso-sdk-js",
+ "number": 58,
+ "title": "fix(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-20T02:57:54Z",
+ "head_sha": "cf7ba4247787955f2afb96e3d75e9a1e4ad7c78c",
+ "base_sha": "acae92f6a021689122dcf099f6f6311fba6e8740",
+ "files": [
+  "apps/example-solana-sso-app/package.json",
+  "apps/example-sso-agent-id-app/package.json",
+  "apps/example-sso-app/package.json",
+  "package-lock.json",
+  "packages/react/package.json",
+  "packages/solanaReact/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 82449258222,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 82449222073,
+   "name": "Build packages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449222070,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449222060,
+   "name": "Audit registry signatures (advisory)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449222054,
+   "name": "Changeset status (advisory)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449222046,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 82449127937,
+   "name": "Open or update Version PR",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449127892,
+   "name": "Publish to npm",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449112027,
+   "name": "Changeset status (advisory)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449106638,
+   "name": "Detect release work",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449106602,
+   "name": "build-and-deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449106574,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449106558,
+   "name": "Build packages",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449106539,
+   "name": "Audit registry signatures (advisory)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82449106531,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

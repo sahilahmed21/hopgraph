@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "This repo is upgrading ESLint to v10.0.0, which drops support for Node.js < v20.19.0, v21, and v23. The repository facts show no Node engine pin or CI Node version constraint, so the most likely CI failure is running on an unsupported Node version. The lockfile is updated, so this is not a lockfile issue."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades eslint to ^10.0.0, but several declared dev dependencies have peer ranges that exclude ESLint 10. Most notably @igorkowalczyk/eslint-config@3.2.1 requires eslint ^9, and multiple React/TypeScript ESLint plugins only support ^9.x. This is the most likely CI failure class during install or lint/test setup."}

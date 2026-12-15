@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node to 16, but ESLint v10 requires Node >=20.19.0 (or >=22.13.0 / >=24). CI will fail on install/run due to unsupported engine. Additionally, @typescript-eslint and eslint-config-next still peer-depend on ESLint <=8, but the hard failure shown by the migration notes and repo facts is the Node engine mismatch."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades to eslint ^10.0.0, but it also depends on typescript-eslint 8.34.1, whose peer range only supports eslint ^8.57.0 || ^9.0.0. That peer mismatch is the most likely CI failure. Node 24 and the lockfile update are fine for ESLint 10."}

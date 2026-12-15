@@ -1,0 +1,1124 @@
+{
+ "02cd9d5d1d57": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "gerkoh/excalidraw-mac",
+  "state": "breaks"
+ },
+ "030fd2704054": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "bennett0/fcdb",
+  "state": "breaks"
+ },
+ "0585a68b626b": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Generation-D/application-platform",
+  "state": "breaks"
+ },
+ "085110397e6c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "andrewaylett/downgrade-build",
+  "state": "breaks"
+ },
+ "08d068900460": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mitodl/ol-notebook-extensions",
+  "state": "breaks"
+ },
+ "08e3d66e42e2": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "bagussatoto/GusBio",
+  "state": "breaks"
+ },
+ "092cada42685": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-events-now",
+  "state": "breaks"
+ },
+ "0e42ee426966": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "MrSwitch/tricks",
+  "state": "breaks"
+ },
+ "0f559eff7ebb": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "CruGlobal/know-god-web",
+  "state": "breaks"
+ },
+ "10fc3fa0c945": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "RichDom2185/glam-mailer",
+  "state": "breaks"
+ },
+ "157d5de3d0cf": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "GoogleCloudPlatform/cloud-code-custom-samples-example",
+  "state": "breaks"
+ },
+ "15f7ca4a5241": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "isBatak/ikona",
+  "state": "breaks"
+ },
+ "16c062a6043e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "raiomarco/vocontabil",
+  "state": "breaks"
+ },
+ "17a869b4bea9": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ProductsWay/fb-seeder-tool",
+  "state": "breaks"
+ },
+ "18f08ee8703e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "porscheinformatik/material-addons",
+  "state": "breaks"
+ },
+ "1a5db68d1c97": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "IgorKowalczyk/is-browser",
+  "state": "breaks"
+ },
+ "1a85614b2157": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ArmandBernard/Attuned",
+  "state": "breaks"
+ },
+ "1adee1dd0f54": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "guitar0-net/mobile",
+  "state": "breaks"
+ },
+ "1b435fbf1fa2": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "podium-lib/context",
+  "state": "breaks"
+ },
+ "1d177678296e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mairie360/Emails_Web_Service",
+  "state": "breaks"
+ },
+ "20b0a82799a1": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "AnasHafsi/MSBH",
+  "state": "breaks"
+ },
+ "22d475f3d09c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "gjoseph/spenno",
+  "state": "breaks"
+ },
+ "24f65455818e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "k2snowman69/exec-if-exists",
+  "state": "breaks"
+ },
+ "251f3a8514ce": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ludorival/pact-js-mock",
+  "state": "breaks"
+ },
+ "262c191e3d36": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mariosknl/portfolio_new",
+  "state": "breaks"
+ },
+ "291854433ff6": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "metrics-js/guard",
+  "state": "breaks"
+ },
+ "2a336db5a510": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "MatsAnd/yr-homey",
+  "state": "breaks"
+ },
+ "2a55b8429d91": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Malek-Zaag/CloudiVops",
+  "state": "breaks"
+ },
+ "2c8821c26d5e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "prem043m/devsecops-test-repo",
+  "state": "breaks"
+ },
+ "2cff0bd3491f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "IgorKowalczyk/majo.exe",
+  "state": "breaks"
+ },
+ "30b9f7bdbeb7": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Vortexmind/worker-integrated-test",
+  "state": "breaks"
+ },
+ "31982f44fd7f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "celo-org/mondeto",
+  "state": "breaks"
+ },
+ "31a9881c84a4": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "faergeek/violette",
+  "state": "breaks"
+ },
+ "343d187a5f57": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "cohstats/coh3-stats",
+  "state": "breaks"
+ },
+ "355f7c1ca877": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "activescott/automate-environment-deployment-approval",
+  "state": "breaks"
+ },
+ "36d22d2d6263": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "WandersonGSantos/compra-de-passagens",
+  "state": "breaks"
+ },
+ "37fe8faff8a3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-finance-now",
+  "state": "breaks"
+ },
+ "3933c4006511": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seedcord/seedcord",
+  "state": "breaks"
+ },
+ "3994e944f359": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "findyourexit/figgit",
+  "state": "breaks"
+ },
+ "3b3fb6cef67e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "faizhasim/glean-search",
+  "state": "breaks"
+ },
+ "3d288b35c533": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Elieez/Portfolio",
+  "state": "breaks"
+ },
+ "3ef6e107dd72": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "For-Hives/forhives-front",
+  "state": "breaks"
+ },
+ "3f6e3b76ba83": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "pubkey/async-test-util",
+  "state": "breaks"
+ },
+ "417373a28c85": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Otahoas/Otahoas-Web",
+  "state": "breaks"
+ },
+ "420ce4d40323": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "BonnierNews/logger",
+  "state": "breaks"
+ },
+ "430bac2d6cf7": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ShaddyDC/tinytools",
+  "state": "breaks"
+ },
+ "47eb6d53c959": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "repobuddy/eslint-plugin-harmony",
+  "state": "breaks"
+ },
+ "491659b8336c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "metrics-js/metric",
+  "state": "breaks"
+ },
+ "49eac0c81b00": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "LumenWipe/lumenwipe",
+  "state": "breaks"
+ },
+ "4a399d0e49f3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "platformatic/memcached",
+  "state": "breaks"
+ },
+ "4b82dd22d694": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "TheDanniCraft/TerminalWebsite",
+  "state": "breaks"
+ },
+ "4bd6302e8219": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "pplancq/dev-tools",
+  "state": "breaks"
+ },
+ "4c1d976eff5b": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "SlashNephy/radiko-enhance-track-links-extension",
+  "state": "breaks"
+ },
+ "4c8ad307c58f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "polydoc-tech/n8n-nodes-polydoc",
+  "state": "breaks"
+ },
+ "4d39bc1f6a7f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "brave/slim-list-lambda",
+  "state": "breaks"
+ },
+ "4d6fc52edc85": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "AlgoRealm/algorealm-cli",
+  "state": "breaks"
+ },
+ "4e65365ce4cd": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "TaurusSoft/n8n-billomat",
+  "state": "breaks"
+ },
+ "4e912072d0aa": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "CodeforLeipzig/weihnachtsmarktkarte",
+  "state": "breaks"
+ },
+ "4f3c06c2b3b0": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "RasimAghayev/nestjs-task-management",
+  "state": "breaks"
+ },
+ "4f4ee7841e37": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "elifesciences/enhanced-preprints-e2e",
+  "state": "breaks"
+ },
+ "509f0cff1fef": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "kufu/smarthr-ui",
+  "state": "breaks"
+ },
+ "54c14e4e6f51": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "laminas/laminas-ci-matrix-action",
+  "state": "breaks"
+ },
+ "565a1257cafd": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "datacrew-space/app-baseline",
+  "state": "breaks"
+ },
+ "578ec9cab583": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "benbalter/gmail-and-google-calendar-stats",
+  "state": "breaks"
+ },
+ "60cbdfeed159": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "bentekkie/bentekkie-mainframe",
+  "state": "breaks"
+ },
+ "6132fe4e77a8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "olipayne/grafana-cloudflare-d1-datasource",
+  "state": "breaks"
+ },
+ "613645ad0024": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "lousy-agents/coach",
+  "state": "breaks"
+ },
+ "64db0d09d19e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "fathulfahmy/kintool",
+  "state": "breaks"
+ },
+ "67116c2f1a59": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "GW2Treasures/gw2.me",
+  "state": "breaks"
+ },
+ "678d1bfc8c78": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "proeco/proeco-ogp",
+  "state": "breaks"
+ },
+ "67b1c5f595c4": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "nethesis/nethvoice-cti",
+  "state": "breaks"
+ },
+ "6871b9b2af74": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "SlashNephy/arm-supplementary",
+  "state": "breaks"
+ },
+ "69bfc9575632": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "js-soft/ts-documentdb-access",
+  "state": "breaks"
+ },
+ "6cbf47e43702": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Clivern/Sloth",
+  "state": "breaks"
+ },
+ "6e261b7ba83d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Ashpan/CrodieBot",
+  "state": "breaks"
+ },
+ "711ace7605a8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "andreasnicklaus/rockpaperscissors",
+  "state": "breaks"
+ },
+ "7370e823a33d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "HeRoMo/ecs-github-actions-runner",
+  "state": "breaks"
+ },
+ "75f13282c9c9": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "jburrow/react-svg-dag",
+  "state": "breaks"
+ },
+ "77b972237ecd": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "kitware-resonant/vue-maplibre-compare",
+  "state": "breaks"
+ },
+ "77f6a6c0a848": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "benbalter/copy-issue-link-bookmarklet",
+  "state": "breaks"
+ },
+ "79584dacd707": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "TakahashiIkki/previous-issue-finder",
+  "state": "breaks"
+ },
+ "7e5d875dc88b": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "cyc-seattle/gsuite-sdk",
+  "state": "breaks"
+ },
+ "7f2e957a0604": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "p4443/green-beat-navi",
+  "state": "breaks"
+ },
+ "8396e9b03cef": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "metadist/synaplan-nextcloud",
+  "state": "breaks"
+ },
+ "872383d7ca46": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "curiousgeorgios/linear-gratis",
+  "state": "breaks"
+ },
+ "87b67e40d7d1": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "SAP/ai-sdk",
+  "state": "breaks"
+ },
+ "889fa47313db": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "8hobbies/vite-plugin-year",
+  "state": "breaks"
+ },
+ "88a6381966ae": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "appotry/hexoback",
+  "state": "breaks"
+ },
+ "88b147d3dcf9": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "bhovhannes/redux-profiler",
+  "state": "breaks"
+ },
+ "8e6df6425f03": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Jujulego/jill-plugin-tpl",
+  "state": "breaks"
+ },
+ "8ed3b265d14c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Trashnokdu/planetearth-art",
+  "state": "breaks"
+ },
+ "91afb6d3cc82": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "WandersonGSantos/ranqueamento-automatico-de-questoes",
+  "state": "breaks"
+ },
+ "92173ebf246f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "getsequence/n8n-nodes-getsequence",
+  "state": "breaks"
+ },
+ "93d65317da84": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "EvChurch/Abound",
+  "state": "breaks"
+ },
+ "945e4f25f606": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "pubkey/array-push-at-sort-position",
+  "state": "breaks"
+ },
+ "961e5dab4470": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mpppk/mono",
+  "state": "breaks"
+ },
+ "9697f09179ba": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "FaserF/Solumati",
+  "state": "breaks"
+ },
+ "9820432e0fc5": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "richard-w/planc",
+  "state": "breaks"
+ },
+ "982c31a94da3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "jest-community/eslint-plugin-jest",
+  "state": "breaks"
+ },
+ "98dcd33c20eb": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "croutonn/graphql-codegen-plugin-typescript-swr",
+  "state": "breaks"
+ },
+ "9b6f102989f2": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "DavidOsipov/Vision-ui",
+  "state": "breaks"
+ },
+ "9de345b1149c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "finos/fluxnova-website",
+  "state": "breaks"
+ },
+ "9eb02e4dc2ff": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "felipeqq2/eleventy-plugin-lazyload",
+  "state": "breaks"
+ },
+ "a243b588e594": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "km-tr/pr.kumata.ro",
+  "state": "breaks"
+ },
+ "a413a70b0d30": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "adamdanielczyk/RLAD",
+  "state": "breaks"
+ },
+ "a54e65ba5138": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "AngelsProjects/hoag-frontend",
+  "state": "breaks"
+ },
+ "a707a1cda98a": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Ronus922/almogbilling",
+  "state": "breaks"
+ },
+ "a8527b5bcee3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "William-Blackie/williamblackie.com",
+  "state": "breaks"
+ },
+ "a8bbfe22283d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "OpenBookings/OpenBookings",
+  "state": "breaks"
+ },
+ "abcdc8269db9": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Doramanjyu/purin-game",
+  "state": "breaks"
+ },
+ "acd673313846": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "MikuroXina/portfolio",
+  "state": "breaks"
+ },
+ "ace17de7e5e4": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "AlphaSphereDotAI/chattr-ui",
+  "state": "breaks"
+ },
+ "ae072f22ea00": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "r3mcos3/klat",
+  "state": "breaks"
+ },
+ "af9cd62775d8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "catppuccin/jupyterlab",
+  "state": "breaks"
+ },
+ "b0f3ce31f528": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "kellyselden/standard-node-template",
+  "state": "breaks"
+ },
+ "b32d25b9dfeb": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "netlify/netlify-plugin-lighthouse",
+  "state": "breaks"
+ },
+ "b3b7f6b41461": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "kellyselden/boilerplate-update",
+  "state": "breaks"
+ },
+ "b3ef8c7ad49c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "gianpaj/walnut.tv",
+  "state": "breaks"
+ },
+ "b3f87ca04262": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "michielvha/extended-k8s-vscode-plugin",
+  "state": "breaks"
+ },
+ "b8e4906ebf0d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "rajadilipkolli/springboot-kubernetes-youtube-series",
+  "state": "breaks"
+ },
+ "b905508426c0": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "KenCir/vrc-profile",
+  "state": "breaks"
+ },
+ "ba67be8f4080": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Platypuschan/ns8-organizr-reworked",
+  "state": "breaks"
+ },
+ "bb65fc6e90e3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ecto0310/sit_graduation_checker",
+  "state": "breaks"
+ },
+ "bcf6530583d4": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "blablatdinov/web-s3",
+  "state": "breaks"
+ },
+ "bcf73ecb2762": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Commencis/cli",
+  "state": "breaks"
+ },
+ "bcfa77fdd58d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Jujulego/wordsearch",
+  "state": "breaks"
+ },
+ "bf18c18ae400": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "fernquay/public-agent-provisioning",
+  "state": "breaks"
+ },
+ "c1558e10bf48": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "andreasnicklaus/concept-game",
+  "state": "breaks"
+ },
+ "c2ccdcef83e8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "cyc-seattle/commodore",
+  "state": "breaks"
+ },
+ "c34ae66c4a52": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "gjbkz/360image",
+  "state": "breaks"
+ },
+ "c41dec92d6e7": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mastodon/mastodon",
+  "state": "breaks"
+ },
+ "c60a236d80c6": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "polydoc-tech/polydoc-mcp",
+  "state": "breaks"
+ },
+ "c7011215cfbf": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Simple-With-Us/Socratic-Trade",
+  "state": "breaks"
+ },
+ "c761601c900c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "TryGhost/NQL",
+  "state": "breaks"
+ },
+ "c8cd6c5916a9": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "elineh/react-consumer",
+  "state": "breaks"
+ },
+ "c96af07dd2a4": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "bradwindy/dev-blog",
+  "state": "breaks"
+ },
+ "ca6f858d400d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Dehoist/Open-Source",
+  "state": "breaks"
+ },
+ "cc9478750b42": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mairie360/Mairie360_Web_Service",
+  "state": "breaks"
+ },
+ "cd939b0a5005": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "TryGhost/eslint-plugin-ghost",
+  "state": "breaks"
+ },
+ "cffce3ef0c4e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "folio-org/fqm-tools",
+  "state": "breaks"
+ },
+ "d0b7c8d6d6aa": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "d-zero-dev/kamado",
+  "state": "breaks"
+ },
+ "d1e0944d348d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "SinLess-Games/sinlessgames.com",
+  "state": "breaks"
+ },
+ "d1e75e8c83d6": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/ive.unflix.tv",
+  "state": "breaks"
+ },
+ "d40cad3075fe": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/clickpower",
+  "state": "breaks"
+ },
+ "d44b36846223": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "cutiepie-at/Vampire",
+  "state": "breaks"
+ },
+ "d49c598e6d3e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mairie360/lib-components",
+  "state": "breaks"
+ },
+ "d5a3451a63c7": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "peter50216/vue-template",
+  "state": "breaks"
+ },
+ "d7d356ff2ac1": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "kellyselden/ember-cli-update-test-helpers",
+  "state": "breaks"
+ },
+ "d7f3122fc196": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "pmcelhaney/element-test-harness",
+  "state": "breaks"
+ },
+ "da1bc59db3dc": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "neilenns/streamdeck-cli-pack",
+  "state": "breaks"
+ },
+ "dbc3c09da5f2": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ashcoft/psa-tool",
+  "state": "breaks"
+ },
+ "ddd1e1f9808f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Commencis/starter-nextjs",
+  "state": "breaks"
+ },
+ "de26846ceef2": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "cchurctrip/verity-mcp",
+  "state": "breaks"
+ },
+ "de2ce0285980": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mairie360/Files_Web_Service",
+  "state": "breaks"
+ },
+ "dfb268c958fc": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "platformatic/sqlite-js-stream",
+  "state": "breaks"
+ },
+ "e17fae125bb7": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "damingerdai/hoteler-web",
+  "state": "breaks"
+ },
+ "e19b39f55fe8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "cerbos-gtm/cerbos-epdp-react-native",
+  "state": "breaks"
+ },
+ "e1c28168a3a4": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Muzykant-Team/node-soundcloud-downloader",
+  "state": "breaks"
+ },
+ "e24efdc34383": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "phibkro/drinks",
+  "state": "breaks"
+ },
+ "e25c579b12f5": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "pinefile/pinex",
+  "state": "breaks"
+ },
+ "e3ec6bf54204": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ral-facilities/datagateway",
+  "state": "breaks"
+ },
+ "e5e62f59967a": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "blimmbamm/nextjs-sanity-template",
+  "state": "breaks"
+ },
+ "e5ee9b96395f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "clemlatz/microstory",
+  "state": "breaks"
+ },
+ "e6c11c7eabe6": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "jdwillmsen/countdown-app",
+  "state": "breaks"
+ },
+ "e9dd4da4d322": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Turbo87/semver-cargo",
+  "state": "breaks"
+ },
+ "ea25807418b5": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "rondlite/ghostarchitect",
+  "state": "breaks"
+ },
+ "ea8e0233fead": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "rock8-cloud/strapi-next-turborepo-starter",
+  "state": "breaks"
+ },
+ "ebb8a63b35fb": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "kota65535/github-git-config-action",
+  "state": "breaks"
+ },
+ "ebe99f06eb04": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-airport-now",
+  "state": "breaks"
+ },
+ "ebf2a884a02a": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "akashic-games/eslint-config",
+  "state": "breaks"
+ },
+ "eded39660925": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "sapphiredev/framework",
+  "state": "breaks"
+ },
+ "eee03b8946f1": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "internetarchive/iaux-reviews",
+  "state": "breaks"
+ },
+ "eee4b591e6b3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "neontribe/UK-Charity-Camp",
+  "state": "breaks"
+ },
+ "f1cae2359628": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "CachedaCodes/nuxt-tw-shadcn-boilerplate",
+  "state": "breaks"
+ },
+ "f27734098e21": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "piro0919/parari",
+  "state": "breaks"
+ },
+ "f28369de70b1": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Recodive/Recodive",
+  "state": "breaks"
+ },
+ "f2e48b1d34fe": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "MillCloud/wechat-token-server",
+  "state": "breaks"
+ },
+ "f47c3956be1c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Thomas-Hallo/renovate-demo-app",
+  "state": "breaks"
+ },
+ "f4e54269aedd": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kiki.unflix.tv",
+  "state": "breaks"
+ },
+ "f5057ace5b91": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "TresSims/cardboard-companion",
+  "state": "breaks"
+ },
+ "f57151e2150c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "lumina-w/blog-w",
+  "state": "breaks"
+ },
+ "f82394ed3c22": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "pesto-students/safar-saathi-fe-n13-delta-2",
+  "state": "breaks"
+ },
+ "f82484845339": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Crafter-Y/dhbw-app-wrapper",
+  "state": "breaks"
+ },
+ "faeb98f65eec": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "aiti-ai/aiti-demos",
+  "state": "breaks"
+ },
+ "fd067dd874b5": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "Fchery87/glorypicks",
+  "state": "breaks"
+ },
+ "fda70957d5ad": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "jo3-l/obscenity",
+  "state": "breaks"
+ },
+ "ffc3a60b5668": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "mrstefangrimm/Phaso",
+  "state": "breaks"
+ }
+}

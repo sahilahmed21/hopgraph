@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24, which satisfies ESLint v10\u2019s engine requirement, and the listed dependency peers are compatible with eslint >=10. No repo facts indicate use of removed eslintrc/legacy flags, unsupported RuleTester/API usage, or other config that would make CI fail. The lockfile change alone does not show a problem."}

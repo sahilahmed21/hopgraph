@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, and the repo facts do not show any Node engine pin or CI override proving the runtime is new enough. Since CI uses frozen install, the lockfile update itself is fine; the most likely failure is the Node engine/runtime in CI or editor-based lint jobs."}

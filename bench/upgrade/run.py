@@ -6,7 +6,7 @@ import os
 import sys
 from pathlib import Path
 
-from proveit.upgrade import facts, graph, registry, rules, snapshot
+from proveit.upgrade import pipeline, snapshot
 from proveit.upgrade.http import Http, Permanent, Refused, Transient
 
 REG_CAP = 150
@@ -21,16 +21,7 @@ def predict(http: Http, case: dict, pkg: str, snap_dir: Path) -> dict:
             sp.write_text(json.dumps(snap, sort_keys=True), encoding="utf-8")
     except (Permanent, Refused, Transient) as e:
         return {"state": "cannot_determine", "reason": f"snapshot: {type(e).__name__}", "findings": []}
-    b, h = snap["base"], snap["head"]
-    readable = bool(b["locks"] and (h["locks"] or h["manifests"])) and not h["unreadable"]
-    resolved = {n for lk in (h["locks"] or b["locks"]).values() for n in lk["resolved"]}
-    stem = pkg.split("/")[-1]
-    # shortcut: peer dependents are found by name (plugins and configs carry the bumped package's name); upgrade to a reverse-peer index
-    # if a package pair needs dependents named otherwise.
-    names = sorted({n for n in resolved if stem in n} | {pkg})[:REG_CAP]
-    reg = {n: registry.packument(http, n) for n in names}
-    g = graph.DictGraph(graph.rows(snap, reg, pkg))
-    v = rules.evaluate(g, pkg, readable=readable)
+    v, _, _ = pipeline.evaluate(http, snap, pkg)
     return {"state": v.state, "reason": v.reason,
             "findings": [{"rule": f.rule, "klass": f.klass, "subject": f.subject, "detail": f.detail, "path": list(f.path)} for f in v.findings]}
 

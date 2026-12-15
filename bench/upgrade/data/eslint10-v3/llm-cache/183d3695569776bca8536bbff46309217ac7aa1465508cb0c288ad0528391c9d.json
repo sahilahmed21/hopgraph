@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo\u2019s root package.json requires Node >=22, but the bumped eslint version 10.17.0 requires Node ^20.19.0 || ^22.13.0 || >=24. If CI runs on a Node 22.x version below 22.13.0, ESLint v10 will fail to install/run. The other notes don\u2019t show a lockfile or peer-dependency issue."}

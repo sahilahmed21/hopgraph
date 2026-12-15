@@ -1,0 +1,223 @@
+{
+ "id": "7a4474ca1bc7",
+ "repo": "Simple-With-Us/ContactLogo",
+ "number": 188,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-11T22:34:26Z",
+ "head_sha": "9ec482a6321e6a7da0ed4fbefc5489dc707ad5a2",
+ "base_sha": "6abed3332e667061c1aeab8ee0502859d6f66210",
+ "files": [
+  "vendor/crest/package-lock.json",
+  "vendor/crest/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 115406533124,
+   "name": "Kody Code Review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "kody-ai"
+  },
+  {
+   "id": 115406532493,
+   "name": "gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115406532407,
+   "name": "android",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115406532265,
+   "name": "kit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115406532253,
+   "name": "apple (ContactLogoiOS, generic/platform=iOS Simulator, contactlogo, SENTRY_DSN)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115406532057,
+   "name": "apple (ContactLogoMac, platform=macOS, contactlogo-mac, SENTRY_DSN_MACOS)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115406531875,
+   "name": "web",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115406531098,
+   "name": "smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 115408685238,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115408657443,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115408654616,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115408614628,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115408469584,
+   "name": "propose",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115408267223,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115408198318,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115407145150,
+   "name": "propose",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115407023300,
+   "name": "propose",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115256104818,
+   "name": "propose",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115254943065,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115254942672,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115137671115,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115137670153,
+   "name": "record-production-deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115136379939,
+   "name": "gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115136379855,
+   "name": "smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115136379749,
+   "name": "web",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115136379723,
+   "name": "apple (ContactLogoMac, platform=macOS, contactlogo-mac, SENTRY_DSN_MACOS)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115136379705,
+   "name": "kit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115136379676,
+   "name": "apple (ContactLogoiOS, generic/platform=iOS Simulator, contactlogo, SENTRY_DSN)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115136379565,
+   "name": "android",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

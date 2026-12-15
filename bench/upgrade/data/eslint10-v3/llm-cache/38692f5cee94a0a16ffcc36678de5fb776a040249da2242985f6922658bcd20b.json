@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "This PR bumps ESLint to v10.17.0, and the repo is pinned to Node 20. ESLint v10 requires Node.js v20.19.0 or newer (or v22.13+/v24+), so CI on Node 20 is likely to fail due to unsupported engine/runtime. No lockfile or dependency-manifest issues are indicated."}

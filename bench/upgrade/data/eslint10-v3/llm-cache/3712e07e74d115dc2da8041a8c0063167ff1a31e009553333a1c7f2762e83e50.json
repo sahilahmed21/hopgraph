@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, and the repository is pinned to Node 14. Installing or running the upgraded eslint in CI will fail on the engine requirement. No lockfile change is involved, and the other migration notes are not needed to explain the failure."}

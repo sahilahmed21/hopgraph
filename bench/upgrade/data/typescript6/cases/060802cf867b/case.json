@@ -1,0 +1,64 @@
+{
+ "id": "060802cf867b",
+ "repo": "bigpixeldotcom/charitable-app",
+ "number": 26,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-01T01:42:54Z",
+ "head_sha": "af7e574beec48cf23b3c0cc861d5d5f585a39808",
+ "base_sha": "b1b5d32f4e57281ddfb2450740487a038029b383",
+ "files": [
+  "backend/package.json",
+  "backend/pnpm-lock.yaml",
+  "frontend/package.json",
+  "frontend/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 98310405626,
+   "name": "Can the code be prettier? \ud83e\udd14",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98310404981,
+   "name": "run",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98310394158,
+   "name": "run",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98310388812,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 71937149715,
+   "name": "Can the code be prettier? \ud83e\udd14",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 71937149682,
+   "name": "run",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

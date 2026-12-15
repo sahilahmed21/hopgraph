@@ -1,0 +1,182 @@
+{
+ "id": "ed482a64ff88",
+ "repo": "FlandreXXX/anki-toolkit",
+ "number": 55,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-14T20:17:21Z",
+ "head_sha": "20ff27694b74627c24b059a71504916f6a3ba0d0",
+ "base_sha": "d21ee68239f81a3f05c57c962600f7bdff2c1c68",
+ "files": [
+  "frontend/package.json",
+  "frontend/pnpm-lock.yaml",
+  "frontend/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151991512613,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151991510675,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 151990889257,
+   "name": "\u0410\u043d\u0430\u043b\u0438\u0437 SonarQube Cloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990637732,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151990379271,
+   "name": "\u041f\u043e\u043a\u0440\u044b\u0442\u0438\u0435",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990379263,
+   "name": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990379233,
+   "name": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990378502,
+   "name": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990363183,
+   "name": "\u0421\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u0430 PR",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990358490,
+   "name": "Sourcery review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sourcery-ai"
+  },
+  {
+   "id": 151990337523,
+   "name": "\u0414\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u0430\u044f \u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u0430 PR",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990328285,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990328236,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151990327702,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151988462385,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 151987704085,
+   "name": "\u0410\u043d\u0430\u043b\u0438\u0437 SonarQube Cloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987234704,
+   "name": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 (windows-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987234698,
+   "name": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 (macos-latest)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987234685,
+   "name": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987234065,
+   "name": "\u041f\u043e\u043a\u0440\u044b\u0442\u0438\u0435",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987221637,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987221625,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151987221040,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

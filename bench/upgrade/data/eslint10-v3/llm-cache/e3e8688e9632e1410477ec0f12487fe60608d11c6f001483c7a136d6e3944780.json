@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo is already on Node 22.23.4, which satisfies ESLint 10's engine requirement (^22.13.0 || >=24). All listed ESLint plugin peer ranges are compatible with eslint 10.16.0, and the lockfile was updated for the pnpm install. No migration-note conflict shows a likely CI failure from this upgrade."}

@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo is already on a compatible ESLint v10 setup from the facts given: no Node engine pin conflicts, no old eslintrc/flag usage is shown, and the lockfile was updated. Nothing in the migration notes indicates an unavoidable CI failure for this bump."}

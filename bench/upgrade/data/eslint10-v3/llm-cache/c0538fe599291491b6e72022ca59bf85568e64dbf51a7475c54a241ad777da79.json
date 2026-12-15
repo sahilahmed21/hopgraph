@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 26, which satisfies ESLint v10\u2019s Node >=20.19 support. No legacy eslintrc usage, removed flags, or custom-rule API usages are shown in the repo facts, and the lockfile is npm with no frozen-install issue. The dependency bump alone doesn\u2019t indicate a CI failure from the migration notes."}

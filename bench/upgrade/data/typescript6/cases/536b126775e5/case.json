@@ -1,0 +1,18 @@
+{
+ "id": "536b126775e5",
+ "repo": "Ninja-Squad/faidare",
+ "number": 311,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-11T11:04:55Z",
+ "head_sha": "8837b42595b1b5a995c6ebd05a521257b6b3bffb",
+ "base_sha": "a54cf71c41df856cc29adf5c9a226ef43eeb4b57",
+ "files": [
+  "web/package.json",
+  "web/pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

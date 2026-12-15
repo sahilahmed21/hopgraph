@@ -1,0 +1,41 @@
+{
+ "id": "5c12862ac153",
+ "repo": "Busshoff/onedash-react-input-form",
+ "number": 609,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-30T01:24:44Z",
+ "head_sha": "bfd9b7bfae282be652c3430ed5919e7915f7073a",
+ "base_sha": "a08bbb33198a6e925bdfc0ee5ab9d81f4273664c",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 74174659424,
+   "name": "Run Code checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 75114679566,
+   "name": "Deploy Package",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 74174577171,
+   "name": "Run Code checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

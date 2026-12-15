@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The PR only bumps eslint to v10.0.0. The repo facts don\u2019t show old Node, eslintrc/flat-config issues, deprecated API usage, or any manifest/lockfile problem. No explicit CI-breaking mismatch is evidenced in the provided data."}

@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node to 20, and the migration note only breaks Node versions below 20.19.0; nothing in the repository facts shows that CI runs an unsupported Node version or uses removed ESLint config/API features. No lockfile or dependency mismatch is indicated, so there is no evidence CI will fail from this upgrade."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade is to ESLint 10.x, which drops support for Node.js < 20.19, Node 21, and Node 23. The repo has no Node pin/engines shown, so CI will fail if it runs on an older Node version. No peer-dependency conflict is indicated because the listed ESLint plugins/configs all accept eslint 10."}

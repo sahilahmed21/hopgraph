@@ -1,0 +1,41 @@
+{
+ "id": "1b64c81226a3",
+ "repo": "NaoyaTatetsu/portfolio",
+ "number": 201,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-09-04T18:54:42Z",
+ "head_sha": "d1acf00265b1b2f82b853b5534ff625fa8826217",
+ "base_sha": "57a5da2d6c1362f2a2d1b3224934d1298ffe489b",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 101138748387,
+   "name": "lint-and-build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 101138748022,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 101023798143,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

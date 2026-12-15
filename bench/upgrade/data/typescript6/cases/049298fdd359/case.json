@@ -1,0 +1,56 @@
+{
+ "id": "049298fdd359",
+ "repo": "Tchoupinax/helm-viewer",
+ "number": 543,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-29T09:55:56Z",
+ "head_sha": "4dfb01db4b3493f332b23fa59056a5f1ae975b12",
+ "base_sha": "d8eadf8d9085be1621d027469d3ee9cd1a51c06e",
+ "files": [
+  "apps/cli/package.json",
+  "apps/webapp/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 141644791991,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 141644568049,
+   "name": "Check build success \ud83e\uddab",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 141644568046,
+   "name": "Check code quality \ud83e\udec6",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141644567712,
+   "name": "Autodetect labels \ud83d\udd0d",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 141601986345,
+   "name": "Run release draft to extract labels \u2615\ufe0f",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

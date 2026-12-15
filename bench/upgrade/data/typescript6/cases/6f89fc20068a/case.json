@@ -1,0 +1,34 @@
+{
+ "id": "6f89fc20068a",
+ "repo": "AKhozya/claude-telegram-bot",
+ "number": 7,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-07-05T15:48:43Z",
+ "head_sha": "21ce6cb8bf0ab38644a28fd7fc325f9cb0e63ffb",
+ "base_sha": "7c581fda8681e23bbc8abc6f8db92323de50cd65",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 85237614711,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85237566664,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

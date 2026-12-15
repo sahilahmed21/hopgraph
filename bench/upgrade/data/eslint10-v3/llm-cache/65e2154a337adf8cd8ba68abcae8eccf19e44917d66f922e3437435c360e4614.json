@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node < 20.19 (and 21/23), while the repo only declares engines >=16.14.0 and the existing toolchain is from the Node 16/17 era. Nothing in the repo shows a Node upgrade, so CI is likely to fail on the runtime requirement before lint can run."}

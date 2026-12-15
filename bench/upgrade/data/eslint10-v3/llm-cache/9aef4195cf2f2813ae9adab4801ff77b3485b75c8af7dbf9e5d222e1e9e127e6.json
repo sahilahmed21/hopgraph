@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "LOCKFILE", "why": "This PR bumps eslint to ^10.0.0 and changes the lockfile under frozen install. The repo is pinned to Node 24, which satisfies ESLint v10's engine floor, so the main risk shown in the provided facts is dependency resolution/lockfile consistency rather than an engine or peer issue."}

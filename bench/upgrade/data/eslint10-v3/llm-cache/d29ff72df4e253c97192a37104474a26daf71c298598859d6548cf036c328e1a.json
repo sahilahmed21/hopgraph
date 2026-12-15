@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 26, which satisfies ESLint v10\u2019s engine requirements, and there\u2019s no evidence in the facts of legacy eslintrc usage, removed API usage, or a config/peer mismatch. The lockfile was updated and CI uses frozen install, so nothing here indicates an install-time failure."}

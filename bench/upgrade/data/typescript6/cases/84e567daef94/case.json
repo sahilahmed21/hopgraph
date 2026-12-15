@@ -1,0 +1,18 @@
+{
+ "id": "84e567daef94",
+ "repo": "X-oss-byte/nextjs-blog-cms-sanity-v3",
+ "number": 15,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-05T03:50:24Z",
+ "head_sha": "43874255657219d8207d0ceb71fdb31b6fcd630d",
+ "base_sha": "16c0168509d2ef42787cd50c1f12c2f1b896b18f",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

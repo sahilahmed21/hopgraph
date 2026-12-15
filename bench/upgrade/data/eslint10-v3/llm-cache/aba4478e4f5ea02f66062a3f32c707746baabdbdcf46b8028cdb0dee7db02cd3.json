@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The PR upgrades eslint to 10.17.0, which requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repository engines field is >=20.0.0, so CI can run on Node 20.0\u201320.18, which would fail with ESLint v10's engine requirement. No lockfile change is needed to see this mismatch."}

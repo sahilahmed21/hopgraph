@@ -1,0 +1,87 @@
+{
+ "id": "6adc1f85afc4",
+ "repo": "GoogleCloudPlatform/genmedia-creative-studio",
+ "number": 1514,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-26T00:21:52Z",
+ "head_sha": "1922b8027d745f25258bd4948b8205cfc82f5564",
+ "base_sha": "714dc8dfe9eca204358ca4380914f436a873999f",
+ "files": [
+  "assets/ffmpeg/ffmpeg/package/package.json",
+  "assets/ffmpeg/util/package/package.json",
+  "experiments/run-veo-run/frontend/package-lock.json",
+  "experiments/run-veo-run/frontend/package.json",
+  "experiments/veo-variations/ui/package-lock.json",
+  "experiments/veo-variations/ui/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 83565916489,
+   "name": "zizmor-scan",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83565916457,
+   "name": "zizmor-upload",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83565916456,
+   "name": "zizmor-output",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83565916087,
+   "name": "zizmor-config",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83565887386,
+   "name": "check-changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83565886713,
+   "name": "cla/google",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "google-cla"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83565912394,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 83565847818,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 83565825372,
+   "name": "update-uv-graph",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

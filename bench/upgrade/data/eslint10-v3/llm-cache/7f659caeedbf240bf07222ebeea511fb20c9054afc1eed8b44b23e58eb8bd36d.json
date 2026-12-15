@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped to 10.17.0, but the repo\u2019s package.json engines only require >=20.0.0. ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24, so CI on Node 20.0\u201320.18 will fail. No lockfile issue is shown, and the package peer ranges are otherwise compatible."}

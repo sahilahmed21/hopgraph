@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint is being upgraded from 8.57.1 to 10.13.0, and the repo\u2019s Node pin is 21. ESLint v10 no longer supports Node.js v21 (it only supports v20.19+, v22.13+, v24+), so CI is likely to fail under the pinned runtime. The lockfile not changing does not indicate a separate install issue here."}

@@ -1,0 +1,146 @@
+{
+ "id": "a6f82ba6796d",
+ "repo": "MarkIsMyNames/Personal-Website",
+ "number": 75,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-09-01T21:04:52Z",
+ "head_sha": "1a15e9478ebf2b20a861f73a4fab384215e8c8fa",
+ "base_sha": "d597649b8d4e128c464430a55d1ccdd8668ce49e",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 100038927353,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 100038849789,
+   "name": "NPM Audit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100038849674,
+   "name": "Run Storybook Visual Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100038849581,
+   "name": "Run ESLint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100038849537,
+   "name": "Run Playwright E2E Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100038849501,
+   "name": "Run Frontend Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100038849471,
+   "name": "Build Frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100038849461,
+   "name": "Check Prettier Formatting",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100038849282,
+   "name": "Run Accessibility Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 100028595929,
+   "name": "Build Frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028595820,
+   "name": "NPM Audit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028595691,
+   "name": "Check Prettier Formatting",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028595680,
+   "name": "Run Playwright E2E Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028595656,
+   "name": "Run Frontend Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028595649,
+   "name": "Run Accessibility Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028595634,
+   "name": "Run ESLint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028595333,
+   "name": "Run Storybook Visual Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 100028593701,
+   "name": "update-baselines",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

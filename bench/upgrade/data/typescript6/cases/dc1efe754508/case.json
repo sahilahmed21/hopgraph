@@ -1,0 +1,741 @@
+{
+ "id": "dc1efe754508",
+ "repo": "OpenAyame/ayame-web-sdk-examples",
+ "number": 125,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-29T16:35:48Z",
+ "head_sha": "82dd28c223d6c338188ee68483fc8e4994c601df",
+ "base_sha": "14f34d894a187ba1c38f3101c143c37fe3c39a28",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 70169850306,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70169850275,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70169850251,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 80015961683,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80015961675,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 80015961663,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79655985130,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79655985117,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 79655985094,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79440884916,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79440884898,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79440884889,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 79214756573,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79214756561,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79214756550,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 78991432736,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78991432730,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 78991432705,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78780188873,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78780188865,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78780188855,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 78429785809,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78429785775,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 78429785767,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78215844349,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78215844345,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78215844344,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77999878736,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77999878713,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77999878708,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77800420245,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77800420239,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77800420223,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77649908122,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77649908118,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77649908113,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77309063486,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77309063453,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77309063448,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77096346663,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77096346631,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 77096346616,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76879036641,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76879036637,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76879036635,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76659661456,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76659661455,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76659661441,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76452054996,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76452054961,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76452054957,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76114596866,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76114596814,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 76114596812,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75920353542,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75920353535,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75920353526,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75707420287,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75707420282,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75707420260,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75489933673,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75489933670,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75489933644,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75280575103,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75280575100,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 75280575090,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74946395477,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74946395461,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74946395456,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74742362716,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74742362703,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74742362684,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74541849805,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74541849803,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74541849793,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74343743796,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74343743791,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74343743783,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74162163254,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74162163245,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74162163235,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73889386927,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73889386922,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73889386919,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73703053461,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73703053459,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73703053451,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73509903912,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73509903903,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73509903893,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73313967709,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73313967674,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73313967671,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73123513794,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73123513792,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 73123513790,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 72814036026,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 72814036013,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 72814036010,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 72625325339,
+   "name": "e2e-test (22, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 72625325335,
+   "name": "e2e-test (20, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 72625325334,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 72434816678,
+   "name": "e2e-test (24, chromium)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "869dcce898da",
+ "repo": "Project-Emerge/Project-Emerge-system",
+ "number": 198,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-17T07:57:11Z",
+ "head_sha": "3c743e5af06fa366c1108c0080bc2b0a9133ca2c",
+ "base_sha": "c60f8416e4ac7f63b99fa9b620c017623f3c4722",
+ "files": [
+  "edge-monitor/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81848246730,
+   "name": "Rule: rebase-merge working updates (merge)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 81848142229,
+   "name": "ci-cd / success",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847877481,
+   "name": "ci-cd / Docker Build Tests (dashboard)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847877459,
+   "name": "ci-cd / Docker Build Tests (aggregate-runtime)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847877432,
+   "name": "ci-cd / Docker Build Tests (aruco-detector)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847811358,
+   "name": "Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "mergify"
+  },
+  {
+   "id": 81847726304,
+   "name": "ci-cd / Security Scanning",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847725862,
+   "name": "ci-cd / Scala Runtime (SBT)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847725834,
+   "name": "ci-cd / Dashboard (TypeScript/React)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847725812,
+   "name": "ci-cd / Python ArUco Detector",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847725349,
+   "name": "ci-cd",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847724506,
+   "name": "dispatcher",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847709804,
+   "name": "dispatcher",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847703617,
+   "name": "Mergify Merge Queue",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "mergify"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81847808991,
+   "name": "ci-cd / success",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847578387,
+   "name": "ci-cd / Docker Build Tests (dashboard)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847578378,
+   "name": "ci-cd / Docker Build Tests (aruco-detector)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847578368,
+   "name": "ci-cd / Docker Build Tests (aggregate-runtime)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847363292,
+   "name": "ci-cd / Dashboard (TypeScript/React)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847363290,
+   "name": "ci-cd / Security Scanning",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847363284,
+   "name": "ci-cd / Python ArUco Detector",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847363263,
+   "name": "ci-cd / Scala Runtime (SBT)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81847342901,
+   "name": "dispatcher",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

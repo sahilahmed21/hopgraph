@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The PR upgrades eslint to v10.0.0, which drops support for Node.js < v20.19, v21, and v23. The repository has no Node engine pin shown, so CI will only be safe if the runner/editor is already on a supported Node version; otherwise lint/test steps can fail immediately due to the engine requirement."}

@@ -1,0 +1,57 @@
+{
+ "id": "e5d34d900ed4",
+ "repo": "BreizhHardware/justif",
+ "number": 22,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-07-08T01:35:15Z",
+ "head_sha": "590a136e4e52ef081a411bad31c6dd93a798127f",
+ "base_sha": "fc44b5c32b748ce2c0b59baade87e2ea15cd4998",
+ "files": [
+  "apps/backend/package.json",
+  "apps/frontend/package.json",
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 85769465056,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85769411650,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 85769410473,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85769372831,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85769326878,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

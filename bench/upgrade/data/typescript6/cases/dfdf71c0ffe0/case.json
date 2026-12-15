@@ -1,0 +1,17 @@
+{
+ "id": "dfdf71c0ffe0",
+ "repo": "Notifycal/frontend",
+ "number": 1100,
+ "title": "chore(dev-deps): Update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T10:38:11Z",
+ "head_sha": "7f1d09cb9bd55257b9411ae40489783a142d6684",
+ "base_sha": "35af5e115b3d8e6895be800bbdad6210e7e4a549",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

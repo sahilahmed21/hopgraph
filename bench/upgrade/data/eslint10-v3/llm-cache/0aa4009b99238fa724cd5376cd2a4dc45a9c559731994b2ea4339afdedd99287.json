@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo\u2019s package.json allows Node ^18 || ^20 || ^22 || >=23, but ESLint v10 requires Node >=20.19.0 (or 22.13.0 / 24+). That means CI running on Node 18, or on 20/22 below those minimums, will fail to install/run ESLint v10."}

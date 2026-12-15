@@ -1,0 +1,77 @@
+{
+ "id": "3d59370f9b0c",
+ "repo": "FRSOURCE/is-animated",
+ "number": 18,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-30T21:40:06Z",
+ "head_sha": "128490b43f1dc86a968a755d5800a97f4fac90dc",
+ "base_sha": "b263b0ff42640d81dcd80b7bfec5dec3d5d235b5",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 84522262077,
+   "name": "build and release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84522169797,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84522169747,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84522096279,
+   "name": "CI cache",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 84521699951,
+   "name": "build and release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84521621106,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84521621088,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84521564146,
+   "name": "CI cache",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

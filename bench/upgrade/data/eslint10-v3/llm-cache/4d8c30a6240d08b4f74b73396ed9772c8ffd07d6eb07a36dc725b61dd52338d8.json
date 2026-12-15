@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo uses @babel/eslint-parser, whose peerDependencies only allow eslint ^7.5.0 || ^8.0.0 || ^9.0.0. Upgrading eslint to v10 will make npm/yarn report a peer conflict and can fail CI or install/lint steps. The Node engine in CI (package.json ^22.22.0) is compatible with ESLint 10."}

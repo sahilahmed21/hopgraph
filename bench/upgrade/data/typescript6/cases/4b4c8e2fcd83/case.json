@@ -1,0 +1,58 @@
+{
+ "id": "4b4c8e2fcd83",
+ "repo": "aclemons/sbo-bot",
+ "number": 1728,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-31T09:34:15Z",
+ "head_sha": "25226998a64c6ddacdd4a764684f4397eed6a08b",
+ "base_sha": "7c50d0b94adab472d8f422745f48e37177ee71e3",
+ "files": [
+  "e2e-tests/package-lock.json",
+  "e2e-tests/package.json",
+  "github/package-lock.json",
+  "github/package.json",
+  "github/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 83900969238,
+   "name": "Mirror to Codeberg",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83900917053,
+   "name": "Build and test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83900785992,
+   "name": "Apply tofu",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83900785984,
+   "name": "Seed various caches from the master branch for ci checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83900774211,
+   "name": "Mirror to Codeberg",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

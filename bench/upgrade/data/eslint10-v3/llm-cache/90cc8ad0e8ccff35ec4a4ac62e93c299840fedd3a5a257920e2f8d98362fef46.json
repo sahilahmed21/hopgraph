@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts do not show a Node engine pin or CI node version, so the most likely CI failure class is an engine/runtime mismatch if CI is still on an older Node. No lockfile change or explicit config-compat issue is shown."}

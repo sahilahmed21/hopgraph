@@ -1,0 +1,62 @@
+{
+ "id": "44deb77f1f1e",
+ "repo": "Lolle2000la/Media-Sort",
+ "number": 712,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-13T21:39:49Z",
+ "head_sha": "ff48fbc62c800d10eff9c4fd83c1f4e5ac62f89d",
+ "base_sha": "24eea18484680087f471ac1f560522db5e84bff5",
+ "files": [
+  "website/package-lock.json",
+  "website/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 115554166000,
+   "name": "Build Website",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 115553705983,
+   "name": "Test (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115553705898,
+   "name": "Test (windows-latest)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 115553705727,
+   "name": "Verify Contributors List",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115553705644,
+   "name": "Test (macos-latest)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115553705552,
+   "name": "Format & Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

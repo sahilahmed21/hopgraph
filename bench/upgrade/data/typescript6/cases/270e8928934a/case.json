@@ -1,0 +1,18 @@
+{
+ "id": "270e8928934a",
+ "repo": "TheGeb/BLT-Volume-Manager",
+ "number": 3,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-05-30T16:51:47Z",
+ "head_sha": "9693df970d75fa8accc5a2aef30ea700763424c5",
+ "base_sha": "720d943a1ad9e8de98118af145afc13aa95caf33",
+ "files": [
+  "web/ui/package-lock.json",
+  "web/ui/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -4,7 +4,7 @@ N_TUNE ?= 50
 N_EVAL ?=
 SEED ?= 0
 
-.PHONY: charts test data tune serve eval-2wiki serve-2wiki
+.PHONY: verify-upgrade charts test data tune serve eval-2wiki serve-2wiki
 
 test:
 	$(PY) -m pytest -q
@@ -70,6 +70,10 @@ charts:
 # Reproduce the VersionQA test numbers from the published replay bundle (downloads about 216 MB, spends nothing).
 verify-vqs:
 	bash scripts/verify_vqs.sh
+
+# Recompute the upgrade-impact scores offline from the committed bundle (no network, no spend): rules, labeler and scorer re-run on the frozen snapshots.
+verify-upgrade:
+	PYTHONPATH=. $(PY) -m bench.upgrade.bundle verify eslint bench/upgrade/data/eslint10-v3
 
 # Review what changed between two folders of markdown docs (needs HydraDB: HYDRA_URI, PROVEIT_HYDRA_TOKEN).
 try:

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, and this repo only shows a pin for @types/node, not the runtime Node version. With a frozen install and eslint bumped to ^10.0.0, CI will fail if the workflow/editor runner is still on an older Node version. No stronger repo evidence shows a plugin/config issue."}

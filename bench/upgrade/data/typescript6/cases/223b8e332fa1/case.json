@@ -1,0 +1,466 @@
+{
+ "id": "223b8e332fa1",
+ "repo": "Altinn/altinn-studio",
+ "number": 19116,
+ "title": "fix(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-08T14:41:29Z",
+ "head_sha": "84f39913bfa5a2d1c30b5ff139992960c41c38ca",
+ "base_sha": "6bb14f29194635936830b693b7c42a0e0f1919b8",
+ "files": [
+  "app-libs/form-component/package.json",
+  "app-libs/form-component/src/modules.ts",
+  "app-libs/form-engine/package.json",
+  "app-libs/language/package.json",
+  "src/Designer/frontend/admin/features/apps/utils/charts.test.ts",
+  "src/Designer/frontend/admin/package.json",
+  "src/Designer/frontend/app-development/package.json",
+  "src/Designer/frontend/app-preview/package.json",
+  "src/Designer/frontend/dashboard/package.json",
+  "src/Designer/frontend/libs/studio-browser-storage/package.json",
+  "src/Designer/frontend/libs/studio-components-legacy/package.json",
+  "src/Designer/frontend/libs/studio-components/package.json",
+  "src/Designer/frontend/libs/studio-content-library/package.json",
+  "src/Designer/frontend/libs/studio-feature-flags/package.json",
+  "src/Designer/frontend/libs/studio-guard/package.json",
+  "src/Designer/frontend/libs/studio-hooks/package.json",
+  "src/Designer/frontend/libs/studio-icons/package.json",
+  "src/Designer/frontend/libs/studio-pure-functions/package.json",
+  "src/Designer/frontend/libs/studio-ui-test/package.json",
+  "src/Designer/frontend/package.json",
+  "src/Designer/frontend/packages/policy-editor/package.json",
+  "src/Designer/frontend/packages/process-editor/package.json",
+  "src/Designer/frontend/packages/shared/package.json",
+  "src/Designer/frontend/packages/text-editor/package.json",
+  "src/Designer/frontend/packages/ux-editor-v3/package.json",
+  "src/Designer/frontend/packages/ux-editor-v4/package.json",
+  "src/Designer/frontend/packages/ux-editor/package.json",
+  "src/Designer/frontend/resourceadm/package.json",
+  "src/Designer/frontend/resourceadm/testing/playwright/scripts/setup.ts",
+  "src/Designer/frontend/resourceadm/testing/playwright/tsconfig.json",
+  "src/Designer/frontend/scripts/package.json",
+  "src/Designer/frontend/testing/playwright/scripts/setup.ts",
+  "src/Designer/frontend/testing/playwright/tsconfig.json",
+  "src/Designer/frontend/tsconfig.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 81869029186,
+   "name": "Build App Images",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81869028289,
+   "name": "Typechecking and linting",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81869025136,
+   "name": "Testing",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81869022717,
+   "name": "Unit tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81869017969,
+   "name": "K6 Browser",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81869017550,
+   "name": "Playwright (${{ ((matrix.studio-oidc-mode && 'StudioOidc') || 'GiteaOidc') }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868999301,
+   "name": "Cypress Run Internal",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868999289,
+   "name": "Cypress Run External",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868999255,
+   "name": "Lighthouse CI",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868999006,
+   "name": "Playwright (${{ ((matrix.studio-oidc-mode && 'StudioOidc') || 'GiteaOidc') }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868998775,
+   "name": "Build Frontend",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868998691,
+   "name": "build-frontend",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868998566,
+   "name": "Build Frontend",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868998336,
+   "name": "Analyze",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868998235,
+   "name": "Type-checks, eslint, unit tests and SonarCloud",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81868356819,
+   "name": "codecov/patch",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "codecov"
+  },
+  {
+   "id": 81864931651,
+   "name": "Cypress Run Internal (6)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864931611,
+   "name": "Cypress Run Internal (1)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864931602,
+   "name": "Cypress Run Internal (3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864931600,
+   "name": "Cypress Run Internal (4)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864931599,
+   "name": "Cypress Run Internal (2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864931540,
+   "name": "Cypress Run Internal (5)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864854964,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 81864550725,
+   "name": "K6 Browser",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864546532,
+   "name": "Lighthouse CI",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864538239,
+   "name": "Cypress Run External",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864495830,
+   "name": "Playwright (StudioOidc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864495632,
+   "name": "Playwright (GiteaOidc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864494740,
+   "name": "Build App Images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864494692,
+   "name": "Build Frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864494493,
+   "name": "Type-checks, eslint, unit tests and SonarCloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864494348,
+   "name": "build-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864493969,
+   "name": "Validate PR title to be semantic",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864493794,
+   "name": "Analyze",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864493763,
+   "name": "Playwright (StudioOidc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864493696,
+   "name": "Typechecking and linting",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864493671,
+   "name": "Playwright (GiteaOidc)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864493656,
+   "name": "Unit tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864493332,
+   "name": "Testing",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864492849,
+   "name": "Build Frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81864488530,
+   "name": "label",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81769783135,
+   "name": "bruksm\u00f8nster-at23",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "azure-pipelines"
+  },
+  {
+   "id": 81769776350,
+   "name": "bruksm\u00f8nster-prod",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "azure-pipelines"
+  },
+  {
+   "id": 81769756529,
+   "name": "bruksm\u00f8nster-at22",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "azure-pipelines"
+  },
+  {
+   "id": 81769745714,
+   "name": "bruksm\u00f8nster-tt02",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "azure-pipelines"
+  },
+  {
+   "id": 81753542826,
+   "name": "flux-config-push (staging) / Flux config push",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81753542799,
+   "name": "flux-config-push (preapproved-prod) / Flux config push",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81752082937,
+   "name": "helm-push / Helm build and push",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81752082856,
+   "name": "db-migrations-docker-build-push / Build and push docker image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81752082825,
+   "name": "docker-build-push / Build and push docker image",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81751551755,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81751428204,
+   "name": "Lighthouse CI",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81750894911,
+   "name": "construct-environments-array / construct-environments-array",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81750894753,
+   "name": "determine-tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81750891772,
+   "name": "build-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81750891717,
+   "name": "Analyze",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81750891616,
+   "name": "build-and-deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81750891556,
+   "name": "build-and-deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81750891248,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

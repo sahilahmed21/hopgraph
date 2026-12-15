@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 22, which satisfies ESLint v10\u2019s supported range (>=22.13.0 for Node 22). The notes only show breakage if you use removed legacy config, old APIs, or custom rule/tester patterns; the provided repo facts don\u2019t show any of those, and the lockfile was updated for the new eslint version."}

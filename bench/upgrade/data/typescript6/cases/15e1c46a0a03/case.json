@@ -1,0 +1,26 @@
+{
+ "id": "15e1c46a0a03",
+ "repo": "DrTuup/stitchify",
+ "number": 63,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-23T16:40:02Z",
+ "head_sha": "bf8a1ef01412458d51e26bba6dfd0f9411454f98",
+ "base_sha": "9ae17943abff3426aa591c86eb7d00b8a24c2e3b",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 76499042665,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

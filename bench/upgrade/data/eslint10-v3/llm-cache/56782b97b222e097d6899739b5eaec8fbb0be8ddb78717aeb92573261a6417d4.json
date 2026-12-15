@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint was upgraded to 10.13.0, but the repo still has eslint-config-smarthr@14.14.0 whose peer dependency is eslint ^9.0.0, and eslint-plugin-smarthr@6.28.0 whose peer dependency is eslint ^9. Either can make installation/CI fail under frozen lockfile or at peer-dependency validation time."}

@@ -1,0 +1,53 @@
+{
+ "id": "0fb2ed4c119e",
+ "repo": "Apitomy/apitomy-data-models",
+ "number": 1140,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-07-01T00:56:09Z",
+ "head_sha": "512a08e3de31f6b685658222d0c9abfbc548845a",
+ "base_sha": "a3d2d23350e3220d2c876141b88854a82b4c866f",
+ "files": [
+  ".github/workflows/npm-publish.yaml",
+  ".github/workflows/publish-docs.yml",
+  ".github/workflows/release.yaml",
+  ".github/workflows/verify.yaml",
+  "data-models/src/main/ts/package.json",
+  "generator/src/test/resources/pom.xml",
+  "pom.xml"
+ ],
+ "head_checks": [
+  {
+   "id": 84780030075,
+   "name": "Verify Build (17)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 84780030026,
+   "name": "Verify Build (21)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 84779799586,
+   "name": "Verify Build (17)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84779799522,
+   "name": "Verify Build (21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

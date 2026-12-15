@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node to 24, which satisfies ESLint v10\u2019s engine requirement, and there\u2019s no evidence of eslintrc/FlatCompat, custom rules, RuleTester, or API usage that would trigger the noted v10 breaking changes. The lockfile is updated and no undeclared imports are present, so nothing here indicates CI will fail."}

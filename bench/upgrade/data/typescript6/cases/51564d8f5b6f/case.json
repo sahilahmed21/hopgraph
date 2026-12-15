@@ -1,0 +1,184 @@
+{
+ "id": "51564d8f5b6f",
+ "repo": "Simple-With-Us/Personal-Site",
+ "number": 179,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-11T21:17:36Z",
+ "head_sha": "1fa327caaf1b8d4ed9ae87cb25408bf2cbd537f5",
+ "base_sha": "f99b760385abcc18b8d4d5292245c264d75092d9",
+ "files": [
+  "STATUS.md",
+  "docs/rollouts/2026-10-14-typescript-6-baseurl.md",
+  "site/package-lock.json",
+  "site/package.json",
+  "site/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 115701813819,
+   "name": "Kody Code Review",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "kody-ai"
+  },
+  {
+   "id": 115694052622,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694052498,
+   "name": "site",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694052385,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694052214,
+   "name": "gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 115694329930,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694137977,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694113988,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694106092,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694063669,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115694062645,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115639247380,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115639153662,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115639105948,
+   "name": "propose",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638959013,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638955245,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638941468,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638907511,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638907294,
+   "name": "report",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638898309,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638898223,
+   "name": "site",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638898184,
+   "name": "gitleaks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115638897965,
+   "name": "e2e",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

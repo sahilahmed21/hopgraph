@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo has no Node pin/engines shown, so CI is only safe if it already runs on Node >=20.19/22.13/24; otherwise installs/linting will fail. The package manifest also already declares eslint ^10.0.0, so the upgrade is aligned with this major change."}

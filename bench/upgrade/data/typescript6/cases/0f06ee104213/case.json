@@ -1,0 +1,17 @@
+{
+ "id": "0f06ee104213",
+ "repo": "IodeSystems/hl-leaflet",
+ "number": 22,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T09:05:37Z",
+ "head_sha": "9d383da8dc7985f8440957481773f3abe62c04c9",
+ "base_sha": "633298beaca26da00b05d7e7f68b20332ef5ce6c",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

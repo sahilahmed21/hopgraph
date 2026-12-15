@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24, which satisfies ESLint v10's engine requirement, and the listed direct/dev deps all have eslint v10 peer support or no restrictive peer range. The lockfile is updated under frozen install, so there is no evidence of a peer/engine/config mismatch that would cause CI failure from this upgrade alone."}

@@ -1,0 +1,63 @@
+{
+ "id": "480b5c304cae",
+ "repo": "benbalter/emdash-document-revisions",
+ "number": 4,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-02T18:52:24Z",
+ "head_sha": "1e1a1bd7964ccb3b094688e962c8b78f5e343c63",
+ "base_sha": "1e1783ffc00a5021cc750996be3508000ced88ef",
+ "files": [
+  "package.json",
+  "plugin/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 110989570202,
+   "name": "Typecheck, unit and integration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110989569839,
+   "name": "WordPress importer",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110989548930,
+   "name": "Typecheck, unit and integration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110989548132,
+   "name": "WordPress importer",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 110988510885,
+   "name": "Typecheck, unit and integration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 110988510522,
+   "name": "WordPress importer",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

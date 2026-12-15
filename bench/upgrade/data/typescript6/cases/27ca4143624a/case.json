@@ -1,0 +1,27 @@
+{
+ "id": "27ca4143624a",
+ "repo": "apollo-server-integrations/apollo-server-integration-koa",
+ "number": 249,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-21T03:54:20Z",
+ "head_sha": "cf02cfbf832c533804acb462e875ea57a1ab900f",
+ "base_sha": "509daab541f7d54b77fa72fe6ba63cbabd44e18e",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml",
+  "tsconfig.base.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 83793833454,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

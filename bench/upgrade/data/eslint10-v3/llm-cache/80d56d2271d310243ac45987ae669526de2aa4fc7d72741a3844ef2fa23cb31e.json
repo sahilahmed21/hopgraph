@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped to v10.0.0, which drops support for Node.js <20.19, <22.13, and <24. The repo\u2019s package.json still declares engines >=16, so CI on older Node versions is likely to fail when installing or running ESLint v10. The lockfile was updated, so this is not a lockfile mismatch issue."}

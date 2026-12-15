@@ -1,0 +1,48 @@
+{
+ "id": "6a24a1996a6f",
+ "repo": "LetPeopleWork/website",
+ "number": 49,
+ "title": "deps: Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-27T09:44:03Z",
+ "head_sha": "9e2d1e539f796523af7693c650b29a6016f7834b",
+ "base_sha": "3cb8711301d47b84b6b3c41bbbbd129c852fe203",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 122117828734,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 122116620955,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122116421616,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122116421234,
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

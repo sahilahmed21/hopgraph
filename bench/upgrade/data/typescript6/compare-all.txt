@@ -1,0 +1,3 @@
+detector       n=150 recall=0.1 fpr=0.043 precision=0.143 abstained=36
+flag_major     n=150 recall=1.0 fpr=1.0 precision=0.067 abstained=0
+detector minus flag_major {'recall': [-0.9, -1.0, -0.667], 'fpr': [-0.957, -0.986, -0.919], 'precision': [0.076, -0.093, 0.427]}

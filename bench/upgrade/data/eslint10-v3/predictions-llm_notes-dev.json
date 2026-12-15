@@ -1,17 +1,9 @@
 {
- "02a9d9ea7e5f": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js < v20.19.0, and this repo is pinned to Node 14.21.3. With frozen install/CI, upgrading eslint to ^10.17.0 will fail on the unsupported Node runtime before lint can run.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js < v20.19.0, and this repo is pinned to Node 14.21.3. With frozen install/CI, upgrading eslint to ^10.17.0 will fail on the unsupported Node runtime before lint can run.",
-  "repo": "elonehoo/venmo-admin",
-  "state": "breaks"
+ "0101b0562e10": {
+  "findings": [],
+  "reason": "The repo is already bumping eslint to ^10.0.0, and the facts shown do not indicate a likely CI failure from the v10 migration notes. There is no Node engine pin suggesting unsupported Node versions, no old eslintrc/flag usage shown, and no evidence of custom rules, RuleTester cases, or formatter/int",
+  "repo": "seongilp/kr-camping-now",
+  "state": "no_finding"
  },
  "04460c966115": {
   "findings": [],
@@ -31,12 +23,6 @@
   "repo": "LinuxRocker/application-directory",
   "state": "no_finding"
  },
- "0b2382036659": {
-  "findings": [],
-  "reason": "The repo is already pinned to Node 24.22.2, which satisfies ESLint v10's engine floor, and the dependency is already resolved to eslint 10.17.0 with a matching lockfile change. The migration notes only show failures for old Node, eslintrc, removed APIs, or stricter rule/config cases, and the provide",
-  "repo": "cetteup/bf2.cx",
-  "state": "no_finding"
- },
  "0d2fd08afe52": {
   "findings": [
    {
@@ -49,34 +35,6 @@
   ],
   "reason": "eslint is bumped to ^10.0.0, and the repo has no Node engine pin. ESLint v10 drops support for Node <20.19 (and v21/v23), so CI can fail if the workflow/editor/runtime uses an older Node version. The lockfile was updated, so this is not a lockfile issue.",
   "repo": "JaimeTR/buscomimascotaperdida",
-  "state": "breaks"
- },
- "10521d8e7967": {
-  "findings": [
-   {
-    "detail": "The repo pins Node to 18, but ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). With CI using frozen install, the upgrade will hit an unsupported Node runtime and fail.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo pins Node to 18, but ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). With CI using frozen install, the upgrade will hit an unsupported Node runtime and fail.",
-  "repo": "agsayyed/hb-ags-modules-template",
-  "state": "breaks"
- },
- "10d26e5ed26d": {
-  "findings": [
-   {
-    "detail": "The upgrade is to ESLint v10, which drops support for Node.js < v20.19, v21, and v23. The repository facts show no Node engine/pin in manifests or CI settings, so the most likely CI failure is running on an unsupported Node version. No lockfile or manifest conflict is shown.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The upgrade is to ESLint v10, which drops support for Node.js < v20.19, v21, and v23. The repository facts show no Node engine/pin in manifests or CI settings, so the most likely CI failure is running on an unsupported Node version. No lockfile or manifest conflict is shown.",
-  "repo": "WhyAydan/vue-highlightjs",
   "state": "breaks"
  },
  "1106cf1bb389": {
@@ -107,32 +65,18 @@
   "repo": "hmcts/cookie-manager",
   "state": "breaks"
  },
- "14f82d570b56": {
+ "1a412d7ea10d": {
   "findings": [
    {
-    "detail": "The upgrade is to ESLint v10, which no longer supports Node.js versions below v20.19.0 (also v21 and v23). The repo does not declare an engine pin, so CI will fail if it runs on an older Node version; the most likely failure class is an engine/runtime incompatibility.",
+    "detail": "The repo pins Node 24, which is supported by ESLint v10, so the upgrade itself is compatible. However the change is to eslint 10 from 9.39.5, and ESLint v10 drops the old eslintrc format and removed deprecated APIs; with expo/eslint-config-expo this commonly requires config compatibility updates. Th",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "The upgrade is to ESLint v10, which no longer supports Node.js versions below v20.19.0 (also v21 and v23). The repo does not declare an engine pin, so CI will fail if it runs on an older Node version; the most likely failure class is an engine/runtime incompatibility.",
-  "repo": "OpenBanking-BNPPF/demo-app-psd2-server",
-  "state": "breaks"
- },
- "170932972ff2": {
-  "findings": [
-   {
-    "detail": "The upgrade is to ESLint v10.0.0, which no longer supports Node.js < v20.19, v21, or v23. The repository pins Node 22 and package.json declares engines >=22.11, but the note says ESLint v10 requires Node 22.13.0+ (or 20.19+/24+). With engine-strict=true and CI using frozen install, running on Node 2",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The upgrade is to ESLint v10.0.0, which no longer supports Node.js < v20.19, v21, or v23. The repository pins Node 22 and package.json declares engines >=22.11, but the note says ESLint v10 requires Node 22.13.0+ (or 20.19+/24+). With engine-strict=true and CI using frozen install, running on Node 2",
-  "repo": "kellyselden/textlint-rule-eol-last",
+  "reason": "The repo pins Node 24, which is supported by ESLint v10, so the upgrade itself is compatible. However the change is to eslint 10 from 9.39.5, and ESLint v10 drops the old eslintrc format and removed deprecated APIs; with expo/eslint-config-expo this commonly requires config compatibility updates. Th",
+  "repo": "mircowidmer/barry",
   "state": "breaks"
  },
  "1e6002857e65": {
@@ -155,33 +99,17 @@
   "repo": "descope-sample-apps/linkedin-sample-app",
   "state": "breaks"
  },
- "256908625f6a": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo facts do not show a Node engine pin, so CI may still run on an older Node image and fail on install/runtime. No other repository facts indicate a more specific break.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo facts do not show a Node engine pin, so CI may still run on an older Node image and fail on install/runtime. No other repository facts indicate a more specific break.",
-  "repo": "hsh2001/old_dev.hsh.kr",
-  "state": "breaks"
+ "22b01e1cb990": {
+  "findings": [],
+  "reason": "The repo is already pinned to Node 22.17.0, which satisfies ESLint v10's engine requirement, and the manifest already uses eslint ^10.17.0 with a matching lockfile change. The migration notes only show failures for unsupported Node versions, removed legacy config formats/flags, or custom-rule/plugin",
+  "repo": "nginx/aws-marketplace-publish",
+  "state": "no_finding"
  },
- "2822b093a212": {
-  "findings": [
-   {
-    "detail": "The PR bumps ESLint from 8.22.0 to 10.17.0. ESLint v10 no longer supports Node.js < v20.19, v21, or v23. The repository facts show no Node engine pin, so CI will only be safe if its runtime is already on a supported Node version; otherwise lint/test jobs using ESLint will fail on engine incompatibil",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The PR bumps ESLint from 8.22.0 to 10.17.0. ESLint v10 no longer supports Node.js < v20.19, v21, or v23. The repository facts show no Node engine pin, so CI will only be safe if its runtime is already on a supported Node version; otherwise lint/test jobs using ESLint will fail on engine incompatibil",
-  "repo": "dorji-tshering/chit-chat",
-  "state": "breaks"
+ "2761b6512cc1": {
+  "findings": [],
+  "reason": "The repo already pins eslint at ^10.0.0 and has eslint-config-next on the same Next.js release line, with no engine pin or frozen-install constraint shown. The v10 migration notes mainly warn about Node <20.19, old eslintrc config, removed deprecated APIs, and stricter rule/config behavior; nothing ",
+  "repo": "seongilp/doro",
+  "state": "no_finding"
  },
  "2902cf1e1aa3": {
   "findings": [],
@@ -189,30 +117,24 @@
   "repo": "jmettler27/Pop",
   "state": "no_finding"
  },
- "312f6b90d19c": {
-  "findings": [],
-  "reason": "The repo is already pinned to Node 24, which satisfies ESLint v10\u2019s engine floor, and the dependency is updated to eslint ^10.0.0 with a lockfile refresh. The migration notes only show failures for older Node, legacy eslintrc usage, removed flags/APIs, stricter rule schemas, or custom rule/tester/pl",
-  "repo": "AntelopeJS/dms-api",
-  "state": "no_finding"
- },
- "32291fa3886b": {
+ "2a565eb907b7": {
   "findings": [
    {
-    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts do not show any Node engine pin or CI version override, so if CI is still on the common older Node runtime, installing/running eslint@10.0.0 will fail on engine support. No lockfile or peer-dependency issue is shown.",
+    "detail": "The upgrade is to ESLint v10, which drops support for Node.js versions below v20.19.0 (and Node 21/23). The repository facts do not show a Node engine pin or CI node version, so the most likely CI failure is an engine/runtime mismatch if CI is still on an older Node version. No manifest peer conflic",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts do not show any Node engine pin or CI version override, so if CI is still on the common older Node runtime, installing/running eslint@10.0.0 will fail on engine support. No lockfile or peer-dependency issue is shown.",
-  "repo": "kzhrk/kzhrk.github.io",
+  "reason": "The upgrade is to ESLint v10, which drops support for Node.js versions below v20.19.0 (and Node 21/23). The repository facts do not show a Node engine pin or CI node version, so the most likely CI failure is an engine/runtime mismatch if CI is still on an older Node version. No manifest peer conflic",
+  "repo": "maorun/code-stats",
   "state": "breaks"
  },
- "33a60787fcaf": {
+ "312f6b90d19c": {
   "findings": [],
-  "reason": "The repo already pins Node 24, which satisfies ESLint v10\u2019s engine floor, and the package.json shows no use of legacy .eslintrc format or obvious deprecated ESLint APIs in the repository facts. The lockfile is unchanged and nothing in the provided facts indicates an ESLint-v10-specific CI failure, s",
-  "repo": "geostyler/geostyler-legend",
+  "reason": "The repo is already pinned to Node 24, which satisfies ESLint v10\u2019s engine floor, and the dependency is updated to eslint ^10.0.0 with a lockfile refresh. The migration notes only show failures for older Node, legacy eslintrc usage, removed flags/APIs, stricter rule schemas, or custom rule/tester/pl",
+  "repo": "AntelopeJS/dms-api",
   "state": "no_finding"
  },
  "360c8ab779d3": {
@@ -229,19 +151,11 @@
   "repo": "BGP-Jakob/renovate-demo-app",
   "state": "breaks"
  },
- "38fce62dce56": {
-  "findings": [
-   {
-    "detail": "The upgrade is to ESLint 10.14.0, which requires Node.js >=20.19.0, >=22.13.0, or >=24. The repository facts do not show a Node engine pin or CI Node version to confirm compatibility, so the most likely CI failure is an engine/runtime mismatch if the workflow still uses an older Node version.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The upgrade is to ESLint 10.14.0, which requires Node.js >=20.19.0, >=22.13.0, or >=24. The repository facts do not show a Node engine pin or CI Node version to confirm compatibility, so the most likely CI failure is an engine/runtime mismatch if the workflow still uses an older Node version.",
-  "repo": "MarioMH8/mariomh.com",
-  "state": "breaks"
+ "38c9e73ba7e7": {
+  "findings": [],
+  "reason": "The repo is already manifesting eslint ^10.0.0, and the only concrete repo facts shown are Node 22 pinning and a frozen npm install with no lockfile change. Node 22 satisfies ESLint v10\u2019s supported range (>=22.13.0 would be the concern, but the notes only prove a mismatch if the runtime is below tha",
+  "repo": "mairie360/Dashboard_Web_Service",
+  "state": "no_finding"
  },
  "3c9a2eed1a7a": {
   "findings": [
@@ -263,20 +177,6 @@
   "repo": "l246804/vite-proxy-from-env",
   "state": "no_finding"
  },
- "3fac0be7a030": {
-  "findings": [
-   {
-    "detail": "The repo upgrades to eslint ^10.0.0 while still depending on eslint-config-next 16.2.1. No lockfile change is shown, and ESLint v10 removes legacy config support plus changes core APIs, so the most likely CI failure is a compatibility/peer mismatch in the Next ESLint config rather than an engine or ",
-    "klass": "PEER",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo upgrades to eslint ^10.0.0 while still depending on eslint-config-next 16.2.1. No lockfile change is shown, and ESLint v10 removes legacy config support plus changes core APIs, so the most likely CI failure is a compatibility/peer mismatch in the Next ESLint config rather than an engine or ",
-  "repo": "juan-martinez-herrero/automatic-podcast-ai",
-  "state": "breaks"
- },
  "40f9f7639a8a": {
   "findings": [],
   "reason": "The upgrade is to ESLint v10.0.0, and the repo runs on Node 22 with engines >=22.12.0 in the main package, which satisfies v10's Node support (>=22.13.0 for Node 22 only if using that exact line, but the repo facts do not show CI using an older Node than the pinned 22). No config facts show legacy e",
@@ -289,53 +189,11 @@
   "repo": "Ulzuhan/signdrop",
   "state": "no_finding"
  },
- "48a9c745a9b0": {
-  "findings": [
-   {
-    "detail": "The repo upgrades to eslint@10.0.0 and has an eslint.config.js that imports @eslint/js, but @eslint/js is not declared in any manifest. That makes CI likely fail during install or lint startup with a missing module error. No lockfile update is shown, so the dependency graph is also not reconciled.",
-    "klass": "MISSING_MODULE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo upgrades to eslint@10.0.0 and has an eslint.config.js that imports @eslint/js, but @eslint/js is not declared in any manifest. That makes CI likely fail during install or lint startup with a missing module error. No lockfile update is shown, so the dependency graph is also not reconciled.",
-  "repo": "dkim19375/wireguard-ui-frontend",
-  "state": "breaks"
- },
  "4a89a1a79fa6": {
   "findings": [],
   "reason": "The repo is already pinned to Node 22, which satisfies ESLint v10\u2019s minimum supported Node version (>=20.19 or >=22.13 depending on branch); the notes only indicate failures for older Node versions or for legacy eslintrc / removed APIs. The manifests show eslint v10 is installed and the lockfile was",
   "repo": "admantium-sg/bentoboard",
   "state": "no_finding"
- },
- "4b1afbc5c181": {
-  "findings": [
-   {
-    "detail": "The PR upgrades eslint to v10.0.0, but the repo also depends on eslint-config-next 16.1.1. ESLint v10 removes legacy config support and changes core/plugin APIs, so that config package is the most likely incompatibility and CI can fail when ESLint loads it. Node 20 pin is acceptable because v10 supp",
-    "klass": "PEER",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The PR upgrades eslint to v10.0.0, but the repo also depends on eslint-config-next 16.1.1. ESLint v10 removes legacy config support and changes core/plugin APIs, so that config package is the most likely incompatibility and CI can fail when ESLint loads it. Node 20 pin is acceptable because v10 supp",
-  "repo": "Mbehbahani/joblab-analytics-frontend",
-  "state": "breaks"
- },
- "4b87d4c6466d": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js <20.19, 21, and 23; the repo pins Node 22 and requires >=22.11, but the migration notes say v10 needs Node 22.13.0 or above. With engine-strict enabled, CI can fail on engine checks if the runner is below 22.13.0.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js <20.19, 21, and 23; the repo pins Node 22 and requires >=22.11, but the migration notes say v10 needs Node 22.13.0 or above. With engine-strict enabled, CI can fail on engine checks if the runner is below 22.13.0.",
-  "repo": "kellyselden/eslint-plugin-no-async-in-foreach",
-  "state": "breaks"
  },
  "4b9cec48e423": {
   "findings": [
@@ -351,38 +209,38 @@
   "repo": "gr1m0h/google-slides-textbox-merger",
   "state": "breaks"
  },
- "4d43a880debf": {
-  "findings": [
-   {
-    "detail": "ESLint v10 is a major upgrade with breaking changes, and this repo still uses very old eslint-related tooling in devDependencies (@typescript-eslint/eslint-plugin/parser 3.9.1, eslint-config-prettier 6.11.0, eslint-plugin-prettier 3.1.4) that commonly peer-depend on older ESLint majors. The migratio",
-    "klass": "PEER",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 is a major upgrade with breaking changes, and this repo still uses very old eslint-related tooling in devDependencies (@typescript-eslint/eslint-plugin/parser 3.9.1, eslint-config-prettier 6.11.0, eslint-plugin-prettier 3.1.4) that commonly peer-depend on older ESLint majors. The migratio",
-  "repo": "Justineo/clone-element",
-  "state": "breaks"
- },
  "4dcc0e88f66d": {
   "findings": [],
   "reason": "The repo is already pinned to Node 22.24.0, which satisfies ESLint v10\u2019s engine floor (>=20.19 or >=22.13). The upgrade is to eslint 10.17.0, and nothing in the provided repo facts shows eslintrc usage, removed API usage, or a lockfile/install mismatch. The undeclared imports are unrelated to eslint",
   "repo": "ecto0310/kanekae.site",
   "state": "no_finding"
  },
- "51c0e8c4e3f2": {
+ "52eece3d3e94": {
   "findings": [
    {
-    "detail": "The repo bumps eslint to ^10.0.0, and the migration notes say ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts do not show a Node engine pin or CI Node version, but if CI is on an older Node release this upgrade will fail immediately on install/run. No stronger evide",
+    "detail": "eslint was bumped to v10.0.0, which drops support for Node.js <20.19.0, v21, and v23. The repo facts do not pin the runtime, but if CI/editor is still on an older Node version this will fail immediately. No stronger repo-specific evidence points to a different failure mode; lockfile is unchanged so ",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "The repo bumps eslint to ^10.0.0, and the migration notes say ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts do not show a Node engine pin or CI Node version, but if CI is on an older Node release this upgrade will fail immediately on install/run. No stronger evide",
-  "repo": "X-oss-byte/Mark-it-down",
+  "reason": "eslint was bumped to v10.0.0, which drops support for Node.js <20.19.0, v21, and v23. The repo facts do not pin the runtime, but if CI/editor is still on an older Node version this will fail immediately. No stronger repo-specific evidence points to a different failure mode; lockfile is unchanged so ",
+  "repo": "mjbarton712/job-bracket",
+  "state": "breaks"
+ },
+ "53d405306767": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19, and the repo is pinned to Node >=22.13.0 in dashboard/package.json, so the ESLint upgrade itself is compatible. However, the repository facts show many unresolved imports like '@/components' and '@/lib' not declared in any manifest, which can cause CI lin",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "ESLint v10 drops support for Node.js <20.19, and the repo is pinned to Node >=22.13.0 in dashboard/package.json, so the ESLint upgrade itself is compatible. However, the repository facts show many unresolved imports like '@/components' and '@/lib' not declared in any manifest, which can cause CI lin",
+  "repo": "ryancbutler/cosmo-watch-dashboard",
   "state": "breaks"
  },
  "5452e8af3738": {
@@ -391,46 +249,32 @@
   "repo": "brave/brave-core-crx-packager",
   "state": "no_finding"
  },
- "555b26392a58": {
+ "54e49ad07c07": {
   "findings": [
    {
-    "detail": "The repo is upgrading to ESLint 10.0.0, which drops support for the old eslintrc config format and removes the legacy config lookup flag. If the project or its dev dependency @kellyselden/eslint-config still relies on .eslintrc/ESLINT_USE_FLAT_CONFIG=false or v10_config_lookup_from_file, linting wil",
-    "klass": "CONFIG",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo is upgrading to ESLint 10.0.0, which drops support for the old eslintrc config format and removes the legacy config lookup flag. If the project or its dev dependency @kellyselden/eslint-config still relies on .eslintrc/ESLINT_USE_FLAT_CONFIG=false or v10_config_lookup_from_file, linting wil",
-  "repo": "kellyselden/rfc6902-ordered",
-  "state": "breaks"
- },
- "558674be072f": {
-  "findings": [
-   {
-    "detail": "The repo\u2019s package.json still declares engines >=12, but ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). With CI using frozen install and no repo Node pin shown, the most likely CI failure is running ESLint on an unsupported Node version.",
+    "detail": "ESLint v10 drops support for Node.js < v20.19, and the repository is pinned to Node 14. Installing or running the upgraded eslint in CI will fail on the engine requirement. No lockfile change is involved, and the other migration notes are not needed to explain the failure.",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "The repo\u2019s package.json still declares engines >=12, but ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). With CI using frozen install and no repo Node pin shown, the most likely CI failure is running ESLint on an unsupported Node version.",
-  "repo": "gjbkz/hexo-deployer-aws-s3",
+  "reason": "ESLint v10 drops support for Node.js < v20.19, and the repository is pinned to Node 14. Installing or running the upgraded eslint in CI will fail on the engine requirement. No lockfile change is involved, and the other migration notes are not needed to explain the failure.",
+  "repo": "nil1729/food-order-app",
   "state": "breaks"
  },
- "59c7123ac277": {
+ "5b318019b5c2": {
   "findings": [
    {
-    "detail": "eslint 10.x raises the minimum supported Node version to >=20.19.0 (or >=22.13.0 / 24+). The repo is pinned to Node 24.8.0 in facts, so engine-wise it is fine, but the project also uses @tanstack/eslint-config 0.4.0 and eslint-plugin-unused-imports 4.4.1, both of which commonly have peer ranges tied",
-    "klass": "PEER",
+    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts don\u2019t show a Node pin or engines field, so CI can fail if the workflow/editor/runtime is on an unsupported Node version. No other migration-note break is directly evidenced by the repo facts.",
+    "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "eslint 10.x raises the minimum supported Node version to >=20.19.0 (or >=22.13.0 / 24+). The repo is pinned to Node 24.8.0 in facts, so engine-wise it is fine, but the project also uses @tanstack/eslint-config 0.4.0 and eslint-plugin-unused-imports 4.4.1, both of which commonly have peer ranges tied",
-  "repo": "TanStack/intent",
+  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts don\u2019t show a Node pin or engines field, so CI can fail if the workflow/editor/runtime is on an unsupported Node version. No other migration-note break is directly evidenced by the repo facts.",
+  "repo": "seongilp/kr-expense-now",
   "state": "breaks"
  },
  "5e71f65d7e4b": {
@@ -461,32 +305,32 @@
   "repo": "JustinMelger/Upstream",
   "state": "breaks"
  },
- "609b1a55e029": {
+ "6470c5fa5cfe": {
   "findings": [
    {
-    "detail": "ESLint v10 enables `eslint:recommended` rules `no-unassigned-vars`, `no-useless-assignment`, and `preserve-caught-error`, so a project upgrading from v9 may start failing CI if existing code violates them. The repo also pins Node 20, which is compatible with v10 (>=20.19 required, but the repo fact ",
+    "detail": "The PR bumps ESLint to v10.0.0, and the repo facts show a likely incompatible devDependency: @typescript-eslint/eslint-plugin and @typescript-eslint/parser are still on v7.18.0. ESLint v10 removes deprecated rule/context/SourceCode APIs and tightens RuleTester/config behavior, which commonly breaks ",
     "klass": "RULE_VIOLATION",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "ESLint v10 enables `eslint:recommended` rules `no-unassigned-vars`, `no-useless-assignment`, and `preserve-caught-error`, so a project upgrading from v9 may start failing CI if existing code violates them. The repo also pins Node 20, which is compatible with v10 (>=20.19 required, but the repo fact ",
-  "repo": "RyuSeiri/next.js-template",
+  "reason": "The PR bumps ESLint to v10.0.0, and the repo facts show a likely incompatible devDependency: @typescript-eslint/eslint-plugin and @typescript-eslint/parser are still on v7.18.0. ESLint v10 removes deprecated rule/context/SourceCode APIs and tightens RuleTester/config behavior, which commonly breaks ",
+  "repo": "polydoc-tech/directus-extension-polydoc",
   "state": "breaks"
  },
- "63297acda63c": {
+ "647a084fcb9a": {
   "findings": [
    {
-    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts do not show a Node engine pin or CI Node version, but the package set includes @types/node 22.x and nothing indicates an old Node floor; the only concrete break in the notes that can fail CI by default is the engine requirem",
+    "detail": "The PR bumps ESLint to v10.0.0, which drops support for Node.js < v20.19 (and v21/v23). The repository facts do not show a Node engine pin, but CI could still be on an unsupported Node version, which would fail ESLint install/runtime. No other definite break is shown by the repo facts.",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts do not show a Node engine pin or CI Node version, but the package set includes @types/node 22.x and nothing indicates an old Node floor; the only concrete break in the notes that can fail CI by default is the engine requirem",
-  "repo": "keita-makino/qualtrics-car-make-model",
+  "reason": "The PR bumps ESLint to v10.0.0, which drops support for Node.js < v20.19 (and v21/v23). The repository facts do not show a Node engine pin, but CI could still be on an unsupported Node version, which would fail ESLint install/runtime. No other definite break is shown by the repo facts.",
+  "repo": "seongilp/kr-baby-now",
   "state": "breaks"
  },
  "6713b6a00cc9": {
@@ -494,40 +338,6 @@
   "reason": "The repo already pins Node 24.24.0, which satisfies ESLint v10's Node >=20.19 / 22.13 / 24 support requirement. The dependency is upgraded to eslint 10.17.0 and the eslint-config package declares peer eslint ^9.39 || ^10.0.0, so the migration notes do not show a peer/engine incompatibility. The lock",
   "repo": "Commencis/js-toolkit",
   "state": "no_finding"
- },
- "68e8f7bdf191": {
-  "findings": [
-   {
-    "detail": "The upgrade is to eslint@10.0.0, which drops support for Node.js < v20.19.0, v21, and v23. The repository facts show no Node engine pin and a very old package.json engine range (>=0.8.0), so CI is likely to run on an unsupported Node version and fail immediately on install or startup.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The upgrade is to eslint@10.0.0, which drops support for Node.js < v20.19.0, v21, and v23. The repository facts show no Node engine pin and a very old package.json engine range (>=0.8.0), so CI is likely to run on an unsupported Node version and fail immediately on install or startup.",
-  "repo": "jsuddsjr/scripture-protocol",
-  "state": "breaks"
- },
- "6abeaafdfd02": {
-  "findings": [],
-  "reason": "The repo is already pinned to Node 24 and engines require >=24, which satisfies ESLint v10\u2019s Node support. No facts indicate use of removed eslintrc/legacy flags, old RuleTester APIs, or custom plugin API usage that would obviously fail CI. The lockfile changed and the package is already bumped to e",
-  "repo": "briangann/grafana-gauge-panel",
-  "state": "no_finding"
- },
- "6aec421c4903": {
-  "findings": [
-   {
-    "detail": "eslint is bumped from 8.31.0 to 10.0.0, and the migration notes say ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts do not show a Node engine pin or CI Node version, so the most likely CI failure is an engine/runtime mismatch if CI still runs on an older Node version.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "eslint is bumped from 8.31.0 to 10.0.0, and the migration notes say ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts do not show a Node engine pin or CI Node version, so the most likely CI failure is an engine/runtime mismatch if CI still runs on an older Node version.",
-  "repo": "left0ver/iconfont-url-plugin",
-  "state": "breaks"
  },
  "6cf736d26b2e": {
   "findings": [
@@ -543,98 +353,30 @@
   "repo": "PhantomKnight287/ghost",
   "state": "breaks"
  },
- "6d9743ec3598": {
-  "findings": [],
-  "reason": "The repo already pins Node 20 and its website/package.json already uses eslint 10.17.0, so the v10 migration notes do not show a new CI-breaking issue for this PR. The only potential breakage classes in the notes (old Node, old eslintrc config, removed plugin APIs, strict rule schemas, lockfile prob",
-  "repo": "anikku-app/anikku-app.github.io",
-  "state": "no_finding"
- },
  "704678513e7e": {
   "findings": [],
   "reason": "The repo is already pinned to Node 22 with engines >=22.11 and engine-strict=true, which satisfies ESLint v10\u2019s Node requirement. No eslintrc/legacy config usage, deprecated ESLint API usage, or plugin peer/dependency mismatch is shown in the provided facts, and the lockfile was updated for the vers",
   "repo": "kellyselden/eslint-config-sane-node",
   "state": "no_finding"
  },
- "75317c2d96d0": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js < v20.19. The repository facts show package.json engines is still >=12 and CI uses frozen install, so the upgraded eslint@10.14.0 is likely to fail in CI if it runs on the older pinned/runtime Node version. No lockfile or missing-module issue is indicated by the ",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js < v20.19. The repository facts show package.json engines is still >=12 and CI uses frozen install, so the upgraded eslint@10.14.0 is likely to fail in CI if it runs on the older pinned/runtime Node version. No lockfile or missing-module issue is indicated by the ",
-  "repo": "gjbkz/gulp-fun",
-  "state": "breaks"
- },
- "753c13bc24e1": {
-  "findings": [
-   {
-    "detail": "The repo pins Node.js 20.11.0, but ESLint v10 requires Node >=20.19.0 (or 22.13+/24+). With CI using frozen install and no lockfile change, the upgrade is most likely to fail on the engine/runtime requirement before tests run.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo pins Node.js 20.11.0, but ESLint v10 requires Node >=20.19.0 (or 22.13+/24+). With CI using frozen install and no lockfile change, the upgrade is most likely to fail on the engine/runtime requirement before tests run.",
-  "repo": "FineArchs/MFM-MOJI",
-  "state": "breaks"
- },
- "76974cfda733": {
+ "71fd659463cb": {
   "findings": [],
-  "reason": "The upgrade is to ESLint 10, and the repo has no Node engine pin or old ESLint config signals that would obviously fail CI. The changed lockfile is expected for a dependency bump, and the undocumented imports listed are internal path aliases like @/lib and @/components, not missing npm modules. From",
-  "repo": "Ketryon/template-gateway",
+  "reason": "The repo is already pinned to Node 24.18.0, which satisfies ESLint v10\u2019s Node >=20.19 requirement. The package.json uses flat-config-era tooling (`eslint-config-next`, no eslintrc-only setup shown), and the only undeclared import is `postcss-load-config`, which is unrelated to the ESLint upgrade. Th",
+  "repo": "oota-sushikuitee/next-ssg-template",
   "state": "no_finding"
  },
- "78f0e1339766": {
+ "73e9144c2ac0": {
   "findings": [
    {
-    "detail": "ESLint v10 removes support for the old eslintrc config system and also tightens config/schema behavior. This repo already pins Node 24, so the Node engine change is fine, but the dependency set includes @eslint/eslintrc and may still rely on legacy compatibility paths. The most likely CI break here ",
-    "klass": "CONFIG",
+    "detail": "The PR bumps eslint to ^10.0.0 and changes the lockfile. The migration notes show v10 is a major release with breaking changes, but nothing in the repo facts indicates a direct ESLint config/API incompatibility. The most likely CI failure from the facts provided is lockfile-related: the npm lockfile",
+    "klass": "LOCKFILE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "ESLint v10 removes support for the old eslintrc config system and also tightens config/schema behavior. This repo already pins Node 24, so the Node engine change is fine, but the dependency set includes @eslint/eslintrc and may still rely on legacy compatibility paths. The most likely CI break here ",
-  "repo": "croct-tech/sdk-js",
-  "state": "breaks"
- },
- "790c38df33a6": {
-  "findings": [],
-  "reason": "The repo already declares eslint ^10.0.0 in devDependencies, so this upgrade is aligned with the manifest. No facts indicate use of deprecated eslintrc, old ESLint flags, custom rules, RuleTester edge cases, or a Node version below v20.19. The changed lockfile is consistent with a dependency bump, a",
-  "repo": "Hack-PSU/emails",
-  "state": "no_finding"
- },
- "791b95aea6b5": {
-  "findings": [
-   {
-    "detail": "The repo pins Node 26.13.1, which satisfies ESLint v10\u2019s engine requirements (>=20.19 / >=22.13 / >=24). However, CI uses frozen install and the PR changes the lockfile for a pnpm workspace, so the most likely failure mode is an install/lockfile mismatch rather than an ESLint runtime/API issue.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo pins Node 26.13.1, which satisfies ESLint v10\u2019s engine requirements (>=20.19 / >=22.13 / >=24). However, CI uses frozen install and the PR changes the lockfile for a pnpm workspace, so the most likely failure mode is an install/lockfile mismatch rather than an ESLint runtime/API issue.",
-  "repo": "lodestar-platform/fullstack_template",
-  "state": "breaks"
- },
- "7b01726895ea": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js < v20.19, and the repo has package engines pinned to >=22.15.0 only for some packages, with no repo-wide Node pin shown. The most likely CI failure from the upgrade is an engine/version mismatch in environments still using an older Node runtime. No evidence here ",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js < v20.19, and the repo has package engines pinned to >=22.15.0 only for some packages, with no repo-wide Node pin shown. The most likely CI failure from the upgrade is an engine/version mismatch in environments still using an older Node runtime. No evidence here ",
-  "repo": "escapace/pointe",
+  "reason": "The PR bumps eslint to ^10.0.0 and changes the lockfile. The migration notes show v10 is a major release with breaking changes, but nothing in the repo facts indicates a direct ESLint config/API incompatibility. The most likely CI failure from the facts provided is lockfile-related: the npm lockfile",
+  "repo": "seongilp/korea-mountain",
   "state": "breaks"
  },
  "7b647fbf26bc": {
@@ -671,32 +413,32 @@
   "repo": "hmcts/nodejs-info-provider",
   "state": "no_finding"
  },
- "7dc7356b1a7d": {
+ "811d7906d536": {
   "findings": [
    {
-    "detail": "ESLint v10 drops support for Node.js <20.19, Node 21, and Node 23. The repo has no Node engine pin, but .npmrc sets engine-strict=true, so CI/runtime on an unsupported Node version would fail during install or execution. The upgrade otherwise has no lockfile or peer-dependency issue shown.",
+    "detail": "The PR upgrades eslint to v10.0.0, which drops support for Node.js < v20.19, v21, and v23. The repository has no Node engine pin shown, so CI will only be safe if the runner/editor is already on a supported Node version; otherwise lint/test steps can fail immediately due to the engine requirement.",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "ESLint v10 drops support for Node.js <20.19, Node 21, and Node 23. The repo has no Node engine pin, but .npmrc sets engine-strict=true, so CI/runtime on an unsupported Node version would fail during install or execution. The upgrade otherwise has no lockfile or peer-dependency issue shown.",
-  "repo": "andrinoff/games",
+  "reason": "The PR upgrades eslint to v10.0.0, which drops support for Node.js < v20.19, v21, and v23. The repository has no Node engine pin shown, so CI will only be safe if the runner/editor is already on a supported Node version; otherwise lint/test steps can fail immediately due to the engine requirement.",
+  "repo": "raiomarco/discord-bot-rastreadorEncomendasSequoia",
   "state": "breaks"
  },
- "7ea14f5c0d74": {
+ "83144b4fac39": {
   "findings": [
    {
-    "detail": "The repo\u2019s package.json still declares engines.node as >=14.0.0, but ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / 24+). That mismatch is a likely CI/runtime failure when installing or running ESLint v10 on the current Node target.",
-    "klass": "ENGINE",
+    "detail": "eslint is upgraded to v10.0.0, which removes legacy eslintrc/FlatCompat compatibility requirements and changes config handling. The repo already uses Node 22 so the engine floor is satisfied, and there is no lockfile issue. But the manifest still depends on @eslint/eslintrc ^3, and ESLint v10 notes ",
+    "klass": "CONFIG",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "The repo\u2019s package.json still declares engines.node as >=14.0.0, but ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / 24+). That mismatch is a likely CI/runtime failure when installing or running ESLint v10 on the current Node target.",
-  "repo": "Dave8725/human",
+  "reason": "eslint is upgraded to v10.0.0, which removes legacy eslintrc/FlatCompat compatibility requirements and changes config handling. The repo already uses Node 22 so the engine floor is satisfied, and there is no lockfile issue. But the manifest still depends on @eslint/eslintrc ^3, and ESLint v10 notes ",
+  "repo": "mairie360/Settings_Web_Service",
   "state": "breaks"
  },
  "852d40898a27": {
@@ -713,31 +455,19 @@
   "repo": "AurimasNav/atlieku-surinkimo-grafikas",
   "state": "breaks"
  },
- "8820bc966423": {
+ "865994a7a211": {
   "findings": [
    {
-    "detail": "The repo is upgrading to eslint ^10.0.0, which drops support for Node.js < v20.19.0 (and v21/v23). No Node engine pin is present, so if CI/editor runs on an older Node version than required, install/lint will fail. The lockfile was updated, so package resolution itself is not the likely issue.",
+    "detail": "ESLint v10 drops support for Node.js <20.19, and the repo pins CI/runtime Node to 24 so it satisfies the engine requirement. However, the upgrade also changes the config system and removes many deprecated APIs; based on the repo facts, the most concrete CI risk is not an engine mismatch but dependen",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "The repo is upgrading to eslint ^10.0.0, which drops support for Node.js < v20.19.0 (and v21/v23). No Node engine pin is present, so if CI/editor runs on an older Node version than required, install/lint will fail. The lockfile was updated, so package resolution itself is not the likely issue.",
-  "repo": "X-oss-byte/turborepo-react-native",
+  "reason": "ESLint v10 drops support for Node.js <20.19, and the repo pins CI/runtime Node to 24 so it satisfies the engine requirement. However, the upgrade also changes the config system and removes many deprecated APIs; based on the repo facts, the most concrete CI risk is not an engine mismatch but dependen",
+  "repo": "rrd108/vue-mess-detector",
   "state": "breaks"
- },
- "8f69e624a84a": {
-  "findings": [],
-  "reason": "The repo only shows eslint being bumped to ^10.0.0 with no lockfile change and no Node engine pin or CI install constraints. The migration notes list breaking changes mainly for projects using old config formats, unsupported Node versions, or custom rules/plugins. The facts provided do not show any ",
-  "repo": "discoverygarden/enforce-label",
-  "state": "no_finding"
- },
- "8f945b555127": {
-  "findings": [],
-  "reason": "The ESLint v10 migration notes only show potential failures for old Node versions, legacy eslintrc/flags, or custom rules/plugins using removed APIs. The repo already pins eslint 10.17.0 in devDependencies, and nothing in the facts indicates unsupported Node, eslintrc usage, or a plugin/API mismatch",
-  "repo": "Arties-Templates/bot-template",
-  "state": "no_finding"
  },
  "928ccd1df0ef": {
   "findings": [
@@ -753,44 +483,18 @@
   "repo": "ANGJustinl/zotero-plugin-hjfy",
   "state": "breaks"
  },
- "98d659d5d20b": {
+ "a3afed180e3c": {
   "findings": [
    {
-    "detail": "ESLint v10 drops support for Node.js <20.19, and this repo is pinned to Node 22 with package.json engines >=22.11 plus engine-strict=true. That matches the new engine floor, so the upgrade itself should run, but CI may fail if the actual CI/editor runtime is below 22.11 or if any installed tooling s",
+    "detail": "This repo is upgrading ESLint to v10.0.0, which drops support for Node.js < v20.19.0, v21, and v23. The repository facts show no Node engine pin or CI Node version constraint, so the most likely CI failure is running on an unsupported Node version. The lockfile is updated, so this is not a lockfile ",
     "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "ESLint v10 drops support for Node.js <20.19, and this repo is pinned to Node 22 with package.json engines >=22.11 plus engine-strict=true. That matches the new engine floor, so the upgrade itself should run, but CI may fail if the actual CI/editor runtime is below 22.11 or if any installed tooling s",
-  "repo": "kellyselden/create-react-app-updater",
-  "state": "breaks"
- },
- "9c23e1a4eb15": {
-  "findings": [],
-  "reason": "The repo is already pinned to Node 22, which satisfies ESLint v10\u2019s supported Node range. The notes only show failures for unsupported Node versions, old eslintrc/legacy flags, deprecated rule/tester/API usage, or lockfile mismatches; none are evidenced by the repo facts. The pnpm lockfile was updat",
-  "repo": "emon5122/LinkVault",
-  "state": "no_finding"
- },
- "9ee682a4ddbb": {
-  "findings": [],
-  "reason": "The repo is already on Node 22.23.2 with engines >=22, which satisfies ESLint v10's Node requirement (>=20.19 / >=22.13 / >=24). The migration notes only describe breakages if old eslintrc config, removed APIs, stricter rule configs, or custom plugin/test code are present, and nothing in the provide",
-  "repo": "hmcts/darts-portal",
-  "state": "no_finding"
- },
- "a27788ad873b": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js < 20.19. The repository is pinned to Node 16, so CI/linting will fail on engine compatibility before or during install/runtime.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js < 20.19. The repository is pinned to Node 16, so CI/linting will fail on engine compatibility before or during install/runtime.",
-  "repo": "TIGNUM/eslint-config",
+  "reason": "This repo is upgrading ESLint to v10.0.0, which drops support for Node.js < v20.19.0, v21, and v23. The repository facts show no Node engine pin or CI Node version constraint, so the most likely CI failure is running on an unsupported Node version. The lockfile is updated, so this is not a lockfile ",
+  "repo": "polydoc-tech/pipedream-polydoc",
   "state": "breaks"
  },
  "a5738e5f06eb": {
@@ -821,99 +525,35 @@
   "repo": "enderdash-com/EnderShop",
   "state": "breaks"
  },
- "a71c057c80a7": {
-  "findings": [
-   {
-    "detail": "The repo bumps eslint to ^10.0.0 from 9.23.0, and the migration notes say ESLint v10 drops support for Node.js <20.19, Node 21, and Node 23. There is no Node engine pin or CI Node version shown here to prove compatibility, so the most likely CI failure class is an engine/runtime mismatch. The undecl",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo bumps eslint to ^10.0.0 from 9.23.0, and the migration notes say ESLint v10 drops support for Node.js <20.19, Node 21, and Node 23. There is no Node engine pin or CI Node version shown here to prove compatibility, so the most likely CI failure class is an engine/runtime mismatch. The undecl",
-  "repo": "NCherfaoui/actions-learning-pathway",
-  "state": "breaks"
- },
- "a71ee8c1b7e1": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node <20.19, but the repo\u2019s functions/package.json engines pin Node 22, so engine support is fine. The main risk is config/plugin compatibility: package.json uses eslint-config-next 15.5.29 with eslint 10.17.0, and the migration notes say older integrations can break due",
-    "klass": "PEER",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node <20.19, but the repo\u2019s functions/package.json engines pin Node 22, so engine support is fine. The main risk is config/plugin compatibility: package.json uses eslint-config-next 15.5.29 with eslint 10.17.0, and the migration notes say older integrations can break due",
-  "repo": "bryanjtc/text-extraction-app",
-  "state": "breaks"
- },
  "a729c3e28a01": {
   "findings": [],
   "reason": "The repo already pins Node 24 and frontend/package.json requires >=24, which satisfies ESLint v10's engine floor. eslint is bumped to ^10.0.0 and the lockfile was updated, so there is no evidence of a frozen-install/lock mismatch. The migration notes only show failures if using old Node, eslintrc/le",
   "repo": "fjcloudaiconsulting/ziftbook",
   "state": "no_finding"
  },
- "a884e7ad2333": {
+ "a7ba56a46ad8": {
   "findings": [],
-  "reason": "The repo is already using ESLint ^10.0.0 in devDependencies, and the notes only describe breaking changes that would matter if the project still used old config, unsupported Node, or incompatible custom rules/plugins. The provided facts show no .eslintrc usage, no Node engine pin below v20.19, no cu",
-  "repo": "Morin3/e-justice",
+  "reason": "The repo already pins Node 22, which satisfies ESLint v10\u2019s supported range (>=22.13.0 for Node 22). The notes only show breakage if you use removed legacy config, old APIs, or custom rule/tester patterns; the provided repo facts don\u2019t show any of those, and the lockfile was updated for the new esli",
+  "repo": "mariosknl/quick-ticket",
   "state": "no_finding"
  },
- "ab8565351f3b": {
-  "findings": [
-   {
-    "detail": "The repo is upgrading to eslint ^10.0.0, but the migration notes say ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts show no Node engine pin or CI engine constraint, so if CI is running on an older Node version (common for many repos), lint/install will fail due to ",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo is upgrading to eslint ^10.0.0, but the migration notes say ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repository facts show no Node engine pin or CI engine constraint, so if CI is running on an older Node version (common for many repos), lint/install will fail due to ",
-  "repo": "jmorgancusick/dependabot-test2",
-  "state": "breaks"
- },
- "ade25773ff8e": {
-  "findings": [
-   {
-    "detail": "The repo upgrades ESLint to ^10.0.0, but the migration notes say ESLint v10 requires Node.js v20.19+, v22.13+, or v24+. The repository facts show no Node engine pin or CI node version constraint, so if CI is still on an older Node (common default in many setups), installs/tests will fail on engine i",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo upgrades ESLint to ^10.0.0, but the migration notes say ESLint v10 requires Node.js v20.19+, v22.13+, or v24+. The repository facts show no Node engine pin or CI node version constraint, so if CI is still on an older Node (common default in many setups), installs/tests will fail on engine i",
-  "repo": "TXC/minesweeper",
-  "state": "breaks"
- },
- "aff8448b0526": {
+ "aaee8e46106a": {
   "findings": [],
-  "reason": "The repo already pins Node 22 and requires >=22.11 with engine-strict, which satisfies ESLint v10\u2019s Node support. No undeclared imports or peer/dependency issues are shown, and the lockfile was updated. The migration notes only indicate failures if old Node, legacy config, removed APIs, or stricter ",
-  "repo": "kellyselden/eslint-plugin-json-files",
+  "reason": "The repo already targets Node >=20 and has eslint v10 plus @eslint/js v10 in devDependencies, so the main engine floor and package availability are satisfied. The migration notes only describe potential config/rule behavior changes, but there\u2019s no evidence here of legacy eslintrc usage, removed APIs",
+  "repo": "reseau-constellation/utils-tests",
   "state": "no_finding"
  },
- "b42a45d72588": {
+ "b2ae2200c8a9": {
   "findings": [],
-  "reason": "The repo already pins Node >=24, which satisfies ESLint v10's engine floor. The dependency bump is matched by a changed pnpm lockfile, and the notes only describe failures for unsupported Node versions, old eslintrc/feature-flag usage, removed APIs, or stricter rule/config/test cases. No repository ",
-  "repo": "AngelsProjects/in-memory-filesystem",
+  "reason": "The repo already pins Node 22 and package.json requires >=22, which satisfies ESLint v10\u2019s engine floor. The migration notes only show failures if old eslintrc/flags, removed RuleTester/context/SourceCode APIs, or stricter rule configs are used, and the facts given don\u2019t show any of those. The lockf",
+  "repo": "lucahost/go-web",
   "state": "no_finding"
  },
- "b5397d4d06fb": {
-  "findings": [
-   {
-    "detail": "ESLint v10 removes the old eslintrc config system and now reports legacy config usage as an error. This repo already targets Node 22 and has no peer/module issues, so the most likely CI failure is from configuration incompatibility rather than an engine or dependency problem. The lockfile was update",
-    "klass": "CONFIG",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 removes the old eslintrc config system and now reports legacy config usage as an error. This repo already targets Node 22 and has no peer/module issues, so the most likely CI failure is from configuration incompatibility rather than an engine or dependency problem. The lockfile was update",
-  "repo": "kellyselden/git-diff-apply",
-  "state": "breaks"
+ "b853a578f7b5": {
+  "findings": [],
+  "reason": "The repo already pins Node 26.15.0, which satisfies ESLint v10's engine floor, and the dependency is upgraded in lockstep with no missing package or peer-dependency evidence. The migration notes mainly describe rule/config behavior changes rather than guaranteed install/test failures, so nothing her",
+  "repo": "re-taro/slides",
+  "state": "no_finding"
  },
  "b9b6570201e3": {
   "findings": [],
@@ -921,33 +561,11 @@
   "repo": "TryGhost/SDK",
   "state": "no_finding"
  },
- "b9f93ac4ae04": {
-  "findings": [
-   {
-    "detail": "The repo is already on eslint 10.17.0, but it depends on @rocketseat/eslint-config 2.2.2, which is very likely built for older ESLint and may not support v10\u2019s removed APIs/config changes. The migration notes warn about breaking changes for plugins/configs (removed context/SourceCode methods, old co",
-    "klass": "PEER",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The repo is already on eslint 10.17.0, but it depends on @rocketseat/eslint-config 2.2.2, which is very likely built for older ESLint and may not support v10\u2019s removed APIs/config changes. The migration notes warn about breaking changes for plugins/configs (removed context/SourceCode methods, old co",
-  "repo": "felipeWanderson/vendas-meu-imovel-api",
-  "state": "breaks"
- },
- "bc361f70d331": {
-  "findings": [
-   {
-    "detail": "The PR bumps ESLint to v10.0.0, which drops support for Node.js <20.19, v21, and v23. The repository\u2019s package.json requires Node >=22.0.0 and CI pins Node 26, so the configured runtime is compatible. However, the dependency set includes @typescript-eslint/eslint-plugin and parser v7.18.0 plus sever",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The PR bumps ESLint to v10.0.0, which drops support for Node.js <20.19, v21, and v23. The repository\u2019s package.json requires Node >=22.0.0 and CI pins Node 26, so the configured runtime is compatible. However, the dependency set includes @typescript-eslint/eslint-plugin and parser v7.18.0 plus sever",
-  "repo": "IBM/secrets-manager-management-node-sdk",
-  "state": "breaks"
+ "bb714e1a97f2": {
+  "findings": [],
+  "reason": "The repo already pins Node 26, which satisfies ESLint v10\u2019s engine requirements, and there\u2019s no evidence in the facts of legacy eslintrc usage, removed API usage, or a config/peer mismatch. The lockfile was updated and CI uses frozen install, so nothing here indicates an install-time failure.",
+  "repo": "platformatic/kafka",
+  "state": "no_finding"
  },
  "bdf0cf35240a": {
   "findings": [
@@ -963,6 +581,12 @@
   "repo": "Commencis/starter-react-vite",
   "state": "breaks"
  },
+ "bea170aa3991": {
+  "findings": [],
+  "reason": "The repo already pins ESLint 10.10.0, so this PR is not introducing a v9->v10 upgrade mismatch. Node pin is 24 and engines require >=22, which satisfies the v10 Node requirement. There is no evidence of removed flags, legacy eslintrc, or plugin/API usage that would fail CI from this bump, and the lo",
+  "repo": "open-resource-discovery/overlay-editor",
+  "state": "no_finding"
+ },
  "bf78165c1513": {
   "findings": [
    {
@@ -977,44 +601,10 @@
   "repo": "jellydn/i18n-react-app",
   "state": "breaks"
  },
- "c16fade214a6": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js < 20.19, and this repo only declares >=20.0.0. That means CI can run on 20.0\u201320.18 and fail when installing or executing ESLint v10.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js < 20.19, and this repo only declares >=20.0.0. That means CI can run on 20.0\u201320.18 and fail when installing or executing ESLint v10.",
-  "repo": "devorg101/react-hello",
-  "state": "breaks"
- },
- "c1a6e7688dd7": {
-  "findings": [
-   {
-    "detail": "eslint was bumped to 10.17.0, but the repo still uses eslint-config-airbnb-base 13.1.0 and eslint-plugin-import 2.14.0, which are very likely incompatible peer-wise with ESLint v10. The migration notes also mention multiple v10 breaking changes for plugin/config consumers, so CI is most likely to fa",
-    "klass": "PEER",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "eslint was bumped to 10.17.0, but the repo still uses eslint-config-airbnb-base 13.1.0 and eslint-plugin-import 2.14.0, which are very likely incompatible peer-wise with ESLint v10. The migration notes also mention multiple v10 breaking changes for plugin/config consumers, so CI is most likely to fa",
-  "repo": "MacBootglass/casanova",
-  "state": "breaks"
- },
  "c2cc7c7dc8e5": {
   "findings": [],
   "reason": "The bump is to ESLint v10, but the repository facts do not show any v10-specific incompatibility. There is no old eslintrc usage, no Node engine pin below the new minimum, no frozen lockfile conflict, and no evidence of custom rules/tests using removed APIs or invalid rule configs. The missing impor",
   "repo": "Gisat/app-esaWorldCerealProcesses",
-  "state": "no_finding"
- },
- "c4de8859f0a7": {
-  "findings": [],
-  "reason": "The repo has no pinned Node engine, no old ESLint config or CLI flag evidence, and no declared dependencies/peer deps that conflict with eslint v10. The lockfile was updated, so installation should resolve. The migration notes only show potential breaks if the project uses removed APIs/configs or ru",
-  "repo": "Ketryon/template-backend",
   "state": "no_finding"
  },
  "c61d2314a206": {
@@ -1023,22 +613,30 @@
   "repo": "dqkqd/nixconfig",
   "state": "no_finding"
  },
- "ca9be8d2278b": {
+ "c72a72ae4367": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23, but the repo\u2019s package.json engines is set to 26.x, so the project\u2019s declared runtime is compatible. The PR also changes eslint without a lockfile update, but the key likely failure is not engine-related. However, because @eslint/js stays ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23, but the repo\u2019s package.json engines is set to 26.x, so the project\u2019s declared runtime is compatible. The PR also changes eslint without a lockfile update, but the key likely failure is not engine-related. However, because @eslint/js stays ",
+  "repo": "luchsamapparat/rezeptor",
+  "state": "breaks"
+ },
+ "ca731879dee4": {
   "findings": [],
-  "reason": "The upgrade is to ESLint 10, but the provided repo facts do not show any clear v10 incompatibility that would make CI fail. The project is on Node 22, which satisfies ESLint v10's supported Node versions, and the lockfile was updated. No evidence is given of eslintrc usage, removed ESLint API usage,",
-  "repo": "VRoam10/Transit-Track_er",
+  "reason": "The repo already pins Node >=20 in package.json and apps/backend/package.json, which satisfies ESLint v10's Node >=20.19 requirement only partially but does not show a failing CI condition by itself. The ESLint bump is present as a devDependency and no lockfile changed, but there is no evidence here",
+  "repo": "rock8-cloud/medusajs-tanstack-start-blueprint",
   "state": "no_finding"
  },
  "caca62777394": {
   "findings": [],
   "reason": "The upgrade is to ESLint 10, but the repository facts don\u2019t show any immediate incompatibility that would cause CI to fail. Node is pinned to 24 and engines require >=24.14, which satisfies ESLint 10\u2019s Node support. The project already uses @eslint/eslintrc 3.3.7, which is the compatible path if Fla",
   "repo": "Simple-With-Us/Usage-Monitor",
-  "state": "no_finding"
- },
- "cb8bcd6f1e05": {
-  "findings": [],
-  "reason": "The repo already pins Node 24.15.0, which satisfies ESLint v10\u2019s engine requirements, and the dependency set includes flat-config tooling (@eslint/js, @eslint/eslintrc, @eslint/compat) with no evidence of legacy .eslintrc usage or other listed breaking patterns. The lockfile is unchanged and there a",
-  "repo": "kit-data-manager/json-schema-check-action",
   "state": "no_finding"
  },
  "cbe4b3a66ab6": {
@@ -1055,30 +653,24 @@
   "repo": "ErenayDev/ErenayDev.com.tr",
   "state": "breaks"
  },
- "ce198cf3c3f9": {
+ "cc59a31ce943": {
   "findings": [],
-  "reason": "The repo is already pinned to Node ^24, which satisfies ESLint v10\u2019s Node >=20.19 requirement, and there\u2019s no evidence of legacy eslintrc usage, removed CLI flags, or plugin/rule API consumers that would trigger a v10 break. No lockfile change or missing dependency issue is indicated, so CI is unlik",
-  "repo": "Good-Games-Munich/water-heater",
+  "reason": "The repo is already on Node 24.14.1, which satisfies ESLint v10\u2019s engine requirement (Node >=20.19, 22.13, or 24). The other v10 breaking changes shown in the notes are mostly rule/config/plugin API changes, but the repository facts do not show use of old eslintrc config, removed context/SourceCode ",
+  "repo": "seongilp/expo-demo",
   "state": "no_finding"
  },
- "ce444030bdaa": {
-  "findings": [],
-  "reason": "The repo already declares Node >=20, which satisfies ESLint v10\u2019s new engine floor, and the ESLint bump resolves to a v10.x release with no lockfile change or evidence of unsupported legacy config usage. The undeclared imports in eslint.config.mjs are already present in the repository facts, but the",
-  "repo": "finleyfamily/action-enforce-branch-name",
-  "state": "no_finding"
- },
- "cece84228dc0": {
+ "cfc90a8b28e1": {
   "findings": [
    {
-    "detail": "The PR upgrades eslint to ^10.0.0 and changes the yarn lockfile, so CI with frozen installs is likely to fail if the lockfile is not fully consistent. Also, the repo pins Node 24.22.2, which satisfies ESLint v10's Node requirement. No manifest evidence here points more strongly to a peer/engine/plug",
-    "klass": "LOCKFILE",
+    "detail": "The repo\u2019s package.json requires Node >=20.19.0, which satisfies ESLint v10\u2019s engine floor, so no engine failure is indicated. However, the dependency is bumped from eslint 8.57.1 to 10.17.0, and v10 removes the old eslintrc config system, deprecated RuleTester/API members, and other legacy behavior",
+    "klass": "ENGINE",
     "path": [],
     "rule": "LLM",
     "subject": "eslint"
    }
   ],
-  "reason": "The PR upgrades eslint to ^10.0.0 and changes the yarn lockfile, so CI with frozen installs is likely to fail if the lockfile is not fully consistent. Also, the repo pins Node 24.22.2, which satisfies ESLint v10's Node requirement. No manifest evidence here points more strongly to a peer/engine/plug",
-  "repo": "Platypuschan/ns8-obsidian-livesync",
+  "reason": "The repo\u2019s package.json requires Node >=20.19.0, which satisfies ESLint v10\u2019s engine floor, so no engine failure is indicated. However, the dependency is bumped from eslint 8.57.1 to 10.17.0, and v10 removes the old eslintrc config system, deprecated RuleTester/API members, and other legacy behavior",
+  "repo": "mkobar/tree-d3-demo",
   "state": "breaks"
  },
  "d2cefdb56380": {
@@ -1094,12 +686,6 @@
   "reason": "The repo pins eslint to 10.17.0, and the migration notes say ESLint v10 no longer supports Node.js < v20.19, v21, and v23. The package.json engine range still allows Node 14/16/18, so CI will fail on environments using those supported-by-repo but unsupported-by-eslint Node versions.",
   "repo": "isearch-gp/landing-page-auth",
   "state": "breaks"
- },
- "ded55eebb7fd": {
-  "findings": [],
-  "reason": "No CI-breaking issue is indicated by the repo facts. The project already has eslint-config-next 15.3.2 alongside eslint ^10.0.0, there is no Node engine pin shown that would conflict with ESLint v10\u2019s supported Node range, and nothing in the facts shows use of removed ESLint APIs, legacy eslintrc, o",
-  "repo": "EventAccess/Crewgrensesnitt",
-  "state": "no_finding"
  },
  "e11aef79f464": {
   "findings": [],
@@ -1135,20 +721,6 @@
   "repo": "adobe/aio-cli-plugin-aem-edge-functions",
   "state": "breaks"
  },
- "e6712eb0a171": {
-  "findings": [
-   {
-    "detail": "The PR bumps eslint to 10.17.0, but the repo pins Node to 8.16 and the migration notes say ESLint v10 no longer supports Node.js < v20.19 (and also requires v22.13+ or v24+). CI will fail before/while installing or running ESLint under the current Node version.",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "The PR bumps eslint to 10.17.0, but the repo pins Node to 8.16 and the migration notes say ESLint v10 no longer supports Node.js < v20.19 (and also requires v22.13+ or v24+). CI will fail before/while installing or running ESLint under the current Node version.",
-  "repo": "BaronaGroup/health-checker",
-  "state": "breaks"
- },
  "e7ed2915d235": {
   "findings": [
    {
@@ -1181,20 +753,6 @@
   ],
   "reason": "The PR upgrades eslint to v10.x, which drops support for Node.js < v20.19, v21, and v23. The repository facts show no Node engine pin, so CI is likely to run on whatever Node version the pipeline provides; if that is an older supported-by-v9 version, eslint v10 will fail to install or run. The lockf",
   "repo": "danielnixon/link-fixer",
-  "state": "breaks"
- },
- "eb6a661a90bf": {
-  "findings": [
-   {
-    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0. The repo is pinned to Node 24.14.1 and engines require >=24.14.1, so engine compatibility is satisfied. However, CI uses frozen install and the lockfile changed, but no manifest facts indicate a lockfile/version resolution problem. The li",
-    "klass": "ENGINE",
-    "path": [],
-    "rule": "LLM",
-    "subject": "eslint"
-   }
-  ],
-  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0. The repo is pinned to Node 24.14.1 and engines require >=24.14.1, so engine compatibility is satisfied. However, CI uses frozen install and the lockfile changed, but no manifest facts indicate a lockfile/version resolution problem. The li",
-  "repo": "line/abc-user-feedback",
   "state": "breaks"
  },
  "eb6b9def7d38": {
@@ -1235,82 +793,70 @@
   "repo": "h3poteto/electron-mock-ipc",
   "state": "breaks"
  },
- "f62ce6b65c0a": {
-  "findings": [],
-  "reason": "The repo already pins eslint 10.17.0 in devDependencies, and the migration notes only show breakages for old Node versions, legacy eslintrc/flags, removed APIs, stricter rule schemas, or custom rule/tester usage. No repository facts indicate those incompatible conditions (no Node pin, no old config ",
-  "repo": "Level222/stylelint-order-comparison",
-  "state": "no_finding"
- },
  "f840a86907de": {
   "findings": [],
-  "reason": "spend cap reached",
+  "reason": "The repo already pins ESLint 10.17.0 in mucgpt-frontend devDependencies, and the Node pin is 24.22.2, which satisfies ESLint v10's minimum Node requirement. The migration notes only show failures for older Node versions, old eslintrc/flags, or custom rule/API usage, and nothing in the provided repo ",
   "repo": "it-at-m/mucgpt",
-  "state": "cannot_determine"
- },
- "f85313c7450c": {
-  "findings": [],
-  "reason": "spend cap reached",
-  "repo": "holidaycheck/push-docker-image",
-  "state": "cannot_determine"
+  "state": "no_finding"
  },
  "f86767eaf963": {
   "findings": [],
-  "reason": "spend cap reached",
+  "reason": "The repo already pins eslint ^10.9.1 in package manifests, and the migration notes only describe v10 breaking changes that affect code/config patterns. No evidence here shows a v9\u2192v10 upgrade failure in CI: Node is 24.18.0 (meets v10 support), there is no sign of legacy eslintrc usage, and the chang",
   "repo": "autonomys/auto-sdk",
-  "state": "cannot_determine"
+  "state": "no_finding"
  },
  "f8d554c84f97": {
-  "findings": [],
-  "reason": "spend cap reached",
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19, but the repo is pinned to Node 16. CI with frozen install will likely fail when running/installing eslint 10.16.0 under that engine. No lockfile change is needed to see this compatibility break.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "ESLint v10 drops support for Node.js <20.19, but the repo is pinned to Node 16. CI with frozen install will likely fail when running/installing eslint 10.16.0 under that engine. No lockfile change is needed to see this compatibility break.",
   "repo": "andrewaylett/self-throttle",
-  "state": "cannot_determine"
+  "state": "breaks"
  },
  "faad495c046d": {
-  "findings": [],
-  "reason": "spend cap reached",
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19, and the repo\u2019s package.json engine is ^22.22.0. CI will likely run on a Node version that satisfies that only if configured accordingly, but the repo facts also show @types/node is 16 and no explicit Node pin. The direct, note-backed upgrade risk is the E",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "ESLint v10 drops support for Node.js <20.19, and the repo\u2019s package.json engine is ^22.22.0. CI will likely run on a Node version that satisfies that only if configured accordingly, but the repo facts also show @types/node is 16 and no explicit Node pin. The direct, note-backed upgrade risk is the E",
   "repo": "ManageIQ/ui-components",
-  "state": "cannot_determine"
- },
- "fb6fbd84c504": {
-  "findings": [],
-  "reason": "spend cap reached",
-  "repo": "eddeee888/graphql-react-template",
-  "state": "cannot_determine"
+  "state": "breaks"
  },
  "fc06f99c67d3": {
   "findings": [],
-  "reason": "spend cap reached",
+  "reason": "The repo already pins Node 26.15.0, which satisfies ESLint v10\u2019s Node requirement (>=20.19 / >=22.13 / >=24). The only dependency change shown is eslint itself, with lockfile updated and no evidence of legacy eslintrc usage, removed APIs, or incompatible peer constraints. The undeclared imports list",
   "repo": "KenCir/personal-desk",
-  "state": "cannot_determine"
+  "state": "no_finding"
  },
  "fcc62eb8f7ec": {
   "findings": [],
-  "reason": "spend cap reached",
+  "reason": "The repo already pins Node 24.15.0 and package.json engines require >=24.0.0, which satisfies ESLint v10's Node support. The manifests also already depend on eslint ^10.17.0, so this PR is not introducing a version that would violate peer/engine constraints. No migration-note issue shown here (eslin",
   "repo": "apptly-dev/sass-dispatcher",
-  "state": "cannot_determine"
- },
- "fcec96b33fed": {
-  "findings": [],
-  "reason": "spend cap reached",
-  "repo": "kelvin27315/visx-demo",
-  "state": "cannot_determine"
+  "state": "no_finding"
  },
  "fd02a5ef7a83": {
-  "findings": [],
-  "reason": "spend cap reached",
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0, but the repo is pinned to Node 20 and package.json only declares engines \">=20\". CI with frozen install will likely run on an older 20.x (or otherwise below 20.19), which will fail ESLint v10 at runtime. The lockfile was updated, so this is not a lockfile issue",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "reason": "ESLint v10 requires Node.js >=20.19.0, but the repo is pinned to Node 20 and package.json only declares engines \">=20\". CI with frozen install will likely run on an older 20.x (or otherwise below 20.19), which will fail ESLint v10 at runtime. The lockfile was updated, so this is not a lockfile issue",
   "repo": "home-assistant/service-hub",
-  "state": "cannot_determine"
- },
- "fe7fdc345854": {
-  "findings": [],
-  "reason": "spend cap reached",
-  "repo": "X-oss-byte/ai-alt-text-generator",
-  "state": "cannot_determine"
- },
- "ffe65855a10e": {
-  "findings": [],
-  "reason": "spend cap reached",
-  "repo": "Robot-Inventor/ORIZIN-Agent-HTML",
-  "state": "cannot_determine"
+  "state": "breaks"
  }
 }

@@ -1,0 +1,34 @@
+{
+ "id": "f2441aaa5d75",
+ "repo": "bdew/nothing",
+ "number": 52,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-23T21:00:22Z",
+ "head_sha": "784444c96f7723e430c71c942af637d3a81d4926",
+ "base_sha": "908c7acecb58e8552a74a15b0a74e62cbcc1b166",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 76124737893,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 76101771925,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

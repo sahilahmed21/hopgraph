@@ -1,0 +1,118 @@
+{
+ "id": "bc28a114da17",
+ "repo": "SpechtLabs/StaticPages",
+ "number": 290,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-12T03:00:39Z",
+ "head_sha": "508c1de51b0f80f528028ccb804dcb19a53d3687",
+ "base_sha": "2f1827d758531d9a38d027c473b6d3301e54ad3a",
+ "files": [
+  "docs/bun.lock",
+  "docs/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 80950229291,
+   "name": "deploy-gh-pages",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 80950229180,
+   "name": "deploy-static-pages",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 80950191891,
+   "name": "Build (Docs)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80950191857,
+   "name": "Markdown",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 80922490822,
+   "name": "GoReleaser Build & Publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922469039,
+   "name": "Build with GoReleaser",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922463565,
+   "name": "Release Please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922272431,
+   "name": "Prepare Build Config",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922272397,
+   "name": "Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922272370,
+   "name": "Quality Validations",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922272176,
+   "name": "Quality Validations",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922272148,
+   "name": "Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922272142,
+   "name": "Markdown",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80922272126,
+   "name": "YAML",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

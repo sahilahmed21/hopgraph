@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "LOCKFILE", "why": "The PR bumps eslint from 8.57.1 to 10.17.0 but the lockfile is unchanged while CI uses frozen install. With npm/frozen lockfile, install will fail because package.json and lockfile are out of sync. Repository facts also show Node 24.24.0, so the Node engine requirement is fine; the likely failure is lockfile consistency."}

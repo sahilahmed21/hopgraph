@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The PR upgrades eslint to 10.12.0, but the installed @commencis/eslint-config@3.8.0 declares peerDependencies eslint: ^9.39, which does not include v10. That is the most likely CI failure, especially under frozen install. The Node engine is fine (24.21.0 satisfies ESLint 10), and the other listed plugins/parsers allow v10."}

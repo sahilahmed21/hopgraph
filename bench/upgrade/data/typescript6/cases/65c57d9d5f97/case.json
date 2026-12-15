@@ -1,0 +1,26 @@
+{
+ "id": "65c57d9d5f97",
+ "repo": "DrTuup/kilometerweter-frontend",
+ "number": 37,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-23T18:11:05Z",
+ "head_sha": "4a0c7c833815d770ccef53da5c38976b2d4d0c10",
+ "base_sha": "4c58f8f1d8dc23da018c2ff5e390869dbb11c807",
+ "files": [
+  "bun.lockb",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 85136786972,
+   "name": "docker",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

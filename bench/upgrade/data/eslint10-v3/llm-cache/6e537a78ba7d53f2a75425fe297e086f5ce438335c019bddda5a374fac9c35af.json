@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "MISSING_MODULE", "why": "The repo imports @eslint/js in eslint.config.mjs, but that package is not declared in any manifest. The eslint v10 upgrade itself is compatible with the pinned Node 24 and listed peer/engine ranges, but CI can fail from the undeclared module import during config loading or lint startup."}

@@ -1,0 +1,105 @@
+{
+ "id": "bf12cb103f76",
+ "repo": "blck-snwmn/hello-typespec",
+ "number": 78,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-13T10:02:27Z",
+ "head_sha": "434a8b15c72b3333957d64c5a3b69d34240d1674",
+ "base_sha": "ded59ad16316224a64cc32a4af6f140760de6b3e",
+ "files": [
+  "pnpm-lock.yaml",
+  "typescript/package.json",
+  "typescript/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81251133079,
+   "name": "Go Build & Test with Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81251133061,
+   "name": "TypeScript Build & Test with Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81251133049,
+   "name": "TypeSpec Validation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81251132861,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81251131289,
+   "name": "TypeSpec Validation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81251131260,
+   "name": "TypeScript Build & Test with Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81251131242,
+   "name": "Go Build & Test with Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81184517510,
+   "name": "update-go_modules-graph",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81184515058,
+   "name": "TypeScript Build & Test with Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81184515031,
+   "name": "TypeSpec Validation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81184515030,
+   "name": "Go Build & Test with Coverage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81184514985,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

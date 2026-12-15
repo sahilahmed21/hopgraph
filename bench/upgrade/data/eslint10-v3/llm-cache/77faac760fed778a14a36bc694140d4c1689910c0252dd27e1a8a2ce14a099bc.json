@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo is upgrading to eslint ^10.0.0, but package.json includes eslint-config-next@15.5.26 whose peerDependencies only allow eslint ^7.23.0 || ^8.0.0 || ^9.0.0. With frozen install, npm will fail peer resolution before CI can complete."}

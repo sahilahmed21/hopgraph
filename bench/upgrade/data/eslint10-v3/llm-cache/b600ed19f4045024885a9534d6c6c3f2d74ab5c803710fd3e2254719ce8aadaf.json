@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already depends on eslint 10.17.0, and the listed peer ranges for eslint-config-next, typescript-eslint, and other eslint plugins all accept ESLint v10. No repository facts show an engine mismatch, frozen-lockfile issue, or a config/rule usage change that would definitely fail CI from this bump alone."}

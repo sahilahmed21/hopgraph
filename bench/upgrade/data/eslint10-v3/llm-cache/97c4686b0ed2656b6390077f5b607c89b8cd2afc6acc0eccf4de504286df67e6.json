@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo is already pinned to Node 24, which satisfies ESLint v10's engine range, and the listed ESLint-related plugins/parsers all declare peer support for ESLint 10. No changed lockfile or manifest evidence shows a package-resolution or config break that would make CI fail from this upgrade alone."}

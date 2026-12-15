@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, and the repo facts do not show any Node engine pin or CI requirement ensuring a supported runtime. The upgrade is therefore likely to fail in environments still using an older Node version. No lockfile mismatch or plugin API issue is indicated by the provided facts."}

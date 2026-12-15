@@ -1,0 +1,26 @@
+{
+ "id": "4e44dda6ef49",
+ "repo": "HotariTobu/Test-PHP",
+ "number": 13,
+ "title": "fix(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T17:42:30Z",
+ "head_sha": "a5cc6fd07cda92c4ddeeaab66701fedb8bf7cb9f",
+ "base_sha": "9637411289456ab772c246ba6c4988f4aab82d53",
+ "files": [
+  "src/JS_POST/package-lock.json",
+  "src/JS_POST/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 68229904729,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

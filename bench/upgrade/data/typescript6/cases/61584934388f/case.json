@@ -1,0 +1,84 @@
+{
+ "id": "61584934388f",
+ "repo": "MarioMH8/moxfield-api",
+ "number": 83,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-23T17:01:04Z",
+ "head_sha": "f8bdee345aea78a28b3ca7fd9e458d2ecf007904",
+ "base_sha": "06bd7839355457d9d2745814982c93ebe59c54b9",
+ "files": [
+  "bun.lock",
+  "package.json",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 85216766871,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 85216747822,
+   "name": "Code check (test)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85216747810,
+   "name": "Code check (lint)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85216747776,
+   "name": "Code check (typecheck)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85216747341,
+   "name": "Update renovate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85216736810,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85216714873,
+   "name": "Code check (test)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85216714870,
+   "name": "Code check (lint)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85216714858,
+   "name": "Code check (typecheck)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

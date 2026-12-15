@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already targets Node 24.24.0, which satisfies ESLint v10.16.0's engine range (^20.19.0 || ^22.13.0 || >=24). The listed ESLint-related deps also declare peer support for ESLint 10.x, and the PR updated the lockfile, so there is no evidence here of a peer, engine, or lockfile failure."}

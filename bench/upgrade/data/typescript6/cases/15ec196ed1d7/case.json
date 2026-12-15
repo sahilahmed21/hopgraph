@@ -1,0 +1,41 @@
+{
+ "id": "15ec196ed1d7",
+ "repo": "ad-coop/processus-decision",
+ "number": 34,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-07-08T14:19:27Z",
+ "head_sha": "3dc55a462a28bdb22d37919d621bab82f06fbcf7",
+ "base_sha": "1ac3f307decb6051af6df6bd6486d44b2e7e9cb1",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 85898768690,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 85898767144,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85898754994,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

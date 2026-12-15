@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo bumps eslint to v10, but apps/web depends on eslint-config-next ^15.5.23, whose peer range only supports eslint ^7 || ^8 || ^9 and does not include v10. That is the most likely CI failure class. The Node pin is 24, so the engine requirement is satisfied."}

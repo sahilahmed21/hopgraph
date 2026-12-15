@@ -1,0 +1,123 @@
+{
+ "id": "ad1352a4a51f",
+ "repo": "FiligranHQ/filigran-ui",
+ "number": 239,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-02T23:42:07Z",
+ "head_sha": "00ded24051c1f73b0636787e1a349e60a167a9ab",
+ "base_sha": "329386f364e347c8142df6a2a97f2f0b9937cfaf",
+ "files": [
+  "packages/filigran-chatbot/package.json",
+  "packages/filigran-chatbot/tsconfig.json",
+  "packages/filigran-icon/package.json",
+  "packages/filigran-ui/package.json",
+  "projects/filigran-chat-playground/package.json",
+  "projects/filigran-website/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 69788337997,
+   "name": "build-website",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69788337815,
+   "name": "test-build-summary",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69788303644,
+   "name": "build-packages (filigran-ui)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69788303638,
+   "name": "build-packages (filigran-icon)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69788303630,
+   "name": "build-packages (filigran-chatbot)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69788224997,
+   "name": "install",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 80335237013,
+   "name": "test-build-summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80335132632,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80334992634,
+   "name": "build-website",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80334851205,
+   "name": "build-packages (filigran-ui)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80334851179,
+   "name": "build-packages (filigran-icon)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80334851147,
+   "name": "build-packages (filigran-chatbot)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80334800752,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 80334646598,
+   "name": "install",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

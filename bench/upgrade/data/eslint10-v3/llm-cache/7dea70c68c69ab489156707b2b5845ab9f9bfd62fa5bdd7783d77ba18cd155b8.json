@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The upgrade to eslint@10.17.0 is compatible with the repo\u2019s Node pin of 22, and the listed TypeScript ESLint packages already declare peer support for eslint 10. The only repo fact about undeclared imports is unrelated to this dependency bump. No migration-note item shows an unavoidable CI failure here."}

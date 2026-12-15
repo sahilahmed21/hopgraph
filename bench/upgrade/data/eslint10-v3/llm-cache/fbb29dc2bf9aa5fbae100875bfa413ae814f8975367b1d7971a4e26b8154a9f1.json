@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is being bumped to 10.17.0, but the repo uses eslint-config-next@16.5.1 whose peer dependency only allows eslint >=9.0.0 and does not declare support for v10. That is the most likely CI failure class; npm frozen install may also surface a peer resolution error."}

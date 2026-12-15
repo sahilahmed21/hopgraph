@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is being bumped to v10.17.0, but the repo still depends on eslint-config-next ^15.5.14, whose peer range only supports eslint ^7.23.0 || ^8.0.0 || ^9.0.0. That package is likely to fail CI/install with a peer dependency conflict. Node is not pinned, so the new eslint engine requirement is not the shown blocker."}

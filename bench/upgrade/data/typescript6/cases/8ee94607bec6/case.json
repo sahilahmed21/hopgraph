@@ -1,0 +1,68 @@
+{
+ "id": "8ee94607bec6",
+ "repo": "GSTJ/safe-jsx",
+ "number": 32,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-07-25T22:28:39Z",
+ "head_sha": "9e0c0e7c9eb02ab18894b2ccc826eb624595b153",
+ "base_sha": "71806432b783b90eb7f598f2c3f5d6672215e5f0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 89729034938,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 89728964257,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89728964236,
+   "name": "greeting",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89728964182,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 89728965123,
+   "name": "greeting",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89728941631,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 89728941606,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

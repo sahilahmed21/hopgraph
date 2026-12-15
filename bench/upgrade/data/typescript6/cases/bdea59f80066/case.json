@@ -1,0 +1,64 @@
+{
+ "id": "bdea59f80066",
+ "repo": "attakei-lab/bulma-themes",
+ "number": 13,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-21T17:23:17Z",
+ "head_sha": "cffadeddb21ef73680f5cc082ee885436e562ffa",
+ "base_sha": "cf31de7982a327a5834052c9329620880a68bc89",
+ "files": [
+  "apps/website/package.json",
+  "bun.lock",
+  "package.json",
+  "packages/themes/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 82590348896,
+   "name": "build-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82590348888,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82590343724,
+   "name": "build-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82590343708,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 82590212028,
+   "name": "build-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 82590212001,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

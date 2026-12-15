@@ -12,6 +12,7 @@ from proveit.gateway import make_provider
 from proveit.upgrade import facts, registry
 from proveit.upgrade.http import Http
 
+ARMS = os.environ.get("ARMS", "llm_notes,llm_notes_reg").split(",")  # test run: only the stronger control, to stay inside the approved spend
 DEPLOYMENT = os.environ.get("PROVEIT_READER", "azure:gpt-5.4-mini-assistant-dev")
 
 
@@ -38,10 +39,13 @@ def main(pkg: str, data: str, notes_path: str, split: str, cap: float) -> None:
         resolved = {n for lk in (snap["head"]["locks"] or snap["base"]["locks"]).values() for n in lk["resolved"]}
         reg = {n: registry.packument(http, n) for n in sorted({n for n in resolved if stem in n} | {pkg})[:150]}
         out["flag_major"][c["id"]] = {"repo": c["repo"], **baselines.flag_major(c)}
-        out["llm_notes"][c["id"]] = {"repo": c["repo"], **baselines.llm(provider, notes, snap, pkg, None, cache, ledger, cap)}
+        if "llm_notes" in ARMS:
+            out["llm_notes"][c["id"]] = {"repo": c["repo"], **baselines.llm(provider, notes, snap, pkg, None, cache, ledger, cap)}
         out["llm_notes_reg"][c["id"]] = {"repo": c["repo"], **baselines.llm(provider, notes, snap, pkg, reg, cache, ledger, cap)}
         print(c["repo"], round(ledger["usd"], 3), flush=True)
     for arm, preds in out.items():
+        if not preds:
+            continue
         (root / f"predictions-{arm}-{split}.json").write_text(json.dumps(preds, indent=1, sort_keys=True), encoding="utf-8")
     print("spend_usd_metered", round(ledger["usd"], 3), "calls", ledger["calls"])
 

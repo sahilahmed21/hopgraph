@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins ESLint 10.10.0, so this PR is not introducing a v9->v10 upgrade mismatch. Node pin is 24 and engines require >=22, which satisfies the v10 Node requirement. There is no evidence of removed flags, legacy eslintrc, or plugin/API usage that would fail CI from this bump, and the lockfile was not changed."}

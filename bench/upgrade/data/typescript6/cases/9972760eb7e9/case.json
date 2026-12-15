@@ -1,0 +1,60 @@
+{
+ "id": "9972760eb7e9",
+ "repo": "REVREBEL/Metrics-Core-Dep",
+ "number": 103,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-02T02:04:54Z",
+ "head_sha": "ee02ec11fd3ae2a3c2aa19d99002ee8d11853d67",
+ "base_sha": "e428a39eefa34a3730c8b8c461f39035888e5c9a",
+ "files": [
+  "package.json",
+  "packages/bq-client/package.json",
+  "packages/db/package.json",
+  "packages/schema/package.json",
+  "packages/ui/package.json",
+  "packages/ui/registry/common/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 79630236205,
+   "name": "Vercel Agent Review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 79630221322,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 79630219668,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 79630185617,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79630185574,
+   "name": "templatize",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "15ced6873189",
+ "repo": "Cap-go/autobrowse",
+ "number": 10,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-09T03:43:59Z",
+ "head_sha": "d37c352529585b78387700230ceb28d2f087341f",
+ "base_sha": "8b168fb3fff91a9fe1a676eef9c777b9fa6371ec",
+ "files": [
+  "bun.lock",
+  "package.json",
+  "plugins/oauth-loopback/package.json",
+  "tsconfig.json",
+  "workers/report/bun.lock",
+  "workers/report/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

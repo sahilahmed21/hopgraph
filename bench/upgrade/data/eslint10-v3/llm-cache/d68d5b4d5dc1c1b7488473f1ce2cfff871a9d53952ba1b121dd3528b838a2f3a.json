@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint 10.14.0 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repository is pinned to Node 20 and package.json only says >=20. The migration notes explicitly drop support for Node <20.19, so CI on Node 20.x below 20.19 will fail. There is also a lockfile change, but the main likely failure is the engine requirement."}

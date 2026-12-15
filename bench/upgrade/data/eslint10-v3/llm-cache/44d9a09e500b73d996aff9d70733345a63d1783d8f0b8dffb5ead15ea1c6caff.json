@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo\u2019s package.json allows Node >=16.14.0, but ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24. CI will fail if it runs on the current supported Node baseline. No lockfile change or peer-dep conflict is indicated; the clear failure class is engine incompatibility."}

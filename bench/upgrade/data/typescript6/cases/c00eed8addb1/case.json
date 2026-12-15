@@ -1,0 +1,52 @@
+{
+ "id": "c00eed8addb1",
+ "repo": "MH4GF/shared-config",
+ "number": 292,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-11T13:32:14Z",
+ "head_sha": "3d12d7f576c1f83b9aa9e7288d40e9d0e0fab7f0",
+ "base_sha": "449313d089f0439f72c19cbc077d346250895d70",
+ "files": [
+  "examples/vite-project/package.json",
+  "package.json",
+  "pnpm-lock.yaml",
+  "typescript/packages/configs/package.json",
+  "typescript/packages/configs/tsconfig.json",
+  "typescript/packages/eslint-config/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 72090869162,
+   "name": "lint-and-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 72068435068,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 72068401405,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 72059478993,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

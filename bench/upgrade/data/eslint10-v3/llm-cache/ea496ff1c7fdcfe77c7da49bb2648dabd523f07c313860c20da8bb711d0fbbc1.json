@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades to eslint ^10.0.0, but @typescript-eslint/eslint-plugin and @typescript-eslint/parser 8.55.0 only declare peer support for eslint ^8.57.0 || ^9.0.0. That peer range excludes ESLint 10, so install/lint CI is likely to fail on a peer dependency compatibility error. Node 24.14.1 satisfies ESLint 10's engine requirement."}

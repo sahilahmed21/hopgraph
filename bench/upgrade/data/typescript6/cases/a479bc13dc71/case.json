@@ -1,0 +1,26 @@
+{
+ "id": "a479bc13dc71",
+ "repo": "Asia-Loop-GmbH/epson-epos",
+ "number": 28,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T18:43:30Z",
+ "head_sha": "ce4764276ab20b849698d810fa4cd94ff864b184",
+ "base_sha": "70ef7b469a31f66a6e53586b0b6e2f59e22f2e5a",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 71745618204,
+   "name": "gh-action-build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

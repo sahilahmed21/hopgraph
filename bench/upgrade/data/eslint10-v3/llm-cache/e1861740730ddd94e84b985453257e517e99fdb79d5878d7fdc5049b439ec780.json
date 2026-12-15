@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts don\u2019t show a Node pin or engines field, so CI can fail if the workflow/editor/runtime is on an unsupported Node version. No other migration-note break is directly evidenced by the repo facts."}

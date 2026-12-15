@@ -1,0 +1,55 @@
+{
+ "id": "ee5b5f60b9bb",
+ "repo": "BacLuc/opencode-completion-check-command",
+ "number": 2,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-05-30T18:49:07Z",
+ "head_sha": "2a3445ef23badc148c766e511360184dea2c93e3",
+ "base_sha": "e5f9e07ea4a6064d5549b99cd98fa02fa35c42d6",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 79232106895,
+   "name": "create-release-tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79221323972,
+   "name": "create-release-tag",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79221323850,
+   "name": "Test & Typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79221320180,
+   "name": "Test & Typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 79221295717,
+   "name": "Test & Typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

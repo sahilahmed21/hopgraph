@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24.11.1, which satisfies ESLint v10\u2019s Node requirement. The dependency bump to eslint 10.16.0 is accompanied by a lockfile update, and nothing in the provided repo facts indicates use of removed eslintrc/flags, old Node, or custom rule/plugin API usage that would force a CI failure."}

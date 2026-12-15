@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint was bumped from 9.39.5 to 10.17.0, and the repo depends on eslint-config-next@15.5.27 whose peer range is ^7.23.0 || ^8.0.0 || ^9.0.0, so npm/yarn install or CI lint setup can fail due to an unmet peer dependency. The new ESLint also requires Node >=20.19, but the repo facts do not show a pinned incompatible Node version."}

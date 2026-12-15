@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 drops support for Node.js < 20.19.0 and the repo pins Node 20 without evidence it is >=20.19.0. With CI using frozen install, the upgrade is most likely to fail on the runtime/engine requirement before linting."}

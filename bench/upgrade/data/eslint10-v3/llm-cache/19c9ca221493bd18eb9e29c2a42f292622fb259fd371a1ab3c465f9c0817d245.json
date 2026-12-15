@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo\u2019s devDependency on eslint-config @nextcloud/eslint-config@8.4.2 declares peerDependencies eslint: ^8.27.0, which does not accept eslint 10.14.0. That makes the upgrade likely fail CI under frozen install / dependency resolution, even though the repo Node 26 satisfies ESLint 10\u2019s engine requirement."}

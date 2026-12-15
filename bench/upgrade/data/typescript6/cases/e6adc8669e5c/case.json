@@ -1,0 +1,216 @@
+{
+ "id": "e6adc8669e5c",
+ "repo": "Smana/cloud-native-ref",
+ "number": 2074,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-21T21:14:33Z",
+ "head_sha": "f582ae20eb5378aec822706b66478c21af073748",
+ "base_sha": "33ad512c2aacee4df2067abd27fd4e0433550263",
+ "files": [
+  "container-images/headlamp-plugin-app/package-lock.json",
+  "container-images/headlamp-plugin-app/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 111913256617,
+   "name": "Build Summary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111913108835,
+   "name": "Report a broken main \ud83d\udea8",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912850127,
+   "name": "Checkov",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 111912800027,
+   "name": "Trivy",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 111912749001,
+   "name": "Upload SARIF results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912591125,
+   "name": "Post the rendered diff comment",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912221437,
+   "name": "Build headlamp-plugin-app",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146787,
+   "name": "Rendered manifest diff \ud83d\udcdd",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146755,
+   "name": "Security scanning \ud83d\udd12",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146735,
+   "name": "Check the documentation links \ud83d\udd17",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146658,
+   "name": "Check the shell scripts \ud83d\udcbb",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146519,
+   "name": "Kubernetes validation \u2638",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146493,
+   "name": "Validate Vector Log Parsing Configuration (vlcluster)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146291,
+   "name": "Pre-commit checks \ud83d\udec3",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912146258,
+   "name": "Validate Vector Log Parsing Configuration (vlsingle)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111912145478,
+   "name": "Detect Changed Images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 111794740358,
+   "name": "The awskms seal unseals on a web-identity token alone",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111794740131,
+   "name": "Restore the newest snapshot into a throwaway node",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111432063894,
+   "name": "Report a broken main \ud83d\udea8",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431824865,
+   "name": "Upload SARIF results",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431647550,
+   "name": "Post the rendered diff comment",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431647164,
+   "name": "Rendered manifest diff \ud83d\udcdd",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431646705,
+   "name": "Kubernetes validation \u2638",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431646628,
+   "name": "Pre-commit checks \ud83d\udec3",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431646572,
+   "name": "Check the documentation links \ud83d\udd17",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431646562,
+   "name": "Check the shell scripts \ud83d\udcbb",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431646497,
+   "name": "Security scanning \ud83d\udd12",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 111431311996,
+   "name": "Build and deploy to GitHub Pages \ud83d\ude80",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

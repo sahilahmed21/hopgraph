@@ -1,0 +1,47 @@
+{
+ "id": "23017db85235",
+ "repo": "arrow2nd/vv-mcp",
+ "number": 8,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T17:58:09Z",
+ "head_sha": "d633807d86615ea61b35fa3b4cc8a81fddd1936b",
+ "base_sha": "285ecfa33f1d761653045b88f77e2dcd8c7f33a5",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 71758355114,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 71758351818,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 71758350277,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 71758350274,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

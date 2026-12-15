@@ -1,0 +1,501 @@
+{
+ "id": "ffe330fd4196",
+ "repo": "GoogleCloudPlatform/pgadapter",
+ "number": 4496,
+ "title": "deps: update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-14T12:00:36Z",
+ "head_sha": "59af6f3f3f2cd2c194d567f9bd0c6b2927c99113",
+ "base_sha": "fff7991eb6b6008708914f79b67cfe3725cd0bd7",
+ "files": [
+  "benchmarks/latency-comparison/nodejs/package.json",
+  "samples/nodejs/knex/package.json",
+  "samples/nodejs/prisma-sample-app/package.json",
+  "samples/nodejs/prisma-sample-app/src/index.ts",
+  "samples/nodejs/prisma-sample-app/tsconfig.json",
+  "samples/snippets/nodejs-snippets/package.json",
+  "samples/snippets/nodejs-snippets/tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81384916055,
+   "name": "integration-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384913246,
+   "name": "e2e-psql-v17-v14",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384913017,
+   "name": "e2e-psql-v13-v14",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384912995,
+   "name": "e2e-psql-v12-v14",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384912946,
+   "name": "e2e-psql-v16-v14",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384912734,
+   "name": "e2e-psql-v15-v14",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384912682,
+   "name": "e2e-psql-v14-v14",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384912296,
+   "name": "integration-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384908440,
+   "name": "zizmor-scan",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384907828,
+   "name": "zizmor-output",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384907678,
+   "name": "zizmor-upload",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384896967,
+   "name": "sample-test",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384885159,
+   "name": "windows (8)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384885051,
+   "name": "windows (17)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384885004,
+   "name": "ubuntu (11)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384885002,
+   "name": "ubuntu (8)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384884945,
+   "name": "macos (17)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384884943,
+   "name": "macos (8)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384884940,
+   "name": "ubuntu (21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881839,
+   "name": "java-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881832,
+   "name": "java-benchmarks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881793,
+   "name": "python-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881792,
+   "name": "go-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881741,
+   "name": "php-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881708,
+   "name": "nodejs-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881675,
+   "name": "check-env",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881658,
+   "name": "psql-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881653,
+   "name": "check-env",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881637,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881605,
+   "name": "dotnet-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881602,
+   "name": "scan-pr",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881575,
+   "name": "check-env",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881131,
+   "name": "integration-test-emulator (11)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881051,
+   "name": "check-env",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384881016,
+   "name": "nodejs-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384880997,
+   "name": "php-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384880985,
+   "name": "go-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384880944,
+   "name": "java-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384880927,
+   "name": "integration-test-emulator (21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384880822,
+   "name": "python-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384880816,
+   "name": "dotnet-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384880802,
+   "name": "ruby-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384879132,
+   "name": "check-changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81384870163,
+   "name": "cla/google",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "google-cla"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81275333189,
+   "name": "sample-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328643,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328624,
+   "name": "Analyze (ruby)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328619,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328611,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328608,
+   "name": "Analyze (go)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328308,
+   "name": "go-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328294,
+   "name": "java-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328269,
+   "name": "psql-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328265,
+   "name": "dotnet-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328260,
+   "name": "php-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328257,
+   "name": "php-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328250,
+   "name": "nodejs-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328243,
+   "name": "nodejs-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328240,
+   "name": "python-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328239,
+   "name": "ruby-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328237,
+   "name": "dotnet-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328224,
+   "name": "go-snippets",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328220,
+   "name": "java-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328219,
+   "name": "python-samples",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328203,
+   "name": "java-benchmarks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328200,
+   "name": "check-env",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328192,
+   "name": "integration-test-emulator (11)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 81275328187,
+   "name": "integration-test-emulator (21)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

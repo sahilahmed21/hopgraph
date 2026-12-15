@@ -13,7 +13,7 @@ from bench.upgrade.score import score
 
 
 def paired(a: dict, b: dict, labels: dict, split: str, metric: str, n: int = 2000, seed: int = 7) -> list:
-    ids = [i for i in a if i in b and labels.get(i, {}).get("gold") and labels[i]["split"] == split]
+    ids = [i for i in a if i in b and labels.get(i, {}).get("gold") and split in ("all", labels[i]["split"])]
     flag = lambda p, i: p[i]["state"] == "breaks"
 
     def stat(sample):
@@ -37,7 +37,7 @@ def main(root: Path, split: str) -> None:
         arms[f.stem[len("predictions-"):-len(split) - 1]] = json.loads(f.read_text(encoding="utf-8"))
     ids = set.intersection(*[set(p) for p in arms.values()])
     for name, p in arms.items():
-        s = score({i: p[i] for i in ids}, labels, split)
+        s = score({i: p[i] for i in ids}, labels, None if split == "all" else split)
         print(f"{name:14s} n={s['n']} recall={s['recall'][2]} fpr={s['false_positive_rate'][2]} precision={s['precision'][2]} abstained={s['abstained']}")
     for name, p in arms.items():
         if name != "detector":

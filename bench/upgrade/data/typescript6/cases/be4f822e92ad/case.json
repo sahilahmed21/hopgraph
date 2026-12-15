@@ -1,0 +1,36 @@
+{
+ "id": "be4f822e92ad",
+ "repo": "adampoit/patchlane",
+ "number": 30,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-07-03T18:13:18Z",
+ "head_sha": "846f9e85020d43b74efe829b745a3fc94501db56",
+ "base_sha": "fb1f643c158c70067dd8d66986ddb65020a8e942",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "tsconfig.json",
+  "tsconfig.test.json"
+ ],
+ "head_checks": [
+  {
+   "id": 85074200750,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 85013736334,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

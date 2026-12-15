@@ -1,0 +1,903 @@
+{
+ "id": "da303f31832a",
+ "repo": "anolilab/ai-models",
+ "number": 85,
+ "title": "ci(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-21T01:00:09Z",
+ "head_sha": "fbefb7152612aff5fb5272ce20c32cf41af849be",
+ "base_sha": "400a633946396248b0bf5d1e6204eef24ad4430b",
+ "files": [
+  "packages/ai-model-registry/package.json",
+  "pnpm-lock.yaml",
+  "web/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 93392496738,
+   "name": "cleanup-branch-cache / cleanup",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93392496186,
+   "name": "allo-allo / The welcome bot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93392496117,
+   "name": "allo-allo / comment_on_merged_pull_request",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183681923,
+   "name": "lint / Check Lint Run",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183631292,
+   "name": "Check Test Run",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183624601,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 93183545981,
+   "name": "zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 93183538988,
+   "name": "lint / Lint (rustfmt)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538817,
+   "name": "lint / Lint (markdown)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538722,
+   "name": "Test (node-22, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538720,
+   "name": "Test (node-23, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538716,
+   "name": "Test (node-21, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538714,
+   "name": "Test (node-22, macos-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538709,
+   "name": "Test (node-20, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538705,
+   "name": "Test (node-24, ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538430,
+   "name": "lint / Lint (package.json)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538424,
+   "name": "lint / Lint (github workflows)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538422,
+   "name": "lint / Lint (yaml)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183538417,
+   "name": "lint / Lint (eslint, types, attw)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183518350,
+   "name": "zizmor / Zizmor",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183517641,
+   "name": "lint / Detect what files changed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183517624,
+   "name": "codeql / Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183517590,
+   "name": "dependency-review / dependency-review",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183517358,
+   "name": "Detect what files changed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183517057,
+   "name": "Preview Release",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93183515241,
+   "name": "stale-issues / Semantic Pull Request",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 93387418409,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93379322925,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93360920380,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93355976138,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93350079698,
+   "name": "Update AI Model Registry Data",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93343067608,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93334215370,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93333489142,
+   "name": "stale-issues / wontfix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93333489138,
+   "name": "stale-issues / invalid",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93333489124,
+   "name": "stale-issues / default",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93333489099,
+   "name": "stale-issues / duplicate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93328251889,
+   "name": "codeql / Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93325954091,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93316009279,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93309486967,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93304674551,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93303154773,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93296275693,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93290258653,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93285769705,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93283479774,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93276558371,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93269926880,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93264793045,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93263221433,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93256919758,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93252124862,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93247104461,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93243910267,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93237289593,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93231458636,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93227516787,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93226092876,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93220094006,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93215569034,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93211231077,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93209018717,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93203941631,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93196630062,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93195677645,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93193370117,
+   "name": "Update AI Model Registry Data",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93188896852,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93182991764,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93182497754,
+   "name": "stale-issues / wontfix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93182497746,
+   "name": "stale-issues / default",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93182497737,
+   "name": "stale-issues / duplicate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93182497713,
+   "name": "stale-issues / invalid",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93176976215,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93168634261,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93162780625,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93158356177,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93157025432,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93150547416,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93144876539,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93140492541,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93138420971,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93131903377,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93125511973,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93120657508,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93119209660,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93113433167,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93108985562,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93104628337,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93101797198,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93096101257,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93090858491,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93087247275,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93086039394,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93080510145,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93076132563,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93071963654,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93069544162,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93064229815,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93056226743,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93055288499,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93051736247,
+   "name": "Update AI Model Registry Data",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93047746346,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93041226417,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93040694483,
+   "name": "stale-issues / wontfix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93040694479,
+   "name": "stale-issues / duplicate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93040694478,
+   "name": "stale-issues / invalid",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93040694461,
+   "name": "stale-issues / default",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93034017597,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93022887737,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93013114397,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93004932541,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93002235377,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92988918390,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92978537812,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92968175223,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92962525847,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92947742551,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92932522003,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92921259433,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92916947982,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92889186450,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92874038389,
+   "name": "lock-file / Lock File Maintenance",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92866744939,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92853920381,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 92842366121,
+   "name": "lock-closed / lock-closed",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "326d56ba8c1f",
+ "repo": "DrTuup/portfolio",
+ "number": 111,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-03-23T18:31:54Z",
+ "head_sha": "f82e970e0057b063180eb68117a7c999148ea99d",
+ "base_sha": "9c825a5eb0321afd655607fdb27282c61322302a",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 76584876268,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}

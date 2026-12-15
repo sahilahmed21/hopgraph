@@ -1,0 +1,197 @@
+{
+ "id": "8346cd11d1cf",
+ "repo": "US-Trustee-Program/Bankruptcy-Oversight-Support-Systems",
+ "number": 2572,
+ "title": "Update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-25T17:20:16Z",
+ "head_sha": "6ffc8a3ff84c9b8571a8516d9ff0a83d429b360b",
+ "base_sha": "96bdb9ba8998ef118604e4f9123ad5cbce4d62e5",
+ "files": [
+  "package-lock.json",
+  "test/bdd/package.json",
+  "test/e2e/package.json",
+  "test/uswds/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 83690265711,
+   "name": "Slot Code Deployment",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83690265474,
+   "name": "Cloud Resource Deployment",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688979666,
+   "name": "Snyk Open Source",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 83688966933,
+   "name": "Build / Build Frontend Predeployment / build-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688966679,
+   "name": "Build / backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688963296,
+   "name": "SnykCode",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 83688871299,
+   "name": "Security / SCA Scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871295,
+   "name": "Setup / Run Info",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871282,
+   "name": "Security / SAST Scan",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871259,
+   "name": "lint / Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871152,
+   "name": "accessibility-test / playwright-accessibility-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871146,
+   "name": "unit-test-backend / Unit test backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871138,
+   "name": "knip / Knip",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871137,
+   "name": "typecheck / TypeScript",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871127,
+   "name": "unit-test-common / Unit test common",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688871122,
+   "name": "unit-test-frontend / Unit test user-interface",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688830488,
+   "name": "run-e2e-tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83690313041,
+   "name": "notify",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688917430,
+   "name": "notify",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83688876039,
+   "name": "notify",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83687960319,
+   "name": "notify",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83687701168,
+   "name": "notify",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83687182738,
+   "name": "clean-up",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 83687131754,
+   "name": "list",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83687131736,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

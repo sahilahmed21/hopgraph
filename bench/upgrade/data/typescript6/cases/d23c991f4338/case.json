@@ -1,0 +1,41 @@
+{
+ "id": "d23c991f4338",
+ "repo": "EB-Avocat/eb-avocat",
+ "number": 13,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-15T07:40:54Z",
+ "head_sha": "6e4d511418bb36b316c73cda7432b81b7f4f275e",
+ "base_sha": "f4207d6e5ce59e1cf322cca2f9e8a0916bcc5ec9",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 81445398797,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 81445324910,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 81445067731,
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

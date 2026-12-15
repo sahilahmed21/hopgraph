@@ -1,0 +1,18 @@
+{
+ "id": "5731f87a6a6d",
+ "repo": "Airfooox/cron-validate",
+ "number": 330,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-31T17:12:33Z",
+ "head_sha": "2142d75e95d5abf03679032900943f37e82dd3ea",
+ "base_sha": "88b607317c363c8d1dac182c656cf0ec3abcbbfb",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

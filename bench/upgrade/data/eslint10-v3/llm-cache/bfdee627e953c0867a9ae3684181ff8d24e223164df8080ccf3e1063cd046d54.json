@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24, which satisfies ESLint v10\u2019s engine floor. The bumped ESLint version is present in package.json and the lockfile was updated, so a frozen install should not fail on resolution. No facts indicate old eslintrc usage, removed APIs in custom rules, or a peer/config mismatch that would cause CI failure."}

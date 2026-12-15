@@ -1,0 +1,75 @@
+{
+ "id": "c7cd25620c22",
+ "repo": "benbalter/bulk-issue-creator",
+ "number": 90,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-30T21:20:24Z",
+ "head_sha": "88bf1d217d770f444651b0dfaa1eb4cc3ae8703b",
+ "base_sha": "28f3d00802df9d28b9bbed92fa09ab7b8c926ae0",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151844454921,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151844055993,
+   "name": "CI Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151844006798,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151844006080,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151843592256,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151843591329,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151843582219,
+   "name": "CI Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151843577118,
+   "name": "Integration Test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

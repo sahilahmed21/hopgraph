@@ -1,0 +1,5272 @@
+[
+ {
+  "repo": "00o-sh/nodewarden",
+  "number": 73,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "0xWelt/legion",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "1ARdotNO/Rahoot",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "1natsu172/Outside-YouTube-Player-Bar",
+  "number": 852,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "271u/alliance-management",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "400f/action-assign-pr-author",
+  "number": 27,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "8f4e/8f4e",
+  "number": 596,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "AKhozya/claude-telegram-bot",
+  "number": 7,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ANcpLua/Paperless",
+  "number": 145,
+  "title": "deps: Update dependency typescript to v6"
+ },
+ {
+  "repo": "ANcpLua/atelier-bella",
+  "number": 18,
+  "title": "deps: Update dependency typescript to v6"
+ },
+ {
+  "repo": "ANcpLua/portfolio",
+  "number": 16,
+  "title": "deps: Update dependency typescript to v6"
+ },
+ {
+  "repo": "ANcpLua/yt-transcript",
+  "number": 29,
+  "title": "deps: Update dependency typescript to v6"
+ },
+ {
+  "repo": "AdrienADV/capstart",
+  "number": 158,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Airfooox/cron-validate",
+  "number": 330,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Airfordable/mgdb-migrator",
+  "number": 516,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "AlexanderBabel/mail-parser",
+  "number": 845,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "AlexandreMonchein/Webtrine",
+  "number": 40,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Altinn/altinn-authorization-utils",
+  "number": 575,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Altinn/altinn-studio",
+  "number": 19116,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Altinn/oed-admin",
+  "number": 65,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Ambient-Computer/woodland",
+  "number": 706,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "AmbuTwente/PCE-Visualizer",
+  "number": 10,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Apitomy/apitomy-data-models",
+  "number": 1140,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Ariestar/sivtr",
+  "number": 624,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Asia-Loop-GmbH/epson-epos",
+  "number": 28,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Asutorufa/Asutorufa.github.io",
+  "number": 224,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Atypical-Consulting/Koine",
+  "number": 10,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Automaat/drafts-mcp",
+  "number": 37,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "BacLuc/opencode-completion-check-command",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "BacLuc/opencode-keep-running",
+  "number": 9,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "BacLuc/prettier-image",
+  "number": 26,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "BakArchive/wordcraft",
+  "number": 108,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "BreizhHardware/justif",
+  "number": 22,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Busshoff/onedash-react-input-form",
+  "number": 609,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Busshoff/onedash-react-table",
+  "number": 607,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "CMaintz/jev-tools",
+  "number": 37,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "CMaintz/leash",
+  "number": 36,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "CMaintz/productivity-os",
+  "number": 88,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "CMaintz/tech-atlas",
+  "number": 144,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "CSFX-cloud/CSFX-Core",
+  "number": 172,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "CUBETIQ/hookme-sdk-node",
+  "number": 13,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "CUBETIQ/verifyme-sdk-node",
+  "number": 26,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Cap-go/CLI",
+  "number": 585,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Cap-go/autobrowse",
+  "number": 10,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Cap-go/capacitor-audiosession",
+  "number": 43,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Cap-go/capacitor-fast-sql",
+  "number": 79,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Cap-go/capacitor-transitions",
+  "number": 9,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "CodeForBreakfast/commy",
+  "number": 88,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Commencis/starter-react-vite",
+  "number": 460,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Crossbell-Box/crossbell.js",
+  "number": 110,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "DanielMSchmidt/ballroom-flow",
+  "number": 227,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "DeruiDENG/playground",
+  "number": 83,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Ditto190/mcapp-ai-starter",
+  "number": 82,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "DrTuup/kilometerweter-frontend",
+  "number": 37,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "DrTuup/portfolio",
+  "number": 111,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "DrTuup/stitchify",
+  "number": 63,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "DucCuong159/AI-Job-Application-Interview",
+  "number": 32,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EB-Avocat/eb-avocat",
+  "number": 13,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ECLTeam/EuoraCraft-Launcher.Docs",
+  "number": 7,
+  "title": "deps: Update dependency typescript to v6"
+ },
+ {
+  "repo": "Elindorath/eslint-plugin",
+  "number": 351,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "EnergyConsumptionOptimizer/Template-for-TypeScript-projects",
+  "number": 187,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EnergyConsumptionOptimizer/map-service",
+  "number": 1,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EnergyConsumptionOptimizer/monitoring-service",
+  "number": 175,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EnergyConsumptionOptimizer/notification-service",
+  "number": 126,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EnergyConsumptionOptimizer/smart-furniture-hookup-service",
+  "number": 188,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EnergyConsumptionOptimizer/threshold-service",
+  "number": 183,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EnergyConsumptionOptimizer/user-service",
+  "number": 202,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EpicStep/gdatum",
+  "number": 44,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EternalCodeTeam/website",
+  "number": 246,
+  "title": "dependency: Update dependency typescript to v6"
+ },
+ {
+  "repo": "Euro-Office/DocumentServer",
+  "number": 193,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "EvHaus/react-pdf-charts",
+  "number": 719,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "FOTC-org/candidate-workspace",
+  "number": 53,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "FRSOURCE/base64",
+  "number": 243,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "FRSOURCE/frs-replace",
+  "number": 358,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "FRSOURCE/is-animated",
+  "number": 18,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "FiligranHQ/filigran-ui",
+  "number": 239,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "FinnPL/Homelab-Setup",
+  "number": 755,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Fkinds/python_template",
+  "number": 107,
+  "title": "chore(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "FlandreXXX/anki-toolkit",
+  "number": 55,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "GENIEMARKETING/touchvodka",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "GSTJ/safe-jsx",
+  "number": 32,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "GaseousIce/Fridge-Feast",
+  "number": 17,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "GoogleCloudPlatform/genmedia-creative-studio",
+  "number": 1514,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "GoogleCloudPlatform/pgadapter",
+  "number": 4496,
+  "title": "deps: update dependency typescript to v6"
+ },
+ {
+  "repo": "HarperFast/vite",
+  "number": 15,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "HorusGoul/trizum",
+  "number": 321,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "HotariTobu/1minX",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "HotariTobu/Test-PHP",
+  "number": 13,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "IPS-Hosting/node-typescript-starter",
+  "number": 125,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "IodeSystems/hl-leaflet",
+  "number": 22,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "JanWelker/advent.wollbi.ch",
+  "number": 27,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "JanWelker/fest.wollbi.ch",
+  "number": 30,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Japan7/karaberus",
+  "number": 225,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "JaroslavRusanov/Chat-Slack-like",
+  "number": 26,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "JayYa/fntv-electron",
+  "number": 147,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Jaydee94/home-server",
+  "number": 129,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "JaykeOps/TypeHass",
+  "number": 25,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "JeffResc/raycast-extension-uds-registry",
+  "number": 14,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "JimmyMtl/n8n-nodes-wkhtmltopdf",
+  "number": 17,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Jujulego/raphael",
+  "number": 87,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Justineo/vibe-hand-off",
+  "number": 18,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Keburichi/ExcelBotCs",
+  "number": 25,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "KeesTucker/dashdot",
+  "number": 50,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "KenCir/GitHubAssistantBot",
+  "number": 22,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "LOSRET/Rustracker",
+  "number": 25,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "LetPeopleWork/website",
+  "number": 49,
+  "title": "deps: Update dependency typescript to v6"
+ },
+ {
+  "repo": "LightInn/readly-proxy",
+  "number": 179,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "LilyCloudRust/LilyCloudWeb",
+  "number": 23,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Lolle2000la/Media-Sort",
+  "number": 712,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Loonz206/lennypeters",
+  "number": 80,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Lucasgeg/CetExtraV2",
+  "number": 12,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "MH4GF/shared-config",
+  "number": 292,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Malmo-Skyttegille-Pistolsektionen/revolve_now",
+  "number": 67,
+  "title": "chore(npm): update dependency typescript to v6"
+ },
+ {
+  "repo": "MarioMH8/moxfield-api",
+  "number": 83,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "MarioMH8/terminal.mariomh.com",
+  "number": 211,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "MarkIsMyNames/Personal-Website",
+  "number": 75,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "MarlonPassos-git/marlon-passos-toolkit",
+  "number": 19,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Miragon/docker-cloud-build",
+  "number": 37,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Myxogastria0808/zod-openapi-share",
+  "number": 55,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "NCI-Agency/anet",
+  "number": 5565,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "NX1X/OpenCarIL",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Nanopublication/nanopub-elements",
+  "number": 22,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Nanopublication/nanopub-js",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Nanopublication/nanopub-website",
+  "number": 28,
+  "title": "chore(core-deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "NaoyaTatetsu/portfolio",
+  "number": 201,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Ninja-Squad/faidare",
+  "number": 311,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "NoZiL/openapi-versions",
+  "number": 49,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Notifycal/backend",
+  "number": 1484,
+  "title": "chore(dev-deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "Notifycal/docs-internal",
+  "number": 385,
+  "title": "fix(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "Notifycal/frontend",
+  "number": 1100,
+  "title": "chore(dev-deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "Notifycal/shared",
+  "number": 520,
+  "title": "fix(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "Notifycal/static-landing",
+  "number": 785,
+  "title": "chore(dev-deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "OidaTiftla/microsoft-upgrade-agent-plugins-opencode",
+  "number": 19,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "OneLiteFeatherNET/launchpad",
+  "number": 422,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "OpenAyame/ayame-web-sdk-examples",
+  "number": 125,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "P4suta/OComment",
+  "number": 97,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Pantrist-dev/pantrist-mcp",
+  "number": 33,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "PatrykWalach/wavesdb",
+  "number": 29,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "PaulWoitaschek/Voice",
+  "number": 3579,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "PayFit/multi-semantic-release",
+  "number": 1175,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "PhilippHeuer/docusaurus-components",
+  "number": 50,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "PhyberApex/lightning-talks",
+  "number": 649,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "PinguApps/Aspire.Hosting.Upstash.Redis",
+  "number": 44,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Project-Emerge/Project-Emerge-system",
+  "number": 198,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "REVREBEL/Metrics-Core-Dep",
+  "number": 103,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "SAP/abap-cleaner",
+  "number": 531,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "SavageCore/RoNModManager",
+  "number": 71,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Seenivers/App",
+  "number": 627,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Seklfreak/lab-tracker",
+  "number": 19,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ShotaKitazawa/korpus",
+  "number": 18,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Simple-With-Us/Congress.Trade",
+  "number": 3180,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Simple-With-Us/ContactLogo",
+  "number": 188,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Simple-With-Us/DealDex",
+  "number": 447,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Simple-With-Us/Personal-Site",
+  "number": 179,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "SlimefunGuguProject/gugu-forks",
+  "number": 26,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Smana/cloud-native-ref",
+  "number": 2074,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "SoF-MC/api",
+  "number": 18,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Sonia-corporation/achievements",
+  "number": 294,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Sonia-corporation/yokai",
+  "number": 356,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "SpechtLabs/StaticPages",
+  "number": 290,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "SpechtLabs/sigil",
+  "number": 158,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "SpiralP/github-reusable-workflows-example",
+  "number": 227,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "SvenKirschbaum/cdk-cross-account-route53",
+  "number": 801,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "TanNhatCMS/dvhc-rag",
+  "number": 10,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Tchoupinax/helm-viewer",
+  "number": 543,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "TeamBerry/muscadine",
+  "number": 81,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "TegroTON/ton3-contracts",
+  "number": 17,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "TheGeb/BLT-Volume-Manager",
+  "number": 3,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "TheThreeQuackInn/site",
+  "number": 479,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Tietokilta/web",
+  "number": 985,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "TimKolberger/skor",
+  "number": 1749,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "US-Trustee-Program/Bankruptcy-Oversight-Support-Systems",
+  "number": 2572,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Unleash/unleash-sdk-examples",
+  "number": 133,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "WillBooster/calc-ai-contrib",
+  "number": 143,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "WillBooster/gen-pr",
+  "number": 343,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "X-oss-byte/blog-nextjs-sanity",
+  "number": 13,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "X-oss-byte/nextjs-blog-cms-sanity-v3",
+  "number": 15,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "X-oss-byte/sanity-visual-editing-demo",
+  "number": 10,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Yang-33/line-bot-sdk-nodejs",
+  "number": 142,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "Yusuke4869/exchange-rate-bot",
+  "number": 244,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Yusuke4869/mahjong-test-generator",
+  "number": 260,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "Yusuke4869/og.yusuke4869.dev",
+  "number": 540,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "aclemons/sbo-bot",
+  "number": 1728,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ad-coop/processus-decision",
+  "number": 34,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "adampoit/patchlane",
+  "number": 30,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "adrianvillanueva997/telegrambot-reminders",
+  "number": 138,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ahmedavais/streamdeck-ahmed-toolkit",
+  "number": 14,
+  "title": "ci: Update dependency typescript to v6"
+ },
+ {
+  "repo": "akdombrowski/music-tool",
+  "number": 19,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "alchemmist/lazy-tmux",
+  "number": 171,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "alexrudd2/saxi",
+  "number": 283,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "algoan/nestjs-openapi-generation-benchmark",
+  "number": 37,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "algolia/api-clients-automation",
+  "number": 7296,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "algolia/eslint-config-algolia",
+  "number": 458,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "alien-id/sso-sdk-js",
+  "number": 58,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "alpic-ai/skybridge",
+  "number": 928,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "alunduil/woodland-generators",
+  "number": 343,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "amezin/container-registry-prune-action",
+  "number": 74,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "amezin/create-commit-action",
+  "number": 124,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "amezin/create-or-update-git-ref-action",
+  "number": 69,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "amezin/detect-changes-action",
+  "number": 22,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "amezin/js-actions-common",
+  "number": 213,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ampcode/amp-contrib-2",
+  "number": 15,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "andrea-acampora/nestjs-ddd-devops",
+  "number": 627,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "andreasnicklaus/cheer-choreo-tool",
+  "number": 88,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "anolilab/ai-models",
+  "number": 85,
+  "title": "ci(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "aonyx-ai/inference-hackathon",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "aperturerobotics/protobuf-es-lite",
+  "number": 18,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "apify/actor-email-signature-generator",
+  "number": 13,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "apify/apify-actor-docker",
+  "number": 284,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "apify/apify-shared-js",
+  "number": 605,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "apify/camoufox-js",
+  "number": 258,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "apify/fingerprint-suite",
+  "number": 531,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "apify/mcpc",
+  "number": 125,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "apitally/apitally-js-serverless",
+  "number": 47,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "apollo-server-integrations/apollo-server-integration-koa",
+  "number": 249,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "apollographql/apollo-server",
+  "number": 8287,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "argon-chat/server",
+  "number": 198,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "arrow2nd/vv-mcp",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "atomly/journl",
+  "number": 261,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "attakei-lab/bulma-themes",
+  "number": 13,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bahmutov/local-cypress-and-jest-typescript-example",
+  "number": 263,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "baseballyama/rsvelte",
+  "number": 1045,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bcgov/nr-csp",
+  "number": 107,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bdew/nothing",
+  "number": 52,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "bearyjd/meute-fleet-plugin",
+  "number": 23,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "beliq-eu/activepieces-beliq",
+  "number": 56,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "beliq-eu/beliq-cli",
+  "number": 60,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "beliq-eu/beliq-mcp",
+  "number": 100,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "beliq-eu/beliq-sevdesk",
+  "number": 49,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "beliq-eu/directus-extension-beliq",
+  "number": 92,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "beliq-eu/n8n-nodes-beliq",
+  "number": 45,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "beliq-eu/zapier-beliq",
+  "number": 65,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/alt-text-generator-action",
+  "number": 33,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/bulk-issue-creator",
+  "number": 90,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/comment-rollup",
+  "number": 178,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/copy-issue-link-bookmarklet",
+  "number": 43,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/emdash-document-revisions",
+  "number": 4,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/gmail-and-google-calendar-stats",
+  "number": 66,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/interforge",
+  "number": 3,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/last-run-action",
+  "number": 60,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/schedule-discussion-posts-action",
+  "number": 86,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "benbalter/situation-clock",
+  "number": 20,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bendrucker/claude",
+  "number": 902,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "betagouv/mon-service-securise",
+  "number": 3170,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "bible-on-site/bible-on-site",
+  "number": 1733,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bigpixeldotcom/charitable-app",
+  "number": 26,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bjorntirsen/will-my-tokens-last",
+  "number": 12,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/bg-transparent",
+  "number": 10,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/book-launch-notifier",
+  "number": 135,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/browser-share",
+  "number": 7,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/bunjy",
+  "number": 4,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/chex-garage",
+  "number": 51,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/content-extraction-playground",
+  "number": 21,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/discordworker",
+  "number": 96,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/example-vite-react-spa-wk",
+  "number": 92,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/frontend-lab",
+  "number": 68,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/hello-gen-ai",
+  "number": 18,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/hello-inertia",
+  "number": 11,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/hello-remotion",
+  "number": 25,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/hello-typespec",
+  "number": 78,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/hello-x",
+  "number": 4,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/mdconvwk",
+  "number": 58,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/musicview",
+  "number": 34,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/playground-ts",
+  "number": 215,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/pw-bun-cli",
+  "number": 3,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/qrgen-bun-cli",
+  "number": 35,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/qrworker",
+  "number": 102,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/readability-cli",
+  "number": 4,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/readability-wk",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/relief-motion",
+  "number": 5,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/rsswk",
+  "number": 95,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/slackbotwk",
+  "number": 36,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/slackworker",
+  "number": 96,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/slide-movie-gen",
+  "number": 61,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/stellar-garden",
+  "number": 54,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/transcript-remotion",
+  "number": 40,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/tui-ts-lab",
+  "number": 42,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "blck-snwmn/vrm-desktop",
+  "number": 24,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "block/buzz",
+  "number": 669,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bloodf/Open3DFarmManager",
+  "number": 65,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bmthd/portfolio",
+  "number": 10,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "bo0tzz/bo0kkeeper",
+  "number": 49,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bodinsamuel/renovate-automatic-branch",
+  "number": 616,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bokuweb/wu-diff-js",
+  "number": 55,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "bokuweb/zstd-wasm",
+  "number": 153,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "boneskull/boneskull-template",
+  "number": 103,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "boneskull/bupkis",
+  "number": 439,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bradwindy/dev-blog",
+  "number": 176,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bradwindy/nzimageapi-lambda",
+  "number": 24,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "bralton/ralton.dev",
+  "number": 64,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "brpaz/brunopaz.dev",
+  "number": 262,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "buildd-ai/buildd",
+  "number": 1637,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "buildd-ai/memory",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "camunda/feel-builtins",
+  "number": 25,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "carles2m/carles2m.com",
+  "number": 1502,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cascandaliato/redirector",
+  "number": 66,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ccrsxx/buburnusantara",
+  "number": 52,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cds-snc/sanitize-pii",
+  "number": 219,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cerbos/demo-graphql",
+  "number": 133,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cerbos/express-prisma-cerbos",
+  "number": 172,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "cerbos/nextjs-clerk-cerbos",
+  "number": 118,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cerbos/remix-clerk-cerbos",
+  "number": 144,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "chainringlabs/domiciledb",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "chapplehub/estimate-management-system",
+  "number": 740,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "chenc041/remix-template",
+  "number": 101,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "chinmina/.github",
+  "number": 34,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "chmonitor/chmonitor",
+  "number": 1990,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "chodeus/spotify-to-plex",
+  "number": 63,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "chrisbanes/cab",
+  "number": 157,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "chrisns/uk-tenders-mcp",
+  "number": 16,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "cjfinnell/blogstack",
+  "number": 12,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "classicvalues/AA-ionic-login",
+  "number": 446,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "classicvalues/LaudateCorpus1-ionic-conference-app-fee46c54a5ce",
+  "number": 303,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "classicvalues/vscode-main",
+  "number": 1027,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cloudfour/lighthouse-parade",
+  "number": 376,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "cloudnative-pg/docs",
+  "number": 67,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cloudnative-pg/plugin-barman-cloud",
+  "number": 836,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cobaltt7/strife.js",
+  "number": 187,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "commerce-klaus/commerce-klaus",
+  "number": 6,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "conda/rattler",
+  "number": 3126,
+  "title": "chore(ci): Update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful-labs/composable-storefront-integration-example",
+  "number": 137,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/actions-app-deploy",
+  "number": 92,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful-batch-libs",
+  "number": 1193,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful-experience-delivery.js",
+  "number": 37,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful-management.js",
+  "number": 3147,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful-mcp-server",
+  "number": 505,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful-merge",
+  "number": 1398,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful-migration",
+  "number": 1676,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful-sdk-core",
+  "number": 629,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/contentful.js",
+  "number": 2771,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/create-contentful-app",
+  "number": 3173,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/experience-builder",
+  "number": 1703,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/forma-36",
+  "number": 3720,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/integration-frontend-toolkit",
+  "number": 147,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/live-preview",
+  "number": 1755,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/node-apps-toolkit",
+  "number": 874,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/rich-text",
+  "number": 1198,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/skill-kit",
+  "number": 89,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/skills",
+  "number": 83,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/ui-extensions-sdk",
+  "number": 2661,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "contentful/vercel-nextjs-toolkit",
+  "number": 139,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "convex/agent",
+  "number": 382,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "coo-quack/sensitive-canary",
+  "number": 66,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "csesoc/website",
+  "number": 410,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cucumber/screenplay.js",
+  "number": 175,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "cucumber/screenplay.js.examples",
+  "number": 98,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "cueaz/vite-plugin-keywords",
+  "number": 76,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cujarrett/platform-graph-demo",
+  "number": 7,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "cypress-io/eslint-plugin-cypress",
+  "number": 320,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "d4sw4r/blokhouse",
+  "number": 474,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dachrisch/ai-job-search",
+  "number": 39,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dallay/feedback",
+  "number": 124,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dan-online/brinedb",
+  "number": 191,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "daniel-ac-martin/react-foundry",
+  "number": 275,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "daohoangson/chat-dl",
+  "number": 24,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "darenmalfait/nerdfish.be",
+  "number": 644,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "darenmalfait/nerdfishui",
+  "number": 471,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dash14/v-network-graph-docs",
+  "number": 55,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "datum-cloud/staff-portal",
+  "number": 387,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "daveroverts/fs-daveroverts",
+  "number": 476,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dawsontoth/pepper-bot",
+  "number": 16,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "demvsystems/yup-ast",
+  "number": 79,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dev-protocol/bundled-ethers",
+  "number": 310,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dev-protocol/clubs-storage",
+  "number": 720,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dev-protocol/clubs-userland",
+  "number": 1153,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dev-protocol/dev-elements",
+  "number": 1444,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dev-protocol/send-transactions",
+  "number": 1097,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dimazuien/react-viewport-height",
+  "number": 340,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "display-design-studio/sanity-starter",
+  "number": 42,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dkarter/vellum",
+  "number": 27,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "donmahallem/js-libs",
+  "number": 3750,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "donmahallem/phony_frog",
+  "number": 241,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "douglasduteil/douglasduteil.github.io",
+  "number": 2186,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "douglasduteil/htmx.ext...chunked-transfer",
+  "number": 220,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/conspect",
+  "number": 29,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/dragunovartem99.github.io",
+  "number": 17,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/html-diagram",
+  "number": 152,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/lichess-accuracy",
+  "number": 33,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/puzzfinder",
+  "number": 67,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/puzzfinder-api",
+  "number": 27,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/vue-pgn-viewer",
+  "number": 159,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "dragunovartem99/vulns",
+  "number": 19,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "drakeg/madmallard-design-studio",
+  "number": 21,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "drazisil/bintools",
+  "number": 208,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "drazisil/coffparse",
+  "number": 364,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "drazisil/huffjs",
+  "number": 410,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "drazisil/pewrite",
+  "number": 805,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "drobs-org/drobs-users-front",
+  "number": 17,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "durandj/journal",
+  "number": 45,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "duyet/clauduck",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "dzucconi/map-cursor-to-max",
+  "number": 47,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "earth-app/mantle2",
+  "number": 18,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "edbfi/yt-redirect",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "editorconfig-checker/action-editorconfig-checker",
+  "number": 297,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "edulib-france/expo-yawl",
+  "number": 85,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "edulib-france/yawl",
+  "number": 160,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "eesast/api",
+  "number": 1751,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "eesast/web",
+  "number": 2642,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "egolia-uit/egolia",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "element-plus/element-plus-playground",
+  "number": 357,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "elineh/cy-testing-provider",
+  "number": 86,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ella79/agentic-playwright-suite",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "emartech/escher-request",
+  "number": 197,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "emmercm/metalsmith-plugins",
+  "number": 264,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "enter-at/eslint-config-typescript-prettier",
+  "number": 939,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "eps1lon/actions-label-merge-conflict",
+  "number": 150,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "eps1lon/screen-reader-testing-library",
+  "number": 109,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "eps1lon/types-react-codemod",
+  "number": 500,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "equalogic/vue-apollo-smart-ops",
+  "number": 344,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ermos/kinora",
+  "number": 70,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ertrzyiks/tricity-hiking",
+  "number": 144,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "escapace/caslon",
+  "number": 46,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "escapace/cepheus",
+  "number": 293,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "escapace/pangram",
+  "number": 133,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "escapace/pointe",
+  "number": 254,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "eslint-recommended/eslint-config-typescript",
+  "number": 412,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ethberry/ethberry.github.io",
+  "number": 102,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "etknorr/arc",
+  "number": 27,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "evanharmon1/evanharmon-site",
+  "number": 120,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "expatfile/nextjs-with-vanilla-extract-bun-runtime",
+  "number": 8,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "exuanbo/ts-starter",
+  "number": 530,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "farnabaz/mongoose-model-decorator",
+  "number": 72,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "farnalabs/farna-bootstrapper",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "fclairamb/solidping",
+  "number": 99,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ferrohd/marecchia",
+  "number": 93,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "fidely-ui/fidely-ui",
+  "number": 267,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "figranium/n8n-nodes-figranium",
+  "number": 24,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "finleyfamily/action-enforce-branch-name",
+  "number": 386,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "finos/architecture-as-code",
+  "number": 4065,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "foXaCe/apexcharts-card",
+  "number": 27,
+  "title": "deps(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "foXaCe/button-card",
+  "number": 42,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "foXaCe/vertical-stack-in-card",
+  "number": 15,
+  "title": "deps(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "foestauf/TMDBrJS",
+  "number": 677,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "fortunato/fortunatogeelhoed.com",
+  "number": 65,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "freeCodeCamp/news",
+  "number": 1408,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "frippz/JSONPlaceholderClient",
+  "number": 480,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "frostplexx/BinaryTools",
+  "number": 11,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "gallop-systems/nuxt-copier-template",
+  "number": 38,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "gander-scripts/monkey-redmine-time-widget",
+  "number": 47,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "getshifter/hl-sdk-node",
+  "number": 263,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "giantswarm/backstage",
+  "number": 1794,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "giantswarm/happa",
+  "number": 4823,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "git-filesystem/git-filesystem.github.io",
+  "number": 39,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "gjoseph/spenno",
+  "number": 343,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "gkinsman/AlmostServiceBus",
+  "number": 93,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "glockyco/erenshor-data-mining",
+  "number": 372,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "glockyco/nix-config",
+  "number": 138,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "glockyco/personal-website",
+  "number": 25,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "googleads/data-manager-node",
+  "number": 50,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "gossi/frontend-configs",
+  "number": 1538,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "graphprotocol/graph-client",
+  "number": 1012,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "green1052/dcinside.js",
+  "number": 1,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "growse/growse.com-blog",
+  "number": 1408,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hacomono-lib/passerelle",
+  "number": 324,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "hacomono-lib/passerelle-vue",
+  "number": 447,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "hasansezertasan/raycast-mise",
+  "number": 9,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hasansezertasan/raycast-schemastore",
+  "number": 7,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hbstack/scrollbar",
+  "number": 772,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hckhanh/format-prompt",
+  "number": 196,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hckhanh/what-the-fetch",
+  "number": 354,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hedgedoc/hedgedoc.github.io",
+  "number": 493,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "help-me-mom/ng-mocks",
+  "number": 13381,
+  "title": "chore(e2e/jest): update dependency typescript to v6"
+ },
+ {
+  "repo": "henrist/cdk-cross-region-params",
+  "number": 66,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hexx/ai-env",
+  "number": 39,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "heyblog/web",
+  "number": 9,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hideokamoto/class-resolver",
+  "number": 58,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hideokamoto/express-stripe-webhook-middleware",
+  "number": 25,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hideokamoto/lambda-edge-controller",
+  "number": 65,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hideokamoto/ltv-calculator",
+  "number": 40,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hideokamoto/pricectl",
+  "number": 83,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hideokamoto/stripe-search-ql",
+  "number": 36,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hideokamoto/trustci",
+  "number": 26,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hmcts/pcs-api",
+  "number": 2089,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "hmcts/pcs-frontend",
+  "number": 1245,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "hogashi/twitterOpenOriginalImage",
+  "number": 845,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "home-assistant/installer",
+  "number": 41,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "hornts/horn-examples",
+  "number": 28,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "hsc00/trust-vote-ai",
+  "number": 106,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "htunnicliff/jmap-jam",
+  "number": 193,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "hyperlocalise/hyperlocalise",
+  "number": 1269,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "iagocavalcante/izi-queue",
+  "number": 86,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "iamvikshan/link-updater",
+  "number": 59,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ikifar2012/new-video-project",
+  "number": 3,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "immich-app/immich",
+  "number": 28772,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "inabagumi/shinju-date",
+  "number": 6395,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "indoorequal/vue-maplibre-gl",
+  "number": 259,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "infonl/dimpact-zaakafhandelcomponent",
+  "number": 7751,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "infonl/zgw-office-addin",
+  "number": 1091,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "innei-archive/fe-toolchains",
+  "number": 500,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "inokawa/editate",
+  "number": 333,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "inokawa/remark-docx",
+  "number": 188,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "inokawa/rust-editor",
+  "number": 150,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "intuit/commently",
+  "number": 709,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "it-at-m/captchaservice",
+  "number": 373,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "it-at-m/ehrenamt-justiz",
+  "number": 1141,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "it-at-m/foerdermittel",
+  "number": 346,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "it-at-m/refarch-templates",
+  "number": 1505,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "itai-gendler/pdd-kit",
+  "number": 157,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "itigoore01/nextjs-app-dir-boilerplate",
+  "number": 1386,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "itzcull/mochi-mcp",
+  "number": 5,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "jGleitz/markdown-it-kbd",
+  "number": 1218,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jGleitz/markdown-it-prism",
+  "number": 1110,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jakejarvis/cider",
+  "number": 8,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "jakta-bdi/jakta",
+  "number": 925,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jdx/pitchfork",
+  "number": 503,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jellydn/encore-uptime-demo",
+  "number": 563,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jellydn/hello-mastra",
+  "number": 163,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "jellyfin/jellyfin-sdk-typescript",
+  "number": 1019,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "jellyrock/docs",
+  "number": 47,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jenssimon/breakpoint-changes-rx",
+  "number": 213,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jeremybanka/corners",
+  "number": 1644,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jessehouwing/azure-pipelines-variable-tasks",
+  "number": 991,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "jg-wright/wamp-cli",
+  "number": 552,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jimsimon/trouve",
+  "number": 31,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "jojomatik/blockcluster",
+  "number": 834,
+  "title": "build(deps-dev): update dependency typescript to v6"
+ },
+ {
+  "repo": "jojomatik/nuxt-bundle",
+  "number": 521,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jojomatik/pixelheads",
+  "number": 195,
+  "title": "build(deps-dev): update dependency typescript to v6"
+ },
+ {
+  "repo": "jonahsnider/prettier-config-xo",
+  "number": 184,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jonathanawesome/react-foundry",
+  "number": 19,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jonny-wright-kerv/project-hubris",
+  "number": 282,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "julbrs/netsuite-api-client",
+  "number": 54,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "just-jeb/jest-marbles",
+  "number": 656,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "justland/just",
+  "number": 55,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "jwmcglynn/donner",
+  "number": 700,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kade-robertson/kaderobertson.dev",
+  "number": 240,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kade-robertson/lol-pulse",
+  "number": 475,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kebot/doubar",
+  "number": 28,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kelvin-olaiya/docusaurus-website-template",
+  "number": 28,
+  "title": "chore(core-deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kenn-io/kit-ui",
+  "number": 165,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kevinmarrec/vue-i18n",
+  "number": 73,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kikin81/nubecita",
+  "number": 662,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kinde-oss/kinde-remix-sdk",
+  "number": 105,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kinde-oss/management-api-js",
+  "number": 171,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-Arbeitszeit",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-Awtrix",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-CI",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-Grafana",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-Jellyfin",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-Paperless",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-Renovate",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/Streamdeck-evcc",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/kuma-glance",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kirkanos/ourSpots",
+  "number": 13,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "kitware-resonant/vue-maplibre-compare",
+  "number": 82,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "klappa/slack-webhook-proxy",
+  "number": 29,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "knorrlabs/ignition-guides",
+  "number": 33,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "knorrlabs/stoker-operator",
+  "number": 174,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kobakazu0429/tools",
+  "number": 28,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "koralle/front-end-tech-memo",
+  "number": 37,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "koralle/mugimarks",
+  "number": 24,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "koralle/ts-template",
+  "number": 33,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "koralle/vue-vite-template",
+  "number": 23,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kqnade/lastfm-stats",
+  "number": 7,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "krbob/portfolio",
+  "number": 188,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kruemelnerd/sporttracker",
+  "number": 34,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ksycz/quality-golden-path",
+  "number": 75,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "kufu/hello-world",
+  "number": 480,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "l3d00m/vue3-enter-to-tab",
+  "number": 193,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "labsai/EDDI-Chat-UI",
+  "number": 24,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "lbenie/ts-vite",
+  "number": 1214,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "learnhouse/learnhouse",
+  "number": 1019,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lewtec/lewkit",
+  "number": 342,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lfmachadodasilva/cotoco",
+  "number": 138,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "licenseware/licenseware-collector",
+  "number": 14,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "line/abc-def",
+  "number": 524,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "liverty-music/cloud-provisioning",
+  "number": 562,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lmolkova/semconv-vscode-extension",
+  "number": 10,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "localineapp/web-app",
+  "number": 31,
+  "title": "chore(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "lonewolfyx/holdem",
+  "number": 30,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lonewolfyx/lonewolfyx",
+  "number": 26,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lonewolfyx/rmlink",
+  "number": 15,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lonewolfyx/tsdown-preset",
+  "number": 24,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew-graveyard/decision-tree",
+  "number": 113,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew-graveyard/lisp.json",
+  "number": 71,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew-graveyard/svelte-pronounisland",
+  "number": 154,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew/base16-showcase",
+  "number": 89,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew/margea",
+  "number": 262,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew/mathwars",
+  "number": 152,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew/pesquisarr",
+  "number": 645,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "lucasew/ui-lab",
+  "number": 52,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "luisitoluis/geojson-esm",
+  "number": 16,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "luther-io/microblog-bookshelves",
+  "number": 15,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "luther-io/micropub-cms",
+  "number": 126,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "luther-io/priceofgoods.com",
+  "number": 128,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "m1m0zzz/astro-template",
+  "number": 8,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "magic-akari/todomvc",
+  "number": 12,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "magic-akari/vite-plugin-external-globals",
+  "number": 39,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "magic-akari/yocto_queue",
+  "number": 22,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "magisk317/napgram-plugin-link-analysis",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "manjaro-contrib/package-search",
+  "number": 32,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "manniwatch/docker",
+  "number": 859,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mark9804/contact-lens",
+  "number": 54,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "markmetcalfe/markmetcalfe.com",
+  "number": 399,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "markuseckstein/vscode-kraut-ipsum-filler",
+  "number": 40,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "martinfrancois/build-a-skill",
+  "number": 22,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "masonmcelvain/simple-secret-santa",
+  "number": 788,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "masseater/cc-jev-teacher",
+  "number": 47,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "matt-riley/matt-riley.dev",
+  "number": 79,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mblanc/flowcraft",
+  "number": 53,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "meenzen/twitch-multichat",
+  "number": 576,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mehrad77/AgenticNewsRoom",
+  "number": 52,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "meowsus/fauxfetus",
+  "number": 40,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "metadist/synaplan-nextcloud",
+  "number": 106,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "metadist/synaplan-opencloud",
+  "number": 194,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "meza/action-minecraft-pack-versions",
+  "number": 117,
+  "title": "ci(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "meza/mezas-conventional-changelog",
+  "number": 48,
+  "title": "ci(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mheob/rollup-plugins",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "michidk/XKCD-Fullscreen",
+  "number": 49,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "michidk/brewscale-web",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "microsoft/lage",
+  "number": 1185,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "midnightntwrk/midnight-dapp-connector-api",
+  "number": 39,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "midnightntwrk/midnight-ledger",
+  "number": 399,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mikavilpas/my-nvim-micro-plugins.nvim",
+  "number": 590,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mimifuwacc/mimifuwa.cc",
+  "number": 160,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "minchingtonak/HaC",
+  "number": 603,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "minchingtonak/PaC",
+  "number": 17,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ministryofjustice/hmpps-incentives-ui",
+  "number": 1065,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ministryofjustice/hmpps-incident-reporting",
+  "number": 769,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ministryofjustice/hmpps-non-associations",
+  "number": 621,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "misiekhardcore/nextjs-markdown-blog",
+  "number": 472,
+  "title": "deps: Update dependency typescript to v6"
+ },
+ {
+  "repo": "misskey-dev/sensitive-detector",
+  "number": 8,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mkizka/gyaku",
+  "number": 35,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mkusaka/circli",
+  "number": 350,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mkusaka/json-dts-gen",
+  "number": 17,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mkusaka/markdown-formatter-chrome-extension",
+  "number": 35,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mkusaka/mcp-server-e2e-testing-example",
+  "number": 22,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mkusaka/mcp-server-linear",
+  "number": 103,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mkusaka/yaml-dts-gen",
+  "number": 29,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "morijyobi-2026-devops/next-pyon-tomaki",
+  "number": 64,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "motormetrics/motormetrics",
+  "number": 849,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "mptooling/notificat-manual-testing",
+  "number": 15,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mrsimpson/supaslides",
+  "number": 108,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mstssk/cleandir",
+  "number": 134,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mstssk/pixiv_bookmark_helper",
+  "number": 96,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mstssk/rollup-plugin-cleandir",
+  "number": 63,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "mstuercke/2d-game-grid",
+  "number": 20,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "munierujp/bookmarklets",
+  "number": 419,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "myrotvorets/envalidators",
+  "number": 1072,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "myrotvorets/opentelemetry-configurator",
+  "number": 1085,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "myrotvorets/opentelemetry-plugin-knex",
+  "number": 1489,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "n24q02m/imagine-mcp",
+  "number": 321,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "n24q02m/mnemo",
+  "number": 831,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "n24q02m/telegram",
+  "number": 793,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "n24q02m/wet",
+  "number": 1376,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "n2jsoft-public-org/ModularGuard-action",
+  "number": 11,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "n2jsoft-public-org/liquibase-linter-action",
+  "number": 42,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nadundesilva/personal-website",
+  "number": 152,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "nakita628/zodcall",
+  "number": 20,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "navapbc/template-infra",
+  "number": 1079,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "neetesshhr/linby-ui",
+  "number": 60,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "neilenns/sea-scavenger-hunts",
+  "number": 239,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "neoskop/ethereal-secrets",
+  "number": 939,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "neoskop/ixy",
+  "number": 1160,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "netlify/context-and-tools",
+  "number": 54,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ngarbezza/testy",
+  "number": 378,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "nicdun/url-shortener",
+  "number": 202,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "nicolasey/glicko2",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ninetailed-inc/ninetailed-remix",
+  "number": 25,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nitinjain999/platform-skills",
+  "number": 119,
+  "title": "chore(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "nmshd/connector-tui",
+  "number": 221,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "nmshd/runtime",
+  "number": 1007,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nobl9/nobl9-vscode",
+  "number": 216,
+  "title": "chore: Update dependency typescript to v6"
+ },
+ {
+  "repo": "noxzym/noxzym.my.id",
+  "number": 203,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nsheaps/greasemonkey-scripts",
+  "number": 16,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nullbytelabs/work",
+  "number": 9,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nuxt-modules/better-auth",
+  "number": 352,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nx-solutions-ug/chronova-pi-plugin",
+  "number": 3,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "nyg/yield-borg",
+  "number": 184,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ocavue/opencvjs",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ocavue/self-approve-action",
+  "number": 17,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "octokit/auth-app.js",
+  "number": 741,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "octokit/auth-oauth-app.js",
+  "number": 558,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "octokit/auth-oauth-user.js",
+  "number": 370,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "octokit/oauth-methods.js",
+  "number": 337,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "octokit/plugin-throttling.js",
+  "number": 830,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "office-kit/pptx",
+  "number": 223,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "omnibuf/omnibuf-devtools",
+  "number": 23,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "omnibuf/omnibuf-es",
+  "number": 17,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "omnibuf/omnibuf.com",
+  "number": 19,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "open-jike/jike-cli",
+  "number": 112,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "open-telemetry/opentelemetry-lambda",
+  "number": 2595,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "opencrvs/performance-tests",
+  "number": 12,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "opendiving/opendiving-web",
+  "number": 223,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "opendocument-app/OpenDocument.js",
+  "number": 13,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "opentripplanner/OpenTripPlanner",
+  "number": 7454,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "optioni/dungeons-and-dragons",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "osism/python-osism",
+  "number": 2162,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ota-meshi/vite-plugin-svelte-md",
+  "number": 140,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "papanyanko/react-internals",
+  "number": 25,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "pascaliske/docker-traefik-errors",
+  "number": 333,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "pascaliske/eslint-config",
+  "number": 1195,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "pascaliske/magicmirror",
+  "number": 918,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "pascaliske/ngx-notifications",
+  "number": 1631,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "pascaliske/ngx-sentry",
+  "number": 2137,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "phankieuphu/vscode-kafka",
+  "number": 50,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "philihp/openskill.js",
+  "number": 1039,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "phonofidelic/tapes-monorepo",
+  "number": 237,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "pixsame/pixsame",
+  "number": 363,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "pl4nty/web-admx-tool",
+  "number": 46,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "platformatic/promotel",
+  "number": 13,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "pol4rfuchs/ha-apps",
+  "number": 44,
+  "title": "chore(ntfy_manager): update dependency typescript to v6"
+ },
+ {
+  "repo": "ponharu/sort-json",
+  "number": 9,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "poolifier/tatami-ng",
+  "number": 90,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "poooi/website-kai",
+  "number": 525,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "portabletext/editor",
+  "number": 2888,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "portabletext/react-portabletext",
+  "number": 326,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "portabletext/toolkit",
+  "number": 169,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "praha-inc/tsp",
+  "number": 392,
+  "title": "deps: update dependency typescript to v6"
+ },
+ {
+  "repo": "prescottprue/cypress-firebase",
+  "number": 1729,
+  "title": "chore(examples): update dependency typescript to v6"
+ },
+ {
+  "repo": "prisis/my-resume",
+  "number": 118,
+  "title": "ci(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/alias-imports",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/esbuild-loader",
+  "number": 408,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/fs-fixture",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/get-conditions",
+  "number": 17,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/ky-cookies",
+  "number": 5,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/manten",
+  "number": 20,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/poof",
+  "number": 19,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/pty-spawn",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/sponsors",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/type-flag",
+  "number": 54,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/vite-css-modules",
+  "number": 95,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "privatenumber/vite-vue-md",
+  "number": 26,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "probot/probot",
+  "number": 2315,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "projectedanx/Autonomously-Built-By-AI",
+  "number": 94,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "projectedanx/CodePatternMiner",
+  "number": 73,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "projectedanx/HyperTextFX",
+  "number": 33,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "projectedanx/UWE",
+  "number": 48,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "prometheus/prometheus",
+  "number": 19642,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "prompt-edu/prompt",
+  "number": 1801,
+  "title": "Dependencies: Update dependency typescript to v6"
+ },
+ {
+  "repo": "protobufjs/protobuf.js",
+  "number": 2374,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "psimsa/query-remover",
+  "number": 80,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "pulsate-dev/website",
+  "number": 578,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "puniyu/karin-adapter-puniyu",
+  "number": 5,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "querymt/querymt-desktop",
+  "number": 12,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "quipper/slack-notification-action",
+  "number": 791,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "quipper/test-report-observability-action",
+  "number": 688,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "r-sw-eet/iota-registry",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ralton-dev/aws-network-atlas",
+  "number": 15,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ralton-dev/sourdough-planner",
+  "number": 18,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ralton-dev/sudoku_puzzler",
+  "number": 36,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ralton-dev/url_utilities",
+  "number": 38,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ralton-dev/url_utilities_admin",
+  "number": 26,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ralton-dev/vercel-discord-alerts",
+  "number": 11,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rburtelow/rkmlgb",
+  "number": 49,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "rdf-connect/js-runner",
+  "number": 106,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rdf-connect/template-processor-ts",
+  "number": 108,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "reachline/reachline",
+  "number": 29,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "redjadet/flutter_bloc_app",
+  "number": 325,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "remcolakens/next-boilerplate",
+  "number": 263,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "repobuddy/eslint-plugin-harmony",
+  "number": 971,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "repobuddy/jest-audio-reporter",
+  "number": 173,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "repobuddy/semantic-release-bamboo",
+  "number": 386,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "repobuddy/vscode-sort-package-json",
+  "number": 199,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "reschandreas/date-range-picker-mui",
+  "number": 66,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rhuanbarreto/bun-serve-compress",
+  "number": 26,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rikhoffbauer/react-abac",
+  "number": 2384,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rinchsan/renovate-config-validator",
+  "number": 349,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "risu729/astro-better-image-service",
+  "number": 2120,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "risu729/jschema-validator",
+  "number": 800,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "risu729/kogane",
+  "number": 344,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rmitchellscott/Aviary",
+  "number": 328,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rmuraix/rmuraix.github.io",
+  "number": 621,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "rneopets/neofoodclub",
+  "number": 898,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "robbeverhelst/wakehook",
+  "number": 4,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "robotostudio/testing-sanity-break-delete-later",
+  "number": 4,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rokoucha/Mahiron",
+  "number": 6,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "rozsival/tyr-worklog-creator",
+  "number": 27,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rshade/finfocus-action",
+  "number": 108,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "rubensworks/linked-data-describer.js",
+  "number": 29,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "rubensworks/rdf-datafactory-dictionary.js",
+  "number": 24,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "rubensworks/solid-react-graphql-ld.js",
+  "number": 34,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "rubiin/tsumiki",
+  "number": 331,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "runtime-env/import-meta-env",
+  "number": 2339,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ryandens/promptblock",
+  "number": 7,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ryanwalters/taparoo",
+  "number": 62,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ryoppippi/vite-plugin-favicons",
+  "number": 552,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "s3r3nity-labs/linux-home-cloud-storage-sync",
+  "number": 39,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "s3r3nity-labs/mangohud-fps-switch",
+  "number": 17,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "samumatic/tubeshelf",
+  "number": 315,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sand4rt/playwright-ct-angular",
+  "number": 151,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/client",
+  "number": 1253,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/comlink",
+  "number": 79,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/eventsource",
+  "number": 90,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/next-sanity",
+  "number": 3742,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/sanity-next-algolia-example",
+  "number": 21,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/sanity-template-ecommerce-studio",
+  "number": 12,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/sanity-template-nextjs-clean",
+  "number": 230,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/sanity-template-remix-clean",
+  "number": 159,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/sanity-template-vercel-visual-editing",
+  "number": 109,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/sdk",
+  "number": 1014,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sanity-io/template-nextjs-personal-website",
+  "number": 626,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sapphi-red/es-module-lexer-repl",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sasaplus1/japanese-public-holidays",
+  "number": 289,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "sasaplus1/ltsv.js",
+  "number": 638,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "satanTime/ngrx-correlation-id",
+  "number": 1686,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "satanTime/ngrx-entity-relationship",
+  "number": 2134,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "satanTime/ngrx-entity-relationship-angular",
+  "number": 376,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "satanTime/ngrx-entity-relationship-react",
+  "number": 394,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "satanTime/nx-nestjs-angular-graphql",
+  "number": 1222,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "savioruz/savioruz.github.io",
+  "number": 48,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "scagood/reproductions",
+  "number": 50,
+  "title": "deps(dev): update dependency typescript to v6"
+ },
+ {
+  "repo": "scowalt/chocolatey-packages",
+  "number": 333,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "scroll-into-view/scroll-into-view.dev",
+  "number": 1118,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sdiakovskyi-gd/renovate-vs-dependabot-demo",
+  "number": 74,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "seqsense/pcdeditor",
+  "number": 345,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "servely/crystal-components",
+  "number": 198,
+  "title": "build(deps-dev): update dependency typescript to v6"
+ },
+ {
+  "repo": "settlemint-archive/chaincode-typescript-empty",
+  "number": 263,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "settlemint-archive/chaincode-typescript-empty-pdc",
+  "number": 258,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "settlemint-archive/setup-op",
+  "number": 255,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "settlemint/docs",
+  "number": 1079,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "settlemint/network-bootstrapper",
+  "number": 248,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "settlemint/sdk",
+  "number": 1547,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "settlemint/settlemint-action",
+  "number": 325,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sharkusmanch/containers",
+  "number": 443,
+  "title": "chore(game-companion): update dependency typescript to v6"
+ },
+ {
+  "repo": "shawn-dsz/typescript-5-friendly-garbanzo",
+  "number": 10,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "shields/raycast-charp",
+  "number": 12,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "shotledger/shotledger",
+  "number": 29,
+  "title": "chore(npm): update dependency typescript to v6"
+ },
+ {
+  "repo": "shufo/prettier-plugin-blade",
+  "number": 363,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "shufo/vscode-blade-formatter",
+  "number": 1039,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "shuntaka9576/s3-concat",
+  "number": 25,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "shuymn/mcp",
+  "number": 213,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "siemens/lint",
+  "number": 136,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "silarhi/tresorium",
+  "number": 11,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "silarhi/turbo-bundle",
+  "number": 9,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "simonbrunou/tisanerie",
+  "number": 34,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sjinks/action-clean-up-artifacts",
+  "number": 1188,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sjinks/er-parser",
+  "number": 62,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sjinks/eslint-gha-formatter",
+  "number": 1309,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "skitsanos/dutchy-design-system",
+  "number": 2,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "skriptfabrik/n8n-nodes",
+  "number": 1360,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "sksat/orts",
+  "number": 137,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "slmingol/jitterbox-rocks",
+  "number": 30,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "smartive/es-model",
+  "number": 64,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "smartive/react-pwa-toolbox",
+  "number": 55,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "smg-automotive/fe-coding-challenge",
+  "number": 109,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "smndhm/blu",
+  "number": 350,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "smockoro/ts-sample",
+  "number": 1340,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "snipereagle1/skillmon",
+  "number": 117,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sofa-buffers/arena",
+  "number": 50,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sofa-buffers/corelib-ts",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sohanemon/herdr-helpr",
+  "number": 3,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sohanemon/shadcn-wizard",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sota1235/eslint-config-sota1235",
+  "number": 456,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "souhait0614/renovate-config-old",
+  "number": 33,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "source-academy/modules",
+  "number": 719,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sourceallies/hacker-rank-queue",
+  "number": 584,
+  "title": "chore: update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/extension-api-classes",
+  "number": 263,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/extension-api-stubs",
+  "number": 245,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/open-in-editor-extension",
+  "number": 38,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/sourcegraph-code-ownership",
+  "number": 196,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/sourcegraph-git-extras",
+  "number": 440,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/sourcegraph-open-in-atom",
+  "number": 223,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/sourcegraph-open-in-intellij",
+  "number": 223,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/sourcegraph-open-in-sublime",
+  "number": 220,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/sourcegraph-open-in-vscode",
+  "number": 230,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sourcegraph/sourcegraph-sentry",
+  "number": 257,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "spautz/package-template",
+  "number": 114,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "spikonado/sprocket",
+  "number": 19,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "splattner/openzev",
+  "number": 147,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ss49919201/rm-calculator",
+  "number": 17,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "stackitcloud/azure-devops-stackit-service-connection-extension",
+  "number": 23,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "stefanhoth/stefanhoth.com",
+  "number": 41,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "stefanobartoletti/nuxt-social-share",
+  "number": 473,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "stegripe/discord-bot-template",
+  "number": 179,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "stegripe/discord-sendiri-bot",
+  "number": 62,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "stegripe/swas-panel",
+  "number": 68,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "stegripe/template",
+  "number": 428,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "steve192/splex",
+  "number": 62,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "strangelookingnerd/strangelookingnerd.github.io",
+  "number": 354,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "stranske/trip-planner",
+  "number": 1394,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "stripe/sync-engine",
+  "number": 311,
+  "title": "chore(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "suda-3156/kkb",
+  "number": 62,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sudolabs-io/aws-ssm-cli",
+  "number": 540,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sue71/monorepo-sandbox",
+  "number": 184,
+  "title": "chore(deps, typescript): update dependency typescript to v6"
+ },
+ {
+  "repo": "sugarshin/derbysf-restock-watcher",
+  "number": 8,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sugarshin/sugarshin.net",
+  "number": 482,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/agent-memory-guard-cli",
+  "number": 7,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/ai-cost-optimizer",
+  "number": 8,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/ai-technical-debt-cli",
+  "number": 6,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/api-contract-tester",
+  "number": 10,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/dbmigrate",
+  "number": 6,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/deepequal-x",
+  "number": 6,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/dockalyze",
+  "number": 8,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/eventkit-x",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/idkit-x",
+  "number": 3,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/mcp-ci-tester",
+  "number": 8,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/oss-project-health-dashboard",
+  "number": 11,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/portscan",
+  "number": 5,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/sqlfmt",
+  "number": 5,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sulthonzh/trustshell",
+  "number": 3,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "suzutan/tikkle",
+  "number": 51,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sveltejs/vite-plugin-svelte",
+  "number": 1315,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "swibrow/agent-ops",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "swibrow/blog",
+  "number": 33,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "sxzz/eslint-plugin-importer",
+  "number": 3,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sxzz/monoman",
+  "number": 59,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sxzz/rolldown-plugin-dts-snapshot",
+  "number": 5,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sxzz/telespider",
+  "number": 40,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sxzz/tsdown-porffor",
+  "number": 5,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sxzz/vtom",
+  "number": 48,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "sxzz/vue-jsx-playground",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "szksh-lab/secure-action",
+  "number": 168,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tahaghafuri/tinyfsm",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "taiyme/renovate-config",
+  "number": 72,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "taiyme/taiy.me",
+  "number": 118,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "taiyme/vite-plugin-jsx-prune-classname",
+  "number": 100,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tanzhongyan-org/template-go",
+  "number": 12,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tanzhongyan-org/template-python",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "taradix/taramid",
+  "number": 40,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/browser-extension-calmoon",
+  "number": 928,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/closure-language-server",
+  "number": 178,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/eslint-plugin-roro",
+  "number": 481,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/jest-md-dashboard",
+  "number": 1076,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/kintone-customize-auto-calc-total-cost",
+  "number": 84,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/locale-leaper",
+  "number": 734,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/slack-bot-message-cleaner",
+  "number": 159,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tasshi-me/vite-plugin-license",
+  "number": 442,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tdeekens/promster",
+  "number": 1527,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "teh-hippo/ha-govee-led-ble",
+  "number": 102,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "teh-hippo/teamdeck",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tenedev/MarkView",
+  "number": 23,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tenedev/omnijs",
+  "number": 45,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tenedev/version-bump",
+  "number": 19,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tensake/open-soundboard",
+  "number": 2,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tetra-mix/creator_portfolio",
+  "number": 109,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "thaim/strava-mcp",
+  "number": 22,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "thekevinscott/pr-monitor",
+  "number": 231,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "this-is-tobi/quorum",
+  "number": 34,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/accordion",
+  "number": 140,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/animate-top-offset",
+  "number": 390,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/debounce",
+  "number": 432,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/dom-helpers",
+  "number": 156,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/extract-query-arg",
+  "number": 152,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/infinite-scroll",
+  "number": 423,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/istouch",
+  "number": 145,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "three11/scrollspy",
+  "number": 546,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tiagoluizpoli/church",
+  "number": 1625,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tigrisdata/agent-shell",
+  "number": 31,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "timmo001/ha-card-calendar-agenda",
+  "number": 21,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "timmo001/ha-card-tile-popup",
+  "number": 11,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tinloof/sanity-kit",
+  "number": 280,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tksst/cdk-app-template",
+  "number": 63,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tksst/esbuild-plugin-bundles-list",
+  "number": 84,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tksst/esbuild-plugin-copy-licenses",
+  "number": 71,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tksst/eslint-config",
+  "number": 393,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tksst/mobilepass-js",
+  "number": 65,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tksst/next-app-additions",
+  "number": 75,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tksst/typescript-starter-template",
+  "number": 285,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tobydoescode/apple-bridge",
+  "number": 1,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobydoescode/home-curator",
+  "number": 28,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/await-at-least",
+  "number": 13,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/fixed-capacity-cache",
+  "number": 64,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/gramdown",
+  "number": 15,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/license-cop",
+  "number": 274,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/prettier-config",
+  "number": 40,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/run-in-powershell",
+  "number": 46,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/tobysmith.uk",
+  "number": 195,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tobysmith568/wordle-words",
+  "number": 7,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "toelke/planning-poker",
+  "number": 475,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "torn4dom4n/journey",
+  "number": 10,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tortuvshin/uptime.js",
+  "number": 130,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "total-typescript/beginners-typescript-tutorial",
+  "number": 134,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "total-typescript/error-messages-tutorial",
+  "number": 34,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "total-typescript/type-transformations-workshop",
+  "number": 66,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "total-typescript/typescript-generics-workshop",
+  "number": 79,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "total-typescript/zod-tutorial",
+  "number": 69,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tpu-dsg/git-hands-on",
+  "number": 107,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "trim21/action-uv-lock-diff-viewer",
+  "number": 176,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "trim21/pi-extensions",
+  "number": 23,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "troydieter/amazon-rekognition-identity-verification",
+  "number": 14,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "troydieter/amazon-textract-serverless-large-scale-document-processing",
+  "number": 22,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "ts-templates/node24",
+  "number": 6,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "tuffz/tuffz-nx-workspace",
+  "number": 1179,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "turbine-kreuzberg/gsheet-i18n-build",
+  "number": 37,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "twostone/rocket-chat-mcp",
+  "number": 35,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "uchi-stock/machiasobi",
+  "number": 174,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "uhidontkno/filtercheckerv2",
+  "number": 6,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "uhidontkno/surfskipfucker-2.0",
+  "number": 3,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "uni-helper/axios-adapter",
+  "number": 64,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "uni-helper/hbuilderx-cli",
+  "number": 24,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "unplugin/unplugin-swc",
+  "number": 340,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "uploadista/uploadista-sdk",
+  "number": 447,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "usbharu/graph-md",
+  "number": 159,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "usimd/setup-xc-action",
+  "number": 15,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "usrivastava92/obsidian-native-mcp",
+  "number": 21,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "vercel/storage",
+  "number": 1021,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "vergissberlin/example-openai-server",
+  "number": 20,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "vernaillen/vernaillen.dev-nuxt",
+  "number": 80,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "vernaillen/wpnuxt-demo",
+  "number": 65,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "vietnam-immigrations/vs2-react",
+  "number": 460,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "vig-os/sync-issues-action",
+  "number": 150,
+  "title": "build(npm): update dependency typescript to v6"
+ },
+ {
+  "repo": "vincentvella/devloop",
+  "number": 10,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "viper3400/nx-movies-db",
+  "number": 1233,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "voidzero-dev/pkg-pr-registry-bridge",
+  "number": 11,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "voku/agent-map",
+  "number": 211,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "volvo-cars/web-platform-examples",
+  "number": 383,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "voxpelli/list-installed",
+  "number": 118,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "voxpelli/lsrules",
+  "number": 11,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "voxpelli/pretty-ts-errors-cli",
+  "number": 21,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "vue-spark/back-handler",
+  "number": 12,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "vzwingma/gestion-budget-ihm",
+  "number": 544,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "w3bdesign/sanity-ecommerce",
+  "number": 849,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "walnuts1018/oklch-vscode",
+  "number": 48,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "walnuts1018/walnuk",
+  "number": 130,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wasilak/grafana-datadog-datasource",
+  "number": 882,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wasilak/rag",
+  "number": 65,
+  "title": "fix(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wave-av/wave-conferencing-bridge",
+  "number": 21,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wdhdev/my-github-profile",
+  "number": 219,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wdhdev/reminders",
+  "number": 182,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "weavatar/weavatar",
+  "number": 193,
+  "title": "chore(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "webbertakken/dash-ui",
+  "number": 117,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "webbertakken/railisations-com",
+  "number": 16,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "webdevbynight/markup-validator",
+  "number": 41,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "webstreamr/webstreamr",
+  "number": 797,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wemwi/mcp-foundation",
+  "number": 18,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wielorzeczownik/pocketjs-net",
+  "number": 3,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "windyakin/remo-timer",
+  "number": 24,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "winebarrel/pru-action",
+  "number": 520,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "wp-document-revisions/wp-document-revisions",
+  "number": 792,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wutongyuonce/YuBlog",
+  "number": 95,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wxn0brP/Lyth",
+  "number": 3,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wxn0brP/Lyth-repo",
+  "number": 1,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wxn0brP/VFSphere",
+  "number": 7,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wynntools/WynnTools-Utils",
+  "number": 23,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "wyvernzora/kura",
+  "number": 95,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "wyvernzora/qbit-bridge",
+  "number": 16,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "xballoy/vacation-tracker",
+  "number": 53,
+  "title": "build(deps): Update dependency typescript to v6"
+ },
+ {
+  "repo": "xdoubleu/check-in",
+  "number": 1309,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "xenit-eu/contentgrid-navigator-horizon",
+  "number": 49,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "xenoterracide/gradle-convention",
+  "number": 473,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "xenoterracide/gradle-semver",
+  "number": 654,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "xlair-dev/xlair.dev",
+  "number": 28,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "xwiki-contrib/aws",
+  "number": 40,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "xwiki-contrib/guided-tour",
+  "number": 75,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "yacosta738/itunes-search-music",
+  "number": 23,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "yacosta738/movie-app-nextjs",
+  "number": 14,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "yacosta738/weather-app",
+  "number": 33,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "yasuflatland-lf/liferay-dummy-factory",
+  "number": 145,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ykzts/bingify",
+  "number": 1076,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ykzts/chat-styles",
+  "number": 2324,
+  "title": "build(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yschimke/livery",
+  "number": 170,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "ysk8hori/delta-typescript-graph-action",
+  "number": 518,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yuma-shin/ukk-cms",
+  "number": 14,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yungwood/ical-filter-proxy",
+  "number": 81,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yusuke0610/devforge",
+  "number": 436,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yutak23/svelte-kit-connect-cloudflare-kv",
+  "number": 64,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yutak23/svelte-kit-connect-redis",
+  "number": 55,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yutak23/svelte-kit-connect-upstash-redis",
+  "number": 109,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yutak23/svelte-kit-sessions",
+  "number": 101,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "yutak23/vitest-openapi",
+  "number": 109,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "zeepkist/zeepcentraal",
+  "number": 12,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "zenkdev/zenkdev.github.io",
+  "number": 29,
+  "title": "Update dependency typescript to v6"
+ },
+ {
+  "repo": "zeshuaro/vscode-poetry",
+  "number": 1548,
+  "title": "chore(deps): update dependency typescript to v6"
+ },
+ {
+  "repo": "zimekk/board",
+  "number": 1246,
+  "title": "chore(deps): update dependency typescript to v6"
+ }
+]

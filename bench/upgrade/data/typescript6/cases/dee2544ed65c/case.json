@@ -1,0 +1,35 @@
+{
+ "id": "dee2544ed65c",
+ "repo": "DucCuong159/AI-Job-Application-Interview",
+ "number": 32,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-14T11:10:59Z",
+ "head_sha": "b710f943b6259f9c9bad66f5c2b519e151e13c09",
+ "base_sha": "bc6a34f55813eb43d7155880a9b386a04c07b82b",
+ "files": [
+  "apps/web/package.json",
+  "packages/shared/package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 151594959506,
+   "name": "Build, Lint, Typecheck & Test (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151593908551,
+   "name": "Build, Lint, Typecheck & Test (24.x)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

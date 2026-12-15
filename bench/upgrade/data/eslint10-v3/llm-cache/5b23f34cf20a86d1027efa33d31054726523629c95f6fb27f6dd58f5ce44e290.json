@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint was bumped to v10, whose supported Node versions start at 20.19.0. The repository pins Node 20, and there is no evidence it is >=20.19, so CI is likely to fail on the Node engine requirement."}

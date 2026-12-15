@@ -1,0 +1,111 @@
+{
+ "id": "877a5d3e2592",
+ "repo": "Malmo-Skyttegille-Pistolsektionen/revolve_now",
+ "number": 67,
+ "title": "chore(npm): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-08-20T18:01:57Z",
+ "head_sha": "b93e15e64fcbb8b2adfe55f1bbbfaaa3fb5d6bb9",
+ "base_sha": "5f0560ed0998157957ea293cec1ae23ddac2395c",
+ "files": [
+  "webapp/package-lock.json",
+  "webapp/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 96579584557,
+   "name": "pre-commit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96579584364,
+   "name": "typecheck, lint, test, build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96579584345,
+   "name": "conventional commit title",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96579584240,
+   "name": "yamllint + actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96579583284,
+   "name": "playwright vs. QEMU",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 96576382090,
+   "name": "playwright vs. QEMU",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96576174559,
+   "name": "pre-commit",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96576174150,
+   "name": "yamllint + actionlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96576171047,
+   "name": "typecheck, lint, test, build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96576170969,
+   "name": "host tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96576170887,
+   "name": "host tests (asan+ubsan)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96576170853,
+   "name": "firmware (esp32s3)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96576170705,
+   "name": "qemu boot smoke",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

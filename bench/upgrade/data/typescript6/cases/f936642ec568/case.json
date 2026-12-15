@@ -1,0 +1,48 @@
+{
+ "id": "f936642ec568",
+ "repo": "MarioMH8/terminal.mariomh.com",
+ "number": 211,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-28T16:50:58Z",
+ "head_sha": "7aab8d25d5cf5bbb5dbddcaaf7f556dce463931a",
+ "base_sha": "54a5c32d2eb7f205760378153355863c8611270a",
+ "files": [
+  "package.json",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 83925435555,
+   "name": "Check (lint)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83925435539,
+   "name": "Check (typecheck)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 83925300703,
+   "name": "Check (typecheck)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 83925300696,
+   "name": "Check (lint)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

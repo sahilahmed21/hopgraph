@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 26.15.0, which satisfies ESLint v10's engine floor, and the dependency is upgraded in lockstep with no missing package or peer-dependency evidence. The migration notes mainly describe rule/config behavior changes rather than guaranteed install/test failures, so nothing here shows CI will fail."}

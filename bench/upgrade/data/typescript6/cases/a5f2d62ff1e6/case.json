@@ -1,0 +1,74 @@
+{
+ "id": "a5f2d62ff1e6",
+ "repo": "8f4e/8f4e",
+ "number": 596,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-04-30T17:28:16Z",
+ "head_sha": "66c9dde568c517137f69018c2623e70fdbe12db2",
+ "base_sha": "8debfe32195467e83e70be38fa283756a475644f",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "packages/compiler-types/tsconfig.json",
+  "packages/config/tsconfig.base.json",
+  "packages/config/tsconfig.node.json",
+  "packages/editor/packages/editor-state-types/tsconfig.json",
+  "packages/editor/packages/editor-state/tsconfig.json",
+  "packages/editor/packages/glugglug",
+  "packages/editor/packages/web-ui/tsconfig.json",
+  "packages/editor/tsconfig.json",
+  "packages/examples/tsconfig.typecheck.json",
+  "packages/metrics-dashboard/package.json",
+  "tsconfig.build.json",
+  "tsconfig.json"
+ ],
+ "head_checks": [
+  {
+   "id": 74693419427,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 74689895730,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 74689769932,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 74689767059,
+   "name": "release",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 74689739344,
+   "name": "Cloudflare Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 74689725409,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

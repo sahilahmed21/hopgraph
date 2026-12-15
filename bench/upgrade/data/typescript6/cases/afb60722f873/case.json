@@ -1,0 +1,18 @@
+{
+ "id": "afb60722f873",
+ "repo": "SpechtLabs/sigil",
+ "number": 158,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-10-04T18:37:53Z",
+ "head_sha": "b54de404764057ccc86acb40802087325e1dbc45",
+ "base_sha": "daa2ade970544879588ebe189565664f84bcd095",
+ "files": [
+  "docs/bun.lock",
+  "docs/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

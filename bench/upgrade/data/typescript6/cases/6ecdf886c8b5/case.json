@@ -1,0 +1,48 @@
+{
+ "id": "6ecdf886c8b5",
+ "repo": "blck-snwmn/hello-remotion",
+ "number": 25,
+ "title": "Update dependency typescript to v6",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-06-07T13:36:57Z",
+ "head_sha": "df3f0705eeca20d8051a71a480d850be6064e77c",
+ "base_sha": "ddfefc98d8bf37b7e2b973c7c4dde32a6ff49e4d",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 79963018777,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 78770062785,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 79963003992,
+   "name": "Check workflows",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 79963003989,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

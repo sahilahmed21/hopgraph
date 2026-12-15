@@ -1,0 +1,7 @@
+detector       n=187 recall=0.633 fpr=0.416 precision=0.626 abstained=18
+flag_major     n=187 recall=1.0 fpr=1.0 precision=0.524 abstained=0
+llm_notes      n=187 recall=0.602 fpr=0.382 precision=0.634 abstained=0
+llm_notes_reg  n=187 recall=0.612 fpr=0.404 precision=0.625 abstained=0
+detector minus flag_major {'recall': [-0.367, -0.464, -0.277], 'fpr': [-0.584, -0.688, -0.481], 'precision': [0.102, 0.037, 0.17]}
+detector minus llm_notes {'recall': [0.031, -0.097, 0.158], 'fpr': [0.034, -0.097, 0.163], 'precision': [-0.008, -0.095, 0.083]}
+detector minus llm_notes_reg {'recall': [0.02, -0.115, 0.154], 'fpr': [0.011, -0.141, 0.15], 'precision': [0.001, -0.089, 0.103]}

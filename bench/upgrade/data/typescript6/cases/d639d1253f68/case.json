@@ -1,0 +1,26 @@
+{
+ "id": "d639d1253f68",
+ "repo": "akdombrowski/music-tool",
+ "number": 19,
+ "title": "chore(deps): update dependency typescript to v6",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T20:58:15Z",
+ "head_sha": "660269740ae5a93826e4be015378b4ba1372f96c",
+ "base_sha": "aaef0a67a766305b93cdbf241539769b1bb12fb1",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 100814422390,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  }
+ ],
+ "base_checks": []
+}
