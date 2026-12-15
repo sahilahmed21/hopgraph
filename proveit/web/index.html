@@ -111,6 +111,27 @@
   <details><summary>Run without Make</summary><pre><code>python -m bench.upgrade.bundle verify eslint bench/upgrade/data/eslint10-v3</code></pre></details>
   <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/upgrade/protocol.json">Frozen protocol and hashes</a></p>
 </div></section>
+<section id="architecture"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="lede">A pull request goes in and a cited finding comes out. No model writes the finding: five plain stages, each one checkable on its own.</p>
+  <ol class="flow">
+    <li><h3>Snapshot</h3><p>Reads the repository at the base commit (one size-capped tarball, never executed or installed) and only the files the PR changed at the head. It never reads CI results, so a prediction cannot see the outcome.</p></li>
+    <li><h3>Extract</h3><p>Pure functions turn files into facts: manifests, lockfiles (npm, pnpm, yarn), imports, pinned Node versions. A file it cannot read gives nothing, never a guess, so a rule can say "cannot determine".</p></li>
+    <li><h3>Graph</h3><p>The facts become a graph at two times: packages, versions, files, imports, peer ranges, engine ranges, with the npm registry's data for each version. SelfGraph writes the base commit, then the head commit over it, and <code>diff()</code> returns what the upgrade retired.</p></li>
+    <li><h3>Rules</h3><p>Four typed joins over the graph: an import that no longer resolves, a Node engine range, a peer range, a stale lockfile. Each returns the path that fired it. The rules were fixed on development repositories before the sealed test.</p></li>
+    <li><h3>Report</h3><p>A template turns the findings and their paths into a pull request comment. Every sentence is a fact the graph returned, with a link to the line or the registry entry.</p></li>
+  </ol>
+  <p>Recorded cases are also written to HydraDB through SelfGraph and read back: the 21 recorded cases give the same verdicts as the plain-dictionary control, and the live check uses SelfGraph's embedded store because HydraDB cannot rewrite a namespace per request.</p>
+  <h3>The same idea for documents</h3>
+  <ol class="flow flow-docs">
+    <li><h3>Extract</h3><p>SelfGraph reads each paragraph and writes entities, relations and an Evidence row linking the paragraph to every entity it mentions.</p></li>
+    <li><h3>Store</h3><p>HydraDB holds the graph. One equality query per paragraph id, always scoped to the namespace, keeps lookups at tens of milliseconds.</p></li>
+    <li><h3>Seed</h3><p>Plain vector search picks the five closest paragraphs.</p></li>
+    <li><h3>Hop</h3><p>Paragraphs that share an entity with a seed are boosted, weighted by the seed's score and their own similarity to the question. This is the step a vector index cannot do.</p></li>
+    <li><h3>Read</h3><p>The same reader model answers from the same 1,000-token budget as the vector baseline, so any difference comes from which paragraphs it was given.</p></li>
+  </ol>
+  <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/docs/ARCHITECTURE.md">Full architecture and design decisions</a> · <a href="https://github.com/sahilahmed21/hopgraph/blob/main/docs/SELFGRAPH-NOTES.md">What we hit building on SelfGraph</a></p>
+</div></section>
 <section id="engineering"><div class="wrap">
   <h2>Does the graph beat vector RAG?</h2>
   <p class="lede">On 2WikiMultiHopQA, same text, same reader, same 1,000-token budget. HopGraph builds the graph with SelfGraph and reads it from HydraDB. Numbers are F1 differences with 95% intervals over 499 held-out questions; each row is rerun by a command in the repository.</p>

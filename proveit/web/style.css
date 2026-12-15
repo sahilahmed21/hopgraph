@@ -244,7 +244,7 @@ section>.wrap>.lede{max-width:62ch;font-size:17px;line-height:1.55}
 
 /* story view / evidence view: same DOM, so the evidence scripts can still measure their charts */
 body[data-view=story] :is(#proof,#library,#lists,#evidence,#versionqa,#multihop,#how,#evaluate,#limits,#reproduce){position:absolute;inset-inline:0;height:0;overflow:hidden;visibility:hidden;padding:0;border:0;pointer-events:none}
-body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#engineering,#graph,#also,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
+body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#architecture,#engineering,#graph,#also,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
 body[data-view=evidence] #proof{padding-top:56px}
 nav a[href="#proof"]{color:var(--ink)}
 
@@ -454,3 +454,13 @@ footer li{font-size:14.5px;line-height:1.55;color:var(--ink-2);padding-left:14px
 #engineering th,#engineering td{text-align:left}
 #engineering h2+.scroll,#engineering .scroll+p{margin-top:16px}
 #selfgraph-title{margin-top:40px}
+
+/* how it works */
+.flow{list-style:none;margin:20px 0 28px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:step}
+.flow li{counter-increment:step;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:16px;position:relative}
+.flow li::before{content:counter(step);font-family:var(--font-mono);font-size:12px;color:var(--accent);display:block;margin-bottom:6px}
+.flow li h3{margin:0 0 8px;font-size:18px}
+.flow li p{margin:0;font-size:14px;line-height:1.5;color:var(--ink-2)}
+#architecture>.wrap>h3{margin-top:32px}
+@media (max-width:1100px){.flow{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.flow{grid-template-columns:1fr}}
