@@ -73,7 +73,7 @@
     const {pos, height, width} = layout(graph);
     const byId = Object.fromEntries(graph.nodes.map((n) => [n.id, n]));
     const focusSet = new Set(graph.path);
-    const svg = svgEl('svg', {viewBox: '0 0 ' + width + ' ' + height, class: 'cg-svg', role: 'group',
+    const svg = svgEl('svg', {viewBox: '0 0 ' + width + ' ' + height, class: 'cg-svg', role: 'group', fill: 'currentColor',
       'aria-label': 'Case graph for ' + graph.repo + ' pull request ' + graph.number + '. A text version follows.'});
     const edgeEls = [], nodeEls = [];
 
@@ -86,7 +86,7 @@
       const mid = (x1 + x2) / 2;
       const group = svgEl('g', {class: 'cg-edge' + (focusSet.has(e.from) && focusSet.has(e.to) ? ' focus' : '')});
       group.dataset.from = e.from; group.dataset.to = e.to;
-      group.append(svgEl('path', {d: 'M' + x1 + ',' + y1 + ' C' + mid + ',' + y1 + ' ' + mid + ',' + y2 + ' ' + x2 + ',' + y2}));
+      group.append(svgEl('path', {d: 'M' + x1 + ',' + y1 + ' C' + mid + ',' + y1 + ' ' + mid + ',' + y2 + ' ' + x2 + ',' + y2, fill: 'none', stroke: 'currentColor'}));
       if (e.range && group.classList.contains('focus')) {
         group.append(svgEl('text', {x: x1 + (x2 - x1) * 0.72, y: y1 + (y2 - y1) * 0.72 - 7, 'text-anchor': 'middle', class: 'cg-range'}, 'range ' + clip(e.range, 24)));
       }
@@ -97,7 +97,7 @@
       const g = svgEl('g', {class: 'cg-node type-' + n.type + (n.focus ? ' focus' : ''), transform: 'translate(' + p.x + ',' + p.y + ')',
         tabindex: 0, role: 'button', 'aria-label': LABEL[n.type] + ' ' + n.name});
       g.dataset.id = n.id;
-      g.append(svgEl('rect', {width: NODE_W, height: NODE_H, rx: 2}),
+      g.append(svgEl('rect', {width: NODE_W, height: NODE_H, rx: 2, fill: 'none', stroke: 'currentColor'}),
         svgEl('text', {x: 12, y: 21, class: 'cg-name'}, clip(n.name, 31)),
         svgEl('text', {x: 12, y: 38, class: 'cg-sub'}, LABEL[n.type]));
       const ver = svgEl('text', {x: NODE_W - 10, y: 38, class: 'cg-ver', 'text-anchor': 'end'});

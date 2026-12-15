@@ -147,6 +147,9 @@ def test_examples_and_health_and_page():
     assert "\"static/app.js\"" in page.text and "\"static/theme.css\"" in page.text
     assert "/api/ask" in c.get("/static/app.js").text
     assert c.get("/static/theme.css").status_code == 200
+    # unfingerprinted site files must revalidate, or a browser pairs new HTML with a stale stylesheet
+    assert c.get("/").headers["cache-control"] == "no-cache"
+    assert c.get("/static/style.css").headers["cache-control"] == "no-cache"
 
 
 def test_frontend_never_uses_innerhtml():

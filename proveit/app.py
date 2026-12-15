@@ -229,6 +229,15 @@ def create_app(svc: Service, rate_per_min: int = 10, cors_origins: tuple[str, ..
             return JSONResponse({"detail": "request body too large"}, status_code=413)
         return await call_next(request)
 
+    @app.middleware("http")
+    async def revalidate_site_files(request: Request, call_next):
+        # The page and its CSS/JS are not fingerprinted here, so a browser must revalidate (cheap 304 by ETag) instead of
+        # pairing new HTML with a stale cached stylesheet.
+        response = await call_next(request)
+        if request.url.path == "/" or request.url.path.startswith("/static/"):
+            response.headers["Cache-Control"] = "no-cache"
+        return response
+
     limiter = RateLimit(rate_per_min)
     screen_rate = rate_per_min * 4  # reads HydraDB only, no model call: cheaper than a question
     screen_limiter = RateLimit(screen_rate)
