@@ -15,62 +15,43 @@
 <a class="skip" href="#main">Skip to upgrade review</a>
 <nav aria-label="Main navigation"><div class="wrap">
   <a class="wordmark" href="#main">HopGraph</a>
-  <a href="#try">Review</a><a href="#deps">Your dependencies</a><a href="#compare">Your docs</a><a href="#ask">Ask live</a><a href="#fit">Pilot</a><a href="#proof">Evidence</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
+  <a href="#try">Review</a><a href="#paste">Check a PR</a><a href="#upgrade-scoreboard">Scoreboard</a><a href="#upgrade-misses">Misses</a><a href="#fit">Pilot</a><a href="#proof">Research archive</a><a href="https://github.com/sahilahmed21/hopgraph">GitHub</a>
 </div></nav>
 
 <main id="main">
-<section class="hero" id="review"><div class="wrap hero-grid">
-  <div class="hero-copy">
-    <p class="eyebrow">Dependency upgrade review</p>
-    <h1>A routine ESLint bump broke lint. We caught why.</h1>
-    <p class="lede">HopGraph compares the two releases, cites the exact source passage, and writes the PR comment. On Renovate's ESLint 9 to 10 PR it found the <code>@eslint/js</code> dependency the new release no longer installs.</p>
-    <div class="cta"><a class="btn" href="#try">See the real review</a><a class="ghost" href="#deps">Review your dependency file</a></div>
-  </div>
-  <figure class="pr" aria-label="Pull request comment produced by HopGraph">
-    <div class="pr-bar"><span class="pr-state">Open</span><b>Update dependency eslint to v10</b><span class="muted">#815</span></div>
-    <div class="pr-body">
-      <p class="pr-who"><b>hopgraph</b> commented</p>
-      <p class="pr-flag">Breaks lint as opened</p>
-      <h3>Shared config imports <code>@eslint/js</code>, which ESLint 10 no longer installs</h3>
-      <p><code>tooling/eslint/base.js</code> imports it, but <code>tooling/eslint/package.json</code> never declares it. Loading the config fails in <code>apps/nextjs</code> and <code>packages/api</code> (lint exits 2).</p>
-      <p class="pr-fix"><span>Fix</span> Add <code>@eslint/js ^10.0.1</code> to <code>tooling/eslint/package.json</code> and run the lint job.</p>
-      <p class="pr-src"><a href="#try">ESLint 10.17.0 package.json</a> <a href="#try">base.js line 5</a> <a href="#try">Pinned CI lint step</a></p>
+<section class="hero" id="review"><div class="wrap">
+  <header class="desk-intro">
+    <div>
+      <h1>Know what to check before you merge.</h1>
+      <p class="lede">Find what a dependency upgrade affects, check the source, and copy the next step into your PR.</p>
     </div>
-  </figure>
-</div></section>
-<section id="watch"><div class="wrap">
-  <p class="eyebrow">15 seconds</p>
-  <h2>The result in one clip</h2>
-  <div class="clip"><video class="autoclip" src="static/hopgraph-short.mp4" poster="static/hopgraph-short-poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Launch cut: VersionQA-Software, vector RAG 0.636, HopGraph 0.826, metadata filter alone 0.810"></video></div>
-  <p class="muted small">Plays muted when it scrolls into view; use the controls for sound or to pause. The 0.810 is the plain filter without change records; with the same change records it also scores 0.826.</p>
-</div></section>
-<section id="paste"><div class="wrap">
-  <p class="eyebrow">Check any public PR</p>
-  <h2>Paste a dependency-upgrade PR</h2>
-  <p class="lede">Finds the packages whose major version moves, joins the repo's imports, lockfile and Node pin with the registry's peer and engine ranges, and says what would fail the install or build. It abstains when it cannot tell.</p>
-  <form id="pr-form" class="gen-controls">
-    <label>Pull request URL <input id="pr-url" type="url" required placeholder="https://github.com/owner/repo/pull/123" maxlength="300" autocomplete="off"></label>
-    <button type="submit" class="btn">Check</button>
-  </form>
-  <p id="pr-status" class="muted small" role="status" aria-live="polite"></p>
-  <div id="pr-result"></div>
-</div></section>
-<section id="try"><div class="wrap">
-  <p class="eyebrow">Try it</p>
-  <h2>Click through the real review</h2>
-  <p class="lede">Three findings from the same PR, each with its source. Check the citation, then copy the comment.</p>
+    <a class="chip" href="#paste">Check another PR</a>
+  </header>
+  <div id="try">
+  <div id="upgrade-replays" class="review-actions" aria-label="Recorded review examples">
+    <a class="chip" href="?finding=esjs#eslint-review">Missing import</a>
+    <a class="chip" href="?replay=peer#upgrade-replay">Peer range mismatch</a>
+    <a class="chip" href="?replay=gap#upgrade-replay">Cannot determine</a>
+  </div>
+  <article id="upgrade-replay" class="upgrade-review" aria-label="Recorded analyzer output" hidden></article>
   <article class="upgrade-review" id="eslint-review" aria-labelledby="eslint-review-title">
     <div class="review-header">
-      <div><p class="review-project">tgmarinho/t3-stack-turbo</p><h2 id="eslint-review-title">ESLint 9.39.5 to 10.17.0</h2></div>
-      <a href="https://github.com/tgmarinho/t3-stack-turbo/pull/815/files">Open the upgrade PR</a>
+      <div><p class="review-project">tgmarinho/t3-stack-turbo · Recorded review</p><h2 id="eslint-review-title">ESLint 9.39.5 to 10.17.0</h2></div>
+      <a href="https://github.com/tgmarinho/t3-stack-turbo/pull/815/files">Open PR #815</a>
     </div>
     <div class="review-result">
       <p id="upgrade-loading" role="status">Loading the recorded review…</p>
       <div id="upgrade-workspace" hidden>
         <div class="review-actions" id="upgrade-findings" role="group" aria-label="Review findings"></div>
-        <div class="upgrade-detail">
-          <div id="upgrade-evidence"></div>
+        <div class="review-actions desk-toolbar">
+          <button type="button" class="btn" id="upgrade-copy">Copy PR comment</button>
+          <a id="upgrade-share" href="#eslint-review">Link to this review</a>
+          <p id="upgrade-copy-status" class="muted small" role="status"></p>
+        </div>
+        <div class="upgrade-detail review-desk">
           <div id="upgrade-action"></div>
+          <div id="upgrade-evidence"></div>
+          <div class="review-thread" aria-hidden="true"></div>
         </div>
         <details>
           <summary>Check citation scope and graph path</summary>
@@ -82,11 +63,6 @@
           <p role="status" id="upgrade-graph-status"></p>
           <ol id="upgrade-path"></ol>
         </details>
-        <div class="review-actions">
-          <button type="button" class="btn" id="upgrade-copy">Copy PR comment</button>
-          <a id="upgrade-share" href="#eslint-review">Link to this finding</a>
-        </div>
-        <p id="upgrade-copy-status" class="muted small" role="status"></p>
         <details id="upgrade-preview">
           <summary>Preview Markdown</summary>
           <textarea id="upgrade-note" readonly aria-label="PR comment Markdown" rows="10"></textarea>
@@ -95,6 +71,41 @@
       <noscript><p>Enable JavaScript to open the review or <a href="https://eslint.org/docs/latest/use/migrate-to-10.0.0#config-lookup-from-file">read the ESLint migration guide</a>.</p></noscript>
     </div>
   </article>
+  </div>
+  <div id="upgrade-proof-strip" aria-label="Sealed benchmark at a glance"></div>
+</div></section>
+<section id="paste"><div class="wrap">
+  <h2>Check another dependency PR</h2>
+  <p class="lede">Check npm major bumps for undeclared imports, Node compatibility, peer ranges and stale lockfiles. The live check reads public GitHub data and registry metadata.</p>
+  <form id="pr-form" class="gen-controls">
+    <label>Pull request URL <input id="pr-url" type="url" required placeholder="https://github.com/owner/repo/pull/123" maxlength="300" autocomplete="off"></label>
+    <button type="submit" class="btn">Check</button>
+    <button type="button" class="chip" id="pr-cancel" hidden>Stop waiting</button>
+  </form>
+  <p id="pr-status" class="muted small" role="status"></p>
+  <div id="pr-result"></div>
+  <p><a href="?finding=esjs#eslint-review">Open the recorded ESLint review</a></p>
+</div></section>
+<section id="upgrade-scoreboard"><div class="wrap">
+  <h2>One ESLint upgrade, hundreds of repos</h2>
+  <p class="lede">The same major upgrade produced different CI outcomes. The sealed comparison uses PRs from repositories held out from tuning.</p>
+  <div id="upgrade-score-table"></div>
+  <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/upgrade/RESULTS.md">Read the results and limits</a></p>
+</div></section>
+<section id="upgrade-misses"><div class="wrap">
+  <h2>Red PRs the detector missed</h2>
+  <p class="lede">The CI check is the observed outcome. The detector uses pre-CI install facts and has limited coverage of plugin crashes, config failures and lint-rule changes.</p>
+  <div id="upgrade-miss-list"></div>
+  <p id="upgrade-transfer"></p>
+  <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/upgrade/RESULTS.md#transfer-to-a-second-package-typescript-6-frozen-detector-no-tuning">Read the transfer result</a></p>
+</div></section>
+<section id="upgrade-reproduce"><div class="wrap">
+  <h2>Replay the detector offline</h2>
+  <p>Run <code>make verify-upgrade</code>. The recorded bundle checks the committed ESLint predictions without a model key.</p>
+  <details><summary>Run without Make</summary><pre><code>python -m bench.upgrade.bundle verify eslint bench/upgrade/data/eslint10-v3</code></pre></details>
+  <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/upgrade/protocol.json">Frozen protocol and hashes</a></p>
+</div></section>
+<section id="docs-tools"><div class="wrap">
   <article class="upgrade-review" id="gen" aria-labelledby="gen-title">
     <div class="review-header">
       <div><p class="review-project">Pick a project and two versions</p><h2 id="gen-title">What changed between them?</h2></div>
@@ -208,34 +219,15 @@
 </div></section>
 
 <section id="fit"><div class="wrap">
-  <h2>Bring an upgrade your team is reviewing</h2>
-  <p class="lede">For platform teams reviewing dependency updates. Start with one public PR and see which release changes your team needs to verify.</p>
-  <p><a class="btn" href="https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot&amp;body=Public%20upgrade%20PR%3A%20%0AWhat%20does%20your%20team%20need%20to%20verify%3F%20">Request an upgrade pilot</a></p>
-  <p class="muted small">This opens a public GitHub issue draft. Use a public PR link.</p>
+  <h2>Try HopGraph on your next three upgrade PRs</h2>
+  <p class="lede">For platform teams that triage Renovate or Dependabot updates across repositories. Bring one public npm upgrade that needs a manual check.</p>
   <ol class="steps">
-    <li><b>One approved corpus</b>We load the docs of one product, every released version, into HydraDB with SelfGraph.</li>
-    <li><b>Your recent questions</b>You give us the questions support or engineers had to check by hand.</li>
-    <li><b>Decide whether to adopt it</b>Compare wrong-release citations, missing sources, and reviewer minutes against your current search. The result informs a paid pilot decision.</li>
+    <li><b>Pick the PRs</b>Start with up to three upcoming upgrades and one reviewer who knows the repo.</li>
+    <li><b>Compare the review</b>Check the cited notes against the workflow you use today. Record time, source accuracy and useful checks.</li>
+    <li><b>Follow the outcome</b>Compare the notes with CI once it runs and decide whether to use HopGraph on another PR.</li>
   </ol>
-  <p class="muted small">Building the version graph cost $1.35 per 1,000 paragraphs on 2Wiki and $0.70 for all change records of 882 documentation versions. We have not run a pilot with a customer yet.</p>
-<div class="gtm">
-<div class="gcard"><h3>Why version-correct answers matter now</h3>
-  <p>A 2026 measurement study of ten LLMs on 1,000 Stack Overflow tasks (<a href="https://arxiv.org/abs/2605.06279">Wang et al., arXiv 2605.06279</a>) found that 2,998 of 26,691 inline library uses (11.23%) named a version that was never published, and that 36.70% to 55.70% of tasks specified at least one version with a known CVE. The median age of the versions models chose ranged from 9 to 31 months. That study is about the versions models pick, not about documentation assistants, so it motivates the problem and is not evidence that HopGraph fixes it.</p></div>
-<div class="gcard"><h3>What else is out there</h3>
-  <p>Renovate and Dependabot already open upgrade pull requests and link release notes, and Context7 serves current library documentation to coding agents; all three are free to start with. We have not benchmarked them. What they do not do, as far as we know, is let a reviewer compare any two versions of a documentation set, see the sections added, removed and changed with their sources, or check whether an answer's citations belong to the version asked about. That is the gap HopGraph targets, and a pilot would test it against the tools you already use.</p></div>
-<div class="gcard"><h3>Who would pay</h3>
-  <p>The likeliest first buyer is the team that already runs a documentation assistant and fields the wrong-version complaints, then a platform team doing a major upgrade (Node.js, Python, Kubernetes, PostgreSQL are all in the corpus). We have not spoken to either, and we do not know their willingness to pay.</p></div>
-<div class="gcard"><h3>What buyers pay today for a docs assistant</h3>
-  <p>Mintlify lists Pro at $450 a month billed annually ($540 monthly), with 10,000 credits a month. An Assistant answer costs 25 credits, and extra credits are $0.01 each, so one answer is $0.25 at the overage rate (source: mintlify.com/pricing, read 14 December 2026). Our measured reader cost is $0.00108 per question at assumed model prices, which is a cost to us, not a price. Other vendors quote on request; we did not find their prices on a public page.</p>
-  <p class="muted small">We have set no price and have no customer. The pilot above is how we would find out whether the version-listing and "which version changed it" gains (0.14 to 0.87 and 0.56 to 0.81 in our test) show up on your corpus; on listing questions a plain metadata filter does as well as we do.</p></div>
-</div>
-  <h3>What it costs, measured</h3>
-  <div class="scroll"><table>
-    <tr><th>Item</th><th>Vector RAG</th><th>HopGraph</th></tr>
-    <tr><td>Reader cost per question</td><td>$0.00109</td><td>$0.00108</td></tr>
-    <tr><td>Retrieval time, median</td><td>128 ms</td><td>1.8 s on HydraDB, 0.16 s from memory</td></tr>
-    <tr><td>One-time build</td><td>embeddings only</td><td>about $0.70 of change records, 4 minutes to load</td></tr>
-  </table></div>
+  <p><a class="btn" href="https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot&amp;body=Public%20upgrade%20PR%3A%20%0AWhat%20does%20your%20team%20need%20to%20verify%3F%20">Request an upgrade pilot</a></p>
+  <p class="muted small">Opens a public GitHub issue draft. Use a public PR link.</p>
 </div></section>
 <section class="band" id="proof"><div class="wrap">
   <div class="proof-head">
@@ -412,6 +404,7 @@ make charts</code></pre>
 <script src="static/app.js" data-deps-url="static/deps.json" data-benchmark-url="static/results.json" data-library-url="static/library.json" data-review-url="static/review.json" data-analysis-url="static/analysis.json"></script>
 <script src="static/upgrade-live.js"></script>
 <script src="static/upgrade-review.js" data-review-url="static/eslint-review.json"></script>
+<script src="static/upgrade-proof.js" data-proof-url="static/upgrade-proof.json"></script>
 <script>
 (() => {
   const EV = new Set(['proof','library','lists','evidence','versionqa','multihop','how','evaluate','limits','reproduce']);

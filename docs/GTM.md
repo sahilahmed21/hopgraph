@@ -1,14 +1,14 @@
 # Go-to-market: HopGraph upgrade review
 
-Updated 2026-12-15, before the 09:00 IST deadline. Every status below was checked against the repository or the live site on this date. We have no customer, no pilot and no price test, and nothing here claims otherwise.
+Working launch brief for the upgrade-impact release. Customer adoption, pilot demand, and pricing remain unverified.
 
 ## 1. Product and buyer
 
-**Product.** HopGraph helps a reviewer decide whether a dependency upgrade is safe to approve. Paste a `requirements.txt`, `package.json`, `Dockerfile` or `go.mod` and, for each dependency in the corpus, it lists the removal, deprecation and breaking-change lines stored for the releases between your version and the newest one covered, with the release-notes link. Anything outside the corpus or its version range is marked *not covered*. A second view compares any two versions of a project, and a third answers a version-specific question with the sources it used, refusing a version the corpus does not have.
+**Product.** Paste a public npm dependency-upgrade PR to check for install and build risks. The reviewer gets a specific finding, the evidence path and a suggested check to copy into the PR. The worked ESLint replay stays available without the analyzer.
 
 **First buyer hypothesis.** A platform lead responsible for shared lint, build, or runtime tooling across multiple workspaces. Reach them when a Renovate or Dependabot PR needs manual checking. The engineer reviewing the PR is the user.
 
-**Worked upgrade.** The ESLint example connects the upstream v10 config lookup change to separate Next.js and API configs in one real Renovate PR. Its recorded review previews and copies the same selected findings and source links. When HydraDB is available, the trace panel reads the editor-reviewed release-to-finding-to-citation path. [Upgrade PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files)
+**Worked upgrade.** The ESLint PR removed a transitive installation of `@eslint/js`. The repo's shared config still imports it. The recorded review aligns the exact catalog change with the import and shows a comment the reviewer can copy. The lint outcome comes from local workspace runs. [Upgrade PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files) · [Run evidence](../bench/eslint-case/summary.json)
 
 **What it complements.** Renovate and Dependabot open upgrade pull requests and link release notes; Context7 serves current library docs to coding agents. We have not benchmarked them. Our claim is narrower: a reviewer can see, per dependency, the matching lines between two exact versions with their sources, and an answer's passages are scoped to the version asked about.
 
@@ -46,3 +46,11 @@ No customer or design-partner conversation. No observed engineer using it. No pr
 ## 7. Pilot we would run
 
 Bring one repo and up to three real dependency upgrades. Compare time to a usable comment, citation accuracy, and which proposed checks the team keeps. Track use on a second PR separately from pilot interest. [Public pilot issue draft](https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot)
+
+## 8. Launch sequence
+
+1. Open directly on the homepage desk with the local lint failure selected. Go to the cited import, inspect the pinned source, and copy the comment. Send every launch surface to that same review.
+2. On the scoreboard, show the reduction in false alarms and the recall trade-off against flagging every major bump. Show the model tie, one missed CI failure, and the TypeScript transfer result. Replay the frozen ESLint bundle.
+3. Invite maintainers reviewing shared tooling to bring one public PR. For five first-time reviewers, track whether they can cite the correct source and copy a usable note within 90 seconds. Record return use and willingness to pay as distinct signals.
+
+**Launch copy.** A routine ESLint bump broke lint. HopGraph traced it to an undeclared import in the repo's shared config. Follow the exact line, copy the review, and inspect the misses on held-out PRs. [Worked case](../bench/eslint-case/summary.json) · [Sealed results](../bench/upgrade/RESULTS.md)

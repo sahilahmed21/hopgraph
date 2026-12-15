@@ -1,0 +1,786 @@
+{
+  "scores": {
+    "detector": {
+      "n": 187,
+      "red": 98,
+      "green": 89,
+      "recall": [
+        62,
+        98,
+        0.633,
+        [
+          0.534,
+          0.721
+        ]
+      ],
+      "false_positive_rate": [
+        37,
+        89,
+        0.416,
+        [
+          0.319,
+          0.52
+        ]
+      ],
+      "precision": [
+        62,
+        99,
+        0.626,
+        [
+          0.528,
+          0.715
+        ]
+      ],
+      "abstained": 18,
+      "per_class_recall": {
+        "CONFIG": [
+          0,
+          8
+        ],
+        "ENGINE": [
+          9,
+          12
+        ],
+        "LOCKFILE": [
+          0,
+          11
+        ],
+        "MISSING_MODULE": [
+          7,
+          9
+        ],
+        "PEER": [
+          30,
+          37
+        ],
+        "PLUGIN_API": [
+          0,
+          14
+        ],
+        "RULE_VIOLATION": [
+          0,
+          1
+        ],
+        "UNKNOWN": [
+          0,
+          6
+        ]
+      },
+      "name": "HopGraph rules"
+    },
+    "llm_notes_reg": {
+      "n": 187,
+      "red": 98,
+      "green": 89,
+      "recall": [
+        60,
+        98,
+        0.612,
+        [
+          0.513,
+          0.703
+        ]
+      ],
+      "false_positive_rate": [
+        36,
+        89,
+        0.404,
+        [
+          0.309,
+          0.508
+        ]
+      ],
+      "precision": [
+        60,
+        96,
+        0.625,
+        [
+          0.525,
+          0.715
+        ]
+      ],
+      "abstained": 0,
+      "per_class_recall": {
+        "CONFIG": [
+          0,
+          8
+        ],
+        "ENGINE": [
+          9,
+          12
+        ],
+        "LOCKFILE": [
+          0,
+          11
+        ],
+        "MISSING_MODULE": [
+          1,
+          9
+        ],
+        "PEER": [
+          13,
+          37
+        ],
+        "PLUGIN_API": [
+          0,
+          14
+        ],
+        "RULE_VIOLATION": [
+          0,
+          1
+        ],
+        "UNKNOWN": [
+          0,
+          6
+        ]
+      },
+      "name": "Model + notes + registry facts"
+    },
+    "llm_notes": {
+      "n": 187,
+      "red": 98,
+      "green": 89,
+      "recall": [
+        59,
+        98,
+        0.602,
+        [
+          0.503,
+          0.693
+        ]
+      ],
+      "false_positive_rate": [
+        34,
+        89,
+        0.382,
+        [
+          0.288,
+          0.486
+        ]
+      ],
+      "precision": [
+        59,
+        93,
+        0.634,
+        [
+          0.533,
+          0.725
+        ]
+      ],
+      "abstained": 0,
+      "per_class_recall": {
+        "CONFIG": [
+          1,
+          8
+        ],
+        "ENGINE": [
+          7,
+          12
+        ],
+        "LOCKFILE": [
+          0,
+          11
+        ],
+        "MISSING_MODULE": [
+          1,
+          9
+        ],
+        "PEER": [
+          3,
+          37
+        ],
+        "PLUGIN_API": [
+          0,
+          14
+        ],
+        "RULE_VIOLATION": [
+          0,
+          1
+        ],
+        "UNKNOWN": [
+          0,
+          6
+        ]
+      },
+      "name": "Model + release notes"
+    },
+    "flag_major": {
+      "n": 187,
+      "red": 98,
+      "green": 89,
+      "recall": [
+        98,
+        98,
+        1.0,
+        [
+          0.962,
+          1.0
+        ]
+      ],
+      "false_positive_rate": [
+        89,
+        89,
+        1.0,
+        [
+          0.959,
+          1.0
+        ]
+      ],
+      "precision": [
+        98,
+        187,
+        0.524,
+        [
+          0.453,
+          0.594
+        ]
+      ],
+      "abstained": 0,
+      "per_class_recall": {
+        "CONFIG": [
+          0,
+          8
+        ],
+        "ENGINE": [
+          0,
+          12
+        ],
+        "LOCKFILE": [
+          0,
+          11
+        ],
+        "MISSING_MODULE": [
+          0,
+          9
+        ],
+        "PEER": [
+          0,
+          37
+        ],
+        "PLUGIN_API": [
+          0,
+          14
+        ],
+        "RULE_VIOLATION": [
+          0,
+          1
+        ],
+        "UNKNOWN": [
+          0,
+          6
+        ]
+      },
+      "name": "Flag every major bump"
+    }
+  },
+  "paired": {
+    "flag_major": {
+      "recall": [
+        -0.367,
+        -0.464,
+        -0.277
+      ],
+      "fpr": [
+        -0.584,
+        -0.688,
+        -0.481
+      ],
+      "precision": [
+        0.102,
+        0.037,
+        0.17
+      ]
+    },
+    "llm_notes": {
+      "recall": [
+        0.031,
+        -0.097,
+        0.158
+      ],
+      "fpr": [
+        0.034,
+        -0.097,
+        0.163
+      ],
+      "precision": [
+        -0.008,
+        -0.095,
+        0.083
+      ]
+    },
+    "llm_notes_reg": {
+      "recall": [
+        0.02,
+        -0.115,
+        0.154
+      ],
+      "fpr": [
+        0.011,
+        -0.141,
+        0.15
+      ],
+      "precision": [
+        0.001,
+        -0.089,
+        0.103
+      ]
+    }
+  },
+  "replays": {
+    "peer": {
+      "id": "02cd9d5d1d57",
+      "repo": "gerkoh/excalidraw-mac",
+      "number": 30,
+      "url": "https://github.com/gerkoh/excalidraw-mac/pull/30",
+      "checks": "https://github.com/gerkoh/excalidraw-mac/pull/30/checks",
+      "state": "breaks",
+      "reason": "",
+      "findings": [
+        {
+          "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+          "klass": "PEER",
+          "path": [
+            "packageversion:eslint-plugin-react@7.37.5",
+            "PEER_REQUIRES",
+            "package:eslint"
+          ],
+          "rule": "R3",
+          "subject": "eslint-plugin-react"
+        },
+        {
+          "detail": "PR edits package.json but not the lockfile; CI installs from the frozen lockfile",
+          "klass": "LOCKFILE",
+          "path": [
+            "file:package.json",
+            "CHANGED",
+            "package:eslint",
+            "lockfile unchanged",
+            "install frozen"
+          ],
+          "rule": "R6",
+          "subject": "eslint"
+        }
+      ],
+      "observed": "PEER"
+    },
+    "gap": {
+      "id": "10fc3fa0c945",
+      "repo": "RichDom2185/glam-mailer",
+      "number": 449,
+      "url": "https://github.com/RichDom2185/glam-mailer/pull/449",
+      "checks": "https://github.com/RichDom2185/glam-mailer/pull/449/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "LOCKFILE"
+    }
+  },
+  "misses": [
+    {
+      "id": "10fc3fa0c945",
+      "repo": "RichDom2185/glam-mailer",
+      "number": 449,
+      "url": "https://github.com/RichDom2185/glam-mailer/pull/449",
+      "checks": "https://github.com/RichDom2185/glam-mailer/pull/449/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "1a5db68d1c97",
+      "repo": "IgorKowalczyk/is-browser",
+      "number": 479,
+      "url": "https://github.com/IgorKowalczyk/is-browser/pull/479",
+      "checks": "https://github.com/IgorKowalczyk/is-browser/pull/479/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "262c191e3d36",
+      "repo": "mariosknl/portfolio_new",
+      "number": 335,
+      "url": "https://github.com/mariosknl/portfolio_new/pull/335",
+      "checks": "https://github.com/mariosknl/portfolio_new/pull/335/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "2cff0bd3491f",
+      "repo": "IgorKowalczyk/majo.exe",
+      "number": 2034,
+      "url": "https://github.com/IgorKowalczyk/majo.exe/pull/2034",
+      "checks": "https://github.com/IgorKowalczyk/majo.exe/pull/2034/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "31982f44fd7f",
+      "repo": "celo-org/mondeto",
+      "number": 299,
+      "url": "https://github.com/celo-org/mondeto/pull/299",
+      "checks": "https://github.com/celo-org/mondeto/pull/299/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "31a9881c84a4",
+      "repo": "faergeek/violette",
+      "number": 904,
+      "url": "https://github.com/faergeek/violette/pull/904",
+      "checks": "https://github.com/faergeek/violette/pull/904/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "3f6e3b76ba83",
+      "repo": "pubkey/async-test-util",
+      "number": 351,
+      "url": "https://github.com/pubkey/async-test-util/pull/351",
+      "checks": "https://github.com/pubkey/async-test-util/pull/351/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "CONFIG"
+    },
+    {
+      "id": "47eb6d53c959",
+      "repo": "repobuddy/eslint-plugin-harmony",
+      "number": 970,
+      "url": "https://github.com/repobuddy/eslint-plugin-harmony/pull/970",
+      "checks": "https://github.com/repobuddy/eslint-plugin-harmony/pull/970/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "UNKNOWN"
+    },
+    {
+      "id": "49eac0c81b00",
+      "repo": "LumenWipe/lumenwipe",
+      "number": 614,
+      "url": "https://github.com/LumenWipe/lumenwipe/pull/614",
+      "checks": "https://github.com/LumenWipe/lumenwipe/pull/614/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "67116c2f1a59",
+      "repo": "GW2Treasures/gw2.me",
+      "number": 2266,
+      "url": "https://github.com/GW2Treasures/gw2.me/pull/2266",
+      "checks": "https://github.com/GW2Treasures/gw2.me/pull/2266/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "678d1bfc8c78",
+      "repo": "proeco/proeco-ogp",
+      "number": 704,
+      "url": "https://github.com/proeco/proeco-ogp/pull/704",
+      "checks": "https://github.com/proeco/proeco-ogp/pull/704/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PEER"
+    },
+    {
+      "id": "67b1c5f595c4",
+      "repo": "nethesis/nethvoice-cti",
+      "number": 571,
+      "url": "https://github.com/nethesis/nethvoice-cti/pull/571",
+      "checks": "https://github.com/nethesis/nethvoice-cti/pull/571/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PEER"
+    },
+    {
+      "id": "6871b9b2af74",
+      "repo": "SlashNephy/arm-supplementary",
+      "number": 980,
+      "url": "https://github.com/SlashNephy/arm-supplementary/pull/980",
+      "checks": "https://github.com/SlashNephy/arm-supplementary/pull/980/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "872383d7ca46",
+      "repo": "curiousgeorgios/linear-gratis",
+      "number": 47,
+      "url": "https://github.com/curiousgeorgios/linear-gratis/pull/47",
+      "checks": "https://github.com/curiousgeorgios/linear-gratis/pull/47/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "945e4f25f606",
+      "repo": "pubkey/array-push-at-sort-position",
+      "number": 290,
+      "url": "https://github.com/pubkey/array-push-at-sort-position/pull/290",
+      "checks": "https://github.com/pubkey/array-push-at-sort-position/pull/290/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "CONFIG"
+    },
+    {
+      "id": "98dcd33c20eb",
+      "repo": "croutonn/graphql-codegen-plugin-typescript-swr",
+      "number": 290,
+      "url": "https://github.com/croutonn/graphql-codegen-plugin-typescript-swr/pull/290",
+      "checks": "https://github.com/croutonn/graphql-codegen-plugin-typescript-swr/pull/290/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PEER"
+    },
+    {
+      "id": "a243b588e594",
+      "repo": "km-tr/pr.kumata.ro",
+      "number": 442,
+      "url": "https://github.com/km-tr/pr.kumata.ro/pull/442",
+      "checks": "https://github.com/km-tr/pr.kumata.ro/pull/442/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "a8bbfe22283d",
+      "repo": "OpenBookings/OpenBookings",
+      "number": 127,
+      "url": "https://github.com/OpenBookings/OpenBookings/pull/127",
+      "checks": "https://github.com/OpenBookings/OpenBookings/pull/127/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "UNKNOWN"
+    },
+    {
+      "id": "af9cd62775d8",
+      "repo": "catppuccin/jupyterlab",
+      "number": 77,
+      "url": "https://github.com/catppuccin/jupyterlab/pull/77",
+      "checks": "https://github.com/catppuccin/jupyterlab/pull/77/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "CONFIG"
+    },
+    {
+      "id": "b905508426c0",
+      "repo": "KenCir/vrc-profile",
+      "number": 5,
+      "url": "https://github.com/KenCir/vrc-profile/pull/5",
+      "checks": "https://github.com/KenCir/vrc-profile/pull/5/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "ba67be8f4080",
+      "repo": "Platypuschan/ns8-organizr-reworked",
+      "number": 40,
+      "url": "https://github.com/Platypuschan/ns8-organizr-reworked/pull/40",
+      "checks": "https://github.com/Platypuschan/ns8-organizr-reworked/pull/40/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "CONFIG"
+    },
+    {
+      "id": "c41dec92d6e7",
+      "repo": "mastodon/mastodon",
+      "number": 42036,
+      "url": "https://github.com/mastodon/mastodon/pull/42036",
+      "checks": "https://github.com/mastodon/mastodon/pull/42036/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "c60a236d80c6",
+      "repo": "polydoc-tech/polydoc-mcp",
+      "number": 16,
+      "url": "https://github.com/polydoc-tech/polydoc-mcp/pull/16",
+      "checks": "https://github.com/polydoc-tech/polydoc-mcp/pull/16/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PEER"
+    },
+    {
+      "id": "c761601c900c",
+      "repo": "TryGhost/NQL",
+      "number": 162,
+      "url": "https://github.com/TryGhost/NQL/pull/162",
+      "checks": "https://github.com/TryGhost/NQL/pull/162/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "CONFIG"
+    },
+    {
+      "id": "ca6f858d400d",
+      "repo": "Dehoist/Open-Source",
+      "number": 218,
+      "url": "https://github.com/Dehoist/Open-Source/pull/218",
+      "checks": "https://github.com/Dehoist/Open-Source/pull/218/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "cd939b0a5005",
+      "repo": "TryGhost/eslint-plugin-ghost",
+      "number": 47,
+      "url": "https://github.com/TryGhost/eslint-plugin-ghost/pull/47",
+      "checks": "https://github.com/TryGhost/eslint-plugin-ghost/pull/47/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "d40cad3075fe",
+      "repo": "seongilp/clickpower",
+      "number": 13,
+      "url": "https://github.com/seongilp/clickpower/pull/13",
+      "checks": "https://github.com/seongilp/clickpower/pull/13/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "d5a3451a63c7",
+      "repo": "peter50216/vue-template",
+      "number": 153,
+      "url": "https://github.com/peter50216/vue-template/pull/153",
+      "checks": "https://github.com/peter50216/vue-template/pull/153/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "MISSING_MODULE"
+    },
+    {
+      "id": "d7f3122fc196",
+      "repo": "pmcelhaney/element-test-harness",
+      "number": 38,
+      "url": "https://github.com/pmcelhaney/element-test-harness/pull/38",
+      "checks": "https://github.com/pmcelhaney/element-test-harness/pull/38/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PEER"
+    },
+    {
+      "id": "ddd1e1f9808f",
+      "repo": "Commencis/starter-nextjs",
+      "number": 177,
+      "url": "https://github.com/Commencis/starter-nextjs/pull/177",
+      "checks": "https://github.com/Commencis/starter-nextjs/pull/177/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "e6c11c7eabe6",
+      "repo": "jdwillmsen/countdown-app",
+      "number": 69,
+      "url": "https://github.com/jdwillmsen/countdown-app/pull/69",
+      "checks": "https://github.com/jdwillmsen/countdown-app/pull/69/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    },
+    {
+      "id": "e9dd4da4d322",
+      "repo": "Turbo87/semver-cargo",
+      "number": 413,
+      "url": "https://github.com/Turbo87/semver-cargo/pull/413",
+      "checks": "https://github.com/Turbo87/semver-cargo/pull/413/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PEER"
+    },
+    {
+      "id": "eded39660925",
+      "repo": "sapphiredev/framework",
+      "number": 862,
+      "url": "https://github.com/sapphiredev/framework/pull/862",
+      "checks": "https://github.com/sapphiredev/framework/pull/862/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "CONFIG"
+    },
+    {
+      "id": "f28369de70b1",
+      "repo": "Recodive/Recodive",
+      "number": 158,
+      "url": "https://github.com/Recodive/Recodive/pull/158",
+      "checks": "https://github.com/Recodive/Recodive/pull/158/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "f82484845339",
+      "repo": "Crafter-Y/dhbw-app-wrapper",
+      "number": 11,
+      "url": "https://github.com/Crafter-Y/dhbw-app-wrapper/pull/11",
+      "checks": "https://github.com/Crafter-Y/dhbw-app-wrapper/pull/11/checks",
+      "state": "cannot_determine",
+      "reason": "head lockfile or manifests unreadable",
+      "findings": [],
+      "observed": "PLUGIN_API"
+    },
+    {
+      "id": "fda70957d5ad",
+      "repo": "jo3-l/obscenity",
+      "number": 128,
+      "url": "https://github.com/jo3-l/obscenity/pull/128",
+      "checks": "https://github.com/jo3-l/obscenity/pull/128/checks",
+      "state": "no_finding",
+      "reason": "",
+      "findings": [],
+      "observed": "LOCKFILE"
+    }
+  ],
+  "transfer": {
+    "recall": [
+      1,
+      10
+    ],
+    "false_positive_rate": [
+      6,
+      140
+    ]
+  }
+}

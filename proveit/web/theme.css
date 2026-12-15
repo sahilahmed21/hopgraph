@@ -13,6 +13,8 @@
   --good: #ff4a1f;          /* passages the graph added */
   --good-bg: rgba(255, 74, 31, 0.14);
   --bad: #ff8f7a;
+  --diff-add: #8ed9a8;
+  --diff-remove: #ffadab;
   --mark: #6b3a12;          /* answer highlight in passages */
 
   --font-display: "Funnel Display", system-ui, sans-serif;

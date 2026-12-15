@@ -13,6 +13,7 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     const errors = [];
     const requestUrls = [];
     let postCount = 0;
+    let upgradeRequests = 0;
     page.on('pageerror', error => errors.push(error.message));
     page.on('request', r => requestUrls.push(r.url()));
     await page.route('**/*', async route => {
@@ -21,6 +22,13 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
         const headers = {'access-control-allow-origin':'https://enabled.invalid','access-control-allow-headers':'content-type','access-control-allow-methods':'GET, POST, OPTIONS','access-control-expose-headers':'Retry-After, X-Request-ID'};
         if (route.request().method() === 'OPTIONS') return route.fulfill({status:204,headers});
         if (url.pathname === '/readyz') return route.fulfill({headers,json:{ready:true,backend:'hydradb'}});
+        if (url.pathname === '/api/upgrade/analyze') {
+          upgradeRequests++;
+          if (upgradeRequests === 2) return route.fulfill({status:429, headers:{...headers,'retry-after':'15'},json:{detail:'Analyzer busy.'}});
+          return route.fulfill({headers,json:{repo:'demo/repo',number:42,title:'Update ESLint',
+            bumped:[{pkg:'eslint',from:'9',to:'10',state:'no_finding',findings:[],comment:'### ESLint review'}],
+            detected:['eslint'],scope:'Install checks.',timing_ms:{fetch:10,analyse:20}}});
+        }
         if (url.pathname === '/api/upgrade-trace/lookup') return route.fulfill({headers,json:{
           backend:'hydradb', review:'eslint-v10', finding:'lookup', start:'ESLint 10.17.0',
           source:'https://eslint.org/docs/latest/use/migrate-to-10.0.0#config-lookup-from-file',
@@ -40,19 +48,51 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     });
     await page.goto('https://replay.invalid/');
     await page.context().grantPermissions(['clipboard-read', 'clipboard-write'], {origin:'https://replay.invalid'});
-    await page.getByRole('heading', {name:'A routine ESLint bump broke lint. We caught why.'}).waitFor();
+    await page.getByRole('heading', {name:'Know what to check before you merge.'}).waitFor();
     const upgrade = page.locator('#eslint-review');
     await upgrade.getByRole('heading', {name:/Shared config imports/}).waitFor();
+    await page.locator('#upgrade-proof-strip').getByText('41.6%', {exact:true}).waitFor();
+    await page.locator('#upgrade-score-table').getByText('Model + notes + registry facts', {exact:true}).waitFor();
+    await page.locator('#upgrade-transfer').getByText(/caught 1 of 10 failures/).waitFor();
+    for (const width of [320, 390, 768, 1440]) {
+      await page.setViewportSize({width, height:844});
+      const layout = await page.evaluate(() => ({
+        pageWidth: document.documentElement.scrollWidth, viewportWidth: innerWidth,
+        verdictBottom: document.querySelector('.desk-verdict').getBoundingClientRect().bottom,
+        copyBottom: document.getElementById('upgrade-copy').getBoundingClientRect().bottom,
+        viewportHeight: innerHeight,
+      }));
+      assert.ok(layout.pageWidth <= layout.viewportWidth, JSON.stringify(layout));
+      if ([390, 1440].includes(width)) {
+        assert.ok(layout.verdictBottom <= layout.viewportHeight, JSON.stringify(layout));
+        assert.ok(layout.copyBottom <= layout.viewportHeight, JSON.stringify(layout));
+      }
+    }
+    await page.setViewportSize({width:390,height:844});
+    await upgrade.getByRole('link', {name:'See the import in the diff'}).click();
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'upgrade-import-line');
+    await page.locator('#upgrade-replays').getByRole('link', {name:'Cannot determine'}).click();
+    await page.locator('#upgrade-replay').getByText(/head lockfile or manifests unreadable/).waitFor();
+    await page.locator('#upgrade-replays').getByRole('link', {name:'Peer range mismatch'}).click();
+    await page.locator('#upgrade-replay').getByText(/peer-requires/).first().waitFor();
+    await page.locator('#upgrade-replays').getByRole('link', {name:'Missing import'}).click();
     await upgrade.getByRole('button', {name:'Node runtime'}).click();
     await upgrade.getByRole('heading', {name:'The pinned Node version meets the target range'}).waitFor();
     assert.match(page.url(), /finding=runtime#eslint-review$/);
     await page.reload();
     await upgrade.getByRole('heading', {name:'The pinned Node version meets the target range'}).waitFor();
-    await upgrade.getByRole('checkbox', {name:'Include this finding in the PR comment'}).uncheck();
+    await upgrade.getByRole('checkbox', {name:'Include this finding in the PR comment'}).check();
+    await upgrade.getByRole('button', {name:'Mark unresolved'}).click();
+    const saved = await upgrade.getByRole('link', {name:'Link to this review'}).getAttribute('href');
+    await page.goto(saved);
     await upgrade.getByText('Preview Markdown', {exact:true}).click();
+    const pending = await upgrade.getByRole('textbox', {name:'PR comment Markdown'}).inputValue();
+    assert.match(pending, /Reviewer status.*Unresolved/);
+    assert.match(pending, /package engines/);
+    await upgrade.getByRole('checkbox', {name:'Include this finding in the PR comment'}).uncheck();
     const preview = await upgrade.getByRole('textbox', {name:'PR comment Markdown'}).inputValue();
-    assert.ok(preview.includes('/migrate-to-10.0.0#config-lookup-from-file'));
-    assert.doesNotMatch(preview, /target package engines/);
+    assert.ok(preview.includes('/tooling/eslint/base.js#L5'));
+    assert.doesNotMatch(preview, /package engines/);
     await upgrade.getByRole('button', {name:'Copy PR comment'}).click();
     await upgrade.getByText('PR comment copied.', {exact:true}).waitFor();
     assert.equal((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n'), preview);
@@ -110,6 +150,11 @@ const side = (answer) => ({answer, passages:[{pid:'one', title:'Source', text:'S
     assert.equal(postCount,0);
     assert.ok(!requestUrls.some(url=>url.includes('/api/') || url.includes('/readyz')));
     await page.goto('https://enabled.invalid/');
+    await page.locator('#pr-url').fill('https://github.com/demo/repo/pull/42');
+    await page.locator('#pr-form').getByRole('button', {name:'Check', exact:true}).click();
+    await page.locator('#pr-result').getByText(/No rule fired/).waitFor();
+    await page.locator('#pr-form').getByRole('button', {name:'Check', exact:true}).click();
+    await page.locator('#pr-status').getByText('Analyzer busy. Try again in 15 seconds.').waitFor();
     await upgrade.getByRole('button', {name:'Config lookup'}).click();
     await upgrade.getByText('Check citation scope and graph path', {exact:true}).click();
     await upgrade.getByRole('button', {name:'Read live graph path'}).click();

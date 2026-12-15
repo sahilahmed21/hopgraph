@@ -1,14 +1,24 @@
 # HopGraph
 
-**Check what changed before you upgrade.** HopGraph compares two releases of a dependency, cites the exact documentation passage, and writes the pull-request comment. It runs on [HydraDB](https://github.com/hydra-db/hydradb) with [SelfGraph](https://github.com/hydra-db/selfgraph) turning versioned documentation into the graph.
+**Know what to check before merging a dependency upgrade.** HopGraph reads a public npm upgrade PR, checks install and build risks against repo and registry facts, and prepares a review comment. The worked review opens on an actual Renovate PR and connects the changed version to the import that failed to load.
 
-[**Open the live demo**](https://hopgraph.onrender.com) · [Review a dependency file](https://hopgraph.onrender.com/#deps) · [Ask the docs](https://hopgraph.onrender.com/#ask) · [Evidence](https://hopgraph.onrender.com/#proof) · [Reproduce](#reproduce)
+The review desk opens on the decisive finding. Select **See the import in the diff**, verify the pinned line, then copy the PR comment. A review link restores the finding and which items the reviewer included or marked unresolved.
+
+[Worked ESLint case](bench/eslint-case/summary.json) · [Sealed upgrade benchmark](bench/upgrade/RESULTS.md) · [Reproduce](#reproduce) · [Public deployment](https://sahilahmed21.github.io/hopgraph/)
 
 <a href="https://hopgraph.onrender.com"><img src="docs/img/hero.png" alt="HopGraph's pull-request comment for a Renovate ESLint 9 to 10 upgrade: the shared config imports @eslint/js, which ESLint 10 no longer installs" width="100%"></a>
 
 ## The worked case
 
 Renovate's [ESLint 9.39.5 to 10.17.0 PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files) on `t3-stack-turbo` breaks lint as opened. `tooling/eslint/base.js` imports `@eslint/js`, which `tooling/eslint/package.json` never declares. ESLint 9 pulled it in; ESLint 10 does not. Loading the config fails in `apps/nextjs` and `packages/api` (lint exits 2), and adding `@eslint/js ^10.0.1` restores both. The evidence is in [`bench/eslint-case/`](bench/eslint-case/). HopGraph surfaces the finding with its sources and copies it as a cited Markdown comment.
+
+Those lint results came from local workspace runs. The showcase PR is separate from the sealed CI-scored comparison.
+
+## Upgrade-impact results
+
+On 187 matched ESLint upgrade PRs, the rules caught **63.3%** of failures and flagged **41.6%** of green PRs. Flagging every major bump caught **100%** of failures and flagged **100%** of greens. Both model baselines were statistically indistinguishable from the rules. The frozen TypeScript 6 transfer caught **1 of 10** failures.
+
+The live analyzer uses an in-memory graph. A separate SelfGraph/HydraDB check returned the same verdicts as the dict control on 21 cases. [Full results](bench/upgrade/RESULTS.md) · [Frozen protocol](bench/upgrade/protocol.json)
 
 ## Try it
 

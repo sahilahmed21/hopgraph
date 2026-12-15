@@ -46,7 +46,7 @@
     },
     "basejs": {
       "label": "tooling/eslint/base.js line 5: import eslint from \"@eslint/js\"",
-      "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/7164d66a69fe3eaad1768e784da6268c731f75f8/tooling/eslint/base.js",
+      "url": "https://github.com/tgmarinho/t3-stack-turbo/blob/ea98b77d8b2d8989079e0cbf77e4a83fc36292f6/tooling/eslint/base.js#L5",
       "excerpt": "import eslint from \"@eslint/js\";"
     },
     "dependsjs": {
