@@ -91,7 +91,8 @@ Build the current workbench with the command in [Reproduce](#reproduce), includi
 | `diff()` | same spike; `proveit/upgrade/sg_diff.py` | Called once, returns added and retired relations. In the live PR check: base and head commits go through `insert.text(replace_source=True)` on the embedded SQLite store (no server, no model call, about 1.5 s on a 4,000-row case), and `diff()` lists the resolved packages the upgrade retired. It does not decide the verdict; it is a second reading that names the same dropped import |
 | `insert.facts` into HydraDB at boot, then scope reads | `proveit/vqs_live.py` (`attach_hydra`, `SwitchIndex`) | In the live Q&A: every answer's scope is read from HydraDB once the load is verified (`scope.store`) |
 | `check_citations` | `proveit/app.py` | In the live Q&A: the reader is asked to cite passage numbers, and SelfGraph checks each cited sentence against its passages, with no model call. It flags terms the cited passage does not hold, including a project name that only the scope states |
-| Valid time (`as_of`), `check_answerable` | not used | `check_answerable` judges term coverage of a graph of entities; ours holds only project, document and version entities, so it would misjudge content questions |
+| `check_answerable` | live Q&A refusal gate for unknown versions (measured: `bench/answerable-agreement.md`) | it judges whether named entities exist, so it is used only for the version-in-corpus check, not for content questions |
+| Valid time (`as_of`) | not used | the corpus has no valid-time facts we load |
 
 SelfGraph turns versioned docs and their changes into graph records in HydraDB. HopGraph uses those records to scope retrieval by project and version and surface supporting evidence. The recorded benchmark works at the version granularity of its corpus. The upgrade review checks exact release docs before making a recommendation.
 

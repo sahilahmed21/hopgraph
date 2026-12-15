@@ -46,7 +46,7 @@ class SwitchIndex:
     what each request read so the answer can show it."""
 
     def __init__(self, mem):
-        self.mem, self.hydra = mem, None
+        self.mem, self.hydra, self.graph = mem, None, None
 
     def use_hydra(self, index) -> None:
         self.hydra = index
@@ -97,6 +97,7 @@ async def attach_hydra(switch: SwitchIndex, rows: list[dict], uri: str, token: s
         if res["failed"] or checked["mismatched"]:
             raise RuntimeError(f"graph load incomplete: {len(res['failed'])} failed, {len(checked['mismatched'])} mismatched")
         switch.use_hydra(index)
+        switch.graph = graph  # the SelfGraph handle: the refusal gate asks it check_answerable
         state.update(state="hydradb", sources=res["sources"], load_s=round(time.perf_counter() - t, 1))
     except Exception as e:  # noqa: BLE001 - Q&A keeps serving from memory
         log.warning("hydra_attach_failed error_type=%s", type(e).__name__)
@@ -156,34 +157,67 @@ def _covers(label: str, token: str) -> bool:
             or (label.endswith(".x") and token.startswith(label[:-1])))
 
 
-def unknown_versions(question: str, reg: dict[str, list[str]]) -> list[str]:
-    """Dotted version tokens in the question that no named project has. A bare number (`22`) is not a claim we can refute."""
+def _named(question: str, reg: dict[str, list[str]]) -> list[str]:
     ql = question.lower()
-    projects = {p for p, rx in vqs.PROJECT_RX.items() if p in reg and vqs.re.search(rx, ql)}
-    if not projects:
-        return []
-    known = {vqs.norm_version(v) for p in projects for v in reg[p]}
+    return [p for p, rx in vqs.PROJECT_RX.items() if p in reg and vqs.re.search(rx, ql)]
+
+
+def _tokens(question: str) -> list[str]:
     out: list[str] = []
-    for tok in vqs._VERSION_TOKEN.findall(ql):
+    for tok in vqs._VERSION_TOKEN.findall(question.lower()):
         t = vqs.norm_version(tok)
-        if "." not in t or t in out or any(_covers(k, t) for k in known):
-            continue
-        out.append(t)
+        if "." in t and t not in out:  # a bare number (`22`) is not a claim we can refute
+            out.append(t)
     return out
+
+
+def unknown_versions(question: str, reg: dict[str, list[str]]) -> list[str]:
+    """Rules gate: dotted version tokens in the question that no named project has."""
+    projects = _named(question, reg)
+    known = {vqs.norm_version(v) for p in projects for v in reg[p]}
+    return [t for t in _tokens(question) if projects and not any(_covers(k, t) for k in known)]
+
+
+async def graph_unknown_versions(graph, question: str, reg: dict[str, list[str]]) -> list[str]:
+    """SelfGraph gate: the same tokens, but whether `<project> <version>` exists is `check_answerable` on the version graph.
+    Matching `1.21` to `1.21.0` or `4.2.1` to `4.x` is still ours (_covers): the graph matches entity names exactly."""
+    projects = _named(question, reg)
+    bad = []
+    for t in _tokens(question) if projects else []:
+        terms = [f"{p} {next((v for v in reg[p] if _covers(vqs.norm_version(v), t)), t)}" for p in projects]
+        found = False
+        for term in terms:
+            found = found or (await graph.check_answerable(question, terms=[term])).verdict != "not_answerable"
+        if not found:
+            bad.append(t)
+    return bad
+
+
+def _refusal(question: str, reg: dict[str, list[str]], bad: list[str], gate: str) -> dict:
+    named = _named(question, reg)
+    have = "; ".join(f"{p}: {len(reg[p])} versions, {reg[p][0]} to {reg[p][-1]}" for p in sorted(named))
+    return {"answer": f"Not covered: {', '.join(bad)} is not a version in this corpus ({have}). "
+                      "Refusing instead of guessing.",
+            "passages": [], "path": [], "retrieval_ms": 0.0, "reader_ms": 0.0, "refused": True, "gate": gate,
+            "scope": {"projects": sorted(named), "versions": [], "scoped": True, "unknown_versions": bad,
+                      "change_records": 0, "document_passages": 0}}
 
 
 def refusal(question: str, reg: dict[str, list[str]]) -> dict | None:
     bad = unknown_versions(question, reg)
-    if not bad:
-        return None
-    ql = question.lower()
-    named = [p for p, rx in vqs.PROJECT_RX.items() if p in reg and vqs.re.search(rx, ql)]
-    have = "; ".join(f"{p}: {len(reg[p])} versions, {reg[p][0]} to {reg[p][-1]}" for p in sorted(named))
-    return {"answer": f"Not covered: {', '.join(bad)} is not a version in this corpus ({have}). "
-                      "Refusing instead of guessing.",
-            "passages": [], "path": [], "retrieval_ms": 0.0, "reader_ms": 0.0, "refused": True,
-            "scope": {"projects": sorted(named), "versions": [], "scoped": True, "unknown_versions": bad,
-                      "change_records": 0, "document_passages": 0}}
+    return _refusal(question, reg, bad, "rules") if bad else None
+
+
+async def guarded(switch: SwitchIndex, question: str, reg: dict[str, list[str]]) -> dict | None:
+    """Refuse versions the corpus lacks: via SelfGraph `check_answerable` once the graph is loaded, else (or if it errors) by rules."""
+    graph = switch.graph
+    if graph is not None:
+        try:
+            bad = await graph_unknown_versions(graph, question, reg)
+            return _refusal(question, reg, bad, "selfgraph") if bad else None
+        except Exception as e:  # noqa: BLE001 - the rules gate answers the same question
+            log.warning("answerable_gate_failed error_type=%s", type(e).__name__)
+    return refusal(question, reg)
 
 
 def build_service(rows: list[dict], vectors: np.ndarray, gw, *, embedder, reader, budget: int = 1000,
@@ -201,6 +235,6 @@ def build_service(rows: list[dict], vectors: np.ndarray, gw, *, embedder, reader
     graph = LiveScoped("graph-dict", Bm25(pool), full, pool, reg,
                        vqs.graph_scope(switch, reg, vqs.graph_sources(pool)[1]))
     svc = Service(naive, graph, gw, reader=reader, corpus={r["pid"]: r for r in pool}, examples=examples or [],
-                  budget=budget, backend="vqs", guard=lambda q: refusal(q, reg), prompt=live_prompt)
+                  budget=budget, backend="vqs", guard=lambda q: guarded(switch, q, reg), prompt=live_prompt)
     svc.scope_switch, svc.scope_rows, svc.scope_store = switch, pool, {"state": "memory"}
     return svc

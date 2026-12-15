@@ -161,3 +161,29 @@ def test_series_and_rc_labels_cover_tokens():
     assert vqs_live.unknown_versions("What changed in Node.js 4.2.1?", reg) == []
     assert vqs_live.unknown_versions("What changed in Node.js 12.1.0?", reg) == ["12.1.0"]
     assert vqs_live.unknown_versions("What changed in TensorRT-LLM 1.0.0?", reg) == []
+
+
+def test_selfgraph_gate_matches_rules_gate_and_refuses_via_check_answerable(tmp_path):
+    import selfgraph as sg
+
+    reg = vqs_live.vqs.registry(ROWS)
+    qs = ["What changed in Node.js 99.1?", "What changed in Node.js 22.0.0?", "What is new in Go 1.21?",
+          "Is fetch stable in Node.js 22.0.0 or 20.0.0?"]
+
+    async def run():
+        async with sg.SelfGraph(store=sg.SQLiteStore(str(tmp_path / "g.sqlite")), llm=None) as g:
+            await vqs_live.vqs.load_graph(g, ROWS)
+            switch = vqs_live.SwitchIndex(None)
+            switch.graph = g
+            return [await vqs_live.guarded(switch, q, reg) for q in qs]
+
+    got = asyncio.run(run())
+    assert got[0]["gate"] == "selfgraph" and got[0]["scope"]["unknown_versions"] == ["99.1"]
+    assert got[1:] == [None, None, None]                      # `1.21` reaches `1.21` by label, both known versions pass
+    assert [bool(vqs_live.refusal(q, reg)) for q in qs] == [True, False, False, False]
+
+
+def test_guard_falls_back_to_rules_without_a_graph():
+    reg = vqs_live.vqs.registry(ROWS)
+    out = asyncio.run(vqs_live.guarded(vqs_live.SwitchIndex(None), "What changed in Node.js 99.1?", reg))
+    assert out["gate"] == "rules"

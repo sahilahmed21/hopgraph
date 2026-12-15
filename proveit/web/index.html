@@ -151,7 +151,8 @@
     <tr><td><code>insert.text(replace_source=True)</code>, <code>diff()</code></td><td>Every live PR check: base commit, then head commit, then the retired relations. It names the dropped import; the rules decide the verdict.</td></tr>
     <tr><td><code>source_diff</code></td><td>The compare panel below: 39 of 39 version diffs matched, with no model call.</td></tr>
     <tr><td><code>check_citations</code></td><td>Flags a cited sentence its passage does not support.</td></tr>
-    <tr><td><code>as_of</code>, <code>check_answerable</code></td><td>Not used.</td></tr>
+    <tr><td><code>check_answerable</code></td><td>Refusal gate in the live Q&amp;A for versions the corpus lacks.</td></tr>
+    <tr><td><code>as_of</code></td><td>Not used.</td></tr>
   </table></div>
   <p>HydraDB costs latency: retrieval p50 is 475 ms one query at a time against 46 ms in memory. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/docs/SELFGRAPH-NOTES.md">The twelve problems we hit with SelfGraph and HydraDB, and what we did about each</a>.</p>
 </div></section>

@@ -62,7 +62,8 @@ HopGraph builds graphs with **SelfGraph** and stores them in **HydraDB**, then m
 | `insert.text(replace_source=True)`, `diff()` | Every live PR check writes the base then the head commit into one source and reads back the retired relations (about 1.5 s, embedded store). It names the dropped import but does not decide the verdict; the rules do. | Live PR check |
 | `check_citations` | Flags cited sentences the cited passage does not support. | Live Q&A |
 | Relation edges | Used as question-matchable facts in the link experiment (not a practical gain, reported). | Experiment |
-| `as_of`, `check_answerable` | Not used. | n/a |
+| `check_answerable` | Live Q&A refusal gate: a question naming a version the corpus lacks is refused when `check_answerable` says `not_answerable` (rules matcher is the fallback). Agrees with the old rules on all real labels and made-up versions; catches 12 releases the rules refused wrongly. | `python scripts/answerable_agreement.py`, `bench/answerable-agreement.md` |
+| `as_of` | Not used. | n/a |
 
 Problems we hit with SelfGraph and HydraDB, and how we worked round each: [`docs/SELFGRAPH-NOTES.md`](docs/SELFGRAPH-NOTES.md).
 

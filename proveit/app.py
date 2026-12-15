@@ -7,6 +7,7 @@ The public endpoint spends the owner's model budget, so the gateway spend cap an
 from __future__ import annotations
 
 import asyncio
+import inspect
 import logging
 import re
 import time
@@ -179,6 +180,8 @@ class Service:
 
     async def ask(self, question: str) -> dict:
         refused = self.guard(question) if self.guard else None
+        if inspect.isawaitable(refused):
+            refused = await refused
 
         async def graph_side():
             return (refused, 0.0) if refused else await self._side(self.graph, question)
