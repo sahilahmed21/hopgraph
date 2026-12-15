@@ -1,0 +1,76 @@
+{
+ "id": "ec3c965995c6",
+ "repo": "seongilp/oyguard",
+ "number": 7,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-18T22:45:54Z",
+ "head_sha": "a1d67ef2f3ad77279df74f557d9f7285d945ab2d",
+ "base_sha": "3aeb2d83a9e87ab79b831152576fdce8f512b4a0",
+ "files": [
+  "frontend/package-lock.json",
+  "frontend/package.json",
+  "frontend/pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 150361653036,
+   "name": "NShiftKey - Ignored list",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150361648846,
+   "name": "NShiftKey - Dockerfile & IaC misconfiguration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150361644085,
+   "name": "NShiftKey - sonarqube - bug",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150361639500,
+   "name": "NShiftKey - sonarqube - code smell",
+   "status": "completed",
+   "conclusion": "action_required",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150361635287,
+   "name": "NShiftKey - sensitive data leakage check",
+   "status": "completed",
+   "conclusion": "action_required",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150361631285,
+   "name": "NShiftKey - open source vulnerability check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150361626402,
+   "name": "NShiftKey - code security check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150361622395,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "9f3b433a723e",
+ "repo": "yuiseki/study-react-google-maps",
+ "number": 162,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T02:00:07Z",
+ "head_sha": "ef3d8fec7ff50bc96800cf5c6e999d78a1ae6c4d",
+ "base_sha": "89972b2b46a02b041be320de335afc083c421e3e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 70151939100,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70149450292,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70147720342,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68674638800,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 67975750741,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

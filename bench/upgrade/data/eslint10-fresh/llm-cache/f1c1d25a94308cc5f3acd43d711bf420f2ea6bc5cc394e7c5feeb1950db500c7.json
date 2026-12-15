@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo shows no Node pin or engines field, so CI may still run on an older Node version and fail before linting. The installed eslint-config-next and React tooling are compatible with ESLint v10, so the most likely failure class is engine mismatch."}

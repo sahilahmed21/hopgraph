@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24.24.0, which satisfies eslint@10.16.0's engine range (^20.19.0 || ^22.13.0 || >=24). The only listed peer on eslint-utils accepts eslint >=8, so eslint 10 is compatible. The lockfile was updated and there are no undeclared imports or config facts indicating a guaranteed CI failure."}

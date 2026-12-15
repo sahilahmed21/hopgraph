@@ -1,0 +1,17 @@
+{
+ "id": "a45948227ac5",
+ "repo": "xwiki-contrib/aws",
+ "number": 33,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-05T22:13:14Z",
+ "head_sha": "a4b9e4a7b09cb70ec588a346b1a51d4c1b9afefd",
+ "base_sha": "9db28a23289fe2d0c3c7655b6cba1521debc829a",
+ "files": [
+  "xwiki-production-cdk/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

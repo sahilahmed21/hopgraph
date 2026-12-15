@@ -1,0 +1,46 @@
+{
+ "id": "9aa95f5781aa",
+ "repo": "wptide/wptide.org",
+ "number": 168,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-08T18:36:38Z",
+ "head_sha": "b1a048e5515414daaf070cc0b7d851d4bec19222",
+ "base_sha": "9023053781038070dd3082b162a6664388ffdbc8",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 102188995258,
+   "name": "Release Tag",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 102188995222,
+   "name": "Deploy Staging",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 102188863454,
+   "name": "Unit test JS",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 102188863350,
+   "name": "Lint JS",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

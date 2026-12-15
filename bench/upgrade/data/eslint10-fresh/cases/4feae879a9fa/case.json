@@ -1,0 +1,110 @@
+{
+ "id": "4feae879a9fa",
+ "repo": "sota-museum/sota",
+ "number": 23,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-07T06:11:12Z",
+ "head_sha": "44ba46f191cfbac4e0d1b06074232bc2497f901b",
+ "base_sha": "b5552266bb5d587baed1375a0c35fb36512bb59e",
+ "files": [
+  "web/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 149712567132,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 149712076443,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 149711710639,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 149711550590,
+   "name": "Security (Snyk)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149711550511,
+   "name": "Unit Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149711550184,
+   "name": "Lint & Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149711550178,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 149711378705,
+   "name": "SonarCloud Code Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "sonarqubecloud"
+  },
+  {
+   "id": 149711010339,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149710396451,
+   "name": "Lint & Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149710396392,
+   "name": "Security (Snyk)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149710396276,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149710396127,
+   "name": "Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "8e43c762ea61",
+ "repo": "tasshi-me/kintone-customize-auto-calc-total-cost",
+ "number": 83,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-16T10:13:18Z",
+ "head_sha": "17b304ae55a93a782fbb7efe1cd87a4089a5836c",
+ "base_sha": "5f33442d93815d68a814ed1e2b2b0f01304aae70",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151981902375,
+   "name": "Test ubuntu-latest 16.x",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151981902311,
+   "name": "Test ubuntu-latest 20.x",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151981902184,
+   "name": "Test ubuntu-latest 18.x",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151981901718,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151981857108,
+   "name": "Test ubuntu-latest 16.x",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151981856957,
+   "name": "Test ubuntu-latest 20.x",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151981856935,
+   "name": "Test ubuntu-latest 18.x",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 151981856320,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 131700479842,
+   "name": "Test ubuntu-latest 16.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131700479840,
+   "name": "Test ubuntu-latest 20.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131700479831,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 131700479426,
+   "name": "Test ubuntu-latest 18.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

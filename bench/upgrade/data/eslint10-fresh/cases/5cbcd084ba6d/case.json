@@ -1,0 +1,25 @@
+{
+ "id": "5cbcd084ba6d",
+ "repo": "unstaticlabs/fuckthevcs.com",
+ "number": 27,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-26T22:12:44Z",
+ "head_sha": "4f6f47f4cae9c3694273a5af7905d1e7f03943b2",
+ "base_sha": "f4766cc4e3710743951d4c8d0bf2f75f5a897376",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 108406928288,
+   "name": "build-and-deploy",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

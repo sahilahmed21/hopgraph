@@ -1,0 +1,931 @@
+{
+ "id": "c076b55870a8",
+ "repo": "unlock-protocol/unlock",
+ "number": 16568,
+ "title": "fix(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-07-01T22:47:17Z",
+ "head_sha": "16c8c551a42177db2012e486d9623b0348b56a18",
+ "base_sha": "9afabd068531959528d7e154fbf0ebbccc2267a1",
+ "files": [
+  "airdrops/package.json",
+  "docker/development/eth-node/package.json",
+  "docker/development/eth-node/yarn.lock",
+  "governance-app/package.json",
+  "governance/package.json",
+  "locksmith/package.json",
+  "package.json",
+  "packages/contracts/package.json",
+  "packages/core/package.json",
+  "packages/eslint-config/package.json",
+  "packages/hardhat-helpers/package.json",
+  "packages/hardhat-plugin/package.json",
+  "packages/networks/package.json",
+  "packages/paywall/package.json",
+  "packages/types/package.json",
+  "packages/unlock-js/package.json",
+  "paywall-app/package.json",
+  "provider/package.json",
+  "smart-contracts/package.json",
+  "subgraph/package.json",
+  "unlock-app/package.json",
+  "unlock-protocol-com/package.json",
+  "wedlocks/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 84655672645,
+   "name": "deploy-docs",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 84655672367,
+   "name": "deploy-unlock-app-vercel",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 84655672337,
+   "name": "deploy-unlock-protocol-com",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 84655672325,
+   "name": "deploy-paywall-app",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 84654465691,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 84653708231,
+   "name": "run-tests / Unit Tests packages/unlock-js",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708203,
+   "name": "run-tests / Unit Tests paywall-app",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708192,
+   "name": "run-tests / Unit Tests governance",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708188,
+   "name": "run-tests / Unit Tests packages/core",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708185,
+   "name": "run-tests / Unit Tests unlock-protocol-com",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708184,
+   "name": "run-tests / Unit Tests governance-app",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708180,
+   "name": "run-tests / Unit Tests docs",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708178,
+   "name": "run-tests / Unit Tests wedlocks",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708177,
+   "name": "run-tests / Unit Tests subgraph",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708175,
+   "name": "run-tests / Unit Tests locksmith",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708174,
+   "name": "run-tests / Unit Tests packages/hardhat-plugin",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708172,
+   "name": "run-tests / Unit Tests packages/contracts",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708168,
+   "name": "run-tests / Unit Tests packages/paywall",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708163,
+   "name": "run-tests / Unit Tests unlock-app",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708161,
+   "name": "run-tests / Unit Tests smart-contracts",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708158,
+   "name": "run-tests / Unit Tests provider",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708157,
+   "name": "run-tests / Unit Tests graph-service",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708064,
+   "name": "smart-contracts-coverage / Run test coverage for smart-contracts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653708042,
+   "name": "cloudflare-deploy-credentials",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653588542,
+   "name": "networks-changed / Run checks for the networks package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653588503,
+   "name": "check-changes / Check for changes in monorepo",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 84653588095,
+   "name": "claude-review",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 99348104505,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 99348085809,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 99344139135,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99188491782,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 99180526825,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99029693680,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 99019848068,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 99014302170,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 99014298273,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98921479022,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98921468113,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98916796986,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98916796974,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98748563123,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 98737405856,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98392965744,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 98378328881,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185644360,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185597555,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185372267,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185372225,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185316284,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185316245,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185240284,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185199721,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185153371,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185124261,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185059002,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98185016434,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98184983076,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98184943395,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98184904059,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98184865063,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98184768406,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98184768177,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 98029784273,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 98012656419,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 97806874848,
+   "name": "prod-pull-request",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 97653029506,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 97635847446,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 97295298961,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 97282819792,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 97122978446,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 97113257412,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96958397674,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 96945591716,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96639241393,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 96623334433,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 96284125906,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 96267999980,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95927312452,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 95911066403,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95715853949,
+   "name": "prod-pull-request",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 95566114403,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 95549838176,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95259189750,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 95247389035,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 95097753213,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 95088621148,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 94942984354,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 94930847471,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 94647429314,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 94633849340,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 94317313163,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 94303521793,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93982866434,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93968785056,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93783716793,
+   "name": "prod-pull-request",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678765095,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678751221,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678747744,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678747736,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678744004,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678743945,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678740014,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678739971,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678732425,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678732383,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678727426,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93678727307,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93671978483,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93671978363,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93671975441,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93671974999,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93651496522,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93637388212,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93332014965,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93321567126,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93223483121,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93223481295,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93223460269,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93223460268,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93218093938,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93218085046,
+   "name": "claude",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93218084853,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93218082522,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93181665551,
+   "name": "health-check",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 93173536791,
+   "name": "fetch_and_create_posts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 93160145221,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 93160140141,
+   "name": "Rebase",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -29,8 +29,8 @@ Everything here is recomputable. `make verify-upgrade` re-runs the rules, labele
 
 Paired bootstrap, detector minus control, 95% interval:
 
-- vs flag_major: false-positive rate -0.584 [-0.688, -0.481]; precision +0.102 [+0.037, +0.170]; recall -0.367 [-0.464, -0.277].
-- vs llm_notes: precision -0.008 [-0.095, +0.083]; recall +0.031 [-0.097, +0.158]; false-positive rate +0.034 [-0.097, +0.163].
+- vs flag_major: false-positive rate -0.584 [-0.682, -0.477]; precision +0.102 [+0.037, +0.170]; recall -0.367 [-0.462, -0.274].
+- vs llm_notes: precision -0.008 [-0.094, +0.083]; recall +0.031 [-0.093, +0.156]; false-positive rate +0.034 [-0.099, +0.162].
 - vs llm_notes_reg: precision +0.001 [-0.089, +0.103]; recall +0.020 [-0.115, +0.154]; false-positive rate +0.011 [-0.141, +0.150].
 
 Pre-registered decisions:
@@ -70,6 +70,37 @@ Every detector finding also carries the graph path that fired it (for example fi
 The detector models install and resolution failures. It cannot see a plugin that crashes on new APIs, a config format change or new lint-rule violations.
 R6 (stale lockfile) worked on dev (1 of 8) and not on test (0 of 11). It is the weakest rule.
 
+## Retrieval baselines on the sealed test (added after the main result; pre-registered before they ran, see protocol.json)
+
+The rubric asks for a fair retrieval baseline. Two arms read the same text as the detector (base-commit manifests, lockfiles, workflows, eslint configs and source; the PR's own manifest and lockfile diff; one registry line per declared dependency; the ESLint migration guide) through the same model, with a fixed query, 1,500-character chunks and top 12: `rag_bm25` (BM25) and `rag_dense` (BM25 top 60 re-ranked by text-embedding-3-small). Parameters were fixed before any run; dev ran first, test once.
+
+| arm (test, n=187) | recall | false alarms | precision | cost per PR (metered) | median latency |
+|---|---|---|---|---|---|
+| HopGraph rules (v1, frozen) | 63.3% | 41.6% | 62.6% | no model call | milliseconds on fetched facts |
+| rag_bm25 | 74.5% | 68.5% | 54.5% | $0.0041 | 3.0 s |
+| rag_dense | 88.8% | 83.1% | 54.0% | $0.0077 | 7.3 s (p95 22 s) |
+| flag every major | 100% | 100% | 52.4% | - | - |
+
+Paired bootstrap, detector minus arm: false alarms -0.270 [-0.416, -0.118] against BM25 and -0.416 [-0.538, -0.293] against embeddings. Precision +0.081 [-0.002, +0.166] against BM25 (not supported under the rule written in advance) and +0.086 [+0.014, +0.161] against embeddings (supported). Recall is lower than both retrieval arms: they flag almost everything, so their precision barely clears flag-every-major. Costs are at the deliberately high metered price used throughout; latency is wall time for retrieval plus one model call.
+
+## Second round: repositories never collected (detector v2, frozen before any arm ran)
+
+After the sealed result we looked at dev only and found one mechanism: under npm, a peer-range conflict (R3) is fatal only where CI installs from the lockfile (`npm ci`). On dev, R3 flagged 21 red and 17 green PRs; 20 of the 21 reds and 4 of the 17 greens ran a frozen install. Detector v2 makes that single change (`graph.peer_fatal`). Dev after the change (tuned on, so not evidence): recall 67.3%, false alarms 21.6%, precision 80.5%.
+
+The confirmation set is the 127 repositories in the original search that were never collected (the alphabetic tail after the 585-case cap); nothing was tuned on or scored there. Hashes and decision rules are in `protocol-fresh.json`, written before any arm ran. 70 PRs had a gold label and an answer from every arm (35 red, 35 green).
+
+| arm (fresh, n=70) | recall | false alarms | precision |
+|---|---|---|---|
+| HopGraph rules (v2) | 51.4% | 20.0% | 72.0% |
+| model + registry facts (llm_notes_reg) | 65.7% | 40.0% | 62.2% |
+| rag_bm25 | 68.6% | 62.9% | 52.2% |
+| rag_dense | 85.7% | 74.3% | 53.6% |
+| flag every major | 100% | 100% | 50.0% |
+
+Paired bootstrap, detector minus arm (seeded, ids sorted, so it reproduces): false alarms against flag-major -0.800 [-0.923, -0.658]; precision +0.220 [+0.071, +0.375]. Against BM25: false alarms -0.429 [-0.667, -0.167], precision +0.198 [-0.003, +0.392] (not supported under the rule written in advance). Against embeddings: false alarms -0.543 [-0.758, -0.310], precision +0.184 [+0.003, +0.361] (supported, barely). Against the model given the registry facts: false alarms -0.200 [-0.400, 0.000], precision +0.098 [-0.074, +0.275], recall -0.143 [-0.343, +0.057]: **no measured difference**. Sensitivity (greens require a success check from a real CI app, n=53): detector 78.3% precision, model+facts 79.3%, BM25 70.6%, embeddings 73.2%.
+
+What this does and does not show: with the same text and the same model, retrieval flags most green PRs; the structured join (import, lockfile, registry peer range, CI install mode) does not. It does not show that the rule engine beats a model that is handed the same extracted facts. n=70 and one package: the precision interval against BM25 includes zero and against embeddings only just clears it; the false-alarm differences are the robust result. The round also gives the first held-out evidence for the dev-derived rule change, but v1 was not rerun on these PRs, so the size of that change's contribution is not isolated.
+
 ## Transfer to a second package: typescript 6 (frozen detector, no tuning)
 
 `bench/upgrade/protocol-typescript6.json`. 260 repos collected, 150 with gold labels: 10 red, 140 green. Every case was scored once.
@@ -98,5 +129,7 @@ The live route uses the dict backend: HydraDB 0.5.0 cannot delete or rewrite a n
 - The green label depends on a check-name regex. A repo whose CI does not exercise the code is excluded, not counted as green.
 - The TypeScript transfer is not in the offline bundle: its cases, labels and predictions are committed, but `make verify-upgrade` replays ESLint only.
 - Small samples: 98 red and 90 green on test for ESLint, 10 red for TypeScript.
-- LLM arms ran once per case with the deployment default sampling. Spend was metered at a deliberately high token price and totalled about $4.1 across dev and test, under the $5 cap.
+- Label noise: of 38 dev greens, 17 had no success check from a real CI app (only third-party scanners such as Vercel or code-scanning apps), so nothing installed or built the project. Our green label accepts them. With the stricter label (`STRICT_GREEN=1`) every arm's false-alarm rate on the sealed test drops a little and the ranking is unchanged.
+- Detector v2 on the sealed test (exploratory, the test was already seen): recall 55.1%, false alarms 27.0%, precision 69.2%. The dev-derived rule trades about 8 points of recall for 15 points fewer false alarms there.
+- LLM arms ran once per case with the deployment default sampling. Spend was metered at a deliberately high token price and totalled about $4.1 across the first dev and test runs, plus about $2.2 (test), $1.0 (dev) and $0.6 (fresh) metered for the retrieval arms and the fresh round.
 - Amendments to the detector after the freeze are listed in `protocol.json`: an inert R2 (swapped fields in the pin row) fixed before any test prediction existed, URL quoting, and a refactor after scoring that changed no prediction (all 399 test predictions identical).

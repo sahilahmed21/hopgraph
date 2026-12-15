@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades eslint to 10.13.0, but @microsoft/eslint-plugin-sdl@1.1.0 declares peerDependencies eslint: ^9 only, so CI is likely to fail on peer dependency resolution under frozen install."}

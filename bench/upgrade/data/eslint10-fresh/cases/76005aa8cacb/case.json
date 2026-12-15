@@ -1,0 +1,25 @@
+{
+ "id": "76005aa8cacb",
+ "repo": "teixeira-fernando/supertest-architecture",
+ "number": 223,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:52:42Z",
+ "head_sha": "2a09011fbee97b5fdcea83f5bbac2c7ff74ec210",
+ "base_sha": "d36b2ec08a3674f7325167c76bf0b2ba076222ea",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150356551634,
+   "name": "build (16.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

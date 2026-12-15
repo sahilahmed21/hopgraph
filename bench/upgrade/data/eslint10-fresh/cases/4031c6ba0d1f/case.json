@@ -1,0 +1,82 @@
+{
+ "id": "4031c6ba0d1f",
+ "repo": "seongilp/kr-museum-now",
+ "number": 7,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-18T22:40:12Z",
+ "head_sha": "869ca16620ed39d54666a39ad768206a99b05abb",
+ "base_sha": "37ea6a2fafaa47248916d0983f473fd6fdab26b9",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150382116374,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 150381970396,
+   "name": "NShiftKey - Ignored list",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150381966088,
+   "name": "NShiftKey - Dockerfile & IaC misconfiguration",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150381961905,
+   "name": "NShiftKey - sonarqube - bug",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150381958031,
+   "name": "NShiftKey - sonarqube - code smell",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150381954795,
+   "name": "NShiftKey - sensitive data leakage check",
+   "status": "completed",
+   "conclusion": "action_required",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150381951410,
+   "name": "NShiftKey - open source vulnerability check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150381947379,
+   "name": "NShiftKey - code security check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "nshiftkey"
+  },
+  {
+   "id": 150381944982,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

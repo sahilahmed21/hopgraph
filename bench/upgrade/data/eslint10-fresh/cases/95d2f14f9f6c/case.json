@@ -1,0 +1,790 @@
+{
+ "id": "95d2f14f9f6c",
+ "repo": "sharlayan/mastodon",
+ "number": 274,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-06T15:33:15Z",
+ "head_sha": "4627dafc5d65f39722da7da7ad9f5063c0c783f3",
+ "base_sha": "32d50b6f4775a7558499124b43e420a53bb5103d",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 152160215914,
+   "name": "test (.ruby-version)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152160215883,
+   "name": "Elastic Search integration testing (opensearchproject/opensearch:2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152160215843,
+   "name": "Elastic Search integration testing (docker.elastic.co/elasticsearch/elasticsearch:7.17.29)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152160215831,
+   "name": "Elastic Search integration testing (docker.elastic.co/elasticsearch/elasticsearch:8.19.23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152160215740,
+   "name": "End to End testing (.ruby-version)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159487519,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 152159186781,
+   "name": "build-image",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159124665,
+   "name": "build-image-streaming",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159122986,
+   "name": "compute-suffix",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159120939,
+   "name": "build (production)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159120264,
+   "name": "Analyze (ruby)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159120108,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159119714,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159119630,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159119271,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152159119163,
+   "name": "check-i18n",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 152128083703,
+   "name": "build-image / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152122626681,
+   "name": "build-image-streaming / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152122582675,
+   "name": "build-image-voice-signal / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152121994170,
+   "name": "build-image / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152121994017,
+   "name": "build-image-streaming / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152121993933,
+   "name": "build-image-voice-signal / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152121993895,
+   "name": "build-image-streaming / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152121993832,
+   "name": "build-image / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152121993308,
+   "name": "build-image-voice-signal / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152064380599,
+   "name": "security",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151839273729,
+   "name": "build-image / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151834181694,
+   "name": "build-image-voice-signal / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151834164267,
+   "name": "build-image-streaming / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151833549157,
+   "name": "build-image / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151833549067,
+   "name": "build-image-streaming / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151833549058,
+   "name": "build-image / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151833548995,
+   "name": "build-image-streaming / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151833548942,
+   "name": "build-image-voice-signal / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151833548843,
+   "name": "build-image-voice-signal / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151833476371,
+   "name": "compute-suffix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151496175377,
+   "name": "label-rebase-needed",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151188829760,
+   "name": "label-rebase-needed",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151128406516,
+   "name": "build-image / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125345727,
+   "name": "build-image-streaming / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125302846,
+   "name": "build-image-voice-signal / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125058514,
+   "name": "build-image-streaming / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125058508,
+   "name": "build-image-streaming / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125058501,
+   "name": "build-image-voice-signal / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125058494,
+   "name": "build-image-voice-signal / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125058454,
+   "name": "build-image / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125058433,
+   "name": "build-image / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151125033002,
+   "name": "compute-suffix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150915802853,
+   "name": "label-rebase-needed",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150709676055,
+   "name": "build-image / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707767756,
+   "name": "build-image-streaming / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707716420,
+   "name": "build-image-voice-signal / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707398298,
+   "name": "build-image-voice-signal / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707398266,
+   "name": "build-image / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707398255,
+   "name": "build-image-streaming / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707398250,
+   "name": "build-image-streaming / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707398244,
+   "name": "build-image / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707398216,
+   "name": "build-image-voice-signal / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150707366103,
+   "name": "compute-suffix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150617067959,
+   "name": "label-rebase-needed",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150320941401,
+   "name": "label-rebase-needed",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150178289794,
+   "name": "build-image / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150172442276,
+   "name": "build-image-voice-signal / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150172376950,
+   "name": "build-image-streaming / merge-images",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150171872208,
+   "name": "build-image-voice-signal / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150171872163,
+   "name": "build-image / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150171872145,
+   "name": "build-image-streaming / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150171872133,
+   "name": "build-image-streaming / build-image (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150171872111,
+   "name": "build-image-voice-signal / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150171872013,
+   "name": "build-image / build-image (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150171825721,
+   "name": "compute-suffix",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149973413700,
+   "name": "Elastic Search integration testing (opensearchproject/opensearch:2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149973413660,
+   "name": "Elastic Search integration testing (docker.elastic.co/elasticsearch/elasticsearch:7.17.29)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149973413638,
+   "name": "Elastic Search integration testing (docker.elastic.co/elasticsearch/elasticsearch:8.19.23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149973413624,
+   "name": "End to End testing (.ruby-version)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149973413613,
+   "name": "test (.ruby-version)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972597618,
+   "name": "Run Chromatic",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334776,
+   "name": "test (17-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334646,
+   "name": "build (production)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334590,
+   "name": "test (14-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334553,
+   "name": "check-i18n",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334498,
+   "name": "Analyze (ruby)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334459,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334433,
+   "name": "Check for relevant changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334398,
+   "name": "test (16-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972334005,
+   "name": "test (15-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972333996,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972333930,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972333835,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972333661,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149972333622,
+   "name": "security",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149702768143,
+   "name": "test (.ruby-version)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149702767958,
+   "name": "Elastic Search integration testing (docker.elastic.co/elasticsearch/elasticsearch:8.19.23)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149702767951,
+   "name": "Elastic Search integration testing (opensearchproject/opensearch:2)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149702767948,
+   "name": "Elastic Search integration testing (docker.elastic.co/elasticsearch/elasticsearch:7.17.29)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149702767849,
+   "name": "End to End testing (.ruby-version)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149702026447,
+   "name": "Run Chromatic",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781804,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781703,
+   "name": "Analyze (javascript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781700,
+   "name": "build (production)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781633,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781543,
+   "name": "test (17-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781530,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781526,
+   "name": "test (16-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781519,
+   "name": "test (15-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781423,
+   "name": "test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781417,
+   "name": "Analyze (ruby)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781390,
+   "name": "test (14-alpine)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781379,
+   "name": "Check for relevant changes",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149701781375,
+   "name": "check-i18n",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "ESLint 10.13.0 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repository engines only require >=18.0.0 and there is no Node pin shown to guarantee a supported runtime. CI is likely to fail on the install/lint step in an older Node environment."}

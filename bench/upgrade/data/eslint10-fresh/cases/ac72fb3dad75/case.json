@@ -1,0 +1,26 @@
+{
+ "id": "ac72fb3dad75",
+ "repo": "sulthonzh/monorepo-switcher",
+ "number": 8,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-18T01:01:56Z",
+ "head_sha": "3934654d439c305880f89888640ec4d56c9a926f",
+ "base_sha": "d847b64fe81eaba5291b449c556f363e9877ce52",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 98893445482,
+   "name": "Version & Publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

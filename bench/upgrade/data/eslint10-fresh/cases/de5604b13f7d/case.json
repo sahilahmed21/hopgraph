@@ -1,0 +1,18 @@
+{
+ "id": "de5604b13f7d",
+ "repo": "xwiki-contrib/guided-tour",
+ "number": 87,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-23T13:31:40Z",
+ "head_sha": "14c3fd8c5347ec75fc41be7b0cd2491014d7879c",
+ "base_sha": "c04a440e7e8233bf51a9682b2802896ed5d99965",
+ "files": [
+  "pnpm-lock.yaml",
+  "pnpm-workspace.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

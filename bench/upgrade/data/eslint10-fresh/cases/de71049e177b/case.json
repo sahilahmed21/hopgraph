@@ -1,0 +1,17 @@
+{
+ "id": "de71049e177b",
+ "repo": "symbo-ls/domql",
+ "number": 289,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-10T11:00:19Z",
+ "head_sha": "ffa39b97a5e05c6d0d7325f58d92535a7eda0f3a",
+ "base_sha": "afc32b3b45dd43b93ba361ba28cd78c56faa1a6e",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

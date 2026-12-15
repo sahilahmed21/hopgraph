@@ -1,0 +1,18 @@
+{
+ "id": "f69c6a26ace0",
+ "repo": "stuartb55/timesheet",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-31T03:04:19Z",
+ "head_sha": "0058859bc26582b3d1dcee908b141197847a38d0",
+ "base_sha": "c7c6c9be52347a630b195bd3e0e4b2f0ba551a10",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

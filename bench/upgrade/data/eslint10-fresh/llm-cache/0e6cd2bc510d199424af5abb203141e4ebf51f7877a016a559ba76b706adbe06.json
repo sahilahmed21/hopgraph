@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo depends on @antfu/eslint-config@6.2.0, whose peer dependency on eslint is ^9.10.0. Upgrading eslint to v10.0.0 violates that peer range, so CI is likely to fail during install or peer-dependency checks. Node engines are otherwise not pinned in the repo, so the strongest failure signal is the peer mismatch."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node to 20 and declares engines >=20, but ESLint v10 requires Node >=20.19.0 (or 22.13.0/24+). A Node 20 pin without a patch-level bump will likely run CI on an unsupported Node version and fail during install or execution."}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 24.14.1, which satisfies ESLint 10's engine range, but the package.json declares engines.node >=20.0.0, so CI on Node 20.0-20.18 would fail after upgrading because ESLint v10 requires Node >=20.19.0, >=22.13.0, or >=24. The most likely failure class is ENGINE."}

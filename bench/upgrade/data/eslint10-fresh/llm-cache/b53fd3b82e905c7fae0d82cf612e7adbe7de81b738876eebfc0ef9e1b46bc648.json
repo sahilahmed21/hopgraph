@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades eslint to 10.x, but @cybozu/eslint-config@22.0.2 declares peerDependencies eslint: ^7.0.0 || ^8.0.0, which does not include ESLint 10. That is the most likely CI failure, while the package engine requirement (>=22.23.5) already satisfies ESLint 10\u2019s Node engine range."}

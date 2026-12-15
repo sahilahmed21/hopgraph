@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint was bumped to 10.17.0, but @typescript-eslint/eslint-plugin and @typescript-eslint/parser 8.29.0 only peer-depend on eslint ^8.57.0 || ^9.0.0, so npm CI with frozen install will fail peer resolution."}

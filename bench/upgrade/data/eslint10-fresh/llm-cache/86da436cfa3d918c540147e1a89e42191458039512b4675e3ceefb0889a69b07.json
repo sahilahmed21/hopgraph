@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint is being bumped to v10, which requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo facts show no node pin/engines in manifests, so CI will only pass if the runner already uses a supported Node version; otherwise ESLint v10 fails under older Node. No peer-range issue is indicated by the listed deps."}

@@ -16,7 +16,7 @@ Those lint results came from local workspace runs. The showcase PR is separate f
 
 ## Upgrade-impact results
 
-On 187 matched ESLint upgrade PRs, the rules caught **63.3%** of failures and flagged **41.6%** of green PRs. Flagging every major bump caught **100%** of failures and flagged **100%** of greens. Both model baselines were statistically indistinguishable from the rules. The frozen TypeScript 6 transfer caught **1 of 10** failures.
+On 187 matched ESLint upgrade PRs, the rules caught **63.3%** of failures and flagged **41.6%** of green PRs. Flagging every major bump caught **100%** of failures and flagged **100%** of greens. Both model baselines given the same extracted facts were statistically indistinguishable from the rules; model-plus-retrieval over the raw repository text flagged **68.5%** (keyword) and **83.1%** (embeddings) of green PRs. On a second round of 70 PRs from repositories never collected, the rules flagged **20.0%** of greens at **72.0%** precision against **62.9%** and **74.3%** false alarms for retrieval ([details](bench/upgrade/RESULTS.md)). The frozen TypeScript 6 transfer caught **1 of 10** failures.
 
 The live analyzer uses an in-memory graph. A separate SelfGraph/HydraDB check returned the same verdicts as the dict control on 21 cases. [Full results](bench/upgrade/RESULTS.md) · [Frozen protocol](bench/upgrade/protocol.json)
 
@@ -178,7 +178,7 @@ A separate, outcome-scored test. For Renovate "update dependency X to vN" PRs, t
 
 On 187 sealed test PRs (ESLint 10): the detector's false-positive rate is 0.42 against 1.00 for "flag every major bump" (difference -0.58, interval -0.69 to -0.48), and its precision is 0.63 against 0.52 (+0.10, interval +0.04 to +0.17). **It does not beat an LLM that reads the migration notes: precision 0.63 against 0.63, intervals overlap zero.** Where it differs is the reason: among the red PRs it flags, its finding names the failure class in the CI log 74% of the time, against 20% to 38% for the LLM arms (exploratory, added after scoring). It catches peer-range, engine and undeclared-import failures, and misses plugin crashes, config changes and lint-rule failures. On a second package (TypeScript 6, frozen detector) it stays quiet (false-positive rate 0.04) but finds 1 of 10 red PRs, so it does not transfer for recall.
 
-The case graph is also written to HydraDB through SelfGraph and read back: 21 cases, 0 mismatches against the dict control, one real finding (SelfGraph lowercases entity ids). Paste a public PR URL into the page's "Check any public PR" box to run the same rules live (dict backend, one check at a time). Full numbers, limits and amendments: [bench/upgrade/RESULTS.md](bench/upgrade/RESULTS.md). Replay offline with `make verify-upgrade`.
+The case graph is also written to HydraDB through SelfGraph and read back: 21 cases, 0 mismatches against the dict control, one observed behaviour (SelfGraph lowercases entity ids, handled by storing the original text in the entity name). Paste a public PR URL into the page's "Check any public PR" box to run the same rules live (dict backend, one check at a time). Full numbers, limits and amendments: [bench/upgrade/RESULTS.md](bench/upgrade/RESULTS.md). Replay offline with `make verify-upgrade`.
 
 ## What is built
 

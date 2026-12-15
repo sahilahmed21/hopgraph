@@ -1,0 +1,323 @@
+{
+ "id": "8bea3e6b1457",
+ "repo": "socialincome-san/public",
+ "number": 3322,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-28T23:27:39Z",
+ "head_sha": "ca8fd837fbb16237274c22fb43bc2f90f1e3534f",
+ "base_sha": "438dda8457cc612a7ea515d6c47acc7d4c08bd2d",
+ "files": [
+  "design-system/eslint.config.mjs",
+  "design-system/package.json",
+  "design-system/src/components/brand/logo/logo.tsx",
+  "design-system/src/components/data-display/author-card/author-card.tsx",
+  "design-system/src/components/data-display/stat-progress/stat-progress.tsx",
+  "design-system/src/components/data-display/stat/stat.tsx",
+  "design-system/src/components/data-display/wallet/wallet-front.tsx",
+  "design-system/src/components/feedback/fallback-page/fallback-page.tsx",
+  "design-system/src/components/feedback/success-banner/success-banner.tsx",
+  "design-system/src/components/forms/calendar/calendar.tsx",
+  "design-system/src/components/forms/combo-box/combo-box.tsx",
+  "design-system/src/components/forms/multi-select/multi-select.tsx",
+  "design-system/src/components/forms/radio-card/radio-card.tsx",
+  "design-system/src/components/navigation/site-header/site-header.tsx",
+  "design-system/src/components/overlays/tabbed-dialog/tabbed-dialog.tsx",
+  "image-generator/package.json",
+  "package-lock.json",
+  "website/eslint.config.mjs",
+  "website/package.json",
+  "website/src/app/[lang]/[currency]/survey/[recipient]/[survey]/page.tsx",
+  "website/src/app/[lang]/[currency]/survey/[recipient]/[survey]/survey.tsx",
+  "website/src/app/portal/admin/expenses/expenses-form.tsx",
+  "website/src/app/portal/admin/local-partners/local-partners-form.tsx",
+  "website/src/app/portal/admin/users/users-form.tsx",
+  "website/src/app/portal/management/donation-certificates/generate-donation-certificates-dialog.tsx",
+  "website/src/app/portal/programs/[programId]/overview/components/stats-section.tsx",
+  "website/src/components/campaign/campaigns-grid-section.tsx",
+  "website/src/components/content-blocks/runway-month-grid-block.tsx",
+  "website/src/components/dynamic-form/dynamic-form.tsx",
+  "website/src/components/journal/journal-teasers-section.tsx",
+  "website/src/lib/firebase/hooks/use-storage.ts",
+  "website/src/lib/utils/country-flag-color.ts"
+ ],
+ "head_checks": [
+  {
+   "id": 129077925360,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 129075999818,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 129075784244,
+   "name": "\ud83c\udfd7\ufe0f Website Build & \ud83d\udcf8 E2E Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075309250,
+   "name": "\u2705 Auto-approve Renovate PR",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075267410,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 129075256119,
+   "name": "\ud83d\udcda Design System Storybook Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075255252,
+   "name": "\u2728 Design System Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075255202,
+   "name": "\ud83d\udd0d Design System Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075255115,
+   "name": "Security checks (typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075255053,
+   "name": "\ud83e\uddea Website Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075255044,
+   "name": "\u2702\ufe0f Website Check unused Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254974,
+   "name": "\u2728 Website Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254936,
+   "name": "\ud83d\udd12 Website Safe Chain Dependency Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254921,
+   "name": "\ud83d\udd0d Website Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254878,
+   "name": "\ud83e\uddea Design System Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254631,
+   "name": "\ud83d\udc85 Website Format Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254535,
+   "name": "\ud83d\udd0d Image Generator Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254479,
+   "name": "\ud83d\udc85 Image Generator Format Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254453,
+   "name": "\u2702\ufe0f Image Generator Check unused Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254408,
+   "name": "\ud83c\udfd7\ufe0f Image Generator Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129075254086,
+   "name": "\u2728 Image Generator Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 129060353105,
+   "name": "\ud83c\udfd7\ufe0f Website Build & \ud83d\udcf8 E2E Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060032869,
+   "name": "\ud83d\udc85 Image Generator Format Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060032285,
+   "name": "\ud83d\udd0d Image Generator Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060032275,
+   "name": "\u2702\ufe0f Image Generator Check unused Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060032232,
+   "name": "\u2728 Image Generator Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060032049,
+   "name": "\ud83d\udcda Design System Storybook Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031963,
+   "name": "Deploy admin on Firebase (social-income-staging) / Deploy Storage rules on Firebase",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031960,
+   "name": "\u2728 Design System Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031906,
+   "name": "\ud83c\udfd7\ufe0f Image Generator Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031862,
+   "name": "\ud83e\uddea Design System Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031850,
+   "name": "\u2702\ufe0f Website Check unused Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031828,
+   "name": "\u2728 Website Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031759,
+   "name": "\ud83d\udd0d Website Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031748,
+   "name": "\ud83e\uddea Website Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031684,
+   "name": "\ud83d\udd12 Website Safe Chain Dependency Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031676,
+   "name": "\ud83d\udd0d Design System Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031486,
+   "name": "\ud83d\udee1\ufe0f Aikido Security Scan",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 129060031444,
+   "name": "\ud83d\udc85 Website Format Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "90c0ba3c8ef3",
+ "repo": "tecchu11/my-blog",
+ "number": 160,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-08-09T13:31:48Z",
+ "head_sha": "522f3011a4283533e3fad6576da68f5724e24988",
+ "base_sha": "e3b29efacec988059125404e564fc6ac2adc5522",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 141327720134,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 141327577953,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 141327294414,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

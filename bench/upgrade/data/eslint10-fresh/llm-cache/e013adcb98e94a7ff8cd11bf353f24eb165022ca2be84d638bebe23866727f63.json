@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo pins eslint ^10.0.0, but the installed workspace config package @book000/eslint-config@1.13.1 declares peerDependencies eslint: 9.39.2, so npm/pnpm install or CI lint setup is likely to fail on a peer mismatch. Node engine is fine (CI/node pin 26; ESLint 10 supports >=24)."}

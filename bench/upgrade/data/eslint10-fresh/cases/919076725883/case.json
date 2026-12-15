@@ -1,0 +1,17 @@
+{
+ "id": "919076725883",
+ "repo": "netlify/netlify-plugin-identity-sso",
+ "number": 73,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-05T02:51:21Z",
+ "head_sha": "bb9973d7363f6952a6b9fd44965e23dd893cea80",
+ "base_sha": "7ddb3f2cc2deadae57ac23b49294a3b5a07835ff",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

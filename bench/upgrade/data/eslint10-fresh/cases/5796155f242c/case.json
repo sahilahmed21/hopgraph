@@ -1,0 +1,83 @@
+{
+ "id": "5796155f242c",
+ "repo": "vidalatina/website",
+ "number": 86,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-12-06T03:18:16Z",
+ "head_sha": "33c91b1af52e950c25d3b19099b7b0da617dfa85",
+ "base_sha": "134fae7ce4d13ff04a38f4afaa3cac2a396be1e8",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 146765229638,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 146763443249,
+   "name": "Oracle tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146763443179,
+   "name": "Component tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146763442728,
+   "name": "Typecheck and build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146763402538,
+   "name": "Proof",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "blacksmith-sh"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 146764502557,
+   "name": "Workers Builds: vidalatina",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 146762680600,
+   "name": "Typecheck and build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146762680565,
+   "name": "Component tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146762680068,
+   "name": "Oracle tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "a9d88e59381c",
+ "repo": "tesserahq/vaulta-portal",
+ "number": 27,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-23T00:44:47Z",
+ "head_sha": "728ec01c4a015270956a7ba14d5bad10fec458ea",
+ "base_sha": "171d9d9904e996cc659f0a064855316b2b27f8d0",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 117130084006,
+   "name": "code-quality",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 117130080206,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 109487251450,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 109487248270,
+   "name": "code-quality",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

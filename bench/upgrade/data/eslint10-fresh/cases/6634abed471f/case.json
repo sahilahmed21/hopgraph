@@ -1,0 +1,34 @@
+{
+ "id": "6634abed471f",
+ "repo": "tasshi-me/slack-bot-message-cleaner",
+ "number": 158,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-16T08:08:12Z",
+ "head_sha": "734bb8f7b4dec4cf1fc47c8da2c0f7260026a175",
+ "base_sha": "d8e302d5b15b67046d94c8c9e5e6838097f8f5bb",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 149717425015,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 149717243386,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

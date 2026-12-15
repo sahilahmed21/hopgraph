@@ -1,0 +1,48 @@
+{
+ "name": "upgrade-impact-eslint-10-fresh-round",
+ "frozen_before_any_arm_ran": true,
+ "population": "Renovate 'Update dependency eslint to v10' PRs from repositories that were NOT collected in eslint10-v3 (the 124 repositories after the 585-case cap in the sorted candidate list, plus any found by the re-run search). Never read, tuned on or scored. Both dev and test hash buckets are used: nothing here was tuned on.",
+ "detector": "v2 = v1 with one change derived from dev only: under npm, an unsatisfied peer range is fatal only where CI installs from the lockfile (ci_frozen, i.e. `npm ci`). Dev evidence at the time of the change: R3 flagged 21 red and 17 green; 20/21 red and 4/17 green ran frozen installs.",
+ "hashes": {
+  "detector_v2_sha256_all_proveit_upgrade_py": "a0084d0dc7ac8bc776822727f30f9ad8055e803d6ae22979d7c5ee71af3b59e3",
+  "labeler_sha256": "6933279a9cbe1dc52dbed4f302f8c24d7778f12236d3ea10a693fb285d6bcec1",
+  "rag_sha256": "56811823e89cae816c1dcc02e41c98cca437145d48d7ddd7c1a53f5bf9b71629",
+  "baselines_sha256": "22a3215c94d129a0d75e0e85efe0e4aee4ea6132bc746e62e75470885c0fa945"
+ },
+ "arms": [
+  "detector_v2",
+  "flag_major",
+  "llm_notes_reg",
+  "rag_bm25",
+  "rag_dense"
+ ],
+ "labeler": "unchanged from v3 (primary). Sensitivity analysis, fixed now: green only if a success check from a CI app (github-actions, circleci, travis-ci, azure-pipelines, gitlab, buildkite, jenkins, appveyor) matches the exercise regex.",
+ "primary_metrics": [
+  "false-positive rate on green",
+  "precision",
+  "recall on red"
+ ],
+ "decision_rules": [
+  "F1 detector_v2 FPR below flag_major, interval of the paired-bootstrap difference excludes 0.",
+  "F2 detector_v2 precision above flag_major, interval excludes 0.",
+  "F3 detector_v2 precision above rag_bm25, rag_dense and llm_notes_reg: claimed only for an arm whose interval excludes 0 in the detector's favour; otherwise reported as no measured difference.",
+  "F4 detector_v2 FPR below rag_bm25, rag_dense, llm_notes_reg, same rule.",
+  "Recall is reported for every arm. A lower recall than an arm that flags nearly everything is expected and not a failure of F1-F4."
+ ],
+ "limits": [
+  "n is about 69 gold cases: intervals will be wide",
+  "repositories are the alphabetic tail of one search, not a random sample",
+  "one package, one LLM, temperature unset",
+  "dev result for detector_v2 (n=86) was seen before this file was written; it is a tuning result, not evidence"
+ ],
+ "spend": "LLM arms metered at the same deliberately high prices as before; combined cap for this round 4 USD (user-approved)",
+ "result": {
+  "n": "70 gold PRs answered by every arm (35 red, 35 green)",
+  "file": "bench/upgrade/RESULTS.md#second-round",
+  "F1": "supported",
+  "F2": "supported",
+  "F3": "supported against rag_dense (interval [+0.003,+0.361]); not supported against rag_bm25 ([-0.003,+0.392]); no measured difference against llm_notes_reg",
+  "F4": "supported against flag_major, rag_bm25, rag_dense; llm_notes_reg [-0.400,0.000] does not exclude 0",
+  "note": "the paired bootstrap was made deterministic (sorted ids) after the first reading, which moved interval ends by up to 0.007; the figures here are the deterministic ones"
+ }
+}

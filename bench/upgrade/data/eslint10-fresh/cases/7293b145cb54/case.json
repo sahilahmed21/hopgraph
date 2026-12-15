@@ -1,0 +1,103 @@
+{
+ "id": "7293b145cb54",
+ "repo": "steve192/opencookbook-frontend",
+ "number": 556,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-08-31T07:04:45Z",
+ "head_sha": "f6ef4af8ea0bb820a0e9909b006558a09074ddbb",
+ "base_sha": "3da196ffd8bf7a869bf1079f4db4d426d1952833",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 108277711440,
+   "name": "Auto release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108277711417,
+   "name": "Evaluate Renovate-only commits",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108277711049,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108277700907,
+   "name": "Auto release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108277700501,
+   "name": "Evaluate Renovate-only commits",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108277700151,
+   "name": "SonarCloud",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108277660143,
+   "name": "Build & Test / App",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 108277660003,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 108277641720,
+   "name": "Build & Test / App",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 108381493696,
+   "name": "Validate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108381493463,
+   "name": "Merge and release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 108381422013,
+   "name": "Prepare update",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "389895876b03",
+ "repo": "windyakin/streaming-plus-sequencer",
+ "number": 83,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-16T21:53:51Z",
+ "head_sha": "7448c5414bef9c320d215749557fa9fbe5243392",
+ "base_sha": "fae46eb5424e4d7337f062b19e2e9e1fb49adf3f",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150433241770,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150433241324,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 135976691309,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 135976690841,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

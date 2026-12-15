@@ -1,0 +1,17 @@
+{
+ "id": "a6ec1ad33d83",
+ "repo": "yuto-kimura-g/yuto-kimura-g.github.io",
+ "number": 16,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-01T01:00:49Z",
+ "head_sha": "97264023949f10cce66060a1ae3010e8fa5f3d49",
+ "base_sha": "32453a3ae6c3fbad0a55046625dfeda038619fc6",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

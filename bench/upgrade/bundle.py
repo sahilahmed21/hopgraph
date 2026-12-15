@@ -48,34 +48,36 @@ def build(pkg: str, root: Path) -> None:
     print("bundled", len(cases), "cases,", round((root / "bundle.json.gz").stat().st_size / 1e6, 1), "MB")
 
 
-def verdict(pkg: str, entry: dict) -> dict:
+def verdict(pkg: str, entry: dict, rule_v: int = 2) -> dict:
     snap, reg = entry["snapshot"], entry["registry"]
     b, h = snap["base"], snap["head"]
     readable = bool(b["locks"] and (h["locks"] or h["manifests"])) and not h["unreadable"]
-    v = rules.evaluate(graph.DictGraph(graph.rows(snap, reg, pkg)), pkg, readable=readable)
+    v = rules.evaluate(graph.DictGraph(graph.rows(snap, reg, pkg, rule_v)), pkg, readable=readable)
     return {"state": v.state, "findings": sorted((f.rule, f.subject) for f in v.findings)}
 
 
-def verify(pkg: str, root: Path) -> int:
+def verify(pkg: str, root: Path, rule_v: int = 2) -> int:
     from bench.upgrade.label import label_dir
     from bench.upgrade.score import score
     with gzip.open(root / "bundle.json.gz", "rt", encoding="utf-8") as f:
         cases = json.load(f)
     labels = label_dir(root / "cases")
     bad = 0
-    for split in ("dev", "test"):
-        committed = json.loads((root / f"predictions-{split}.json").read_text(encoding="utf-8"))
+    fresh = (root / "predictions-all.json").exists() and not (root / "predictions-test.json").exists()  # the second round is one set, scored as "all"
+    for split in (("all",) if fresh else ("dev", "test")):  # v1 = the frozen detector scored once on test; v2 = current code (dev-derived peer rule)
+        name = f"predictions-{split}.json" if (rule_v == 1 or fresh) else f"predictions-detector_v2-{split}.json"
+        committed = json.loads((root / name).read_text(encoding="utf-8"))
         preds = {}
         for cid, p in committed.items():
             if cid not in cases:
                 continue
-            mine = verdict(pkg, cases[cid])
+            mine = verdict(pkg, cases[cid], rule_v)
             theirs = {"state": p["state"], "findings": sorted((x["rule"], x["subject"]) for x in p["findings"])}
             if mine != theirs:
                 bad += 1
                 print("DIFF", split, cid, mine["state"], theirs["state"])
             preds[cid] = {"state": mine["state"], "findings": [{"klass": r} for r, _ in mine["findings"]]}
-        s = score({i: {**committed[i], "state": preds[i]["state"]} for i in preds}, labels, split)
+        s = score({i: {**committed[i], "state": preds[i]["state"]} for i in preds}, labels, None if split == "all" else split)
         print(split, "n", s["n"], "recall", s["recall"][2], "fpr", s["false_positive_rate"][2], "precision", s["precision"][2], "abstained", s["abstained"])
     print("verify:", "OK, predictions reproduce offline" if not bad else f"{bad} predictions differ")
     return 1 if bad else 0
@@ -83,4 +85,4 @@ def verify(pkg: str, root: Path) -> int:
 
 if __name__ == "__main__":
     cmd, pkg, root = sys.argv[1], sys.argv[2], Path(sys.argv[3])
-    sys.exit(build(pkg, root) or 0 if cmd == "build" else verify(pkg, root))
+    sys.exit(build(pkg, root) or 0 if cmd == "build" else verify(pkg, root, 1 if "v1" in sys.argv[4:] else 2))

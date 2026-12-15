@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The upgrade is to eslint ^10.0.0, and the repository facts show no Node engine pin. ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24. If CI is running on an older Node version, lint/install will fail on engine incompatibility. No peer dependency issue is shown for eslint."}

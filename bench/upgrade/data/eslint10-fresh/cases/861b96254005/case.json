@@ -1,0 +1,40 @@
+{
+ "id": "861b96254005",
+ "repo": "wisekaa03/test-arenda-avtomobiley",
+ "number": 47,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-14T00:05:20Z",
+ "head_sha": "514e4cd8cd97d7c84586035ec3086f39e2097fe9",
+ "base_sha": "8206e1fd66558a8097488d96386a913f1bd96975",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150622627246,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 150622626731,
+   "name": "Socket Security: Pull Request Alerts",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  },
+  {
+   "id": 150622610857,
+   "name": "Socket Security: Project Report",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "socket-security"
+  }
+ ],
+ "base_checks": []
+}

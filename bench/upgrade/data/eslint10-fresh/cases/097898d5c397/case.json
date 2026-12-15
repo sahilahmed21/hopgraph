@@ -1,0 +1,26 @@
+{
+ "id": "097898d5c397",
+ "repo": "tohsaka888/drag-between-two-svg",
+ "number": 35,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T14:02:56Z",
+ "head_sha": "7b704a55390afd4fb13d591599f30b5e21ad28ad",
+ "base_sha": "8dfa77dc35751559a47c3e22e71f14020b872c37",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 142334504624,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

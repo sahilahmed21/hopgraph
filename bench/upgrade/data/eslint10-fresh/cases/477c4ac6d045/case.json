@@ -1,0 +1,17 @@
+{
+ "id": "477c4ac6d045",
+ "repo": "sozysozbot/pekzep_markov",
+ "number": 296,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T00:44:19Z",
+ "head_sha": "88b983619ddd6068ea467f24a26fab53062c4330",
+ "base_sha": "2d5efffe54066b4139ff38bdaaa63c555a2e5312",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

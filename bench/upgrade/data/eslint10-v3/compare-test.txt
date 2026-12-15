@@ -1,7 +1,15 @@
 detector       n=187 recall=0.633 fpr=0.416 precision=0.626 abstained=18
+detector_v2    n=187 recall=0.551 fpr=0.27 precision=0.692 abstained=18
 flag_major     n=187 recall=1.0 fpr=1.0 precision=0.524 abstained=0
 llm_notes      n=187 recall=0.602 fpr=0.382 precision=0.634 abstained=0
 llm_notes_reg  n=187 recall=0.612 fpr=0.404 precision=0.625 abstained=0
-detector minus flag_major {'recall': [-0.367, -0.464, -0.277], 'fpr': [-0.584, -0.688, -0.481], 'precision': [0.102, 0.037, 0.17]}
-detector minus llm_notes {'recall': [0.031, -0.097, 0.158], 'fpr': [0.034, -0.097, 0.163], 'precision': [-0.008, -0.095, 0.083]}
-detector minus llm_notes_reg {'recall': [0.02, -0.115, 0.154], 'fpr': [0.011, -0.141, 0.15], 'precision': [0.001, -0.089, 0.103]}
+rag_bm25       n=187 recall=0.745 fpr=0.685 precision=0.545 abstained=0
+rag_dense      n=187 recall=0.888 fpr=0.831 precision=0.54 abstained=0
+rag_bm25       per case: metered usd mean 0.0041, latency p50 3004 ms p95 3839 ms, mean prompt tokens 4926
+rag_dense      per case: metered usd mean 0.0077, latency p50 7310 ms p95 22141 ms, mean prompt tokens 6930
+detector minus detector_v2 {'recall': [0.082, 0.031, 0.14], 'fpr': [0.146, 0.08, 0.225], 'precision': [-0.066, -0.125, -0.016]}
+detector minus flag_major {'recall': [-0.367, -0.462, -0.274], 'fpr': [-0.584, -0.682, -0.477], 'precision': [0.102, 0.037, 0.17]}
+detector minus llm_notes {'recall': [0.031, -0.093, 0.156], 'fpr': [0.034, -0.099, 0.162], 'precision': [-0.008, -0.094, 0.083]}
+detector minus llm_notes_reg {'recall': [0.02, -0.114, 0.158], 'fpr': [0.011, -0.133, 0.159], 'precision': [0.001, -0.093, 0.098]}
+detector minus rag_bm25 {'recall': [-0.112, -0.244, 0.021], 'fpr': [-0.27, -0.416, -0.118], 'precision': [0.081, -0.002, 0.166]}
+detector minus rag_dense {'recall': [-0.255, -0.371, -0.138], 'fpr': [-0.416, -0.538, -0.293], 'precision': [0.086, 0.014, 0.161]}

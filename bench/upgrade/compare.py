@@ -4,6 +4,7 @@ bootstrap intervals for the detector minus each control. Cases an arm abstains o
 from __future__ import annotations
 
 import json
+import os
 import random
 import sys
 from pathlib import Path
@@ -32,13 +33,27 @@ def paired(a: dict, b: dict, labels: dict, split: str, metric: str, n: int = 200
 
 def main(root: Path, split: str) -> None:
     labels = label_dir(root / "cases")
-    arms = {"detector": json.loads((root / f"predictions-{split}.json").read_text(encoding="utf-8"))}
+    if os.environ.get("STRICT_GREEN"):  # sensitivity: a green needs a success check from a real CI app, not only third-party scanners
+        from bench.upgrade.label import EXERCISE
+        ci = {"github-actions", "circleci", "travis-ci", "azure-pipelines", "gitlab", "buildkite", "jenkins", "appveyor"}
+        for i, v in labels.items():
+            if v["gold"] == "green":
+                heads = json.loads((root / "cases" / i / "case.json").read_text(encoding="utf-8"))["head_checks"]
+                if not any(c["conclusion"] == "success" and c["app"] in ci and EXERCISE.search(c["name"]) for c in heads):
+                    v["gold"] = None
+    arms ={"detector": json.loads((root / f"predictions-{split}.json").read_text(encoding="utf-8"))}
     for f in sorted(root.glob(f"predictions-*-{split}.json")):
         arms[f.stem[len("predictions-"):-len(split) - 1]] = json.loads(f.read_text(encoding="utf-8"))
-    ids = set.intersection(*[set(p) for p in arms.values()])
+    ids = sorted(set.intersection(*[set(p) for p in arms.values()]))  # sorted: set order is hash-randomised, which moved the bootstrap
     for name, p in arms.items():
         s = score({i: p[i] for i in ids}, labels, None if split == "all" else split)
         print(f"{name:14s} n={s['n']} recall={s['recall'][2]} fpr={s['false_positive_rate'][2]} precision={s['precision'][2]} abstained={s['abstained']}")
+    for name, p in arms.items():  # arms that record a meter (the RAG arms): measured cost and wall time per case
+        m = [p[i]["meter"] for i in ids if "meter" in p[i] and "usd" in p[i]["meter"]]
+        if m:
+            ms = sorted(x["llm_ms"] + x["retrieve_ms"] for x in m)
+            print(f"{name:14s} per case: metered usd mean {sum(x['usd'] for x in m) / len(m):.4f}, "
+                  f"latency p50 {ms[len(ms) // 2]} ms p95 {ms[int(.95 * len(ms))]} ms, mean prompt tokens {sum(x['in_tok'] for x in m) // len(m)}")
     for name, p in arms.items():
         if name != "detector":
             print("detector minus", name, {m: paired({i: arms['detector'][i] for i in ids}, {i: p[i] for i in ids}, labels, split, m)

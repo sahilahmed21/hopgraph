@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins eslint 10.17.0, and the provided engines range (^20.19.0 || ^22.13.0 || >=24) matches the migration note's Node support. No lockfile change or config/rule usage facts indicate a new CI failure from this bump; the listed unresolved imports are pre-existing path aliases, not a consequence of upgrading eslint."}

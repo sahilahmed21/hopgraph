@@ -1,0 +1,76 @@
+{
+ "id": "227b8ffc79dd",
+ "repo": "sou1118/audio-simulator",
+ "number": 157,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-10T01:43:55Z",
+ "head_sha": "8050c2d707232891b48cd2fed8e80c7a0dfec5e4",
+ "base_sha": "b32cc6e25dbca001d29373003a56be041578fc41",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152190857083,
+   "name": "ci (biome)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152190856759,
+   "name": "ci (prettier)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152190856402,
+   "name": "ci (build)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 144954594470,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144954290098,
+   "name": "ci (prettier)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144954289958,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144954289922,
+   "name": "ci (biome)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 144954289651,
+   "name": "ci (build)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

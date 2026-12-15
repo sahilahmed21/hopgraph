@@ -1,0 +1,48 @@
+{
+ "id": "09f9ec90a118",
+ "repo": "vivid-planet/dev-oidc-provider",
+ "number": 134,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-10-22T14:53:42Z",
+ "head_sha": "2c37b0a67f442bc2394ad49b98a3813d91d1d54b",
+ "base_sha": "4fec568b98325a90ec138e99ada10c1e7cd35a73",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 125541415847,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 115374145020,
+   "name": "Release Canary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115374144615,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 115374144539,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

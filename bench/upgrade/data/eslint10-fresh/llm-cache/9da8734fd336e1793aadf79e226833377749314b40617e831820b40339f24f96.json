@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is bumped to 10.17.0, but the repo uses @cybozu/eslint-config@20.0.1 which declares peerDependencies eslint ^7 || ^8 only. With frozen install, CI is likely to fail on peer dependency resolution/installation before tests run."}

@@ -204,6 +204,142 @@
       },
       "name": "Model + release notes"
     },
+    "rag_bm25": {
+      "n": 187,
+      "red": 98,
+      "green": 89,
+      "recall": [
+        73,
+        98,
+        0.745,
+        [
+          0.65,
+          0.821
+        ]
+      ],
+      "false_positive_rate": [
+        61,
+        89,
+        0.685,
+        [
+          0.583,
+          0.772
+        ]
+      ],
+      "precision": [
+        73,
+        134,
+        0.545,
+        [
+          0.46,
+          0.627
+        ]
+      ],
+      "abstained": 0,
+      "per_class_recall": {
+        "CONFIG": [
+          0,
+          8
+        ],
+        "ENGINE": [
+          7,
+          12
+        ],
+        "LOCKFILE": [
+          0,
+          11
+        ],
+        "MISSING_MODULE": [
+          0,
+          9
+        ],
+        "PEER": [
+          2,
+          37
+        ],
+        "PLUGIN_API": [
+          0,
+          14
+        ],
+        "RULE_VIOLATION": [
+          0,
+          1
+        ],
+        "UNKNOWN": [
+          0,
+          6
+        ]
+      },
+      "name": "Retrieval (keyword) + model"
+    },
+    "rag_dense": {
+      "n": 187,
+      "red": 98,
+      "green": 89,
+      "recall": [
+        87,
+        98,
+        0.888,
+        [
+          0.81,
+          0.936
+        ]
+      ],
+      "false_positive_rate": [
+        74,
+        89,
+        0.831,
+        [
+          0.74,
+          0.895
+        ]
+      ],
+      "precision": [
+        87,
+        161,
+        0.54,
+        [
+          0.463,
+          0.616
+        ]
+      ],
+      "abstained": 0,
+      "per_class_recall": {
+        "CONFIG": [
+          0,
+          8
+        ],
+        "ENGINE": [
+          6,
+          12
+        ],
+        "LOCKFILE": [
+          0,
+          11
+        ],
+        "MISSING_MODULE": [
+          0,
+          9
+        ],
+        "PEER": [
+          12,
+          37
+        ],
+        "PLUGIN_API": [
+          0,
+          14
+        ],
+        "RULE_VIOLATION": [
+          0,
+          1
+        ],
+        "UNKNOWN": [
+          0,
+          6
+        ]
+      },
+      "name": "Retrieval (embeddings) + model"
+    },
     "flag_major": {
       "n": 187,
       "red": 98,
@@ -274,16 +410,33 @@
     }
   },
   "paired": {
+    "detector_v2": {
+      "recall": [
+        0.082,
+        0.031,
+        0.14
+      ],
+      "fpr": [
+        0.146,
+        0.08,
+        0.225
+      ],
+      "precision": [
+        -0.066,
+        -0.125,
+        -0.016
+      ]
+    },
     "flag_major": {
       "recall": [
         -0.367,
-        -0.464,
-        -0.277
+        -0.462,
+        -0.274
       ],
       "fpr": [
         -0.584,
-        -0.688,
-        -0.481
+        -0.682,
+        -0.477
       ],
       "precision": [
         0.102,
@@ -294,35 +447,69 @@
     "llm_notes": {
       "recall": [
         0.031,
-        -0.097,
-        0.158
+        -0.093,
+        0.156
       ],
       "fpr": [
         0.034,
-        -0.097,
-        0.163
+        -0.099,
+        0.162
       ],
       "precision": [
         -0.008,
-        -0.095,
+        -0.094,
         0.083
       ]
     },
     "llm_notes_reg": {
       "recall": [
         0.02,
-        -0.115,
-        0.154
+        -0.114,
+        0.158
       ],
       "fpr": [
         0.011,
-        -0.141,
-        0.15
+        -0.133,
+        0.159
       ],
       "precision": [
         0.001,
-        -0.089,
-        0.103
+        -0.093,
+        0.098
+      ]
+    },
+    "rag_bm25": {
+      "recall": [
+        -0.112,
+        -0.244,
+        0.021
+      ],
+      "fpr": [
+        -0.27,
+        -0.416,
+        -0.118
+      ],
+      "precision": [
+        0.081,
+        -0.002,
+        0.166
+      ]
+    },
+    "rag_dense": {
+      "recall": [
+        -0.255,
+        -0.371,
+        -0.138
+      ],
+      "fpr": [
+        -0.416,
+        -0.538,
+        -0.293
+      ],
+      "precision": [
+        0.086,
+        0.014,
+        0.161
       ]
     }
   },
@@ -773,6 +960,278 @@
       "observed": "LOCKFILE"
     }
   ],
+  "fresh": {
+    "scores": {
+      "detector": {
+        "n": 70,
+        "red": 35,
+        "green": 35,
+        "recall": [
+          18,
+          35,
+          0.514,
+          [
+            0.356,
+            0.67
+          ]
+        ],
+        "false_positive_rate": [
+          7,
+          35,
+          0.2,
+          [
+            0.1,
+            0.359
+          ]
+        ],
+        "precision": [
+          18,
+          25,
+          0.72,
+          [
+            0.524,
+            0.857
+          ]
+        ],
+        "abstained": 11,
+        "name": "HopGraph rules"
+      },
+      "flag_major": {
+        "n": 70,
+        "red": 35,
+        "green": 35,
+        "recall": [
+          35,
+          35,
+          1.0,
+          [
+            0.901,
+            1.0
+          ]
+        ],
+        "false_positive_rate": [
+          35,
+          35,
+          1.0,
+          [
+            0.901,
+            1.0
+          ]
+        ],
+        "precision": [
+          35,
+          70,
+          0.5,
+          [
+            0.386,
+            0.614
+          ]
+        ],
+        "abstained": 0,
+        "name": "Flag every major bump"
+      },
+      "llm_notes_reg": {
+        "n": 70,
+        "red": 35,
+        "green": 35,
+        "recall": [
+          23,
+          35,
+          0.657,
+          [
+            0.492,
+            0.792
+          ]
+        ],
+        "false_positive_rate": [
+          14,
+          35,
+          0.4,
+          [
+            0.256,
+            0.564
+          ]
+        ],
+        "precision": [
+          23,
+          37,
+          0.622,
+          [
+            0.461,
+            0.759
+          ]
+        ],
+        "abstained": 0,
+        "name": "Model + notes + registry facts"
+      },
+      "rag_bm25": {
+        "n": 70,
+        "red": 35,
+        "green": 35,
+        "recall": [
+          24,
+          35,
+          0.686,
+          [
+            0.52,
+            0.814
+          ]
+        ],
+        "false_positive_rate": [
+          22,
+          35,
+          0.629,
+          [
+            0.463,
+            0.768
+          ]
+        ],
+        "precision": [
+          24,
+          46,
+          0.522,
+          [
+            0.381,
+            0.659
+          ]
+        ],
+        "abstained": 0,
+        "name": "Retrieval (keyword) + model"
+      },
+      "rag_dense": {
+        "n": 70,
+        "red": 35,
+        "green": 35,
+        "recall": [
+          30,
+          35,
+          0.857,
+          [
+            0.706,
+            0.937
+          ]
+        ],
+        "false_positive_rate": [
+          26,
+          35,
+          0.743,
+          [
+            0.579,
+            0.858
+          ]
+        ],
+        "precision": [
+          30,
+          56,
+          0.536,
+          [
+            0.407,
+            0.66
+          ]
+        ],
+        "abstained": 0,
+        "name": "Retrieval (embeddings) + model"
+      }
+    },
+    "paired": {
+      "flag_major": {
+        "recall": [
+          -0.486,
+          -0.647,
+          -0.323
+        ],
+        "fpr": [
+          -0.8,
+          -0.923,
+          -0.658
+        ],
+        "precision": [
+          0.22,
+          0.071,
+          0.375
+        ]
+      },
+      "llm_notes_reg": {
+        "recall": [
+          -0.143,
+          -0.343,
+          0.057
+        ],
+        "fpr": [
+          -0.2,
+          -0.4,
+          0.0
+        ],
+        "precision": [
+          0.098,
+          -0.074,
+          0.275
+        ]
+      },
+      "rag_bm25": {
+        "recall": [
+          -0.171,
+          -0.406,
+          0.094
+        ],
+        "fpr": [
+          -0.429,
+          -0.667,
+          -0.167
+        ],
+        "precision": [
+          0.198,
+          -0.003,
+          0.392
+        ]
+      },
+      "rag_dense": {
+        "recall": [
+          -0.343,
+          -0.586,
+          -0.097
+        ],
+        "fpr": [
+          -0.543,
+          -0.758,
+          -0.31
+        ],
+        "precision": [
+          0.184,
+          0.003,
+          0.361
+        ]
+      }
+    },
+    "cost": {
+      "rag_bm25": {
+        "usd": 0.0042,
+        "p50_ms": 2990,
+        "p95_ms": 3580,
+        "prompt_tokens": 4949
+      },
+      "rag_dense": {
+        "usd": 0.0067,
+        "p50_ms": 6226,
+        "p95_ms": 14472,
+        "prompt_tokens": 6816
+      }
+    }
+  },
+  "cost": {
+    "rag_bm25": {
+      "usd": 0.0041,
+      "p50_ms": 3004,
+      "p95_ms": 3839,
+      "prompt_tokens": 4926
+    },
+    "rag_dense": {
+      "usd": 0.0077,
+      "p50_ms": 7310,
+      "p95_ms": 22141,
+      "prompt_tokens": 6930
+    }
+  },
   "transfer": {
     "recall": [
       1,

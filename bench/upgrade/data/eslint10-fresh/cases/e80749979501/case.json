@@ -1,0 +1,46 @@
+{
+ "id": "e80749979501",
+ "repo": "yuiseki/portfolio.yuiseki.net",
+ "number": 33,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-06T00:07:20Z",
+ "head_sha": "247bca104e83ed60565c7a6a4ee6fa512ea1ba54",
+ "base_sha": "d6a7e9cea3b35f9435f2ad3c79f5c92f52136388",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 68648635244,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 68009863918,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 67920441832,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 67691272483,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

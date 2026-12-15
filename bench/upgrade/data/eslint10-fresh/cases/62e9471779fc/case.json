@@ -1,0 +1,69 @@
+{
+ "id": "62e9471779fc",
+ "repo": "windyakin/kosen-website-crawler",
+ "number": 424,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-04-16T16:33:16Z",
+ "head_sha": "5aa67a772d2ff502e35544217a70e74db7f17840",
+ "base_sha": "8f970495d38264da6f21545059aa19031b73e74c",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150407026854,
+   "name": "docker (linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150407026401,
+   "name": "docker (linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 132775360847,
+   "name": "websites",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 116364297191,
+   "name": "websites",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 104338351293,
+   "name": "websites",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 94997733044,
+   "name": "websites",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 87890242643,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

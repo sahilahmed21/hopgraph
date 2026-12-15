@@ -1,0 +1,422 @@
+{
+ "00ba053b1be8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "wavival/nullbreach",
+  "state": "breaks"
+ },
+ "0477d0c76ad1": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tokn-authenticator/website",
+  "state": "breaks"
+ },
+ "07b606d4a9c9": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tennis-wire/tennis-wire",
+  "state": "breaks"
+ },
+ "097898d5c397": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tohsaka888/drag-between-two-svg",
+  "state": "breaks"
+ },
+ "09f9ec90a118": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "vivid-planet/dev-oidc-provider",
+  "state": "breaks"
+ },
+ "0ad8426a0533": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-library-now",
+  "state": "breaks"
+ },
+ "14f7033d3136": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-redev-now",
+  "state": "breaks"
+ },
+ "1f1d3e9dbbe3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "vivid-planet/dev-process-manager",
+  "state": "breaks"
+ },
+ "1f232ffb4f77": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "unstaticlabs/evergreen-notes-markdown-website",
+  "state": "breaks"
+ },
+ "211ef545a1be": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "source-academy/js-slang",
+  "state": "breaks"
+ },
+ "227b8ffc79dd": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "sou1118/audio-simulator",
+  "state": "breaks"
+ },
+ "23c19b95bc40": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "y2o-lab/loom",
+  "state": "breaks"
+ },
+ "2b7c8fa9c405": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "winpax/website",
+  "state": "breaks"
+ },
+ "2be9404d2b57": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "trojs/tux",
+  "state": "breaks"
+ },
+ "2d5885cf2d7d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "shidetake/triplot",
+  "state": "breaks"
+ },
+ "2e07930f3c0f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "svlapin/fixer-api",
+  "state": "breaks"
+ },
+ "2e1e8e06cd88": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "simonihmig/ember-window-mock",
+  "state": "breaks"
+ },
+ "32495da17c22": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/nimbo",
+  "state": "breaks"
+ },
+ "389895876b03": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "windyakin/streaming-plus-sequencer",
+  "state": "breaks"
+ },
+ "3c570e789e19": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "unstaticlabs/swiper-cleaner",
+  "state": "breaks"
+ },
+ "3cc3af409077": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "stegripe/discord-chat-mirror",
+  "state": "breaks"
+ },
+ "4031c6ba0d1f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-museum-now",
+  "state": "breaks"
+ },
+ "423fe16d8bfb": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "vue-spark/back-handler",
+  "state": "breaks"
+ },
+ "43302ff08efa": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "snowcoders/sortier-vscode",
+  "state": "breaks"
+ },
+ "46528c5d6222": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "snowcoders/jest-react-mock-utils",
+  "state": "breaks"
+ },
+ "4ade403695ff": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "souhait0614/yomutalk-plus",
+  "state": "breaks"
+ },
+ "4feae879a9fa": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "sota-museum/sota",
+  "state": "breaks"
+ },
+ "54b38455d857": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "windyakin/173n-town",
+  "state": "breaks"
+ },
+ "5796155f242c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "vidalatina/website",
+  "state": "breaks"
+ },
+ "5b0de3425f64": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-mfds-now",
+  "state": "breaks"
+ },
+ "6634abed471f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tasshi-me/slack-bot-message-cleaner",
+  "state": "breaks"
+ },
+ "685e76f4f39a": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "skriptfabrik/directus-extensions",
+  "state": "breaks"
+ },
+ "69ee1023fb86": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "vincentvella/Caliburr",
+  "state": "breaks"
+ },
+ "6be4a7286665": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tasshi-me/vite-plugin-license",
+  "state": "breaks"
+ },
+ "6fa922a3389f": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tobyrosen/theteebox-golfviewer",
+  "state": "breaks"
+ },
+ "7293b145cb54": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "steve192/opencookbook-frontend",
+  "state": "breaks"
+ },
+ "75e86188ebd2": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tegonal/cv-manager",
+  "state": "breaks"
+ },
+ "778c73376b05": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "zhijunio/icheck",
+  "state": "breaks"
+ },
+ "780dc5e40b6e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "smartinio/amerikaner",
+  "state": "breaks"
+ },
+ "7b91cb27449c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tasshi-me/jest-md-dashboard",
+  "state": "breaks"
+ },
+ "7e7f86781dfa": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "skriptfabrik/n8n-nodes",
+  "state": "breaks"
+ },
+ "7f426d3a13b8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "thunderbird-conversations/thunderbird-conversations",
+  "state": "breaks"
+ },
+ "861b96254005": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "wisekaa03/test-arenda-avtomobiley",
+  "state": "breaks"
+ },
+ "8786f2028f9a": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ultrametricai/ultrametric",
+  "state": "breaks"
+ },
+ "888384610964": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "yuiseki/hatebu-ai",
+  "state": "breaks"
+ },
+ "8ce38fa9e3f2": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/worldcup-2026",
+  "state": "breaks"
+ },
+ "8d5093da997d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "stentorium/stentor",
+  "state": "breaks"
+ },
+ "8e43c762ea61": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tasshi-me/kintone-customize-auto-calc-total-cost",
+  "state": "breaks"
+ },
+ "90c0ba3c8ef3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tecchu11/my-blog",
+  "state": "breaks"
+ },
+ "959b9a46f347": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "sohanemon/AutoCommit",
+  "state": "breaks"
+ },
+ "9c08f17a9877": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tasshi-me/eslint-plugin-roro",
+  "state": "breaks"
+ },
+ "9c3e3dc085dd": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "smartlyio/validate-redoc-openapi-action",
+  "state": "breaks"
+ },
+ "9cc973e556a5": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-taxfree-now",
+  "state": "breaks"
+ },
+ "9f53e8c20d8d": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "sohanemon/use-search-highlight",
+  "state": "breaks"
+ },
+ "a9d88e59381c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tesserahq/vaulta-portal",
+  "state": "breaks"
+ },
+ "aac0a5882349": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/kr-market-now",
+  "state": "breaks"
+ },
+ "aaf3617f48ab": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "xfxf233/zotero-latex-math-tool",
+  "state": "breaks"
+ },
+ "b43c9ddaf86c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "team401/website",
+  "state": "breaks"
+ },
+ "bb57461c968c": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "sisques-labs/beacon-api",
+  "state": "breaks"
+ },
+ "bcde86d90fd3": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "unabandoned/commonjs-assert",
+  "state": "breaks"
+ },
+ "bd13e7805763": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tomacheese/twitter-accounts-classifier",
+  "state": "breaks"
+ },
+ "c29512df3ec8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "yuu19/SubTrack",
+  "state": "breaks"
+ },
+ "d03b3efbc994": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "polydoc-tech/activepieces-polydoc",
+  "state": "breaks"
+ },
+ "e2bca21c1166": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/pet-travel",
+  "state": "breaks"
+ },
+ "e4e60507a11e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "user-komeda/qiita-trend",
+  "state": "breaks"
+ },
+ "ec3c965995c6": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/oyguard",
+  "state": "breaks"
+ },
+ "ec98231999b8": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "ral-facilities/scigateway",
+  "state": "breaks"
+ },
+ "f321b695e4af": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "six-group/six-webcomponents",
+  "state": "breaks"
+ },
+ "f5ed2589f141": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "seongilp/shortflow",
+  "state": "breaks"
+ },
+ "ff7a0016e13e": {
+  "findings": [],
+  "reason": "major bump",
+  "repo": "tesserahq/tessera-ui",
+  "state": "breaks"
+ }
+}

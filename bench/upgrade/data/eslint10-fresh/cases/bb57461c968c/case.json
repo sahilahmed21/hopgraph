@@ -1,0 +1,125 @@
+{
+ "id": "bb57461c968c",
+ "repo": "sisques-labs/beacon-api",
+ "number": 69,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-17T14:39:38Z",
+ "head_sha": "352a3cb6041c9b884b70dc4565217fa29d2c01d9",
+ "base_sha": "10fad09ab7aee699e07709d28d9da8f5eda3d952",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 106202359795,
+   "name": "Trivy",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 106201673873,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 106199064429,
+   "name": "Lint, Test & Build / Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199064315,
+   "name": "Lint, Test & Build / Unit tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199064236,
+   "name": "E2E tests (Postgres)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199064230,
+   "name": "Lint, Test & Build / Extra check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199064192,
+   "name": "Lint, Test & Build / Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199063977,
+   "name": "Integration tests (Postgres)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199063793,
+   "name": "docker / Smoke build (buildx, no push)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199063574,
+   "name": "label / Label PR by changed files",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106199063461,
+   "name": "analyze / Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 106201124013,
+   "name": "pipeline / Deploy (pre)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106198961506,
+   "name": "pipeline / Deploy (dev)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106197788378,
+   "name": "analyze / Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106197787895,
+   "name": "pipeline / Build & Publish (continuous)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

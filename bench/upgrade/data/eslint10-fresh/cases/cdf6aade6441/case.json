@@ -1,0 +1,17 @@
+{
+ "id": "cdf6aade6441",
+ "repo": "smirowstanitzok/sascha-ms-examples",
+ "number": 16,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-11T09:55:24Z",
+ "head_sha": "484b9a6d14c32a422202a03def30955aac31e4a9",
+ "base_sha": "62c752c4c11df0f2846d41bc6c97003444b99bfa",
+ "files": [
+  "typescript-7-migration/package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

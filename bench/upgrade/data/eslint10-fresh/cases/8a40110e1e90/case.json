@@ -1,0 +1,18 @@
+{
+ "id": "8a40110e1e90",
+ "repo": "support-and-care-africa/scea-website",
+ "number": 24,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-07-13T22:11:37Z",
+ "head_sha": "1f3e0970cc65fe090aeb4495172466dc6c3eaf0a",
+ "base_sha": "009576b408143fe94522161c88c6712ab82be9cf",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

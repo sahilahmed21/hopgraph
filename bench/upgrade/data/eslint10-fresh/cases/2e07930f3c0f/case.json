@@ -1,0 +1,111 @@
+{
+ "id": "2e07930f3c0f",
+ "repo": "svlapin/fixer-api",
+ "number": 744,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T01:36:02Z",
+ "head_sha": "c8b8b242f7761df87441a33879cf5044240163e0",
+ "base_sha": "b937dbfc28adf85549cd77622f7299e404f1a50b",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 118970732887,
+   "name": "build (24)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970732874,
+   "name": "build (20)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970732773,
+   "name": "build (22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970732497,
+   "name": "build (18)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970720143,
+   "name": "build (20)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970720056,
+   "name": "build (24)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970719978,
+   "name": "build (18)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970719759,
+   "name": "build (22)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 119610614599,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970567299,
+   "name": "build (18)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970567292,
+   "name": "build (20)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970567058,
+   "name": "build (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 118970566946,
+   "name": "build (24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

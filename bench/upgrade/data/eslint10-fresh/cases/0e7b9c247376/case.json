@@ -1,0 +1,17 @@
+{
+ "id": "0e7b9c247376",
+ "repo": "wussh/sonarqube-js",
+ "number": 4,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-02T06:15:55Z",
+ "head_sha": "294c92ea98474a0b1b5c33ff3cb172d9e57930e7",
+ "base_sha": "64a623f5ed30d6f55faf4bbd24fd59227fb6bb43",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

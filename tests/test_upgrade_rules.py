@@ -28,9 +28,12 @@ def test_r2_engines_and_r3_peers_with_preexisting_filtered():
            "old": {"1.0.0": {"peer": {"eslint": "^6"}, "engines": {}, "deps": {}, "bin": False}}}
     s = snap({"eslint": ["9.0.0"], "plug": ["1.0.0"], "old": ["1.0.0"]}, {"eslint": ["10.0.0"], "plug": ["1.0.0"], "old": ["1.0.0"]}, [],
              pin="22.1.0")
+    s["base"]["ci_frozen"] = True  # R3 is fatal only where CI installs frozen
     v = R.evaluate(build(s, reg), "eslint")
     assert sorted(f.rule for f in v.findings) == ["R2", "R3"]
     assert [f.subject for f in v.findings if f.rule == "R3"] == ["plug"]
+    s["base"]["ci_frozen"] = False  # npm without `npm ci`: the conflict is a warning, only R2 remains
+    assert [f.rule for f in R.evaluate(build(s, reg), "eslint").findings] == ["R2"]
 
 
 def test_abstains_when_unreadable_or_no_new_version():
@@ -67,6 +70,8 @@ def test_inference_survives_imports_in_snapshot():
 def test_r3_silent_when_peer_conflicts_only_warn():
     reg = {"plug": {"1.0.0": {"peer": {"eslint": "^9"}, "engines": {}, "deps": {}, "bin": False}}}
     s = snap({"eslint": ["9.0.0"], "plug": ["1.0.0"]}, {"eslint": ["10.0.0"], "plug": ["1.0.0"]}, [])
+    assert R.evaluate(build(s, reg), "eslint").state == "no_finding"  # npm, CI not frozen
+    s["base"]["ci_frozen"] = True
     assert [f.rule for f in R.evaluate(build(s, reg), "eslint").findings] == ["R3"]
     s["base"]["npmrc"] = {"legacy-peer-deps": "true"}
     assert R.evaluate(build(s, reg), "eslint").state == "no_finding"

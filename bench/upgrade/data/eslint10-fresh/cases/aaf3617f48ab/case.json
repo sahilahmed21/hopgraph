@@ -1,0 +1,733 @@
+{
+ "id": "aaf3617f48ab",
+ "repo": "xfxf233/zotero-latex-math-tool",
+ "number": 9,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-01T03:33:16Z",
+ "head_sha": "614433f0c500f0d009951687c594b12fa4b3fff5",
+ "base_sha": "8375b15e5dd5b668255bf7aa7a200f75561fe0fa",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 124739584178,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124739584024,
+   "name": "lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 128666798352,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128666763650,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128666763622,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128666762923,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128666762725,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128340829471,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128340829420,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128340829381,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 128340828534,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 128340828416,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127787422359,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 127787421967,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 127787421937,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 127787420343,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127787420161,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127127823391,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 127127823175,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 127127822800,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 127127821686,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 127127821329,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126455452497,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 126455452294,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 126455451987,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 126455451404,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 126455450804,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125802991756,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125802986820,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125802986779,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125802985418,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125802985136,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125159044658,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125158998619,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125158997690,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 125158996719,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 125158996306,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124788311351,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124788311345,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124788311167,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124788310675,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124788310656,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124739595216,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124739595207,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124739595143,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124739594579,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124739594351,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124475360905,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124475360898,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124475360865,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 124475360250,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 124475360026,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123946288101,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 123946288027,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 123946287814,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 123946286981,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123946286800,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123319239316,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 123319239037,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 123319239036,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 123319237672,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 123319237210,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122680568928,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 122680568830,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 122680568691,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 122680567299,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122680566891,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122048445015,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 122048406613,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 122048406273,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 122048405467,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 122048404971,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121434794333,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121434794300,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121434794057,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121434793186,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121434792813,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121096849244,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121096849239,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121096849210,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 121096848408,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121096848298,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120798569396,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120798569134,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120798569014,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120798568242,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120798568043,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120271864932,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120271864550,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120271864472,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 120271863663,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 120271863429,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119673622491,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 119673622383,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 119673622314,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 119673621151,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119673620871,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119071120097,
+   "name": "issue-bot / feedback",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 119071119805,
+   "name": "issue-bot / Close issue on \"invalid\" label",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 119071119636,
+   "name": "issue-bot / Mark issue as duplicate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 119071118847,
+   "name": "issue-bot / Handle Stale Issues",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119071118723,
+   "name": "issue-bot / Lock Old Threads",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

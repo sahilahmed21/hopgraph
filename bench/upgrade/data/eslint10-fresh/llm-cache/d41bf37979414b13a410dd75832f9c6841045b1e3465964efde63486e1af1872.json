@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo bumps eslint to v10.x, but @zotero-plugin/eslint-config@0.6.7 declares peerDependencies on eslint ^9.28.0, which does not accept v10. That is the most likely CI failure (install/peer resolution or related lint setup break)."}

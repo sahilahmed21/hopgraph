@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint was bumped to 10.16.0, whose required Node range is ^20.19.0 || ^22.13.0 || >=24, but the repo pins Node 20.12.1. CI runs frozen install, so the upgrade will hit an engine mismatch before tests."}

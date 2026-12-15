@@ -9,7 +9,9 @@
   "detector (rules R1,R2,R3,R6 over the case graph)",
   "flag_major",
   "llm_notes",
-  "llm_notes_reg"
+  "llm_notes_reg",
+  "rag_bm25",
+  "rag_dense"
  ],
  "metrics": [
   "recall on red",
@@ -51,6 +53,19 @@
     "Shared pipeline module and live route added; run.py now calls pipeline.evaluate. The 399 test predictions were regenerated and are identical (same state and findings for every case).",
     "bumped-package detection from lockfiles added for the live route only; the benchmark names the package."
    ]
+  },
+  {
+   "after_test_scoring": true,
+   "added_before_rag_arms_ran_on_test": true,
+   "changes": [
+    "Two retrieval control arms added after the main test result was known: rag_bm25 (BM25 top-12 chunks) and rag_dense (BM25 top-60 shortlist re-ranked by text-embedding-3-small, top-12). Same LLM, same migration guide, plus repo files, PR diff and registry metadata as text. k, chunk size, query, shortlist were fixed before any run; only the dev split was run before this entry (smoke run of 2 dev cases used shortlist 200, then shortlist set to 60 for cost).",
+    "Per-case cost (tokens at the deliberately high metered price) and wall latency are recorded for the RAG arms."
+   ],
+   "rag_sha256": "8e6bbef8a7dd3088e19bedcff1c778cfc27dcfafb6f221718ab174ccdc586b34",
+   "hypotheses": [
+    "H4 detector precision exceeds rag_bm25 and rag_dense precision, and its false-positive rate is lower: supported only if the paired-bootstrap 95% interval excludes 0; otherwise reported as no measured difference. The test split is run once for these arms."
+   ],
+   "dev_result": "n=86 precision detector .630, rag_bm25 .544, rag_dense .579; detector-minus-rag_dense fpr -0.324 [-0.548,-0.088], precision +0.051 [-0.050,+0.160]"
   }
  ]
 }

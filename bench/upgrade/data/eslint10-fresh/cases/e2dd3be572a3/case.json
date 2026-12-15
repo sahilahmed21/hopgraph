@@ -1,0 +1,18 @@
+{
+ "id": "e2dd3be572a3",
+ "repo": "toof-jp/blues",
+ "number": 9,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-08-01T04:58:22Z",
+ "head_sha": "63162a831fbf501b027aa7fa9f03bc407ef2ff1e",
+ "base_sha": "85bd0fe69df1fe0706092f03cbd9a8d010319561",
+ "files": [
+  "web/package.json",
+  "web/pnpm-lock.yaml"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

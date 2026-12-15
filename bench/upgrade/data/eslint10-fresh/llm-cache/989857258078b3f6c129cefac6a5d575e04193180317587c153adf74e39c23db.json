@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo is already pinned to eslint 10.17.0, and the listed plugins/configs all have peer ranges compatible with ESLint 10. The node pin is 26, which satisfies ESLint 10\u2019s engine requirements. No migration-note issue here indicates a CI failure for this upgrade, though the lockfile change is expected."}

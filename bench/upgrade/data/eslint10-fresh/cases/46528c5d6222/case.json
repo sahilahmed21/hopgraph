@@ -1,0 +1,47 @@
+{
+ "id": "46528c5d6222",
+ "repo": "snowcoders/jest-react-mock-utils",
+ "number": 736,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:43:58Z",
+ "head_sha": "32d3c3ab156449d844a2bf2637c16ec047ce5eb4",
+ "base_sha": "659beed2c9e7368ac9f35b91b886b35740c50455",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151940602462,
+   "name": "back-compat-oldest-node (16.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151940602440,
+   "name": "back-compat-react-17 (18.x)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151940601779,
+   "name": "build (lts/*)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151939342019,
+   "name": "publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

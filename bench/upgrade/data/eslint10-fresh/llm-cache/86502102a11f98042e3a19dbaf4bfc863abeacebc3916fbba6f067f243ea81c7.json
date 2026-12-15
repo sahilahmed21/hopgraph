@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint is being upgraded to ^10.0.0, but the repository facts do not show a Node pin or CI Node version. ESLint v10 requires Node >=20.19.0 (or 22.13.0 / 24+), so CI will fail if it runs on an older Node version. The lockfile was updated, so install resolution itself is likely fine; the most likely failure class is engine mismatch."}

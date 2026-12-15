@@ -1,0 +1,83 @@
+{
+ "id": "1f1d3e9dbbe3",
+ "repo": "vivid-planet/dev-process-manager",
+ "number": 242,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-13T06:31:52Z",
+ "head_sha": "e194cb497c8f27c905024684e26da1365f0c88ef",
+ "base_sha": "d7fd69d9bcc7badb5ff7049ccc4f4f6f096fc2f8",
+ "files": [
+  "package-lock.json",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 152039572280,
+   "name": "Redirect rules - dev-process-manager",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 152039566995,
+   "name": "Header rules - dev-process-manager",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 152039561074,
+   "name": "Pages changed - dev-process-manager",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 152039556853,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152039556546,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151164322980,
+   "name": "Release Canary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151164322961,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151164322809,
+   "name": "Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151164322783,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "6be4a7286665",
+ "repo": "tasshi-me/vite-plugin-license",
+ "number": 441,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-16T11:50:43Z",
+ "head_sha": "3b14b98f3dfe2ca040af38e8b00494981ee94346",
+ "base_sha": "f7d0b5e5f414988212dff49e3b0bbe0076ad2604",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 152060891019,
+   "name": "actions-timeline",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060886888,
+   "name": "actions-timeline",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060647473,
+   "name": "Test Node.js ubuntu-latest 18.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060647382,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060647264,
+   "name": "Test Node.js ubuntu-latest 20.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060646764,
+   "name": "Test Node.js ubuntu-latest 22.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060599066,
+   "name": "Test Node.js ubuntu-latest 20.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060599029,
+   "name": "Test Node.js ubuntu-latest 22.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060598997,
+   "name": "Test Node.js ubuntu-latest 18.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152060598408,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151434444789,
+   "name": "Publish",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151434443615,
+   "name": "actions-timeline",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151434340748,
+   "name": "actions-timeline",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151434161889,
+   "name": "Test Node.js ubuntu-latest 18.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151434161644,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151434161552,
+   "name": "Test Node.js ubuntu-latest 20.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151434161313,
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151434161224,
+   "name": "Test Node.js ubuntu-latest 22.x",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

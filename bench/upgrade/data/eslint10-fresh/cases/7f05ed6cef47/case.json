@@ -1,0 +1,32 @@
+{
+ "id": "7f05ed6cef47",
+ "repo": "y-l-g/gwenn",
+ "number": 11,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-25T01:42:33Z",
+ "head_sha": "cac521613018e9f1573192dc1a76a72e9fd9cb85",
+ "base_sha": "0560a9c15be037cae4f1e60ebae7b4c758d8862f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": [
+  {
+   "id": 145367479815,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 145367102533,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

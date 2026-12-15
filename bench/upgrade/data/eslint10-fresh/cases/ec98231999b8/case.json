@@ -1,0 +1,62 @@
+{
+ "id": "ec98231999b8",
+ "repo": "ral-facilities/scigateway",
+ "number": 1572,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-28T08:48:09Z",
+ "head_sha": "0700251b8dd7885aebe26255b7d4c2b64bb13ef9",
+ "base_sha": "c74e1f7b07fca1ed364c583426b952614398e26d",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 152128159521,
+   "name": "Docker",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 152127790742,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151548501700,
+   "name": "Docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151546577685,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151546577534,
+   "name": "Release Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151546577302,
+   "name": "Docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

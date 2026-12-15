@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint was bumped to 10.11.0. The repo uses eslint-plugin-react@7.37.5, whose peer range is eslint ^3-^9.7 and does not include ESLint 10, so CI is likely to fail dependency resolution or report an unmet peer during install/lint. Node 24.21.0 satisfies ESLint 10's engine requirement, and the other listed eslint peers support v10."}

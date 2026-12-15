@@ -36,3 +36,8 @@ bench/upgrade/data/eslint10-v2/
 # keep the replay bundle, drop everything else the runs regenerate
 !bench/upgrade/data/*/bundle.json.gz
 bench/upgrade/data/*/predictions-*.before-refactor.json
+
+# retrieval-arm corpora and embedding caches (rebuilt by bench.upgrade.rag), logs
+bench/upgrade/data/**/rag-corpus/
+bench/upgrade/data/**/rag-cache/
+bench/upgrade/data/**/*.log

@@ -1,0 +1,33 @@
+{
+ "id": "5ef741b0f1e7",
+ "repo": "tgmarinho/t3-stack-turbo",
+ "number": 815,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-13T10:40:04Z",
+ "head_sha": "c6d3e39d3fc487db5d68466a44f52cf7afdfc857",
+ "base_sha": "e185629a2059ff1889776cd2ebc55daba85882a6",
+ "files": [
+  "pnpm-lock.yaml",
+  "pnpm-workspace.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 152201077603,
+   "name": "Cursor Approval Agent: Pull Request Router",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "cursor"
+  },
+  {
+   "id": 152201076205,
+   "name": "Cursor Security Agent: Security Reviewer",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "cursor"
+  }
+ ],
+ "base_checks": []
+}

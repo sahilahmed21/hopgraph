@@ -1,0 +1,203 @@
+{
+ "id": "2e1e8e06cd88",
+ "repo": "simonihmig/ember-window-mock",
+ "number": 632,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-29T15:45:59Z",
+ "head_sha": "1f09db02fe3f7bbd817117fa1a13f672050eecf3",
+ "base_sha": "1454345044009bfcbd37e4efe5b2d9b24f276c35",
+ "files": [
+  "ember-window-mock/package.json",
+  "test-app/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150267692093,
+   "name": "matrix.try-scenario",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150267547505,
+   "name": "matrix.try-scenario",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150267287636,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150267286905,
+   "name": "Floating Dependencies",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150267237047,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150267236565,
+   "name": "Floating Dependencies",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 121992613818,
+   "name": "ember-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992613733,
+   "name": "embroider-safe",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992613657,
+   "name": "ember-lts-5.12",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992613642,
+   "name": "ember-beta",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992613584,
+   "name": "embroider-optimized",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992613544,
+   "name": "ember-lts-6.8",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992613530,
+   "name": "ember-canary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992613504,
+   "name": "ember-lts-6.4",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992223430,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121992223076,
+   "name": "Floating Dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643906,
+   "name": "ember-lts-6.4",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643833,
+   "name": "embroider-optimized",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643826,
+   "name": "ember-lts-5.12",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643822,
+   "name": "ember-canary",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643819,
+   "name": "ember-lts-6.8",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643794,
+   "name": "ember-release",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643758,
+   "name": "embroider-safe",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923643723,
+   "name": "ember-beta",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923126846,
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 121923126312,
+   "name": "Floating Dependencies",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

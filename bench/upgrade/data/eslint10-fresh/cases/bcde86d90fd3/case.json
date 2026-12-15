@@ -1,0 +1,131 @@
+{
+ "id": "bcde86d90fd3",
+ "repo": "unabandoned/commonjs-assert",
+ "number": 9,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-09-22T11:27:30Z",
+ "head_sha": "ef7cf8041c6d18d9109332193d9d05b1ca96de20",
+ "base_sha": "2a7f5af31082229f40b8c64df8da1b83605d806d",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 106725651569,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 106725548873,
+   "name": "security-release / security-release",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 106725393112,
+   "name": "commitlint / commitlint",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 106725391904,
+   "name": "codeql / analyze",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106725389697,
+   "name": "ci / test (22)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 106725389564,
+   "name": "ci / test (24)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 106725389323,
+   "name": "ci / metadata",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106725389191,
+   "name": "renovate-config / validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 106723996310,
+   "name": "publish / publish",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106723948174,
+   "name": "scorecard / analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106723944145,
+   "name": "release-please / release-please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106723943702,
+   "name": "ci / test (22)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106723943639,
+   "name": "ci / metadata",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106723943484,
+   "name": "codeql / analyze",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106723943431,
+   "name": "renovate-config / validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 106723943384,
+   "name": "ci / test (24)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "c29512df3ec8",
+ "repo": "yuu19/SubTrack",
+ "number": 68,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-05T02:03:20Z",
+ "head_sha": "f8e44d133b09fdd475e70cb7def56777d6388a8a",
+ "base_sha": "b504aa87b2f511282523e14226360cffcfbb3c82",
+ "files": [
+  "apps/web/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150893912369,
+   "name": "auth-billing",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150893912018,
+   "name": "worker-bindings",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150893912001,
+   "name": "billing-dates (America/Los_Angeles)",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "app": "github-actions"
+  },
+  {
+   "id": 150893911882,
+   "name": "first-value",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 150893911813,
+   "name": "billing-dates (UTC)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 150625767775,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 150625131339,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 150625131075,
+   "name": "deploy-staging",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

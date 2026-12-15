@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo has a devDependency on @n8n/eslint-plugin-community-nodes@1.1.0, whose peer dependency on eslint is 9.29.0 only. Upgrading eslint to v10.x will violate that peer range and is the most likely CI failure. Node engine requirements for ESLint v10 are also stricter, but no Node pin/engine in the repo facts shows that as the blocker."}

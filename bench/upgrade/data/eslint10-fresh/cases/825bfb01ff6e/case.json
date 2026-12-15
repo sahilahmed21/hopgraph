@@ -1,0 +1,104 @@
+{
+ "id": "825bfb01ff6e",
+ "repo": "ral-facilities/operationsgateway",
+ "number": 789,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-03T01:21:50Z",
+ "head_sha": "d0638e95ae59ea7fea9d14e2898389c6f8b3b349",
+ "base_sha": "7ee68893acd337127c52f3a0ec4f9f842e6d27f7",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 152169821683,
+   "name": "Playwright Tests (mocked)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152169821568,
+   "name": "E2E Tests",
+   "status": "in_progress",
+   "conclusion": null,
+   "app": "github-actions"
+  },
+  {
+   "id": 152169821443,
+   "name": "Cypress Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 152169821061,
+   "name": "Lint & Unit Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 147318549344,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 147318543582,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 147318543151,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 147318411497,
+   "name": "Lint & Unit Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147318411446,
+   "name": "Playwright Tests (mocked)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147318411427,
+   "name": "Cypress Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147318411011,
+   "name": "E2E Tests",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 147318410730,
+   "name": "Docker",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades eslint to ^10.0.0, but installed plugins are not all compatible with ESLint 10. In particular eslint-plugin-react 7.37.5 declares peer support only up to eslint ^9.7, and eslint-plugin-react-hooks 4.6.2 only up to eslint ^8. This is likely to fail CI during install or dependency resolution under frozen lockfile checks."}

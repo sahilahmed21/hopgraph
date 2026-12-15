@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is being upgraded to v10, but the repo uses eslint-config-next@15.5.29 whose peerDependencies only allow eslint ^7 || ^8 || ^9. That peer range excludes v10, so a frozen install/CI is likely to fail on peer resolution before lint even runs. The Node pin is 24, which is compatible with ESLint v10."}

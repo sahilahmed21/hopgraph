@@ -1,0 +1,474 @@
+{
+ "id": "bd13e7805763",
+ "repo": "tomacheese/twitter-accounts-classifier",
+ "number": 405,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-11-27T12:59:19Z",
+ "head_sha": "b6437eae0eeca516ea3d89d2cf55ee4370bd92ca",
+ "base_sha": "e42f984ce17240c4503d24765ef1eeee624e56db",
+ "files": [
+  "analyzer/package.json",
+  "blocker/package.json",
+  "crawler/package.json",
+  "id-boundary/package.json",
+  "pipeline-health/package.json",
+  "pnpm-lock.yaml",
+  "twitter-client/package.json",
+  "viewer/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 151424778670,
+   "name": "Docker CI / Upload package ${{ needs.calc-version.outputs.tag }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151424778360,
+   "name": "Docker CI / Release ${{ needs.calc-version.outputs.tag }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151424776857,
+   "name": "Docker CI / Merge latest (${{ matrix.target.packageName }})",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151424774828,
+   "name": "Docker CI / Check finished Docker CI",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151424446427,
+   "name": "Node CI / Check finished Node CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417461050,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-analyzer, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417461011,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-crawler, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417461003,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-viewer, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417461000,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-analyzer, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417460972,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-blocker, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417460958,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-blocker, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417460957,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-crawler, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417460931,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-viewer, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151414360010,
+   "name": "Node CI / node-ci (crawler)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151414359837,
+   "name": "Node CI / node-ci (analyzer)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151414359835,
+   "name": "Node CI / node-ci (pipeline-health)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151414359827,
+   "name": "Node CI / node-ci (blocker)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151414359820,
+   "name": "Node CI / node-ci (id-boundary)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151414359788,
+   "name": "Node CI / node-ci (viewer)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151414359785,
+   "name": "Node CI / node-ci (twitter-client)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 151410371349,
+   "name": "Docker image size check",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151410369277,
+   "name": "Docker CI / Calculate next version",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408515524,
+   "name": "CodeQL",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-advanced-security"
+  },
+  {
+   "id": 151408180325,
+   "name": "DB grants verification",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408180175,
+   "name": "Node CI / setup",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408179824,
+   "name": "DB integration tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408171237,
+   "name": "Post approval request",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408169864,
+   "name": "Approval gate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408165223,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408165146,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408164828,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151425156315,
+   "name": "Docker CI / Upload package ${{ needs.calc-version.outputs.tag }}",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151424106936,
+   "name": "Docker CI / Release v0.69.2",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417103707,
+   "name": "Docker CI / Merge latest (twitter-accounts-classifier-viewer)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417103703,
+   "name": "Docker CI / Merge latest (twitter-accounts-classifier-blocker)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417103664,
+   "name": "Docker CI / Merge latest (twitter-accounts-classifier-crawler)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417103640,
+   "name": "Docker CI / Merge latest (twitter-accounts-classifier-analyzer)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151417103576,
+   "name": "Docker CI / Check finished Docker CI",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151415214123,
+   "name": "Node CI / Check finished Node CI",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994861,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-viewer, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994859,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-analyzer, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994855,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-blocker, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994822,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-blocker, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994804,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-analyzer, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994780,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-crawler, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994778,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-crawler, linux/amd64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151408994753,
+   "name": "Docker CI / Docker build (twitter-accounts-classifier-viewer, linux/arm64)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407989294,
+   "name": "Node CI / node-ci (id-boundary)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407989282,
+   "name": "Node CI / node-ci (viewer)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407989272,
+   "name": "Node CI / node-ci (twitter-client)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407989246,
+   "name": "Node CI / node-ci (crawler)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407989229,
+   "name": "Node CI / node-ci (blocker)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407989220,
+   "name": "Node CI / node-ci (pipeline-health)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407989195,
+   "name": "Node CI / node-ci (analyzer)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407947028,
+   "name": "Docker image size check",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407945280,
+   "name": "Docker CI / Calculate next version",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407284407,
+   "name": "Analyze (actions)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407284393,
+   "name": "Analyze (python)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407284061,
+   "name": "Analyze (javascript-typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407279755,
+   "name": "Post approval request",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407278557,
+   "name": "Approval gate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407278419,
+   "name": "DB grants verification",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407278251,
+   "name": "Node CI / setup",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151407278050,
+   "name": "DB integration tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

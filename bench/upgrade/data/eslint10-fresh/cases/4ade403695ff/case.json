@@ -1,0 +1,139 @@
+{
+ "id": "4ade403695ff",
+ "repo": "souhait0614/yomutalk-plus",
+ "number": 17,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-10-19T00:56:59Z",
+ "head_sha": "7e879b8ddc6d8c482841caad8a565196e17b3b56",
+ "base_sha": "68fcff8b3f97247cdd13ac5021c778bc492451ee",
+ "files": [
+  "pnpm-lock.yaml",
+  "pnpm-workspace.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 148943712681,
+   "name": "Commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148943643596,
+   "name": "Pre checkout / Checkout",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148739212910,
+   "name": "Commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 148739127434,
+   "name": "Pre checkout / Checkout",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147255590356,
+   "name": "Commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147255527461,
+   "name": "Pre checkout / Checkout",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147203834449,
+   "name": "Commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147203812848,
+   "name": "Commitlint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147203763705,
+   "name": "Pre checkout / Checkout",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147203748429,
+   "name": "Pre checkout / Checkout",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 146456296959,
+   "name": "Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146455442671,
+   "name": "Workers Builds: yomutalk-test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "cloudflare-workers-and-pages"
+  },
+  {
+   "id": 146454902131,
+   "name": "Run Test",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146454902088,
+   "name": "Run Type Check",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146454902057,
+   "name": "Run Lint",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146454831638,
+   "name": "Pre checkout / Checkout",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 146454831451,
+   "name": "Release Please",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

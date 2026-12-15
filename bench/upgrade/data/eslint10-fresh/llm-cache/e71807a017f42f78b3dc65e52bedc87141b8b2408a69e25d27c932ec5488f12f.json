@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "eslint is being bumped to 10.17.0, but @typescript-eslint/eslint-plugin and @typescript-eslint/parser 8.29.0 declare peer support only for eslint ^8.57.0 || ^9.0.0, and eslint-plugin-import 2.32.0 also stops at eslint ^9. This is the most likely CI failure before or during install/lint."}

@@ -1,0 +1,17 @@
+{
+ "id": "0b13f063fcb3",
+ "repo": "wilf312/podcast-referrence",
+ "number": 32,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-23T16:42:25Z",
+ "head_sha": "85a5b1045964d0d0f88c8af10dc2e28f66ebcc01",
+ "base_sha": "e28395c6c324e69ffc7224d0e467df3901166dae",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

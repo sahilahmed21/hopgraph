@@ -1,0 +1,17 @@
+{
+ "id": "93366e2b6237",
+ "repo": "yuiseki/LUNATIC",
+ "number": 95,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-09-03T20:56:46Z",
+ "head_sha": "ad303bd985b9392d2223f74876222b5330bceb65",
+ "base_sha": "26e5213497d0a4de09f7b74e5b9ffa149de0679f",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [],
+ "base_checks": []
+}

@@ -101,6 +101,10 @@ def main(argv: list[str]) -> int:
     mx = int(argv[argv.index("--max") + 1]) if "--max" in argv else 10_000
     http = Http(out / "http-cache")
     items = search(http, pkg, major)
+    if "--exclude" in argv:  # fresh round: skip every repo already collected in an earlier run (never tuned on, never scored)
+        old = Path(argv[argv.index("--exclude") + 1]) / "cases"
+        seen = {json.loads(f.read_text(encoding="utf-8"))["repo"] for f in old.glob("*/case.json")}
+        items = [it for it in items if it["repo"] not in seen]
     (out / "candidates.json").write_text(json.dumps(items, indent=1), encoding="utf-8")
     print("candidates", len(items), file=sys.stderr)
     for i, it in enumerate(items[:mx]):

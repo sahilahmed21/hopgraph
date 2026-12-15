@@ -1,0 +1,84 @@
+{
+ "id": "9c3e3dc085dd",
+ "repo": "smartlyio/validate-redoc-openapi-action",
+ "number": 313,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-10T12:29:03Z",
+ "head_sha": "bed3f900105a0f9a418535866d7360aeaa354b44",
+ "base_sha": "e58af48a329ca5201b048073f22a2d357a06a783",
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 149150707021,
+   "name": "Build and release action",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149150369317,
+   "name": "check_labels",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149150365159,
+   "name": "check_labels",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149150363332,
+   "name": "Build / Run unit tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149150362826,
+   "name": "Build / Test OpenAPI spec validation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149150362026,
+   "name": "check_labels",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 149120906804,
+   "name": "Build and release action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 149120571300,
+   "name": "Build / Run unit tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 149120570573,
+   "name": "Build / Test OpenAPI spec validation",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

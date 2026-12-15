@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint@10 requires Node ^20.19.0 || ^22.13.0 || >=24, but the repository facts do not show any Node pin or CI engine override ensuring that minimum. Given the upgrade to eslint 10, CI is most likely to fail on environments still running older Node versions. The other repo facts do not show a definite config/plugin incompatibility."}

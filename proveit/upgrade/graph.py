@@ -39,15 +39,15 @@ def infer_head(snap: dict, registry: dict[str, dict], pkg: str) -> dict[str, lis
     return {k: sorted(v) for k, v in res.items()}
 
 
-def peer_fatal(snap: dict) -> bool:
+def peer_fatal(snap: dict, rule_v: int = 2) -> bool:
     """Does an unsatisfied peer range stop the install? npm: yes unless legacy-peer-deps. pnpm and yarn: only if configured strict."""
     rc = snap["base"].get("npmrc", {})
     if snap["base"].get("ci_peer_flag"):
         return False
     locks = snap["head"]["locks"] or snap["base"]["locks"]
     kind = next(iter(locks.values()), {}).get("kind")
-    if kind == "npm":
-        return rc.get("legacy-peer-deps") != "true"
+    if kind == "npm":  # v2 (dev-derived): a peer conflict stops CI only where CI installs frozen (`npm ci`); else it is a warning
+        return rc.get("legacy-peer-deps") != "true" and (rule_v == 1 or bool(snap["base"].get("ci_frozen")))
     return rc.get("strict-peer-dependencies") == "true" or rc.get("strict-peer-deps") == "true"
 
 
@@ -59,7 +59,7 @@ def lock_stale(snap: dict) -> bool:
     return kind == "pnpm" or bool(snap["base"].get("ci_frozen"))
 
 
-def rows(snap: dict, registry: dict[str, dict], pkg: str | None = None) -> list[tuple]:
+def rows(snap: dict, registry: dict[str, dict], pkg: str | None = None, rule_v: int = 2) -> list[tuple]:
     """Flatten a Snapshot plus registry data into (relation, subject, object, attrs) rows. Pure and deterministic.
     `registry` maps package -> {version: {peer, engines, deps, bin}}; only packages that are resolved are used."""
     out: list[tuple] = []
@@ -81,7 +81,7 @@ def rows(snap: dict, registry: dict[str, dict], pkg: str | None = None) -> list[
             for v in sorted(merged[k]):
                 out.append(("RESOLVES_TO", side, f"{k}@{v}", {}))
     out.append(("LOCK_STALE", "yes" if lock_stale(snap) else "no", "", {}))
-    out.append(("PEER_POLICY", "fatal" if peer_fatal(snap) else "warn", "", {}))
+    out.append(("PEER_POLICY", "fatal" if peer_fatal(snap, rule_v) else "warn", "", {}))
     if base["pins"].get("node"):
         out.append(("PINS_RUNTIME", base["pins"]["node"], "node", {}))
     seen = {o for r, _, o, _ in out if r == "RESOLVES_TO"}

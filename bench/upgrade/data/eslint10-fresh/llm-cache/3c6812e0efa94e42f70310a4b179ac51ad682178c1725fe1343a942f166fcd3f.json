@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "ENGINE", "why": "eslint 10.x requires Node ^20.19.0 || ^22.13.0 || >=24. The repo facts do not show an incompatible Node pin/engine, and CI frozen install plus no lockfile change do not indicate a package resolution failure. No config or plugin incompatibility is evidenced in the provided repository facts."}

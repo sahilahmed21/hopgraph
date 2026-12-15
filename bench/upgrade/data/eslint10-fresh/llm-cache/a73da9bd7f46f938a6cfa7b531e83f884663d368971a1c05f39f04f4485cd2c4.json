@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "PEER", "why": "The repo upgrades eslint to 10.17.0, but package.json declares a peer dependency of \"eslint\": \">=9.39.4\" while a key workspace dependency, @cybozu/eslint-config@24.0.0, only peers eslint ^8.56.0 || ^9.0.0-0. This makes the ESLint 10 upgrade an incompatible peer range upgrade and is the most likely CI failure class."}

@@ -1,0 +1,62 @@
+{
+ "id": "e4e60507a11e",
+ "repo": "user-komeda/qiita-trend",
+ "number": 857,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-04T09:00:56Z",
+ "head_sha": "a753005abd38dfc441a36090678e2173245b3421",
+ "base_sha": "61704510612f8dfa64165f5929713deb7ca00f69",
+ "files": [
+  "packages/eslint/package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 151878830910,
+   "name": "build-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151878830640,
+   "name": "build-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151878770981,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 151375987690,
+   "name": "build-backend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151375987306,
+   "name": "build-frontend",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 151375987018,
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "b43c9ddaf86c",
+ "repo": "team401/website",
+ "number": 46,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-11-22T13:09:43Z",
+ "head_sha": "0c3f5ac38c5a9bb5a8dad7317a94d9787f9c3de6",
+ "base_sha": "22429e3334d54aeba215ecc5b9092edfdd401c18",
+ "files": [
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 137219099118,
+   "name": "WIP",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "wip"
+  },
+  {
+   "id": 137219098066,
+   "name": "Build and export",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 137219070157,
+   "name": "Build and export",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 137013486677,
+   "name": "deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137013018848,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 137013018816,
+   "name": "Build and export",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

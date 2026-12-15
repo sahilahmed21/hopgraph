@@ -1,0 +1,56 @@
+{
+ "id": "69ee1023fb86",
+ "repo": "vincentvella/Caliburr",
+ "number": 36,
+ "title": "chore(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-12-07T06:33:57Z",
+ "head_sha": "23b6ad5a12268b5ada439026ce96866530d788ee",
+ "base_sha": "8cc7a15372b810e701e19bb4ecc7208e1fbeb68d",
+ "files": [
+  "bun.lock",
+  "deno.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 147148489194,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  },
+  {
+   "id": 147148486662,
+   "name": "Edge functions (Deno)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 147148486441,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 142225465328,
+   "name": "validate",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 142225464697,
+   "name": "Edge functions (Deno)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

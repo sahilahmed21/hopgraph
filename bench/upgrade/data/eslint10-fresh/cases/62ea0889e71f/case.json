@@ -1,0 +1,34 @@
+{
+ "id": "62ea0889e71f",
+ "repo": "yaytrade/nova-percent-field",
+ "number": 57,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-03-02T01:31:16Z",
+ "head_sha": "288b10ccf0bb3384838e08714337fa7d2d417559",
+ "base_sha": "ca5bd58d47565be5c533fb9766c669352348a22b",
+ "files": [
+  "package.json",
+  "yarn.lock"
+ ],
+ "head_checks": [
+  {
+   "id": 150341237893,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 96575986729,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ]
+}

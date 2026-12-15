@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "eslint@10.16.0 drops support for Node <20.19. The repo facts do not show a Node pin or CI node version, so the most likely CI failure is an engine/runtime mismatch if CI is still on an older Node. Peer deps are fine for the listed ESLint-related packages, and the lockfile change alone does not indicate a failure."}

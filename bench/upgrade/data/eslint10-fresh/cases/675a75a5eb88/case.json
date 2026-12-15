@@ -1,0 +1,583 @@
+{
+ "id": "675a75a5eb88",
+ "repo": "trpc/trpc",
+ "number": 7155,
+ "title": "fix(deps): update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T02:08:21Z",
+ "head_sha": "56ec89324878311222aa8575bd29e4ec37503247",
+ "base_sha": "cb17317f15654ee7bce1d34f737fee64a8babb43",
+ "files": [
+  "examples/.test/diagnostics-big-router/package.json",
+  "examples/.test/ssg-infinite-serialization/package.json",
+  "examples/.test/ssg/package.json",
+  "examples/bun/package.json",
+  "examples/cloudflare-workers/package.json",
+  "examples/express-minimal/package.json",
+  "examples/express-server/package.json",
+  "examples/fastify-server/package.json",
+  "examples/lambda-api-gateway-streaming/package.json",
+  "examples/lambda-api-gateway/package.json",
+  "examples/lambda-url/package.json",
+  "examples/minimal-content-types/client/package.json",
+  "examples/minimal-content-types/server/package.json",
+  "examples/minimal-react/client/package.json",
+  "examples/minimal-react/server/package.json",
+  "examples/next-big-router/package.json",
+  "examples/next-edge-runtime/package.json",
+  "examples/next-formdata/package.json",
+  "examples/next-minimal-starter/package.json",
+  "examples/next-prisma-starter/package.json",
+  "examples/next-prisma-todomvc/package.json",
+  "examples/next-prisma-websockets-starter/package.json",
+  "examples/next-websockets-encoder/package.json",
+  "examples/standalone-server/package.json",
+  "package.json",
+  "packages/client/package.json",
+  "packages/next/package.json",
+  "packages/react-query/package.json",
+  "packages/server/package.json",
+  "packages/tanstack-react-query/package.json",
+  "packages/tests/package.json",
+  "pnpm-lock.yaml",
+  "www/package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 103767568951,
+   "name": "kodiakhq: status",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "kodiakhq"
+  },
+  {
+   "id": 70933472774,
+   "name": "Vercel Preview Comments",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "vercel"
+  },
+  {
+   "id": 70933432374,
+   "name": "dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70933432358,
+   "name": "triage",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 70968262629,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70952894660,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70939707179,
+   "name": "Analyze (typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70937703800,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70921598512,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70905502641,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70891293800,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70872847290,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70871281230,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70832142655,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70779700137,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70739055635,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70717436712,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70708543533,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70695561861,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70691875238,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70662580678,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70603151687,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70557449737,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70543676000,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70525878807,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70493438505,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70479441268,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70419898874,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70375804248,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70357809333,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70357093970,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70344734060,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70298726702,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70240460552,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70197128017,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70186682700,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 70167378443,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70123591338,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70080614522,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70051651106,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70029250880,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 70013136163,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69997309350,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69983726397,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69971253014,
+   "name": "Analyze (typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69969373578,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69954236112,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69939223677,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69925749497,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69925686480,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69920762211,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69908753286,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69876719857,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69841209593,
+   "name": "action",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825120850,
+   "name": "Dependabot",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097503,
+   "name": "E2E-tests",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097471,
+   "name": "Test a monorepo using built declaration files",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097464,
+   "name": "E2E-tests (Deno)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097279,
+   "name": "build",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097263,
+   "name": "e2e-legacy-node",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097211,
+   "name": "typecheck-www",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097150,
+   "name": "Release using pkg.pr.new",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097124,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825097021,
+   "name": "E2E-tests (Bun)",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096915,
+   "name": "Update downstream next-prisma-starter package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096895,
+   "name": "Update downstream minimal package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096885,
+   "name": "Update downstream next-sse-chat package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096876,
+   "name": "Update downstream next-formdata package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096875,
+   "name": "Update downstream next-minimal-starter package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096872,
+   "name": "Update downstream next-prisma-todomvc package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096871,
+   "name": "Update downstream minimal-react package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096867,
+   "name": "Update downstream next-big-router package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096861,
+   "name": "Update downstream .experimental/next-app-dir package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096860,
+   "name": "Update downstream next-prisma-websockets-starter package",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096802,
+   "name": "unit and integration tests",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 69825096697,
+   "name": "Analyze (typescript)",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

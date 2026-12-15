@@ -1,0 +1,61 @@
+{
+ "id": "bb2657522ad4",
+ "repo": "ssvlabs/ssv-keys",
+ "number": 121,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-12-10T08:28:17Z",
+ "head_sha": "a2ad8de610bb1e3587b8d1368c5666ebafadb6df",
+ "base_sha": "a44fe76e01b236c6ed9e3025c22ce2f340ffda77",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 152037602985,
+   "name": "release_macos (macos-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152037602413,
+   "name": "release_linux (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152037601286,
+   "name": "release_windows (windows-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152037554212,
+   "name": "release_macos (macos-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152037552834,
+   "name": "release_linux (ubuntu-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 152037552346,
+   "name": "release_windows (windows-latest)",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

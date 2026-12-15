@@ -1,0 +1,3692 @@
+{
+ "02cd9d5d1d57": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5033,
+   "llm_ms": 2990,
+   "out_tok": 94,
+   "retrieve_ms": 91,
+   "usd": 0.0042
+  },
+  "reason": "The excerpts show ESLint v10\u2019s breaking changes, but nothing in the repository facts indicates an incompatible setup. The lockfile already has eslint-plugin-react-hooks with peer support for eslint ^10.0.0, and no project-specific config, custom rule API usage, or Node.js version is shown to violate",
+  "repo": "gerkoh/excalidraw-mac",
+  "state": "no_finding"
+ },
+ "030fd2704054": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5097,
+   "llm_ms": 3059,
+   "out_tok": 110,
+   "retrieve_ms": 66,
+   "usd": 0.00432
+  },
+  "reason": "The repo facts only show the ESLint v10 migration notes, which describe breaking changes for plugin authors, config flags, Node.js minimum version, and old config formats. Nothing in the provided package metadata or diff excerpts shows this project uses removed APIs, legacy flags, .eslintrc, or an i",
+  "repo": "bennett0/fcdb",
+  "state": "no_finding"
+ },
+ "0585a68b626b": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19, v21, and v23. The repo\u2019s CI uses actions/setup-node with node-version: \"26\", which is compatible, so the main risk is not engine mismatch in CI itself; however the upgrade can still fail if any lint/test runtime or editor integration in the repo relies on",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4638,
+   "llm_ms": 3173,
+   "out_tok": 137,
+   "retrieve_ms": 72,
+   "usd": 0.00409
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19, v21, and v23. The repo\u2019s CI uses actions/setup-node with node-version: \"26\", which is compatible, so the main risk is not engine mismatch in CI itself; however the upgrade can still fail if any lint/test runtime or editor integration in the repo relies on",
+  "repo": "Generation-D/application-platform",
+  "state": "breaks"
+ },
+ "085110397e6c": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19 / v21 / v23. If the repo CI runs on an older Node version, lint/test jobs will fail when installing or executing eslint v10. No repo excerpt shows a conflicting Node upgrade, so the most likely break is an engine incompatibility.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4519,
+   "llm_ms": 2922,
+   "out_tok": 84,
+   "retrieve_ms": 15,
+   "usd": 0.00377
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19 / v21 / v23. If the repo CI runs on an older Node version, lint/test jobs will fail when installing or executing eslint v10. No repo excerpt shows a conflicting Node upgrade, so the most likely break is an engine incompatibility.",
+  "repo": "andrewaylett/downgrade-build",
+  "state": "breaks"
+ },
+ "08d068900460": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24. The repo metadata shows several tooling packages still support Node 16/18, but the PR itself upgrades eslint to v10, so CI will fail if the workflow/editor runs on an older Node version. The most likely failure class is ENGINE.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4903,
+   "llm_ms": 2836,
+   "out_tok": 92,
+   "retrieve_ms": 14,
+   "usd": 0.00409
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24. The repo metadata shows several tooling packages still support Node 16/18, but the PR itself upgrades eslint to v10, so CI will fail if the workflow/editor runs on an older Node version. The most likely failure class is ENGINE.",
+  "repo": "mitodl/ol-notebook-extensions",
+  "state": "breaks"
+ },
+ "08e3d66e42e2": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4728,
+   "llm_ms": 2850,
+   "out_tok": 82,
+   "retrieve_ms": 15,
+   "usd": 0.00392
+  },
+  "reason": "The provided migration notes list breaking changes in ESLint v10, but the PR diff/repo facts do not show this repository uses deprecated context/SourceCode APIs, old eslintrc, unsupported Node versions, or invalid config flags. With no evidence of a conflicting setup, CI is most likely to pass.",
+  "repo": "bagussatoto/GusBio",
+  "state": "no_finding"
+ },
+ "092cada42685": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4744,
+   "llm_ms": 2799,
+   "out_tok": 78,
+   "retrieve_ms": 31,
+   "usd": 0.00391
+  },
+  "reason": "The excerpts only show ESLint v10 breaking changes in general, but no repository facts, config, custom rules, or CI setup indicating this project uses removed APIs, legacy flags, or unsupported Node versions. With the available evidence, there is no demonstrated CI failure.",
+  "repo": "seongilp/kr-events-now",
+  "state": "no_finding"
+ },
+ "0e42ee426966": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4734,
+   "llm_ms": 2711,
+   "out_tok": 92,
+   "retrieve_ms": 64,
+   "usd": 0.00396
+  },
+  "reason": "The migration notes only show ESLint v10 breaking changes in general, especially Node.js >=20.19 and some config/plugin API removals, but nothing in the provided repo facts indicates this project runs on an unsupported Node version or uses the removed flags/APIs. No direct failing condition is shown",
+  "repo": "MrSwitch/tricks",
+  "state": "no_finding"
+ },
+ "0f559eff7ebb": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo metadata shows several packages support older Node versions, but the upgrade itself will fail CI if the workflow/runtime is below that minimum. No other repo-specific incompatibility is shown in the excerpts.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4804,
+   "llm_ms": 2963,
+   "out_tok": 88,
+   "retrieve_ms": 46,
+   "usd": 0.004
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo metadata shows several packages support older Node versions, but the upgrade itself will fail CI if the workflow/runtime is below that minimum. No other repo-specific incompatibility is shown in the excerpts.",
+  "repo": "CruGlobal/know-god-web",
+  "state": "breaks"
+ },
+ "10fc3fa0c945": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0. The repo\u2019s CI uses bun install/run, and the retrieved metadata shows some lint-related packages support ESLint v10, but there is no evidence the CI environment guarantees a compatible Node version. The most likely CI failure from this upgrade is an engine/versi",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4847,
+   "llm_ms": 2965,
+   "out_tok": 91,
+   "retrieve_ms": 7,
+   "usd": 0.00404
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0. The repo\u2019s CI uses bun install/run, and the retrieved metadata shows some lint-related packages support ESLint v10, but there is no evidence the CI environment guarantees a compatible Node version. The most likely CI failure from this upgrade is an engine/versi",
+  "repo": "RichDom2185/glam-mailer",
+  "state": "breaks"
+ },
+ "157d5de3d0cf": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and also v21/v23). If CI runs on an older Node runtime, the upgrade will fail before linting starts. The repo excerpts don\u2019t show the Node version, so this is the most likely CI breakage class from the migration notes.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4544,
+   "llm_ms": 3294,
+   "out_tok": 87,
+   "retrieve_ms": 9,
+   "usd": 0.0038
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and also v21/v23). If CI runs on an older Node runtime, the upgrade will fail before linting starts. The repo excerpts don\u2019t show the Node version, so this is the most likely CI breakage class from the migration notes.",
+  "repo": "GoogleCloudPlatform/cloud-code-custom-samples-example",
+  "state": "breaks"
+ },
+ "15f7ca4a5241": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5016,
+   "llm_ms": 2761,
+   "out_tok": 108,
+   "retrieve_ms": 26,
+   "usd": 0.00425
+  },
+  "reason": "The repo already uses @typescript-eslint packages that declare compatibility with eslint@10.17.0 in the lockfile, and the migration notes don\u2019t show any direct issue with this repository\u2019s flat-config setup. The existing .eslintrc.cjs is only for linting config files and nothing here indicates use o",
+  "repo": "isBatak/ikona",
+  "state": "no_finding"
+ },
+ "16c062a6043e": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo\u2019s package metadata does not show an updated Node engine, and the project\u2019s existing toolchain includes packages like Next 15 that support older Node ranges, so CI is most likely to fail on Node version compatibility unless the run",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4946,
+   "llm_ms": 2942,
+   "out_tok": 98,
+   "retrieve_ms": 5,
+   "usd": 0.00415
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo\u2019s package metadata does not show an updated Node engine, and the project\u2019s existing toolchain includes packages like Next 15 that support older Node ranges, so CI is most likely to fail on Node version compatibility unless the run",
+  "repo": "raiomarco/vocontabil",
+  "state": "breaks"
+ },
+ "17a869b4bea9": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo facts don\u2019t show a Node version upgrade in CI/editor/runtime, so CI can fail if it still runs on an older Node 20/22/23 line. No other excerpted change is clearly implicated.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5055,
+   "llm_ms": 2874,
+   "out_tok": 87,
+   "retrieve_ms": 21,
+   "usd": 0.00418
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo facts don\u2019t show a Node version upgrade in CI/editor/runtime, so CI can fail if it still runs on an older Node 20/22/23 line. No other excerpted change is clearly implicated.",
+  "repo": "ProductsWay/fb-seeder-tool",
+  "state": "breaks"
+ },
+ "18f08ee8703e": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). This repo does not show an engine upgrade or CI node-version update, so CI is likely to fail if it still runs on an older Node version. The config shown is already flat-config based, so the most likely failure class is ENGIN",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4835,
+   "llm_ms": 2977,
+   "out_tok": 102,
+   "retrieve_ms": 120,
+   "usd": 0.00409
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). This repo does not show an engine upgrade or CI node-version update, so CI is likely to fail if it still runs on an older Node version. The config shown is already flat-config based, so the most likely failure class is ENGIN",
+  "repo": "porscheinformatik/material-addons",
+  "state": "breaks"
+ },
+ "1a5db68d1c97": {
+  "findings": [
+   {
+    "detail": "The PR upgrades eslint from 9.39.2 to 10.17.0. ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24. The repository facts do not show the CI Node version, so the most likely CI failure is an engine mismatch if CI still uses an older Node LTS. The lockfile update itself also points to a major ES",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5406,
+   "llm_ms": 3393,
+   "out_tok": 122,
+   "retrieve_ms": 11,
+   "usd": 0.0046
+  },
+  "reason": "The PR upgrades eslint from 9.39.2 to 10.17.0. ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24. The repository facts do not show the CI Node version, so the most likely CI failure is an engine mismatch if CI still uses an older Node LTS. The lockfile update itself also points to a major ES",
+  "repo": "IgorKowalczyk/is-browser",
+  "state": "breaks"
+ },
+ "1a85614b2157": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4747,
+   "llm_ms": 2771,
+   "out_tok": 92,
+   "retrieve_ms": 13,
+   "usd": 0.00397
+  },
+  "reason": "The PR only upgrades ESLint to v10. The repo excerpts show v10 breaking changes, but nothing in the provided repository facts indicates this project uses removed context/SourceCode APIs, legacy eslintrc, unsupported Node versions, or the removed v10 flag. No specific incompatibility is shown, so CI ",
+  "repo": "ArmandBernard/Attuned",
+  "state": "no_finding"
+ },
+ "1adee1dd0f54": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and also v21/v23). The CI workflow runs on Node 24, so the repo itself is compatible, but if any linting or editor integration still relies on an older Node runtime or legacy ESLint setup it would fail. No repo facts show a config/plugin ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4778,
+   "llm_ms": 2886,
+   "out_tok": 106,
+   "retrieve_ms": 104,
+   "usd": 0.00406
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and also v21/v23). The CI workflow runs on Node 24, so the repo itself is compatible, but if any linting or editor integration still relies on an older Node runtime or legacy ESLint setup it would fail. No repo facts show a config/plugin ",
+  "repo": "guitar0-net/mobile",
+  "state": "breaks"
+ },
+ "1b435fbf1fa2": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4789,
+   "llm_ms": 4918,
+   "out_tok": 99,
+   "retrieve_ms": 25,
+   "usd": 0.00404
+  },
+  "reason": "The repo only shows a basic lint script using eslint and devDependency pinned to eslint 9.39.5, but no evidence of custom rules/plugins, legacy config flags, eslintrc usage, or Node version constraints that would be broken by upgrading to v10. The migration notes list breaking changes, but nothing i",
+  "repo": "podium-lib/context",
+  "state": "no_finding"
+ },
+ "1d177678296e": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4729,
+   "llm_ms": 3527,
+   "out_tok": 79,
+   "retrieve_ms": 14,
+   "usd": 0.0039
+  },
+  "reason": "The upgrade to ESLint v10 only shows potential failures if the repo uses removed APIs, unsupported Node versions, legacy eslintrc, or the removed config flag. The excerpts do not show any repository facts indicating those are in use, so CI is not shown to fail from the provided evidence.",
+  "repo": "mairie360/Emails_Web_Service",
+  "state": "no_finding"
+ },
+ "20b0a82799a1": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo facts show a Node-based project but do not show an upgraded runtime, so CI is likely to fail on the Node engine requirement if it still runs an older Node version.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4921,
+   "llm_ms": 3041,
+   "out_tok": 80,
+   "retrieve_ms": 31,
+   "usd": 0.00405
+  },
+  "reason": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo facts show a Node-based project but do not show an upgraded runtime, so CI is likely to fail on the Node engine requirement if it still runs an older Node version.",
+  "repo": "AnasHafsi/MSBH",
+  "state": "breaks"
+ },
+ "22d475f3d09c": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but the repo still pins eslint 8.57.1 and the existing toolchain/package metadata does not show that the CI/runtime Node version has been upgraded. The most likely CI failure is an engine/version incompatibility when installing or running ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5434,
+   "llm_ms": 3707,
+   "out_tok": 102,
+   "retrieve_ms": 32,
+   "usd": 0.00453
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but the repo still pins eslint 8.57.1 and the existing toolchain/package metadata does not show that the CI/runtime Node version has been upgraded. The most likely CI failure is an engine/version incompatibility when installing or running ",
+  "repo": "gjoseph/spenno",
+  "state": "breaks"
+ },
+ "24f65455818e": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo CI uses Node 20.x and lts/*, so if the LTS matrix resolves to a version below 20.19.0, the ESLint v10 upgrade will fail there.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4586,
+   "llm_ms": 3922,
+   "out_tok": 83,
+   "retrieve_ms": 22,
+   "usd": 0.00381
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo CI uses Node 20.x and lts/*, so if the LTS matrix resolves to a version below 20.19.0, the ESLint v10 upgrade will fail there.",
+  "repo": "k2snowman69/exec-if-exists",
+  "state": "breaks"
+ },
+ "251f3a8514ce": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4936,
+   "llm_ms": 3085,
+   "out_tok": 104,
+   "retrieve_ms": 22,
+   "usd": 0.00417
+  },
+  "reason": "The excerpts only show ESLint v10 compatibility requirements. The repo already has Node 20.19+ support in its dependency set, and key tooling such as @typescript-eslint/eslint-plugin/parser and eslint-plugin-prettier declare peer support for eslint ^10. No repository facts indicate use of removed AP",
+  "repo": "ludorival/pact-js-mock",
+  "state": "no_finding"
+ },
+ "262c191e3d36": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo facts do not show the CI Node version, so the main risk is an engine mismatch causing installation or runtime failure in CI if it is still on an older Node. The lockfile also upgrades eslint-config-next transitively, but the migra",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4866,
+   "llm_ms": 3306,
+   "out_tok": 104,
+   "retrieve_ms": 23,
+   "usd": 0.00412
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo facts do not show the CI Node version, so the main risk is an engine mismatch causing installation or runtime failure in CI if it is still on an older Node. The lockfile also upgrades eslint-config-next transitively, but the migra",
+  "repo": "mariosknl/portfolio_new",
+  "state": "breaks"
+ },
+ "291854433ff6": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19.0 (and v21/v23). This repo\u2019s facts don\u2019t show an upgraded engine, so CI is likely to fail in environments still running the older Node version. No custom-rule API or config issues are evidenced in the repo excerpts.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4740,
+   "llm_ms": 2957,
+   "out_tok": 81,
+   "retrieve_ms": 24,
+   "usd": 0.00392
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19.0 (and v21/v23). This repo\u2019s facts don\u2019t show an upgraded engine, so CI is likely to fail in environments still running the older Node version. No custom-rule API or config issues are evidenced in the repo excerpts.",
+  "repo": "metrics-js/guard",
+  "state": "breaks"
+ },
+ "2a336db5a510": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4755,
+   "llm_ms": 2896,
+   "out_tok": 76,
+   "retrieve_ms": 39,
+   "usd": 0.00391
+  },
+  "reason": "The excerpts only show ESLint v10 breaking changes in general, but nothing in the repository facts indicates this project uses removed APIs, old config flags, eslintrc, or an unsupported Node version. No specific failing condition is shown for this upgrade.",
+  "repo": "MatsAnd/yr-homey",
+  "state": "no_finding"
+ },
+ "2a55b8429d91": {
+  "findings": [
+   {
+    "detail": "The repo uses a legacy `.eslintrc.cjs` config with `eslint:recommended` and plugin extends. ESLint v10 no longer supports the old eslintrc format, so CI will fail unless the project migrates to flat config (`eslint.config.*`).",
+    "klass": "CONFIG",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4475,
+   "llm_ms": 3086,
+   "out_tok": 81,
+   "retrieve_ms": 22,
+   "usd": 0.00372
+  },
+  "reason": "The repo uses a legacy `.eslintrc.cjs` config with `eslint:recommended` and plugin extends. ESLint v10 no longer supports the old eslintrc format, so CI will fail unless the project migrates to flat config (`eslint.config.*`).",
+  "repo": "Malek-Zaag/CloudiVops",
+  "state": "breaks"
+ },
+ "2c8821c26d5e": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4094,
+   "llm_ms": 2041,
+   "out_tok": 100,
+   "retrieve_ms": 6,
+   "usd": 0.00352
+  },
+  "reason": "The repo only shows an eslint dependency bump from 8.57.1 to 10.17.0, and the migration notes list breaking changes mainly for Node.js support, config format, and custom rule APIs. No repository facts indicate use of .eslintrc, custom rules, ESLint plugin APIs, or an unsupported Node version in CI, ",
+  "repo": "prem043m/devsecops-test-repo",
+  "state": "no_finding"
+ },
+ "2cff0bd3491f": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer LTS releases), but the repo only declares Node >=20 and the lint workflow runs on `lts/*`, which can include older LTS patches. The lockfile also shows workspace packages/plugins pinned against ESLint 9.x, so the most likely CI failure is an engine/run",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5483,
+   "llm_ms": 3050,
+   "out_tok": 102,
+   "retrieve_ms": 120,
+   "usd": 0.00457
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer LTS releases), but the repo only declares Node >=20 and the lint workflow runs on `lts/*`, which can include older LTS patches. The lockfile also shows workspace packages/plugins pinned against ESLint 9.x, so the most likely CI failure is an engine/run",
+  "repo": "IgorKowalczyk/majo.exe",
+  "state": "breaks"
+ },
+ "30b9f7bdbeb7": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo excerpt does not show the CI Node version, so if CI is still on an older Node release the upgrade will fail with an engine compatibility error. Also, the repo currently shows .eslintrc usage, which is unsupported in",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4452,
+   "llm_ms": 2770,
+   "out_tok": 111,
+   "retrieve_ms": 41,
+   "usd": 0.00384
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo excerpt does not show the CI Node version, so if CI is still on an older Node release the upgrade will fail with an engine compatibility error. Also, the repo currently shows .eslintrc usage, which is unsupported in",
+  "repo": "Vortexmind/worker-integrated-test",
+  "state": "breaks"
+ },
+ "31982f44fd7f": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4989,
+   "llm_ms": 3344,
+   "out_tok": 122,
+   "retrieve_ms": 181,
+   "usd": 0.00429
+  },
+  "reason": "The repo is already on flat config with eslint.config.mjs, and the migration notes only show failures for unsupported Node versions, removed flags/config formats, or custom rule/plugin API changes. The provided repo facts do not show use of deprecated ESLint v10-only-breaking features (no eslintrc, ",
+  "repo": "celo-org/mondeto",
+  "state": "no_finding"
+ },
+ "31a9881c84a4": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo\u2019s lockfile still shows several packages with older Node engine ranges, but the direct upgrade to eslint@10.16.0 is most likely to fail CI if the workflow/editor runs on an older Node version. No config or plugin API break is shown",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5779,
+   "llm_ms": 2927,
+   "out_tok": 101,
+   "retrieve_ms": 21,
+   "usd": 0.00479
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo\u2019s lockfile still shows several packages with older Node engine ranges, but the direct upgrade to eslint@10.16.0 is most likely to fail CI if the workflow/editor runs on an older Node version. No config or plugin API break is shown",
+  "repo": "faergeek/violette",
+  "state": "breaks"
+ },
+ "343d187a5f57": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer supported 22.13+/24+). This repo\u2019s package.json requires Node >=24.12.0, so the runtime engine is compatible. However, the dependency graph shows @typescript-eslint/eslint-plugin@7.18.0 and @typescript-eslint/parser@7.18.0 both peer-depend on eslint ^8",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5379,
+   "llm_ms": 2827,
+   "out_tok": 131,
+   "retrieve_ms": 285,
+   "usd": 0.00462
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer supported 22.13+/24+). This repo\u2019s package.json requires Node >=24.12.0, so the runtime engine is compatible. However, the dependency graph shows @typescript-eslint/eslint-plugin@7.18.0 and @typescript-eslint/parser@7.18.0 both peer-depend on eslint ^8",
+  "repo": "cohstats/coh3-stats",
+  "state": "breaks"
+ },
+ "355f7c1ca877": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23), and this repo targets a GitHub Action-style environment with an old eslint setup but no evidence of a Node upgrade in the PR. If CI runs on an older Node version, eslint will fail to start. Also, v10 removes some old config/",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4623,
+   "llm_ms": 2946,
+   "out_tok": 115,
+   "retrieve_ms": 14,
+   "usd": 0.00398
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23), and this repo targets a GitHub Action-style environment with an old eslint setup but no evidence of a Node upgrade in the PR. If CI runs on an older Node version, eslint will fail to start. Also, v10 removes some old config/",
+  "repo": "activescott/automate-environment-deployment-approval",
+  "state": "breaks"
+ },
+ "36d22d2d6263": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). If the repository or CI still runs on an older Node version, upgrade-related CI will fail before linting can complete. No repo facts here show a custom plugin/API break as the primary issue.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4755,
+   "llm_ms": 2775,
+   "out_tok": 87,
+   "retrieve_ms": 35,
+   "usd": 0.00396
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). If the repository or CI still runs on an older Node version, upgrade-related CI will fail before linting can complete. No repo facts here show a custom plugin/API break as the primary issue.",
+  "repo": "WandersonGSantos/compra-de-passagens",
+  "state": "breaks"
+ },
+ "37fe8faff8a3": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (also v21 and v23). If the repo/CI is still running on an older Node runtime, upgrading eslint to v10 will fail CI with an engine incompatibility. The excerpts also mention removed legacy config/API features, but the most likely failure cl",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4729,
+   "llm_ms": 3819,
+   "out_tok": 95,
+   "retrieve_ms": 29,
+   "usd": 0.00397
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (also v21 and v23). If the repo/CI is still running on an older Node runtime, upgrading eslint to v10 will fail CI with an engine incompatibility. The excerpts also mention removed legacy config/API features, but the most likely failure cl",
+  "repo": "seongilp/kr-finance-now",
+  "state": "breaks"
+ },
+ "3933c4006511": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer supported majors). The repo\u2019s packages declare engines.node as ^24.22.1 || >=26.12.1, so the project runtime is already above the minimum and this upgrade is not blocked by Node compatibility. However, the migration guide notes removed APIs and config ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5228,
+   "llm_ms": 3264,
+   "out_tok": 157,
+   "retrieve_ms": 284,
+   "usd": 0.00463
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer supported majors). The repo\u2019s packages declare engines.node as ^24.22.1 || >=26.12.1, so the project runtime is already above the minimum and this upgrade is not blocked by Node compatibility. However, the migration guide notes removed APIs and config ",
+  "repo": "seedcord/seedcord",
+  "state": "breaks"
+ },
+ "3994e944f359": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (also v21 and v23). The repo\u2019s CI runs on Node 24, so CI should be fine, but if any local/editor or other jobs still use an older Node version, lint would fail immediately with an engine/version error. The repo also uses .eslintrc.json, which v10 no lo",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4572,
+   "llm_ms": 2941,
+   "out_tok": 129,
+   "retrieve_ms": 32,
+   "usd": 0.00401
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (also v21 and v23). The repo\u2019s CI runs on Node 24, so CI should be fine, but if any local/editor or other jobs still use an older Node version, lint would fail immediately with an engine/version error. The repo also uses .eslintrc.json, which v10 no lo",
+  "repo": "findyourexit/figgit",
+  "state": "breaks"
+ },
+ "3b3fb6cef67e": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4725,
+   "llm_ms": 2650,
+   "out_tok": 89,
+   "retrieve_ms": 25,
+   "usd": 0.00394
+  },
+  "reason": "The repo CI uses Node 22 in .github/workflows/ci.yml, and the migration notes say ESLint v10 supports Node.js v22.13.0 and above. No repository facts shown here indicate use of removed legacy flags, eslintrc, or deprecated APIs that would cause CI to fail.",
+  "repo": "faizhasim/glean-search",
+  "state": "no_finding"
+ },
+ "3d288b35c533": {
+  "findings": [
+   {
+    "detail": "The repo\u2019s CI runs on Node.js 24, which is compatible with ESLint v10, but the migration guide shows ESLint v10 removes support for older Node versions and changes runtime/config behavior. The only repository facts provided don\u2019t show use of deprecated flags or old config formats, so there\u2019s no dire",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4495,
+   "llm_ms": 3368,
+   "out_tok": 163,
+   "retrieve_ms": 16,
+   "usd": 0.0041
+  },
+  "reason": "The repo\u2019s CI runs on Node.js 24, which is compatible with ESLint v10, but the migration guide shows ESLint v10 removes support for older Node versions and changes runtime/config behavior. The only repository facts provided don\u2019t show use of deprecated flags or old config formats, so there\u2019s no dire",
+  "repo": "Elieez/Portfolio",
+  "state": "breaks"
+ },
+ "3ef6e107dd72": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or 22.13+/24+). The repo workflow runs on Node 26.x, so the CI engine requirement is satisfied. However, if the project or editor integrations still rely on unsupported Node versions, ESLint v10 will fail there. From the provided facts, the only concrete breaka",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4940,
+   "llm_ms": 3800,
+   "out_tok": 100,
+   "retrieve_ms": 18,
+   "usd": 0.00415
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or 22.13+/24+). The repo workflow runs on Node 26.x, so the CI engine requirement is satisfied. However, if the project or editor integrations still rely on unsupported Node versions, ESLint v10 will fail there. From the provided facts, the only concrete breaka",
+  "repo": "For-Hives/forhives-front",
+  "state": "breaks"
+ },
+ "3f6e3b76ba83": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24, but the repo's CI uses actions/setup-node with the version from .nvmrc and the provided facts do not show that this is at least 20.19.0. If the current project Node is older, `npm run lint` will fail immediately due to ESLint's engine constra",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4951,
+   "llm_ms": 3046,
+   "out_tok": 103,
+   "retrieve_ms": 5,
+   "usd": 0.00418
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24, but the repo's CI uses actions/setup-node with the version from .nvmrc and the provided facts do not show that this is at least 20.19.0. If the current project Node is older, `npm run lint` will fail immediately due to ESLint's engine constra",
+  "repo": "pubkey/async-test-util",
+  "state": "breaks"
+ },
+ "417373a28c85": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but CI runs on Node 26 only and the project\u2019s lockfile/plugins show ESLint 10.17.0 plus existing toolchain constraints. The repo facts don\u2019t show a Node version conflict in CI itself, but they do show the upgrade can fail if any lint/runti",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5745,
+   "llm_ms": 3137,
+   "out_tok": 119,
+   "retrieve_ms": 87,
+   "usd": 0.00484
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but CI runs on Node 26 only and the project\u2019s lockfile/plugins show ESLint 10.17.0 plus existing toolchain constraints. The repo facts don\u2019t show a Node version conflict in CI itself, but they do show the upgrade can fail if any lint/runti",
+  "repo": "Otahoas/Otahoas-Web",
+  "state": "breaks"
+ },
+ "420ce4d40323": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19, v21, and v23. The repository facts do not show the CI Node version, so if CI is on an older runtime this upgrade will fail there. The migration notes also mention old eslintrc/legacy flags and removed APIs, but no repo evidence confirms those are used.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4804,
+   "llm_ms": 2991,
+   "out_tok": 91,
+   "retrieve_ms": 18,
+   "usd": 0.00401
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19, v21, and v23. The repository facts do not show the CI Node version, so if CI is on an older runtime this upgrade will fail there. The migration notes also mention old eslintrc/legacy flags and removed APIs, but no repo evidence confirms those are used.",
+  "repo": "BonnierNews/logger",
+  "state": "breaks"
+ },
+ "430bac2d6cf7": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4734,
+   "llm_ms": 3040,
+   "out_tok": 73,
+   "retrieve_ms": 52,
+   "usd": 0.00388
+  },
+  "reason": "The excerpts only show ESLint v10 migration notes and no repository-specific evidence of incompatible usage (for example custom rules, removed APIs, legacy config flags, or unsupported Node versions). With just this information, CI is not shown to fail.",
+  "repo": "ShaddyDC/tinytools",
+  "state": "no_finding"
+ },
+ "47eb6d53c959": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0/24+). The repo/package facts don\u2019t show a compatible Node engine setting or CI image, so the most likely CI failure is the test/lint job running on an older Node version. The plugin code itself is already using flat configs and the v10 migration note",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4465,
+   "llm_ms": 3188,
+   "out_tok": 106,
+   "retrieve_ms": 11,
+   "usd": 0.00383
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0/24+). The repo/package facts don\u2019t show a compatible Node engine setting or CI image, so the most likely CI failure is the test/lint job running on an older Node version. The plugin code itself is already using flat configs and the v10 migration note",
+  "repo": "repobuddy/eslint-plugin-harmony",
+  "state": "breaks"
+ },
+ "491659b8336c": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19, and CI will fail if the repository runs on an older Node version. The migration guide also notes removed legacy config flags and old eslintrc support, but the clearest likely CI-breaking issue from the provided facts is the Node engine requirement.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4724,
+   "llm_ms": 3185,
+   "out_tok": 83,
+   "retrieve_ms": 24,
+   "usd": 0.00392
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19, and CI will fail if the repository runs on an older Node version. The migration guide also notes removed legacy config flags and old eslintrc support, but the clearest likely CI-breaking issue from the provided facts is the Node engine requirement.",
+  "repo": "metrics-js/metric",
+  "state": "breaks"
+ },
+ "49eac0c81b00": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata for packages/sdk shows Node support around 20.11 for some tooling, and the migration guide explicitly warns to upgrade Node to at least 20.19.0 before using ESLint v10. If CI runs on an older Node version, eslint will fai",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5092,
+   "llm_ms": 2203,
+   "out_tok": 102,
+   "retrieve_ms": 332,
+   "usd": 0.00428
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata for packages/sdk shows Node support around 20.11 for some tooling, and the migration guide explicitly warns to upgrade Node to at least 20.19.0 before using ESLint v10. If CI runs on an older Node version, eslint will fai",
+  "repo": "LumenWipe/lumenwipe",
+  "state": "breaks"
+ },
+ "4a399d0e49f3": {
+  "findings": [
+   {
+    "detail": "The repo\u2019s root package already declares Node >=22.12.0, but ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24. The current supported Node 22.12.0 is below the minimum 22.13.0, so CI/lint jobs that run under the project\u2019s declared runtime can fail with an engine/version incompatibility when ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5462,
+   "llm_ms": 2902,
+   "out_tok": 111,
+   "retrieve_ms": 22,
+   "usd": 0.0046
+  },
+  "reason": "The repo\u2019s root package already declares Node >=22.12.0, but ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24. The current supported Node 22.12.0 is below the minimum 22.13.0, so CI/lint jobs that run under the project\u2019s declared runtime can fail with an engine/version incompatibility when ",
+  "repo": "platformatic/memcached",
+  "state": "breaks"
+ },
+ "4b82dd22d694": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts don\u2019t show the CI Node version being upgraded, so the most likely CI failure is an engine/version mismatch if CI runs on an older Node release. The lockfile excerpts also show plugins still peer on ESLint ^9, but the migrati",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5021,
+   "llm_ms": 2989,
+   "out_tok": 105,
+   "retrieve_ms": 15,
+   "usd": 0.00424
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo facts don\u2019t show the CI Node version being upgraded, so the most likely CI failure is an engine/version mismatch if CI runs on an older Node release. The lockfile excerpts also show plugins still peer on ESLint ^9, but the migrati",
+  "repo": "TheDanniCraft/TerminalWebsite",
+  "state": "breaks"
+ },
+ "4bd6302e8219": {
+  "findings": [
+   {
+    "detail": "ESLint v10 raises the minimum supported Node.js version to v20.19.0 (or newer matching releases). The repo\u2019s commitlint-config package declares engines.node >=22.12.0, so it is already compatible there, but the overall repo facts do not show every package/test runner is on a sufficiently new Node, a",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5060,
+   "llm_ms": 3731,
+   "out_tok": 116,
+   "retrieve_ms": 53,
+   "usd": 0.00432
+  },
+  "reason": "ESLint v10 raises the minimum supported Node.js version to v20.19.0 (or newer matching releases). The repo\u2019s commitlint-config package declares engines.node >=22.12.0, so it is already compatible there, but the overall repo facts do not show every package/test runner is on a sufficiently new Node, a",
+  "repo": "pplancq/dev-tools",
+  "state": "breaks"
+ },
+ "4c1d976eff5b": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The PR upgrades eslint to 10.16.0, so CI will fail if the repository or its CI/editor runners are on an older Node version. No other repo facts show a different blocker.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5333,
+   "llm_ms": 3141,
+   "out_tok": 88,
+   "retrieve_ms": 14,
+   "usd": 0.0044
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The PR upgrades eslint to 10.16.0, so CI will fail if the repository or its CI/editor runners are on an older Node version. No other repo facts show a different blocker.",
+  "repo": "SlashNephy/radiko-enhance-track-links-extension",
+  "state": "breaks"
+ },
+ "4c8ad307c58f": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19.0. This repository\u2019s package.json currently declares engines.node as >=20.15, and CI runs on Node 22 and 24 so CI should be fine, but any job/editor using Node 20.15-20.18 would fail when running eslint. The upgrade also removes the old config format and l",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4975,
+   "llm_ms": 3154,
+   "out_tok": 114,
+   "retrieve_ms": 14,
+   "usd": 0.00424
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19.0. This repository\u2019s package.json currently declares engines.node as >=20.15, and CI runs on Node 22 and 24 so CI should be fine, but any job/editor using Node 20.15-20.18 would fail when running eslint. The upgrade also removes the old config format and l",
+  "repo": "polydoc-tech/n8n-nodes-polydoc",
+  "state": "breaks"
+ },
+ "4d39bc1f6a7f": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < 20.19.0 (also v21 and v23). The repo/package-lock shows the project currently allows Node 18.18.0 or 20.9.0 via ESLint's engines metadata, so upgrading to eslint v10 will fail CI on the existing Node runtime unless the workflow is also upgraded.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4948,
+   "llm_ms": 3234,
+   "out_tok": 94,
+   "retrieve_ms": 18,
+   "usd": 0.00413
+  },
+  "reason": "ESLint v10 drops support for Node.js < 20.19.0 (also v21 and v23). The repo/package-lock shows the project currently allows Node 18.18.0 or 20.9.0 via ESLint's engines metadata, so upgrading to eslint v10 will fail CI on the existing Node runtime unless the workflow is also upgraded.",
+  "repo": "brave/slim-list-lambda",
+  "state": "breaks"
+ },
+ "4d6fc52edc85": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24, while the repo\u2019s metadata shows it is using Node 18-era tooling (e.g. @types/node 18.15.3 and many packages only require >=14/16/18). If CI runs on Node 18 or older, installing/running eslint@10 will fail on the engine check.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5232,
+   "llm_ms": 2764,
+   "out_tok": 111,
+   "retrieve_ms": 33,
+   "usd": 0.00442
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24, while the repo\u2019s metadata shows it is using Node 18-era tooling (e.g. @types/node 18.15.3 and many packages only require >=14/16/18). If CI runs on Node 18 or older, installing/running eslint@10 will fail on the engine check.",
+  "repo": "AlgoRealm/algorealm-cli",
+  "state": "breaks"
+ },
+ "4e65365ce4cd": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4741,
+   "llm_ms": 2889,
+   "out_tok": 104,
+   "retrieve_ms": 32,
+   "usd": 0.00402
+  },
+  "reason": "The PR only updates ESLint to v10. The repo excerpts show Vitest-based node tests and no evidence of custom ESLint rules, legacy .eslintrc usage, removed ESLint API usage, or a Node version below v20.19 in CI. The migration guide notes breaking changes, but nothing in the provided repository facts i",
+  "repo": "TaurusSoft/n8n-billomat",
+  "state": "no_finding"
+ },
+ "4e912072d0aa": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). If the repo CI runs on an older Node runtime, upgrading eslint to v10 will fail before linting. The migration notes also mention removed config flags and API changes, but the clearest CI break from the provided facts is the ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4747,
+   "llm_ms": 2647,
+   "out_tok": 98,
+   "retrieve_ms": 207,
+   "usd": 0.004
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). If the repo CI runs on an older Node runtime, upgrading eslint to v10 will fail before linting. The migration notes also mention removed config flags and API changes, but the clearest CI break from the provided facts is the ",
+  "repo": "CodeforLeipzig/weihnachtsmarktkarte",
+  "state": "breaks"
+ },
+ "4f3c06c2b3b0": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0/24+), but the repository CI matrix still uses Node 12.x, 14.x, and 16.x in .github/workflows/node.js.yml. Installing/running ESLint v10 there will fail due to unsupported Node engine.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4403,
+   "llm_ms": 3049,
+   "out_tok": 89,
+   "retrieve_ms": 33,
+   "usd": 0.0037
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0/24+), but the repository CI matrix still uses Node 12.x, 14.x, and 16.x in .github/workflows/node.js.yml. Installing/running ESLint v10 there will fail due to unsupported Node engine.",
+  "repo": "RasimAghayev/nestjs-task-management",
+  "state": "breaks"
+ },
+ "4f4ee7841e37": {
+  "findings": [
+   {
+    "detail": "eslint@10 requires Node ^20.19.0 / ^22.13.0 / >=24, but the repo\u2019s existing toolchain includes packages with lower Node support and several ESLint-related dependencies whose peer ranges stop at eslint ^8 (for example eslint-config-airbnb, eslint-config-airbnb-typescript, eslint-plugin-deprecation, @",
+    "klass": "PEER",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5273,
+   "llm_ms": 2694,
+   "out_tok": 117,
+   "retrieve_ms": 14,
+   "usd": 0.00448
+  },
+  "reason": "eslint@10 requires Node ^20.19.0 / ^22.13.0 / >=24, but the repo\u2019s existing toolchain includes packages with lower Node support and several ESLint-related dependencies whose peer ranges stop at eslint ^8 (for example eslint-config-airbnb, eslint-config-airbnb-typescript, eslint-plugin-deprecation, @",
+  "repo": "elifesciences/enhanced-preprints-e2e",
+  "state": "breaks"
+ },
+ "509f0cff1fef": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo\u2019s lockfile shows eslint is currently on v9 and the PR is upgrading to v10, so CI will fail if the workflow/editor runs on the older Node version currently pinned by .node-version or the CI environment. No other repo facts show a d",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5565,
+   "llm_ms": 3229,
+   "out_tok": 112,
+   "retrieve_ms": 154,
+   "usd": 0.00468
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo\u2019s lockfile shows eslint is currently on v9 and the PR is upgrading to v10, so CI will fail if the workflow/editor runs on the older Node version currently pinned by .node-version or the CI environment. No other repo facts show a d",
+  "repo": "kufu/smarthr-ui",
+  "state": "breaks"
+ },
+ "54c14e4e6f51": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (also v21/v23) and the repo evidence does not show the CI/runtime Node version being upgraded. If CI is still on an older Node release, installing eslint@10 will fail the job due to an engine mismatch.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4679,
+   "llm_ms": 2553,
+   "out_tok": 88,
+   "retrieve_ms": 20,
+   "usd": 0.00391
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (also v21/v23) and the repo evidence does not show the CI/runtime Node version being upgraded. If CI is still on an older Node release, installing eslint@10 will fail the job due to an engine mismatch.",
+  "repo": "laminas/laminas-ci-matrix-action",
+  "state": "breaks"
+ },
+ "565a1257cafd": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4752,
+   "llm_ms": 3599,
+   "out_tok": 79,
+   "retrieve_ms": 64,
+   "usd": 0.00392
+  },
+  "reason": "The excerpts only show ESLint v10 breaking changes in general. No repository facts or PR diff indicate this project runs on an unsupported Node.js version, uses removed flags/config formats, or relies on removed APIs. So CI is not shown to fail from the upgrade itself.",
+  "repo": "datacrew-space/app-baseline",
+  "state": "no_finding"
+ },
+ "578ec9cab583": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23 entirely). If CI is running on an older Node version, the upgrade will fail before or during install/test. No repo excerpts show a matching code/config migration issue, so the most likely failure class is ENGINE.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5150,
+   "llm_ms": 2687,
+   "out_tok": 90,
+   "retrieve_ms": 12,
+   "usd": 0.00427
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23 entirely). If CI is running on an older Node version, the upgrade will fail before or during install/test. No repo excerpts show a matching code/config migration issue, so the most likely failure class is ENGINE.",
+  "repo": "benbalter/gmail-and-google-calendar-stats",
+  "state": "breaks"
+ },
+ "60cbdfeed159": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0. This PR upgrades eslint to 10.17.0, so CI will fail if the repository/editor/lint job runs on an older Node version. The lockfile excerpt does not show any other direct incompatibility, and eslint-config-next is already resolved against eslint@10.17.0",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5259,
+   "llm_ms": 3034,
+   "out_tok": 95,
+   "retrieve_ms": 15,
+   "usd": 0.00437
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0. This PR upgrades eslint to 10.17.0, so CI will fail if the repository/editor/lint job runs on an older Node version. The lockfile excerpt does not show any other direct incompatibility, and eslint-config-next is already resolved against eslint@10.17.0",
+  "repo": "bentekkie/bentekkie-mainframe",
+  "state": "breaks"
+ },
+ "6132fe4e77a8": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js v20.19.0+ (or 22.13.0+, 24+). This repo\u2019s CI uses actions/setup-node with node-version-file '.nvmrc', so if that file is below the minimum, CI will fail before lint runs. No repo excerpt shows any ESLint-v10-specific config/rule incompatibility, so the most likely break i",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4315,
+   "llm_ms": 2690,
+   "out_tok": 105,
+   "retrieve_ms": 32,
+   "usd": 0.00371
+  },
+  "reason": "ESLint v10 requires Node.js v20.19.0+ (or 22.13.0+, 24+). This repo\u2019s CI uses actions/setup-node with node-version-file '.nvmrc', so if that file is below the minimum, CI will fail before lint runs. No repo excerpt shows any ESLint-v10-specific config/rule incompatibility, so the most likely break i",
+  "repo": "olipayne/grafana-cloudflare-d1-datasource",
+  "state": "breaks"
+ },
+ "613645ad0024": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo\u2019s CI/mise comments indicate the main lint/acceptance jobs run under Node 24, so the upgrade itself is compatible there. However, if any CI lane or editor integration still uses an older Node version, ESLint v10 will fail to start. Th",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5223,
+   "llm_ms": 3140,
+   "out_tok": 127,
+   "retrieve_ms": 41,
+   "usd": 0.00449
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo\u2019s CI/mise comments indicate the main lint/acceptance jobs run under Node 24, so the upgrade itself is compatible there. However, if any CI lane or editor integration still uses an older Node version, ESLint v10 will fail to start. Th",
+  "repo": "lousy-agents/coach",
+  "state": "breaks"
+ },
+ "64db0d09d19e": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4923,
+   "llm_ms": 3122,
+   "out_tok": 108,
+   "retrieve_ms": 9,
+   "usd": 0.00418
+  },
+  "reason": "The repo only shows ESLint being used as a devDependency and via the generic `eslint .` script; there is no evidence of custom ESLint plugin/rule code using removed v10 APIs, no deprecated config flags, no old `.eslintrc` setup, and no Node.js engine constraint shown. The migration notes indicate v1",
+  "repo": "fathulfahmy/kintool",
+  "state": "no_finding"
+ },
+ "67116c2f1a59": {
+  "findings": [
+   {
+    "detail": "The PR upgrades ESLint from 9.39.5 to 10.17.0. ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), so CI will fail if the repository\u2019s CI/editor runtime is still on an older Node version. The lockfile shows only the ESLint bump; no repo changes indicate code-level ESLint API breakage, so th",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4994,
+   "llm_ms": 2817,
+   "out_tok": 117,
+   "retrieve_ms": 61,
+   "usd": 0.00427
+  },
+  "reason": "The PR upgrades ESLint from 9.39.5 to 10.17.0. ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), so CI will fail if the repository\u2019s CI/editor runtime is still on an older Node version. The lockfile shows only the ESLint bump; no repo changes indicate code-level ESLint API breakage, so th",
+  "repo": "GW2Treasures/gw2.me",
+  "state": "breaks"
+ },
+ "678d1bfc8c78": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows dependent tooling like @typescript-eslint/eslint-plugin 7.18.0 only supports eslint ^8.56.0, and the project uses an .eslintrc.js legacy config. The clearest CI failure risk from the upgrade notes is that the curren",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4745,
+   "llm_ms": 3154,
+   "out_tok": 123,
+   "retrieve_ms": 13,
+   "usd": 0.00411
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows dependent tooling like @typescript-eslint/eslint-plugin 7.18.0 only supports eslint ^8.56.0, and the project uses an .eslintrc.js legacy config. The clearest CI failure risk from the upgrade notes is that the curren",
+  "repo": "proeco/proeco-ogp",
+  "state": "breaks"
+ },
+ "67b1c5f595c4": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5550,
+   "llm_ms": 2936,
+   "out_tok": 96,
+   "retrieve_ms": 172,
+   "usd": 0.00459
+  },
+  "reason": "The excerpts only show ESLint v10 migration notes and current peer ranges. The repository\u2019s installed ESLint-related plugins already allow eslint ^10.0.0, and no repo fact shows a Node.js version below v20.19.0 or use of removed v10 flags/eslintrc config. No definite CI-breaking incompatibility is e",
+  "repo": "nethesis/nethvoice-cti",
+  "state": "no_finding"
+ },
+ "6871b9b2af74": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 6015,
+   "llm_ms": 3322,
+   "out_tok": 113,
+   "retrieve_ms": 38,
+   "usd": 0.00502
+  },
+  "reason": "The PR upgrades ESLint from 9.39.5 to 10.13.0, but the repository already lists compatible Node support via other deps and the lockfile shows the new ESLint engine range. No repo facts show use of removed v10-only-broken features like legacy .eslintrc, v10_config_lookup_from_file, or custom rules us",
+  "repo": "SlashNephy/arm-supplementary",
+  "state": "no_finding"
+ },
+ "69bfc9575632": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4827,
+   "llm_ms": 2982,
+   "out_tok": 91,
+   "retrieve_ms": 28,
+   "usd": 0.00403
+  },
+  "reason": "The repo excerpt only shows that eslint-plugin-jest already declares support for eslint ^10.0.0, and no repository facts indicate use of removed ESLint APIs, old eslintrc config, or an unsupported Node version in CI. The migration guide lists breaking changes, but nothing here shows this PR will fai",
+  "repo": "js-soft/ts-documentdb-access",
+  "state": "no_finding"
+ },
+ "6cbf47e43702": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo\u2019s workflow uses actions/setup-node with node-version: '24', so the CI environment is compatible, but any lint job running on an older Node runtime would fail. The upgrade itself is most likely safe in this repo; how",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4609,
+   "llm_ms": 2907,
+   "out_tok": 107,
+   "retrieve_ms": 28,
+   "usd": 0.00394
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo\u2019s workflow uses actions/setup-node with node-version: '24', so the CI environment is compatible, but any lint job running on an older Node runtime would fail. The upgrade itself is most likely safe in this repo; how",
+  "repo": "Clivern/Sloth",
+  "state": "breaks"
+ },
+ "6e261b7ba83d": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo\u2019s workflow sets up Node 20, but the exact patch version is not pinned, so CI can fail if it resolves to an unsupported Node 20 release below 20.19.0. The migration notes also show several other breaking ESLint v10 changes, but t",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4720,
+   "llm_ms": 2865,
+   "out_tok": 112,
+   "retrieve_ms": 11,
+   "usd": 0.00404
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo\u2019s workflow sets up Node 20, but the exact patch version is not pinned, so CI can fail if it resolves to an unsupported Node 20 release below 20.19.0. The migration notes also show several other breaking ESLint v10 changes, but t",
+  "repo": "Ashpan/CrodieBot",
+  "state": "breaks"
+ },
+ "711ace7605a8": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4878,
+   "llm_ms": 2874,
+   "out_tok": 90,
+   "retrieve_ms": 131,
+   "usd": 0.00406
+  },
+  "reason": "The excerpts only show ESLint v10 breaking changes in general, but nothing in the repository facts indicates this project runs on an unsupported Node version, uses removed config flags/legacy eslintrc, or has custom rules/plugins that would hit the API removals. The lockfile excerpt alone does not d",
+  "repo": "andreasnicklaus/rockpaperscissors",
+  "state": "no_finding"
+ },
+ "7370e823a33d": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo metadata shows Node support pinned to 20.0.0 for config and many dependencies, with no evidence the CI runner is on a v10-compatible Node. This upgrade is most likely to fail CI due to the Node engine mismatch.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4900,
+   "llm_ms": 3046,
+   "out_tok": 94,
+   "retrieve_ms": 22,
+   "usd": 0.0041
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo metadata shows Node support pinned to 20.0.0 for config and many dependencies, with no evidence the CI runner is on a v10-compatible Node. This upgrade is most likely to fail CI due to the Node engine mismatch.",
+  "repo": "HeRoMo/ecs-github-actions-runner",
+  "state": "breaks"
+ },
+ "75f13282c9c9": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js 16/18/20.18 and requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo CI workflow runs on node 16.x, so tests will fail before/while installing or running ESLint v10.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4289,
+   "llm_ms": 2749,
+   "out_tok": 84,
+   "retrieve_ms": 47,
+   "usd": 0.00359
+  },
+  "reason": "ESLint v10 drops support for Node.js 16/18/20.18 and requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo CI workflow runs on node 16.x, so tests will fail before/while installing or running ESLint v10.",
+  "repo": "jburrow/react-svg-dag",
+  "state": "breaks"
+ },
+ "77b972237ecd": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo\u2019s Node version is not shown here, but the project\u2019s GitHub Actions setup uses .node-version, so CI can fail if that file or the runner is below the new minimum. No repo excerpt shows other definite incompatibilities, so the most lik",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4451,
+   "llm_ms": 2889,
+   "out_tok": 103,
+   "retrieve_ms": 26,
+   "usd": 0.0038
+  },
+  "reason": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo\u2019s Node version is not shown here, but the project\u2019s GitHub Actions setup uses .node-version, so CI can fail if that file or the runner is below the new minimum. No repo excerpt shows other definite incompatibilities, so the most lik",
+  "repo": "kitware-resonant/vue-maplibre-compare",
+  "state": "breaks"
+ },
+ "77f6a6c0a848": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5050,
+   "llm_ms": 2819,
+   "out_tok": 102,
+   "retrieve_ms": 17,
+   "usd": 0.00425
+  },
+  "reason": "The repo facts only show the ESLint v10 migration guide, which warns about breaking changes, but there is no evidence in the provided files of deprecated API usage, old .eslintrc config, unsupported Node versions, or removed flags/methods. package-lock excerpts don\u2019t show a conflicting ESLint peer/e",
+  "repo": "benbalter/copy-issue-link-bookmarklet",
+  "state": "no_finding"
+ },
+ "79584dacd707": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or 22.13+/24+). If the repo or its CI/editor integrations are still on an older Node version, installs/lint jobs will fail. The repo facts shown only include workflows using .node-version, but no version is provided, so the most likely CI break is an engine mis",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4641,
+   "llm_ms": 2722,
+   "out_tok": 94,
+   "retrieve_ms": 16,
+   "usd": 0.0039
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or 22.13+/24+). If the repo or its CI/editor integrations are still on an older Node version, installs/lint jobs will fail. The repo facts shown only include workflows using .node-version, but no version is provided, so the most likely CI break is an engine mis",
+  "repo": "TakahashiIkki/previous-issue-finder",
+  "state": "breaks"
+ },
+ "7e5d875dc88b": {
+  "findings": [
+   {
+    "detail": "The PR upgrades ESLint from v9 to v10, and the migration notes list breaking changes that can fail CI if the repo uses affected patterns. The repo facts don\u2019t show custom-rule or config usage directly, but the most likely failure class is rule/config-related: v10 removes legacy config support, remov",
+    "klass": "RULE_VIOLATION",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 6102,
+   "llm_ms": 3104,
+   "out_tok": 115,
+   "retrieve_ms": 14,
+   "usd": 0.00509
+  },
+  "reason": "The PR upgrades ESLint from v9 to v10, and the migration notes list breaking changes that can fail CI if the repo uses affected patterns. The repo facts don\u2019t show custom-rule or config usage directly, but the most likely failure class is rule/config-related: v10 removes legacy config support, remov",
+  "repo": "cyc-seattle/gsuite-sdk",
+  "state": "breaks"
+ },
+ "7f2e957a0604": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo excerpts explicitly say v10 now requires Node.js v20.19.0+, v22.13.0+, or v24+. If CI runs on an older Node version, the upgrade will fail at install/runtime.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4724,
+   "llm_ms": 2895,
+   "out_tok": 89,
+   "retrieve_ms": 25,
+   "usd": 0.00394
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo excerpts explicitly say v10 now requires Node.js v20.19.0+, v22.13.0+, or v24+. If CI runs on an older Node version, the upgrade will fail at install/runtime.",
+  "repo": "p4443/green-beat-navi",
+  "state": "breaks"
+ },
+ "8396e9b03cef": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). If CI/editor runs on an older Node version, lint will fail to start. The repo excerpts don\u2019t show an engine bump or Node version update to match this requirement.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5221,
+   "llm_ms": 3069,
+   "out_tok": 76,
+   "retrieve_ms": 73,
+   "usd": 0.00426
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). If CI/editor runs on an older Node version, lint will fail to start. The repo excerpts don\u2019t show an engine bump or Node version update to match this requirement.",
+  "repo": "metadist/synaplan-nextcloud",
+  "state": "breaks"
+ },
+ "872383d7ca46": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows `eslint` is being upgraded to v10, and the migration guide explicitly says to upgrade Node to at least 20.19.0. If CI uses an older Node version, ESLint installation or execution will fail.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5396,
+   "llm_ms": 3081,
+   "out_tok": 93,
+   "retrieve_ms": 139,
+   "usd": 0.00447
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows `eslint` is being upgraded to v10, and the migration guide explicitly says to upgrade Node to at least 20.19.0. If CI uses an older Node version, ESLint installation or execution will fail.",
+  "repo": "curiousgeorgios/linear-gratis",
+  "state": "breaks"
+ },
+ "87b67e40d7d1": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo\u2019s workflow sets up Node 26, so CI should be fine here, but a v10 upgrade is an engine-breaking change and would fail in any job or environment still on an older Node runtime.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4730,
+   "llm_ms": 2805,
+   "out_tok": 85,
+   "retrieve_ms": 101,
+   "usd": 0.00393
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo\u2019s workflow sets up Node 26, so CI should be fine here, but a v10 upgrade is an engine-breaking change and would fail in any job or environment still on an older Node runtime.",
+  "repo": "SAP/ai-sdk",
+  "state": "breaks"
+ },
+ "889fa47313db": {
+  "findings": [
+   {
+    "detail": "The repo\u2019s package-lock/package.json declare a peer dependency on eslint ^9.39.4, so upgrading the project to eslint v10 will violate the declared peer range and is the most likely CI/install failure. The migration notes also mention v10 requires Node >=20.19, but the clearest repository-level break",
+    "klass": "PEER",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5015,
+   "llm_ms": 2749,
+   "out_tok": 91,
+   "retrieve_ms": 8,
+   "usd": 0.00417
+  },
+  "reason": "The repo\u2019s package-lock/package.json declare a peer dependency on eslint ^9.39.4, so upgrading the project to eslint v10 will violate the declared peer range and is the most likely CI/install failure. The migration notes also mention v10 requires Node >=20.19, but the clearest repository-level break",
+  "repo": "8hobbies/vite-plugin-year",
+  "state": "breaks"
+ },
+ "88a6381966ae": {
+  "findings": [
+   {
+    "detail": "The PR upgrades eslint to v10, but the repo\u2019s package.json only declares Node >=6. ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), so CI using the repository\u2019s current Node version will fail due to an engine mismatch before linting runs. The dependency also has peer constraints from esl",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4975,
+   "llm_ms": 2798,
+   "out_tok": 109,
+   "retrieve_ms": 3,
+   "usd": 0.00422
+  },
+  "reason": "The PR upgrades eslint to v10, but the repo\u2019s package.json only declares Node >=6. ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), so CI using the repository\u2019s current Node version will fail due to an engine mismatch before linting runs. The dependency also has peer constraints from esl",
+  "repo": "appotry/hexoback",
+  "state": "breaks"
+ },
+ "88b147d3dcf9": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19, v21, and v23. If the repo/CI is still on an older supported-by-v9 Node version, the upgrade will fail immediately. No repo facts were provided to prove the Node runtime is new enough, so the most likely CI break is an engine incompatibility.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4760,
+   "llm_ms": 2955,
+   "out_tok": 95,
+   "retrieve_ms": 22,
+   "usd": 0.004
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19, v21, and v23. If the repo/CI is still on an older supported-by-v9 Node version, the upgrade will fail immediately. No repo facts were provided to prove the Node runtime is new enough, so the most likely CI break is an engine incompatibility.",
+  "repo": "bhovhannes/redux-profiler",
+  "state": "breaks"
+ },
+ "8e6df6425f03": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repository facts show dependencies like @types/node 16.18.126 and other tooling compatible with older Node, but no evidence the CI/runtime is on a supported Node version. This upgrade is most likely to fail CI on unsupported Node engines ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4885,
+   "llm_ms": 2951,
+   "out_tok": 96,
+   "retrieve_ms": 13,
+   "usd": 0.0041
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repository facts show dependencies like @types/node 16.18.126 and other tooling compatible with older Node, but no evidence the CI/runtime is on a supported Node version. This upgrade is most likely to fail CI on unsupported Node engines ",
+  "repo": "Jujulego/jill-plugin-tpl",
+  "state": "breaks"
+ },
+ "8ed3b265d14c": {
+  "findings": [
+   {
+    "detail": "eslint-config-next@15.5.20 declares peer support for eslint ^7.23.0 || ^8.0.0 || ^9.0.0, but this PR upgrades eslint to v10.17.0. That peer range does not include v10, so CI/package resolution is likely to fail unless eslint-config-next is upgraded too. Node engine support also needs Node >=20.19, b",
+    "klass": "PEER",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4556,
+   "llm_ms": 2764,
+   "out_tok": 117,
+   "retrieve_ms": 13,
+   "usd": 0.00394
+  },
+  "reason": "eslint-config-next@15.5.20 declares peer support for eslint ^7.23.0 || ^8.0.0 || ^9.0.0, but this PR upgrades eslint to v10.17.0. That peer range does not include v10, so CI/package resolution is likely to fail unless eslint-config-next is upgraded too. Node engine support also needs Node >=20.19, b",
+  "repo": "Trashnokdu/planetearth-art",
+  "state": "breaks"
+ },
+ "91afb6d3cc82": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4755,
+   "llm_ms": 2734,
+   "out_tok": 72,
+   "retrieve_ms": 45,
+   "usd": 0.00389
+  },
+  "reason": "No repository facts or PR diff show this upgrade will fail CI. The migration notes list breaking changes for ESLint v10, but none are evidenced as used here (for example Node engine floor, removed flags, eslintrc, or plugin API removals).",
+  "repo": "WandersonGSantos/ranqueamento-automatico-de-questoes",
+  "state": "no_finding"
+ },
+ "92173ebf246f": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. If the repository CI runs on an older Node version, upgrading eslint to v10 will fail immediately with an engine/runtime incompatibility. The migration guide explicitly says to upgrade to at least Node.js v20.19.0 for ESLint v10.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4902,
+   "llm_ms": 2814,
+   "out_tok": 91,
+   "retrieve_ms": 29,
+   "usd": 0.00409
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. If the repository CI runs on an older Node version, upgrading eslint to v10 will fail immediately with an engine/runtime incompatibility. The migration guide explicitly says to upgrade to at least Node.js v20.19.0 for ESLint v10.",
+  "repo": "getsequence/n8n-nodes-getsequence",
+  "state": "breaks"
+ },
+ "93d65317da84": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 6038,
+   "llm_ms": 3042,
+   "out_tok": 127,
+   "retrieve_ms": 170,
+   "usd": 0.0051
+  },
+  "reason": "The lockfile updates ESLint to 10.17.0, and the repo CI runs Node 22.23.5, which satisfies ESLint v10's Node requirement (>=20.19.0 or >=22.13.0). The migration notes only warn about breaking changes if the project uses removed flags, old config format, or custom-rule APIs, and the provided repo fac",
+  "repo": "EvChurch/Abound",
+  "state": "no_finding"
+ },
+ "945e4f25f606": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24, and the repo CI uses Node 26.15.0 so the engine requirement is satisfied. However, the migration guide says v10 reports `/* eslint-env */` comments as errors and removes old config/system behavior. This repo\u2019s lint/test inputs are not fully s",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4529,
+   "llm_ms": 3349,
+   "out_tok": 178,
+   "retrieve_ms": 7,
+   "usd": 0.0042
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24, and the repo CI uses Node 26.15.0 so the engine requirement is satisfied. However, the migration guide says v10 reports `/* eslint-env */` comments as errors and removes old config/system behavior. This repo\u2019s lint/test inputs are not fully s",
+  "repo": "pubkey/array-push-at-sort-position",
+  "state": "breaks"
+ },
+ "961e5dab4470": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but the repo facts only show an existing lockfile with older tooling and no evidence the runtime has been upgraded. Separately, this repo still uses .eslintrc.js files, and ESLint v10 no longer supports the old eslintrc format, so CI is li",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4163,
+   "llm_ms": 2874,
+   "out_tok": 119,
+   "retrieve_ms": 20,
+   "usd": 0.00366
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but the repo facts only show an existing lockfile with older tooling and no evidence the runtime has been upgraded. Separately, this repo still uses .eslintrc.js files, and ESLint v10 no longer supports the old eslintrc format, so CI is li",
+  "repo": "mpppk/mono",
+  "state": "breaks"
+ },
+ "9697f09179ba": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo metadata shows other tooling already requires modern Node, but the upgrade itself will fail in CI if the workflow/editor/runtime is still on an older supported version. No stronger evidence of peer/config issues is ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4997,
+   "llm_ms": 3634,
+   "out_tok": 88,
+   "retrieve_ms": 61,
+   "usd": 0.00414
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo metadata shows other tooling already requires modern Node, but the upgrade itself will fail in CI if the workflow/editor/runtime is still on an older supported version. No stronger evidence of peer/config issues is ",
+  "repo": "FaserF/Solumati",
+  "state": "breaks"
+ },
+ "9820432e0fc5": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js v20.19.0+ (or v22.13.0+/v24+). The upgrade notes also say the old eslintrc config format is no longer supported and removed feature flags like v10_config_lookup_from_file will error. Without repository facts showing a compatible Node/runtime and flat config migration, CI ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4724,
+   "llm_ms": 2752,
+   "out_tok": 102,
+   "retrieve_ms": 13,
+   "usd": 0.004
+  },
+  "reason": "ESLint v10 requires Node.js v20.19.0+ (or v22.13.0+/v24+). The upgrade notes also say the old eslintrc config format is no longer supported and removed feature flags like v10_config_lookup_from_file will error. Without repository facts showing a compatible Node/runtime and flat config migration, CI ",
+  "repo": "richard-w/planc",
+  "state": "breaks"
+ },
+ "982c31a94da3": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo\u2019s existing tooling metadata shows several packages pinned to Node 20.0.0-style support and no evidence the project runtime has been upgraded. The upgrade is likely to fail CI on Node engine checks before linting runs.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5073,
+   "llm_ms": 2935,
+   "out_tok": 97,
+   "retrieve_ms": 166,
+   "usd": 0.00424
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo\u2019s existing tooling metadata shows several packages pinned to Node 20.0.0-style support and no evidence the project runtime has been upgraded. The upgrade is likely to fail CI on Node engine checks before linting runs.",
+  "repo": "jest-community/eslint-plugin-jest",
+  "state": "breaks"
+ },
+ "98dcd33c20eb": {
+  "findings": [
+   {
+    "detail": "The repo\u2019s linting setup depends on eslint-config-airbnb@19 and eslint-config-airbnb-typescript@17, whose peer ranges only support eslint ^7.32.0 || ^8.2.0. Upgrading eslint to v10 will violate those peers, so CI is likely to fail during install or lint setup.",
+    "klass": "PEER",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5419,
+   "llm_ms": 2880,
+   "out_tok": 87,
+   "retrieve_ms": 53,
+   "usd": 0.00446
+  },
+  "reason": "The repo\u2019s linting setup depends on eslint-config-airbnb@19 and eslint-config-airbnb-typescript@17, whose peer ranges only support eslint ^7.32.0 || ^8.2.0. Upgrading eslint to v10 will violate those peers, so CI is likely to fail during install or lint setup.",
+  "repo": "croutonn/graphql-codegen-plugin-typescript-swr",
+  "state": "breaks"
+ },
+ "9b6f102989f2": {
+  "findings": [
+   {
+    "detail": "The repo\u2019s lockfile shows eslint-plugin-prettier 5.5.3 only peers with `eslint-config-prettier` `<10.0.0 || >=10.1.0`, so upgrading ESLint to v10 would put the current `eslint-config-prettier` 10.1.8 in the supported range, but the package-lock also shows other plugins like eslint-plugin-no-unsaniti",
+    "klass": "PEER",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5085,
+   "llm_ms": 3190,
+   "out_tok": 182,
+   "retrieve_ms": 14,
+   "usd": 0.00463
+  },
+  "reason": "The repo\u2019s lockfile shows eslint-plugin-prettier 5.5.3 only peers with `eslint-config-prettier` `<10.0.0 || >=10.1.0`, so upgrading ESLint to v10 would put the current `eslint-config-prettier` 10.1.8 in the supported range, but the package-lock also shows other plugins like eslint-plugin-no-unsaniti",
+  "repo": "DavidOsipov/Vision-ui",
+  "state": "breaks"
+ },
+ "9de345b1149c": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4580,
+   "llm_ms": 3092,
+   "out_tok": 119,
+   "retrieve_ms": 13,
+   "usd": 0.00397
+  },
+  "reason": "The repo\u2019s Node engine is >=18, but ESLint v10 requires Node >=20.19.0 / 22.13.0 / 24+, so this upgrade could only fail in CI if the workflow runs on an older Node. No repository fact here shows CI uses an incompatible Node version, and there\u2019s no evidence of removed ESLint APIs, config flags, or cu",
+  "repo": "finos/fluxnova-website",
+  "state": "no_finding"
+ },
+ "9eb02e4dc2ff": {
+  "findings": [
+   {
+    "detail": "The repo runs ESLint over its own code in CI, and ESLint v10 removes deprecated rule/plugin APIs that custom rules or plugins may still use (notably removed context members and SourceCode methods). The migration guide explicitly calls out these plugin-developer breakages. Even though no custom rule ",
+    "klass": "PLUGIN_API",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4678,
+   "llm_ms": 2393,
+   "out_tok": 114,
+   "retrieve_ms": 10,
+   "usd": 0.00402
+  },
+  "reason": "The repo runs ESLint over its own code in CI, and ESLint v10 removes deprecated rule/plugin APIs that custom rules or plugins may still use (notably removed context members and SourceCode methods). The migration guide explicitly calls out these plugin-developer breakages. Even though no custom rule ",
+  "repo": "felipeqq2/eleventy-plugin-lazyload",
+  "state": "breaks"
+ },
+ "a243b588e594": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4910,
+   "llm_ms": 2925,
+   "out_tok": 102,
+   "retrieve_ms": 19,
+   "usd": 0.00414
+  },
+  "reason": "The lockfile updates ESLint from 9.14.0 to 10.17.0, and the only repository fact that could cause CI failure is the new Node.js floor. The excerpts do not show the CI/runtime Node version, so there is no evidence here that the project is below Node v20.19.0. No peer/config/plugin incompatibility is ",
+  "repo": "km-tr/pr.kumata.ro",
+  "state": "no_finding"
+ },
+ "a413a70b0d30": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23, and the repo facts only show a major version bump with no evidence the CI/runtime Node version was updated. The migration notes also include multiple breaking behavior changes, but the most likely CI failure class is an engine mismatch.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4724,
+   "llm_ms": 2581,
+   "out_tok": 90,
+   "retrieve_ms": 27,
+   "usd": 0.00395
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23, and the repo facts only show a major version bump with no evidence the CI/runtime Node version was updated. The migration notes also include multiple breaking behavior changes, but the most likely CI failure class is an engine mismatch.",
+  "repo": "adamdanielczyk/RLAD",
+  "state": "breaks"
+ },
+ "a54e65ba5138": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5100,
+   "llm_ms": 3497,
+   "out_tok": 83,
+   "retrieve_ms": 17,
+   "usd": 0.0042
+  },
+  "reason": "The CI workflow runs on Node.js 24, which satisfies ESLint v10's minimum Node requirement. No repository evidence shows use of removed ESLint v10 APIs, old config format, or removed flags/rules that would fail CI. The upgrade is likely safe from the provided facts.",
+  "repo": "AngelsProjects/hoag-frontend",
+  "state": "no_finding"
+ },
+ "a707a1cda98a": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5862,
+   "llm_ms": 2822,
+   "out_tok": 103,
+   "retrieve_ms": 317,
+   "usd": 0.00486
+  },
+  "reason": "The lockfile already allows eslint ^10.0.0 via peerDependencies, and the provided migration notes do not show any repo-specific use of removed flags, legacy .eslintrc config, or custom-rule APIs that would fail CI. The only hard requirement in the notes is Node >=20.19.0, but no repository fact indi",
+  "repo": "Ronus922/almogbilling",
+  "state": "no_finding"
+ },
+ "a8527b5bcee3": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4865,
+   "llm_ms": 2831,
+   "out_tok": 109,
+   "retrieve_ms": 31,
+   "usd": 0.00414
+  },
+  "reason": "The upgrade only changes ESLint from 9.39.5 to 10.16.0 in the lockfile, and the repository excerpts do not show any incompatible setup. No `.eslintrc` usage, removed flags, custom rules using deprecated APIs, or Node version constraint in the repo facts indicates a CI failure. The main v10 risk woul",
+  "repo": "William-Blackie/williamblackie.com",
+  "state": "no_finding"
+ },
+ "a8bbfe22283d": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo facts show several dependencies support Node 20+, but no evidence that the CI/editor/runtime Node version is at least 20.19.0. This upgrade is therefore most likely to fail CI on the engine requirement unless the workflow already use",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5380,
+   "llm_ms": 2791,
+   "out_tok": 103,
+   "retrieve_ms": 258,
+   "usd": 0.0045
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo facts show several dependencies support Node 20+, but no evidence that the CI/editor/runtime Node version is at least 20.19.0. This upgrade is therefore most likely to fail CI on the engine requirement unless the workflow already use",
+  "repo": "OpenBookings/OpenBookings",
+  "state": "breaks"
+ },
+ "abcdc8269db9": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), and the repo\u2019s CI uses the version from .node-version via actions/setup-node. The PR upgrades from eslint 8.57.1 to 10.17.0 in the lockfile, so CI will fail if the current Node version is below that minimum. No repo excerpt shows a matchin",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4979,
+   "llm_ms": 3078,
+   "out_tok": 113,
+   "retrieve_ms": 13,
+   "usd": 0.00424
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), and the repo\u2019s CI uses the version from .node-version via actions/setup-node. The PR upgrades from eslint 8.57.1 to 10.17.0 in the lockfile, so CI will fail if the current Node version is below that minimum. No repo excerpt shows a matchin",
+  "repo": "Doramanjyu/purin-game",
+  "state": "breaks"
+ },
+ "acd673313846": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4950,
+   "llm_ms": 3001,
+   "out_tok": 116,
+   "retrieve_ms": 12,
+   "usd": 0.00423
+  },
+  "reason": "The repository already declares Node >=24 and uses eslint-config-next with eslint 9.x, while the PR only updates eslint to v10. The migration notes show breaking changes, but none are evidenced here as applicable blockers in this repo: Node is already compatible, and there is no shown use of removed",
+  "repo": "MikuroXina/portfolio",
+  "state": "no_finding"
+ },
+ "ace17de7e5e4": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5439,
+   "llm_ms": 2801,
+   "out_tok": 114,
+   "retrieve_ms": 37,
+   "usd": 0.00459
+  },
+  "reason": "The lockfile updates ESLint from 9.39.5 to 10.17.0 and adjusts dependent plugins/configs accordingly. In the provided repository excerpts there is no evidence of legacy .eslintrc usage, removed v10 flags, custom rules using removed APIs, or other v10-specific migration issues. The only clear new req",
+  "repo": "AlphaSphereDotAI/chattr-ui",
+  "state": "no_finding"
+ },
+ "ae072f22ea00": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo facts do not show the runtime Node version, so if CI is still on an older Node release this upgrade will fail. The `.eslintrc.json` also indicates a legacy config, but the clearest CI-break risk from the notes is th",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4712,
+   "llm_ms": 3425,
+   "out_tok": 99,
+   "retrieve_ms": 50,
+   "usd": 0.00398
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo facts do not show the runtime Node version, so if CI is still on an older Node release this upgrade will fail. The `.eslintrc.json` also indicates a legacy config, but the clearest CI-break risk from the notes is th",
+  "repo": "r3mcos3/klat",
+  "state": "breaks"
+ },
+ "af9cd62775d8": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24, and the repo currently has @typescript-eslint/eslint-plugin/parser 6.21.0 which only declare peer support for eslint ^7 || ^8. Updating eslint to v10 will create an unmet peer dependency for these packages, and CI is most likely to fail on d",
+    "klass": "PEER",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4930,
+   "llm_ms": 2927,
+   "out_tok": 111,
+   "retrieve_ms": 15,
+   "usd": 0.0042
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0, >=22.13.0, or >=24, and the repo currently has @typescript-eslint/eslint-plugin/parser 6.21.0 which only declare peer support for eslint ^7 || ^8. Updating eslint to v10 will create an unmet peer dependency for these packages, and CI is most likely to fail on d",
+  "repo": "catppuccin/jupyterlab",
+  "state": "breaks"
+ },
+ "b0f3ce31f528": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo facts show this PR upgrades eslint to v10, so CI will fail if the project/editor/runner uses an older Node version. No other repo-specific incompatibility is shown.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4725,
+   "llm_ms": 2792,
+   "out_tok": 79,
+   "retrieve_ms": 62,
+   "usd": 0.0039
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo facts show this PR upgrades eslint to v10, so CI will fail if the project/editor/runner uses an older Node version. No other repo-specific incompatibility is shown.",
+  "repo": "kellyselden/standard-node-template",
+  "state": "breaks"
+ },
+ "b32d25b9dfeb": {
+  "findings": [
+   {
+    "detail": "The repository still uses legacy eslintrc config (.eslintrc.json). ESLint v10 removes support for the old config format and requires flat config, so the lint job is likely to fail when running `eslint 'src/**/*.js'`.",
+    "klass": "CONFIG",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4523,
+   "llm_ms": 2618,
+   "out_tok": 71,
+   "retrieve_ms": 32,
+   "usd": 0.00371
+  },
+  "reason": "The repository still uses legacy eslintrc config (.eslintrc.json). ESLint v10 removes support for the old config format and requires flat config, so the lint job is likely to fail when running `eslint 'src/**/*.js'`.",
+  "repo": "netlify/netlify-plugin-lighthouse",
+  "state": "breaks"
+ },
+ "b3b7f6b41461": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 / v22.13.0 / v24. If CI is still running an older Node version, the upgrade will fail before linting. No repo facts here show a code/config issue beyond this engine requirement.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4755,
+   "llm_ms": 2751,
+   "out_tok": 78,
+   "retrieve_ms": 47,
+   "usd": 0.00392
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 / v22.13.0 / v24. If CI is still running an older Node version, the upgrade will fail before linting. No repo facts here show a code/config issue beyond this engine requirement.",
+  "repo": "kellyselden/boilerplate-update",
+  "state": "breaks"
+ },
+ "b3ef8c7ad49c": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4621,
+   "llm_ms": 2961,
+   "out_tok": 84,
+   "retrieve_ms": 18,
+   "usd": 0.00384
+  },
+  "reason": "The migration notes only show breaking changes if the project or CI still uses unsupported Node <20.19, legacy eslintrc/flags, or custom plugins/rules using removed APIs. The provided repo facts don\u2019t show any such usage, so this upgrade is not indicated to fail CI.",
+  "repo": "gianpaj/walnut.tv",
+  "state": "no_finding"
+ },
+ "b3f87ca04262": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo excerpt does not show the CI/runtime Node version, so the most likely CI failure is an engine incompatibility if the pipeline/editor is still on an older Node. The PR also upgrades to a major ESLint release with bre",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4660,
+   "llm_ms": 2876,
+   "out_tok": 107,
+   "retrieve_ms": 12,
+   "usd": 0.00398
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). The repo excerpt does not show the CI/runtime Node version, so the most likely CI failure is an engine incompatibility if the pipeline/editor is still on an older Node. The PR also upgrades to a major ESLint release with bre",
+  "repo": "michielvha/extended-k8s-vscode-plugin",
+  "state": "breaks"
+ },
+ "b8e4906ebf0d": {
+  "findings": [
+   {
+    "detail": "eslint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows eslint-config-next only requires eslint >=9, so the direct compatibility issue is not peer-related. If CI runs on an older Node version, eslint v10 will fail to install or execute.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4592,
+   "llm_ms": 2814,
+   "out_tok": 85,
+   "retrieve_ms": 19,
+   "usd": 0.00383
+  },
+  "reason": "eslint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows eslint-config-next only requires eslint >=9, so the direct compatibility issue is not peer-related. If CI runs on an older Node version, eslint v10 will fail to install or execute.",
+  "repo": "rajadilipkolli/springboot-kubernetes-youtube-series",
+  "state": "breaks"
+ },
+ "b905508426c0": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5167,
+   "llm_ms": 2516,
+   "out_tok": 107,
+   "retrieve_ms": 12,
+   "usd": 0.00436
+  },
+  "reason": "The repo CI uses Node.js 24.18.0, which satisfies ESLint v10's new engine requirement (Node >=20.19/22.13/24). The lockfile already updates eslint to 10.17.0 and related config packages to matching eslint 10 peers, and no migration note shows a repo-specific forbidden flag/config in the provided fil",
+  "repo": "KenCir/vrc-profile",
+  "state": "no_finding"
+ },
+ "ba67be8f4080": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The migration guide says older Node versions are no longer supported, so CI will fail if the repo\u2019s test/lint environment is still on an older Node release. The repo excerpts don\u2019t show an explicit Node version, but this is the most likely",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4990,
+   "llm_ms": 2774,
+   "out_tok": 99,
+   "retrieve_ms": 16,
+   "usd": 0.00419
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The migration guide says older Node versions are no longer supported, so CI will fail if the repo\u2019s test/lint environment is still on an older Node release. The repo excerpts don\u2019t show an explicit Node version, but this is the most likely",
+  "repo": "Platypuschan/ns8-organizr-reworked",
+  "state": "breaks"
+ },
+ "bb65fc6e90e3": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19.0 (also v21/v23). The repository CI runs on ubuntu-24.04 with `asdf` setup, but the workflow excerpt does not show the Node version; if `.tool-versions` resolves to an older Node, `npm ci`/lint will fail under v10. The migration notes also mention removed ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4685,
+   "llm_ms": 3824,
+   "out_tok": 122,
+   "retrieve_ms": 15,
+   "usd": 0.00406
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19.0 (also v21/v23). The repository CI runs on ubuntu-24.04 with `asdf` setup, but the workflow excerpt does not show the Node version; if `.tool-versions` resolves to an older Node, `npm ci`/lint will fail under v10. The migration notes also mention removed ",
+  "repo": "ecto0310/sit_graduation_checker",
+  "state": "breaks"
+ },
+ "bcf6530583d4": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < 20.19, 21, and 23, and the migration guide says v10 requires Node 20.19.0+, 22.13.0+, or 24+. If the repository CI uses an older Node version, lint/test jobs will fail on startup with an engine incompatibility. The diff only shows an eslint major bump, so the m",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4724,
+   "llm_ms": 2942,
+   "out_tok": 109,
+   "retrieve_ms": 17,
+   "usd": 0.00403
+  },
+  "reason": "ESLint v10 drops support for Node.js < 20.19, 21, and 23, and the migration guide says v10 requires Node 20.19.0+, 22.13.0+, or 24+. If the repository CI uses an older Node version, lint/test jobs will fail on startup with an engine incompatibility. The diff only shows an eslint major bump, so the m",
+  "repo": "blablatdinov/web-s3",
+  "state": "breaks"
+ },
+ "bcf73ecb2762": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0 / 24+). The repo\u2019s package.json already says Node >=24.15.0, so the project engine is compatible, but CI may still fail if any lint jobs/editor integrations run on an older Node. More importantly, this upgrade can break due to new lint errors from up",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4532,
+   "llm_ms": 5517,
+   "out_tok": 131,
+   "retrieve_ms": 13,
+   "usd": 0.00399
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0 / 24+). The repo\u2019s package.json already says Node >=24.15.0, so the project engine is compatible, but CI may still fail if any lint jobs/editor integrations run on an older Node. More importantly, this upgrade can break due to new lint errors from up",
+  "repo": "Commencis/cli",
+  "state": "breaks"
+ },
+ "bcfa77fdd58d": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4656,
+   "llm_ms": 3081,
+   "out_tok": 96,
+   "retrieve_ms": 18,
+   "usd": 0.00392
+  },
+  "reason": "The repo metadata shows eslint-config-next supports eslint >=9, so upgrading eslint to v10 does not create a peer-dependency conflict. The only hard requirement in the migration notes is Node.js >=20.19.0 (or 22.13+/24+), and nothing in the provided repository facts indicates an older CI Node versio",
+  "repo": "Jujulego/wordsearch",
+  "state": "no_finding"
+ },
+ "bf18c18ae400": {
+  "findings": [
+   {
+    "detail": "The repo declares Node >=22 in package.json, but ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. CI will fail if it runs on the current Node 22.x line below 22.13.0; this is the most likely break shown by the migration notes.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4793,
+   "llm_ms": 2888,
+   "out_tok": 89,
+   "retrieve_ms": 19,
+   "usd": 0.004
+  },
+  "reason": "The repo declares Node >=22 in package.json, but ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. CI will fail if it runs on the current Node 22.x line below 22.13.0; this is the most likely break shown by the migration notes.",
+  "repo": "fernquay/public-agent-provisioning",
+  "state": "breaks"
+ },
+ "c1558e10bf48": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4725,
+   "llm_ms": 4195,
+   "out_tok": 87,
+   "retrieve_ms": 26,
+   "usd": 0.00394
+  },
+  "reason": "The repo facts only show an ESLint v10 upgrade and the migration guide. None of the provided repository excerpts indicate an incompatible Node version, legacy eslintrc usage, removed ESLint APIs in custom rules/plugins, or a config flag that would definitely fail CI. The most likely outcome from the",
+  "repo": "andreasnicklaus/concept-game",
+  "state": "no_finding"
+ },
+ "c2ccdcef83e8": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). This repo\u2019s package.json only declares node >=22, which can include 22.x releases below 22.13.0, so CI on the current Node range can fail before linting.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5620,
+   "llm_ms": 3079,
+   "out_tok": 83,
+   "retrieve_ms": 8,
+   "usd": 0.00459
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). This repo\u2019s package.json only declares node >=22, which can include 22.x releases below 22.13.0, so CI on the current Node range can fail before linting.",
+  "repo": "cyc-seattle/commodore",
+  "state": "breaks"
+ },
+ "c34ae66c4a52": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4745,
+   "llm_ms": 2973,
+   "out_tok": 74,
+   "retrieve_ms": 22,
+   "usd": 0.00389
+  },
+  "reason": "The excerpts only show ESLint v10 breaking changes in general. There is no repository evidence here that this project uses removed APIs, old config, unsupported Node versions, or other affected patterns, so CI failure is not indicated from the provided facts.",
+  "repo": "gjbkz/360image",
+  "state": "no_finding"
+ },
+ "c41dec92d6e7": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24. The repo facts don\u2019t show the project/editor CI Node version, so this upgrade can fail CI if it still runs on an older Node 18/20.18 environment. The migration guide explicitly says to upgrade Node before using ESLint v10.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5614,
+   "llm_ms": 2952,
+   "out_tok": 92,
+   "retrieve_ms": 233,
+   "usd": 0.00462
+  },
+  "reason": "ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24. The repo facts don\u2019t show the project/editor CI Node version, so this upgrade can fail CI if it still runs on an older Node 18/20.18 environment. The migration guide explicitly says to upgrade Node before using ESLint v10.",
+  "repo": "mastodon/mastodon",
+  "state": "breaks"
+ },
+ "c60a236d80c6": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer 22/24), but this repo declares engines.node >=20.15. The project\u2019s runtime floor is below ESLint 10\u2019s engine requirement, so CI on the declared Node version will fail when installing/running the updated ESLint.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4482,
+   "llm_ms": 2776,
+   "out_tok": 84,
+   "retrieve_ms": 20,
+   "usd": 0.00374
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer 22/24), but this repo declares engines.node >=20.15. The project\u2019s runtime floor is below ESLint 10\u2019s engine requirement, so CI on the declared Node version will fail when installing/running the updated ESLint.",
+  "repo": "polydoc-tech/polydoc-mcp",
+  "state": "breaks"
+ },
+ "c7011215cfbf": {
+  "findings": [
+   {
+    "detail": "The PR upgrades ESLint to v10, and the migration notes require Node.js >=20.19.0 (or 22.13.0/24+) for ESLint v10. The repository facts shown include packages that still support older Node versions, but nothing proves the project/editor runtime has been raised to a compliant Node version. CI is there",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 6231,
+   "llm_ms": 3162,
+   "out_tok": 103,
+   "retrieve_ms": 321,
+   "usd": 0.00514
+  },
+  "reason": "The PR upgrades ESLint to v10, and the migration notes require Node.js >=20.19.0 (or 22.13.0/24+) for ESLint v10. The repository facts shown include packages that still support older Node versions, but nothing proves the project/editor runtime has been raised to a compliant Node version. CI is there",
+  "repo": "Simple-With-Us/Socratic-Trade",
+  "state": "breaks"
+ },
+ "c761601c900c": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer supported majors). The repo's package.json does not show an explicit Node engine for the root, and the migration notes say v10 will fail on older Node/editor runtimes. Existing package ESLint 8 usage alone doesn't prove incompatibility, but the upgrade",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 3367,
+   "llm_ms": 3737,
+   "out_tok": 106,
+   "retrieve_ms": 84,
+   "usd": 0.003
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer supported majors). The repo's package.json does not show an explicit Node engine for the root, and the migration notes say v10 will fail on older Node/editor runtimes. Existing package ESLint 8 usage alone doesn't prove incompatibility, but the upgrade",
+  "repo": "TryGhost/NQL",
+  "state": "breaks"
+ },
+ "c8cd6c5916a9": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js below v20.19.0 (and v21/v23). The repo facts do not show the runtime version, but if CI is on an older Node version this upgrade will fail immediately. The migration guide also notes removed legacy config support, but the strongest direct risk from the provided f",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4712,
+   "llm_ms": 3154,
+   "out_tok": 92,
+   "retrieve_ms": 38,
+   "usd": 0.00395
+  },
+  "reason": "ESLint v10 drops support for Node.js below v20.19.0 (and v21/v23). The repo facts do not show the runtime version, but if CI is on an older Node version this upgrade will fail immediately. The migration guide also notes removed legacy config support, but the strongest direct risk from the provided f",
+  "repo": "elineh/react-consumer",
+  "state": "breaks"
+ },
+ "c96af07dd2a4": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4521,
+   "llm_ms": 2761,
+   "out_tok": 92,
+   "retrieve_ms": 15,
+   "usd": 0.0038
+  },
+  "reason": "The excerpts only show ESLint v10 migration notes. They describe potential breaking changes for custom rules, config flags, old .eslintrc usage, and Node version support, but there is no repository evidence here that this project uses any removed APIs, legacy config, or an unsupported Node runtime i",
+  "repo": "bradwindy/dev-blog",
+  "state": "no_finding"
+ },
+ "ca6f858d400d": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4800,
+   "llm_ms": 2818,
+   "out_tok": 102,
+   "retrieve_ms": 17,
+   "usd": 0.00406
+  },
+  "reason": "The repo excerpts only show ESLint v10 breaking changes in general. The lockfile currently pins ESLint 9.39.5 and there is no evidence here that this repo uses unsupported Node versions, old eslintrc format, removed flags, or custom rules/APIs that would fail CI. So nothing in the provided facts \u0581\u0578\u0582",
+  "repo": "Dehoist/Open-Source",
+  "state": "no_finding"
+ },
+ "cc9478750b42": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The lockfile shows related tooling supports much older Node versions, but nothing indicates the repo's CI/runtime has been upgraded to the new minimum. If CI runs on Node 18/20.18/etc., ESLint v10 will fail to install/run due to engine inc",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5895,
+   "llm_ms": 3259,
+   "out_tok": 100,
+   "retrieve_ms": 299,
+   "usd": 0.00487
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The lockfile shows related tooling supports much older Node versions, but nothing indicates the repo's CI/runtime has been upgraded to the new minimum. If CI runs on Node 18/20.18/etc., ESLint v10 will fail to install/run due to engine inc",
+  "repo": "mairie360/Mairie360_Web_Service",
+  "state": "breaks"
+ },
+ "cd939b0a5005": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4588,
+   "llm_ms": 2876,
+   "out_tok": 99,
+   "retrieve_ms": 9,
+   "usd": 0.00389
+  },
+  "reason": "The PR only bumps the devDependency/lockfile to ESLint 10.16.0. The repository already uses flat config files and does not show use of removed v10 flags or deprecated APIs in the snippets. The migration notes mostly affect consumers with older Node.js or legacy eslintrc/flag usage, which is not evid",
+  "repo": "TryGhost/eslint-plugin-ghost",
+  "state": "no_finding"
+ },
+ "cffce3ef0c4e": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo\u2019s existing toolchain includes packages and likely CI/runtime assumptions on older Node versions. The migration guide explicitly says to upgrade Node to at least 20.19.0 for ESLint v10; otherwise ESLint will fail to run.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5216,
+   "llm_ms": 5926,
+   "out_tok": 94,
+   "retrieve_ms": 26,
+   "usd": 0.00433
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo\u2019s existing toolchain includes packages and likely CI/runtime assumptions on older Node versions. The migration guide explicitly says to upgrade Node to at least 20.19.0 for ESLint v10; otherwise ESLint will fail to run.",
+  "repo": "folio-org/fqm-tools",
+  "state": "breaks"
+ },
+ "d0b7c8d6d6aa": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5621,
+   "llm_ms": 2994,
+   "out_tok": 137,
+   "retrieve_ms": 275,
+   "usd": 0.00483
+  },
+  "reason": "The repo\u2019s only direct ESLint dependency shown is a devDependency in @kamado-io/oxlint, and its peer range already allows eslint >=9.0.0. The migration notes mainly warn about Node 20.19+/22.13+/24+, removed legacy config flags/ESLintrc, and rule/API removals, but the excerpts show no use of those d",
+  "repo": "d-zero-dev/kamado",
+  "state": "no_finding"
+ },
+ "d1e0944d348d": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The migration guide says older Node versions (including <20.19, v21, v23) are no longer supported, so CI will fail if the repo runs on an older Node runtime.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4687,
+   "llm_ms": 2801,
+   "out_tok": 83,
+   "retrieve_ms": 42,
+   "usd": 0.00389
+  },
+  "reason": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The migration guide says older Node versions (including <20.19, v21, v23) are no longer supported, so CI will fail if the repo runs on an older Node runtime.",
+  "repo": "SinLess-Games/sinlessgames.com",
+  "state": "breaks"
+ },
+ "d1e75e8c83d6": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer supported LTS/current ranges). The repo\u2019s lockfile shows @types/node 20.19.43, but the only explicit evidence here is the ESLint major upgrade itself; if CI runs on an older Node version, eslint will fail to install/run. No stronger repo-specific plugi",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5586,
+   "llm_ms": 3043,
+   "out_tok": 100,
+   "retrieve_ms": 39,
+   "usd": 0.00464
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer supported LTS/current ranges). The repo\u2019s lockfile shows @types/node 20.19.43, but the only explicit evidence here is the ESLint major upgrade itself; if CI runs on an older Node version, eslint will fail to install/run. No stronger repo-specific plugi",
+  "repo": "seongilp/ive.unflix.tv",
+  "state": "breaks"
+ },
+ "d40cad3075fe": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo excerpt only shows @types/node 20.19.43, but not the actual CI/runtime Node version, so the most likely CI failure is an engine mismatch if the workflow still runs on an older Node 20.x/22.x base. Also, eslint-config-next is pul",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5279,
+   "llm_ms": 3015,
+   "out_tok": 125,
+   "retrieve_ms": 30,
+   "usd": 0.00452
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo excerpt only shows @types/node 20.19.43, but not the actual CI/runtime Node version, so the most likely CI failure is an engine mismatch if the workflow still runs on an older Node 20.x/22.x base. Also, eslint-config-next is pul",
+  "repo": "seongilp/clickpower",
+  "state": "breaks"
+ },
+ "d44b36846223": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below 20.19.0 (also 22.13.0+/24+ only). The repo excerpts show current eslint-related packages without any indication the CI/runtime is on a supported Node version, so the most likely failure is CI/environment incompatibility if the workflow still runs o",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4987,
+   "llm_ms": 3924,
+   "out_tok": 97,
+   "retrieve_ms": 59,
+   "usd": 0.00418
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below 20.19.0 (also 22.13.0+/24+ only). The repo excerpts show current eslint-related packages without any indication the CI/runtime is on a supported Node version, so the most likely failure is CI/environment incompatibility if the workflow still runs o",
+  "repo": "cutiepie-at/Vampire",
+  "state": "breaks"
+ },
+ "d49c598e6d3e": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4753,
+   "llm_ms": 2854,
+   "out_tok": 83,
+   "retrieve_ms": 99,
+   "usd": 0.00394
+  },
+  "reason": "The only evidence provided is ESLint v10 migration notes. They describe breaking changes for custom rules, configs, and runtime support, but there is no repository-specific excerpt showing this project uses removed APIs, old config flags, unsupported Node versions, or other incompatible patterns. So",
+  "repo": "mairie360/lib-components",
+  "state": "no_finding"
+ },
+ "d5a3451a63c7": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer supported majors), so CI will fail if the repo/editor runs on an older Node version. The migration notes also mention new breaking config/rule changes, but the clearest failure class from the provided facts is the engine floor increase.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5265,
+   "llm_ms": 2710,
+   "out_tok": 81,
+   "retrieve_ms": 7,
+   "usd": 0.00431
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer supported majors), so CI will fail if the repo/editor runs on an older Node version. The migration notes also mention new breaking config/rule changes, but the clearest failure class from the provided facts is the engine floor increase.",
+  "repo": "peter50216/vue-template",
+  "state": "breaks"
+ },
+ "d7d356ff2ac1": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js v20.19.0+ (or v22.13.0+/v24+). The migration notes say older Node versions are no longer supported, so CI will fail if the repo runs on an unsupported Node runtime.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4724,
+   "llm_ms": 2767,
+   "out_tok": 72,
+   "retrieve_ms": 36,
+   "usd": 0.00387
+  },
+  "reason": "ESLint v10 requires Node.js v20.19.0+ (or v22.13.0+/v24+). The migration notes say older Node versions are no longer supported, so CI will fail if the repo runs on an unsupported Node runtime.",
+  "repo": "kellyselden/ember-cli-update-test-helpers",
+  "state": "breaks"
+ },
+ "d7f3122fc196": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but the repo CI uses actions/setup-node with node-version: lts/*, which can resolve to an older LTS than the new minimum. In addition, the declared peer range in eslint-config-hardcore is ^8.28.0, so installing eslint@10 would also be inco",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4415,
+   "llm_ms": 2850,
+   "out_tok": 107,
+   "retrieve_ms": 38,
+   "usd": 0.00379
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), but the repo CI uses actions/setup-node with node-version: lts/*, which can resolve to an older LTS than the new minimum. In addition, the declared peer range in eslint-config-hardcore is ^8.28.0, so installing eslint@10 would also be inco",
+  "repo": "pmcelhaney/element-test-harness",
+  "state": "breaks"
+ },
+ "da1bc59db3dc": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo\u2019s CI runs via actions/setup-node using the version from .node-version, so if that file is below v20.19.0 the lint/test jobs will fail under ESLint v10.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4732,
+   "llm_ms": 3566,
+   "out_tok": 83,
+   "retrieve_ms": 22,
+   "usd": 0.00392
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). The repo\u2019s CI runs via actions/setup-node using the version from .node-version, so if that file is below v20.19.0 the lint/test jobs will fail under ESLint v10.",
+  "repo": "neilenns/streamdeck-cli-pack",
+  "state": "breaks"
+ },
+ "dbc3c09da5f2": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. If this repo/CI/editor is running an older Node version, eslint install or execution will fail. The migration notes also mention removed legacy config flags and eslintrc support, but the clearest likely CI breaker is the Node engine requir",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4752,
+   "llm_ms": 2546,
+   "out_tok": 90,
+   "retrieve_ms": 80,
+   "usd": 0.00397
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. If this repo/CI/editor is running an older Node version, eslint install or execution will fail. The migration notes also mention removed legacy config flags and eslintrc support, but the clearest likely CI breaker is the Node engine requir",
+  "repo": "ashcoft/psa-tool",
+  "state": "breaks"
+ },
+ "ddd1e1f9808f": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5323,
+   "llm_ms": 2712,
+   "out_tok": 104,
+   "retrieve_ms": 28,
+   "usd": 0.00446
+  },
+  "reason": "The repo already declares Node >=24.21.0, which satisfies ESLint v10\u2019s Node requirement (>=20.19.0 / >=22.13.0 / >=24). The diff only updates eslint and the lockfile to v10.12.0, and nothing shown indicates use of removed flags, old .eslintrc config, or custom-rule API usage that would force CI to f",
+  "repo": "Commencis/starter-nextjs",
+  "state": "no_finding"
+ },
+ "de26846ceef2": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo lockfile shows current eslint is v9 and its supported engines are older; upgrading the dependency to v10 will fail CI if the workflow/editor Node version is below that minimum. The migration notes also say the old config flag `v10",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5597,
+   "llm_ms": 2763,
+   "out_tok": 121,
+   "retrieve_ms": 47,
+   "usd": 0.00474
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo lockfile shows current eslint is v9 and its supported engines are older; upgrading the dependency to v10 will fail CI if the workflow/editor Node version is below that minimum. The migration notes also say the old config flag `v10",
+  "repo": "cchurctrip/verity-mcp",
+  "state": "breaks"
+ },
+ "de2ce0285980": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < 20.19 / 22.13 / 24. If the repo or CI runs on an older Node version, lint/test jobs will fail before or during eslint execution. No repo facts were provided to confirm a compatible Node runtime, so the most likely failure is an engine mismatch.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4729,
+   "llm_ms": 4233,
+   "out_tok": 93,
+   "retrieve_ms": 15,
+   "usd": 0.00397
+  },
+  "reason": "ESLint v10 drops support for Node.js < 20.19 / 22.13 / 24. If the repo or CI runs on an older Node version, lint/test jobs will fail before or during eslint execution. No repo facts were provided to confirm a compatible Node runtime, so the most likely failure is an engine mismatch.",
+  "repo": "mairie360/Files_Web_Service",
+  "state": "breaks"
+ },
+ "dfb268c958fc": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo is pinned to Node 24 in package.json and workflow setup, so the upgrade itself is engine-compatible. However, the migration guide also says ESLint v10 removes support for legacy .eslintrc/ESLINT_USE_FLAT_CONFIG=false, removed lega",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5591,
+   "llm_ms": 3244,
+   "out_tok": 146,
+   "retrieve_ms": 47,
+   "usd": 0.00485
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo is pinned to Node 24 in package.json and workflow setup, so the upgrade itself is engine-compatible. However, the migration guide also says ESLint v10 removes support for legacy .eslintrc/ESLINT_USE_FLAT_CONFIG=false, removed lega",
+  "repo": "platformatic/sqlite-js-stream",
+  "state": "breaks"
+ },
+ "e17fae125bb7": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4744,
+   "llm_ms": 3508,
+   "out_tok": 74,
+   "retrieve_ms": 54,
+   "usd": 0.00389
+  },
+  "reason": "The excerpts only show ESLint v10 breaking changes, but nothing in the repository facts or PR diff indicates this project relies on removed APIs, legacy config, unsupported Node versions, or other incompatible behavior. With no evidence of a failing constraint, CI is most likely to pass.",
+  "repo": "damingerdai/hoteler-web",
+  "state": "no_finding"
+ },
+ "e19b39f55fe8": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). If CI runs on an older Node version, installing or executing eslint@10 will fail. No repo facts here show the CI Node version, so the likely breakage class is ENGINE.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4394,
+   "llm_ms": 2983,
+   "out_tok": 80,
+   "retrieve_ms": 51,
+   "usd": 0.00366
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23). If CI runs on an older Node version, installing or executing eslint@10 will fail. No repo facts here show the CI Node version, so the likely breakage class is ENGINE.",
+  "repo": "cerbos-gtm/cerbos-epdp-react-native",
+  "state": "breaks"
+ },
+ "e1c28168a3a4": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23), and this repository declares engines.node >=24.18.0, so the project itself is on a supported Node range. However, CI will still likely fail if any lint plugin/custom rule code relies on removed ESLint v9 APIs or deprecated c",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4847,
+   "llm_ms": 3007,
+   "out_tok": 173,
+   "retrieve_ms": 50,
+   "usd": 0.00441
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (and v21/v23), and this repository declares engines.node >=24.18.0, so the project itself is on a supported Node range. However, CI will still likely fail if any lint plugin/custom rule code relies on removed ESLint v9 APIs or deprecated c",
+  "repo": "Muzykant-Team/node-soundcloud-downloader",
+  "state": "breaks"
+ },
+ "e24efdc34383": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows dependencies like Vite 4.5.14 and @vitejs/plugin-react-swc 3.11.0 that typically support older Node versions, so if CI is running on an older Node release the eslint upgrade will fail. Also, existing config/plugin p",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5137,
+   "llm_ms": 3329,
+   "out_tok": 150,
+   "retrieve_ms": 9,
+   "usd": 0.00453
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata shows dependencies like Vite 4.5.14 and @vitejs/plugin-react-swc 3.11.0 that typically support older Node versions, so if CI is running on an older Node release the eslint upgrade will fail. Also, existing config/plugin p",
+  "repo": "phibkro/drinks",
+  "state": "breaks"
+ },
+ "e25c579b12f5": {
+  "findings": [
+   {
+    "detail": "The repo\u2019s CI runs on Node 12.x, 14.x, and 16.x, but ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. Upgrading eslint to v10 will make install/test fail on the current CI matrix due to unsupported Node versions.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4556,
+   "llm_ms": 2896,
+   "out_tok": 87,
+   "retrieve_ms": 9,
+   "usd": 0.00381
+  },
+  "reason": "The repo\u2019s CI runs on Node 12.x, 14.x, and 16.x, but ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. Upgrading eslint to v10 will make install/test fail on the current CI matrix due to unsupported Node versions.",
+  "repo": "pinefile/pinex",
+  "state": "breaks"
+ },
+ "e3ec6bf54204": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo\u2019s other tooling shows support for older Node versions in the lockfile metadata (for example vitest supports Node 18/20/22), so if CI runs on an older Node release this ESLint upgrade will fail during install or execution. The migrati",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 6114,
+   "llm_ms": 3073,
+   "out_tok": 116,
+   "retrieve_ms": 287,
+   "usd": 0.00511
+  },
+  "reason": "ESLint v10 requires Node.js ^20.19.0 || ^22.13.0 || >=24. The repo\u2019s other tooling shows support for older Node versions in the lockfile metadata (for example vitest supports Node 18/20/22), so if CI runs on an older Node release this ESLint upgrade will fail during install or execution. The migrati",
+  "repo": "ral-facilities/datagateway",
+  "state": "breaks"
+ },
+ "e5e62f59967a": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4725,
+   "llm_ms": 3227,
+   "out_tok": 94,
+   "retrieve_ms": 76,
+   "usd": 0.00397
+  },
+  "reason": "The excerpts only show ESLint v10 breaking changes and the main repo facts needed are about migration requirements, but nothing in the provided PR diff/repo facts indicates this project is on an unsupported Node version, uses eslintrc/removed flags, or depends on removed APIs. No specific failing co",
+  "repo": "blimmbamm/nextjs-sanity-template",
+  "state": "no_finding"
+ },
+ "e5ee9b96395f": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4752,
+   "llm_ms": 4454,
+   "out_tok": 78,
+   "retrieve_ms": 80,
+   "usd": 0.00392
+  },
+  "reason": "The PR only upgrades ESLint to v10, and the excerpts show breaking changes mainly for consumers with old Node.js, legacy eslintrc, deprecated rule APIs, or removed flags/methods. No repository facts here indicate those cases apply, so CI is most likely to keep passing.",
+  "repo": "clemlatz/microstory",
+  "state": "no_finding"
+ },
+ "e6c11c7eabe6": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer supported lines). The repo CI uses actions/setup-node with the version pinned in .nvmrc, but that file\u2019s version is not shown here, so if it is below 20.19.0 the lint job will fail before or during ESLint execution. The migration notes explicitly call ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4477,
+   "llm_ms": 3029,
+   "out_tok": 103,
+   "retrieve_ms": 31,
+   "usd": 0.00382
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer supported lines). The repo CI uses actions/setup-node with the version pinned in .nvmrc, but that file\u2019s version is not shown here, so if it is below 20.19.0 the lint job will fail before or during ESLint execution. The migration notes explicitly call ",
+  "repo": "jdwillmsen/countdown-app",
+  "state": "breaks"
+ },
+ "e9dd4da4d322": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo metadata does not show a Node engine update, so CI is likely to fail if it still runs on the previous Node version used for ESLint 8.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4833,
+   "llm_ms": 2927,
+   "out_tok": 77,
+   "retrieve_ms": 20,
+   "usd": 0.00397
+  },
+  "reason": "ESLint v10 requires Node.js v20.19.0+, v22.13.0+, or v24+. The repo metadata does not show a Node engine update, so CI is likely to fail if it still runs on the previous Node version used for ESLint 8.",
+  "repo": "Turbo87/semver-cargo",
+  "state": "breaks"
+ },
+ "ea25807418b5": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 (also v21/v23 are unsupported). The repo\u2019s package-lock shows eslint currently allows node ^18.18.0 || ^20.9.0 || >=21.1.0, so CI will fail if it runs on an older Node in that range. The lockfile also shows @typescript-eslint packages alre",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5042,
+   "llm_ms": 2913,
+   "out_tok": 122,
+   "retrieve_ms": 82,
+   "usd": 0.00433
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 (also v21/v23 are unsupported). The repo\u2019s package-lock shows eslint currently allows node ^18.18.0 || ^20.9.0 || >=21.1.0, so CI will fail if it runs on an older Node in that range. The lockfile also shows @typescript-eslint packages alre",
+  "repo": "rondlite/ghostarchitect",
+  "state": "breaks"
+ },
+ "ea8e0233fead": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or 22.13/24+). The repo metadata shows eslint-config-next@16.5.1 only peers on eslint >=9, so the direct upgrade is compatible, but CI will fail if the pipeline/editor runner is still on an older Node version. No other required dependency changes are indicated.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4823,
+   "llm_ms": 2779,
+   "out_tok": 94,
+   "retrieve_ms": 10,
+   "usd": 0.00404
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or 22.13/24+). The repo metadata shows eslint-config-next@16.5.1 only peers on eslint >=9, so the direct upgrade is compatible, but CI will fail if the pipeline/editor runner is still on an older Node version. No other required dependency changes are indicated.",
+  "repo": "rock8-cloud/strapi-next-turborepo-starter",
+  "state": "breaks"
+ },
+ "ebb8a63b35fb": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4759,
+   "llm_ms": 2793,
+   "out_tok": 81,
+   "retrieve_ms": 13,
+   "usd": 0.00393
+  },
+  "reason": "The excerpts only show ESLint v10 migration breaking changes, but no repository facts or PR diff indicating this repo uses removed APIs, legacy config, unsupported Node versions, or other v10-incompatible patterns. With only an eslint version bump shown, CI breakage is not demonstrated.",
+  "repo": "kota65535/github-git-config-action",
+  "state": "no_finding"
+ },
+ "ebe99f06eb04": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19 and removes legacy config flags/formats. If this repo\u2019s CI or editor integration still runs on an older Node version or uses ESLINT_USE_FLAT_CONFIG=false / v10_config_lookup_from_file, lint will fail. No repo facts were provided to prove compatibility, so ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4744,
+   "llm_ms": 2732,
+   "out_tok": 100,
+   "retrieve_ms": 32,
+   "usd": 0.00401
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19 and removes legacy config flags/formats. If this repo\u2019s CI or editor integration still runs on an older Node version or uses ESLINT_USE_FLAT_CONFIG=false / v10_config_lookup_from_file, lint will fail. No repo facts were provided to prove compatibility, so ",
+  "repo": "seongilp/kr-airport-now",
+  "state": "breaks"
+ },
+ "ebf2a884a02a": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js versions below v20.19.0 and requires newer runtime versions. The repo does not show an updated Node engine floor or CI matrix, so upgrading eslint to v10 is likely to fail CI on the current environment if it still runs an older Node. No other repo facts point to ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4763,
+   "llm_ms": 2819,
+   "out_tok": 98,
+   "retrieve_ms": 9,
+   "usd": 0.00401
+  },
+  "reason": "ESLint v10 drops support for Node.js versions below v20.19.0 and requires newer runtime versions. The repo does not show an updated Node engine floor or CI matrix, so upgrading eslint to v10 is likely to fail CI on the current environment if it still runs an older Node. No other repo facts point to ",
+  "repo": "akashic-games/eslint-config",
+  "state": "breaks"
+ },
+ "eded39660925": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repository metadata shows several existing tooling packages support Node 18+, but no repo Node engine is provided here; the migration guide explicitly says older Node versions are no longer supported, so CI will fail if it runs on Node",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5375,
+   "llm_ms": 3145,
+   "out_tok": 137,
+   "retrieve_ms": 48,
+   "usd": 0.00465
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repository metadata shows several existing tooling packages support Node 18+, but no repo Node engine is provided here; the migration guide explicitly says older Node versions are no longer supported, so CI will fail if it runs on Node",
+  "repo": "sapphiredev/framework",
+  "state": "breaks"
+ },
+ "eee03b8946f1": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4749,
+   "llm_ms": 2943,
+   "out_tok": 119,
+   "retrieve_ms": 31,
+   "usd": 0.0041
+  },
+  "reason": "The repo runs ESLint through a local lint script and nothing in the provided facts shows use of removed ESLint v10 flags, .eslintrc config, custom rules using removed SourceCode/context APIs, or an older Node version pinned in CI. The GitHub Actions workflow uses actions/setup-node with node-version",
+  "repo": "internetarchive/iaux-reviews",
+  "state": "no_finding"
+ },
+ "eee4b591e6b3": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js <20.19.0 (and v21/v23). The repo metadata shows eslint@10.17.0 requires node ^20.19.0 || ^22.13.0 || >=24, so CI will fail if the workflow/runtime is on an older Node version. No other repo facts indicate a different blocker.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4520,
+   "llm_ms": 3260,
+   "out_tok": 95,
+   "retrieve_ms": 11,
+   "usd": 0.00382
+  },
+  "reason": "ESLint v10 drops support for Node.js <20.19.0 (and v21/v23). The repo metadata shows eslint@10.17.0 requires node ^20.19.0 || ^22.13.0 || >=24, so CI will fail if the workflow/runtime is on an older Node version. No other repo facts indicate a different blocker.",
+  "repo": "neontribe/UK-Charity-Camp",
+  "state": "breaks"
+ },
+ "f1cae2359628": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5373,
+   "llm_ms": 2738,
+   "out_tok": 106,
+   "retrieve_ms": 31,
+   "usd": 0.00451
+  },
+  "reason": "The migration notes only show a potential failure if the CI/editor Node.js version is below v20.19.0 (or v22.13.0 / v24+), or if the repo uses removed ESLint v9-era config flags/formats or custom rules APIs. The provided repository facts don\u2019t show any such incompatible setup, so there is no evidenc",
+  "repo": "CachedaCodes/nuxt-tw-shadcn-boilerplate",
+  "state": "no_finding"
+ },
+ "f27734098e21": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4729,
+   "llm_ms": 3527,
+   "out_tok": 79,
+   "retrieve_ms": 20,
+   "usd": 0.0039
+  },
+  "reason": "The upgrade to ESLint v10 only shows potential failures if the repo uses removed APIs, unsupported Node versions, legacy eslintrc, or the removed config flag. The excerpts do not show any repository facts indicating those are in use, so CI is not shown to fail from the provided evidence.",
+  "repo": "piro0919/parari",
+  "state": "no_finding"
+ },
+ "f28369de70b1": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo/workflow does not show a pinned Node version, so CI may run on an unsupported Node release and fail to install or run ESLint 10. Additionally, the existing lockfile still resolves eslint@8.57.1, so the upgrade will likely require ",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5123,
+   "llm_ms": 3609,
+   "out_tok": 107,
+   "retrieve_ms": 32,
+   "usd": 0.00432
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19, v21, and v23. The repo/workflow does not show a pinned Node version, so CI may run on an unsupported Node release and fail to install or run ESLint 10. Additionally, the existing lockfile still resolves eslint@8.57.1, so the upgrade will likely require ",
+  "repo": "Recodive/Recodive",
+  "state": "breaks"
+ },
+ "f2e48b1d34fe": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4730,
+   "llm_ms": 3411,
+   "out_tok": 76,
+   "retrieve_ms": 19,
+   "usd": 0.00389
+  },
+  "reason": "The excerpts only show ESLint v10 migration notes, not any repo-specific usage that would fail. No evidence here of unsupported Node/runtime, legacy eslintrc/config flags, or custom plugins/rules using removed APIs. So CI breakage is not indicated from the provided facts.",
+  "repo": "MillCloud/wechat-token-server",
+  "state": "no_finding"
+ },
+ "f47c3956be1c": {
+  "findings": [
+   {
+    "detail": "The repo CI runs on Node.js 20, but eslint@10.17.0 requires Node ^20.19.0 or newer (or 22.13+/24+). The current workflow uses 'node-version: 20', so installs/tests are likely to fail due to the unsupported Node engine.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4302,
+   "llm_ms": 2918,
+   "out_tok": 82,
+   "retrieve_ms": 4,
+   "usd": 0.0036
+  },
+  "reason": "The repo CI runs on Node.js 20, but eslint@10.17.0 requires Node ^20.19.0 or newer (or 22.13+/24+). The current workflow uses 'node-version: 20', so installs/tests are likely to fail due to the unsupported Node engine.",
+  "repo": "Thomas-Hallo/renovate-demo-app",
+  "state": "breaks"
+ },
+ "f4e54269aedd": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo lockfile shows @types/node 20.19.43 but no proof the CI/runtime is on a supported Node version. If CI uses an older Node 20/21/23 runner, ESLint v10 will fail to install or run. No other repo facts show a definite config/plu",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5586,
+   "llm_ms": 2937,
+   "out_tok": 108,
+   "retrieve_ms": 40,
+   "usd": 0.00468
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24), while the repo lockfile shows @types/node 20.19.43 but no proof the CI/runtime is on a supported Node version. If CI uses an older Node 20/21/23 runner, ESLint v10 will fail to install or run. No other repo facts show a definite config/plu",
+  "repo": "seongilp/kiki.unflix.tv",
+  "state": "breaks"
+ },
+ "f5057ace5b91": {
+  "findings": [
+   {
+    "detail": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). If CI runs on an older Node version, the upgrade will fail at runtime/install time. No repo facts here indicate the Node version is already high enough.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4724,
+   "llm_ms": 2721,
+   "out_tok": 73,
+   "retrieve_ms": 11,
+   "usd": 0.00387
+  },
+  "reason": "ESLint v10 drops support for Node.js < v20.19.0 (and v21/v23). If CI runs on an older Node version, the upgrade will fail at runtime/install time. No repo facts here indicate the Node version is already high enough.",
+  "repo": "TresSims/cardboard-companion",
+  "state": "breaks"
+ },
+ "f57151e2150c": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4752,
+   "llm_ms": 2738,
+   "out_tok": 73,
+   "retrieve_ms": 78,
+   "usd": 0.00389
+  },
+  "reason": "The PR only updates ESLint to v10, and the provided repository facts do not show use of removed APIs, old eslintrc config, unsupported Node versions, or other v10-incompatible patterns. No concrete CI-breaking dependency conflict is evidenced in the excerpts.",
+  "repo": "lumina-w/blog-w",
+  "state": "no_finding"
+ },
+ "f82394ed3c22": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or newer supported releases). The repo excerpts do not show the current CI/runtime Node version, but this is a likely CI break if the workflow still runs on an older Node image. No other repo-specific ESLint v10 incompatibility is evident from the provided file",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4349,
+   "llm_ms": 3497,
+   "out_tok": 92,
+   "retrieve_ms": 100,
+   "usd": 0.00368
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or newer supported releases). The repo excerpts do not show the current CI/runtime Node version, but this is a likely CI break if the workflow still runs on an older Node image. No other repo-specific ESLint v10 incompatibility is evident from the provided file",
+  "repo": "pesto-students/safar-saathi-fe-n13-delta-2",
+  "state": "breaks"
+ },
+ "f82484845339": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0/24+). The repo metadata does not show the CI/runtime Node version, but upgrading eslint to v10 will fail on any CI job still using an older Node 20/21/23 runtime.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4622,
+   "llm_ms": 3532,
+   "out_tok": 81,
+   "retrieve_ms": 19,
+   "usd": 0.00383
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or 22.13.0/24+). The repo metadata does not show the CI/runtime Node version, but upgrading eslint to v10 will fail on any CI job still using an older Node 20/21/23 runtime.",
+  "repo": "Crafter-Y/dhbw-app-wrapper",
+  "state": "breaks"
+ },
+ "faeb98f65eec": {
+  "findings": [],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4817,
+   "llm_ms": 2882,
+   "out_tok": 91,
+   "retrieve_ms": 89,
+   "usd": 0.00402
+  },
+  "reason": "The repo already runs Node 22.24.0 in CI, which satisfies ESLint v10's Node >=20.19.0 requirement. The listed peer dependency from eslint-config-next is eslint >=9.0.0, so eslint v10 is acceptable. No repo facts or migration notes show a required config/API change that would definitely fail CI.",
+  "repo": "aiti-ai/aiti-demos",
+  "state": "no_finding"
+ },
+ "fd067dd874b5": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The lockfile shows the repo previously used ESLint 9 with a lower engine range, so CI will fail if it runs on an older Node version. No other repo-specific breakage is shown, but the engine bump is a likely failure class.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 6351,
+   "llm_ms": 2926,
+   "out_tok": 94,
+   "retrieve_ms": 59,
+   "usd": 0.00519
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The lockfile shows the repo previously used ESLint 9 with a lower engine range, so CI will fail if it runs on an older Node version. No other repo-specific breakage is shown, but the engine bump is a likely failure class.",
+  "repo": "Fchery87/glorypicks",
+  "state": "breaks"
+ },
+ "fda70957d5ad": {
+  "findings": [
+   {
+    "detail": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata doesn\u2019t show the CI/runtime Node version, so if CI is still on an older Node 20/21/23 line this upgrade will fail. The lockfile also pulls in typescript-eslint already aligned to eslint v10, so the most likely breakage cl",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 5758,
+   "llm_ms": 2567,
+   "out_tok": 106,
+   "retrieve_ms": 26,
+   "usd": 0.0048
+  },
+  "reason": "ESLint v10 requires Node.js >=20.19.0 (or >=22.13.0 / >=24). The repo metadata doesn\u2019t show the CI/runtime Node version, so if CI is still on an older Node 20/21/23 line this upgrade will fail. The lockfile also pulls in typescript-eslint already aligned to eslint v10, so the most likely breakage cl",
+  "repo": "jo3-l/obscenity",
+  "state": "breaks"
+ },
+ "ffc3a60b5668": {
+  "findings": [
+   {
+    "detail": "The repo still contains an .eslintrc.json config, but ESLint v10 no longer supports the old eslintrc format. In addition, v10 requires Node.js >=20.19.0, so CI can fail either from unsupported config format or an unsupported runtime.",
+    "klass": "ENGINE",
+    "path": [],
+    "rule": "LLM",
+    "subject": "eslint"
+   }
+  ],
+  "meter": {
+   "embed_tokens": 0,
+   "in_tok": 4482,
+   "llm_ms": 3010,
+   "out_tok": 83,
+   "retrieve_ms": 30,
+   "usd": 0.00374
+  },
+  "reason": "The repo still contains an .eslintrc.json config, but ESLint v10 no longer supports the old eslintrc format. In addition, v10 requires Node.js >=20.19.0, so CI can fail either from unsupported config format or an unsupported runtime.",
+  "repo": "mrstefangrimm/Phaso",
+  "state": "breaks"
+ }
+}

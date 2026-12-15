@@ -1,0 +1,33 @@
+{
+ "id": "9f53e8c20d8d",
+ "repo": "sohanemon/use-search-highlight",
+ "number": 5,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-05-01T05:09:12Z",
+ "head_sha": "b0a382dafe46da82d0a13fc8bacffe3a52e06ad4",
+ "base_sha": "bcf1f2caa4fa90b3434bf993e853eac16036532e",
+ "files": [
+  "bun.lockb",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150782430630,
+   "name": "CodeRabbit",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "coderabbitai"
+  },
+  {
+   "id": 150782391682,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

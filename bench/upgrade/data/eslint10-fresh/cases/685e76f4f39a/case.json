@@ -1,0 +1,75 @@
+{
+ "id": "685e76f4f39a",
+ "repo": "skriptfabrik/directus-extensions",
+ "number": 217,
+ "title": "chore: update dependency eslint to v10",
+ "split": "dev",
+ "state": "closed",
+ "merged": true,
+ "created_at": "2026-11-30T07:25:32Z",
+ "head_sha": "8df9a586009cabbb202075b2ca15659f3ad65da9",
+ "base_sha": "17b331b2a803001689c2c88d43ebb10823e3142e",
+ "files": [
+  "package.json",
+  "pnpm-lock.yaml"
+ ],
+ "head_checks": [
+  {
+   "id": 141732122479,
+   "name": "ESLint Report Analysis",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141731923804,
+   "name": "Lint Commit Message Format",
+   "status": "completed",
+   "conclusion": "skipped",
+   "app": "github-actions"
+  },
+  {
+   "id": 141731922313,
+   "name": "Lint Markdown Files",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141731922047,
+   "name": "Validate and Build",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141731921998,
+   "name": "Lint File Format",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141731921941,
+   "name": "Lint Consistency of Versions and Ranges",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141731921827,
+   "name": "Lint Dependencies, Files and Exports",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 141731921461,
+   "name": "Lint Source Code",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": []
+}

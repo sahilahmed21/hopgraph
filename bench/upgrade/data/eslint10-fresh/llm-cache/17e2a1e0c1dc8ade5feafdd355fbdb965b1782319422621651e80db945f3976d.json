@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repository already pins Node to 24.13.1, which satisfies ESLint v10's engine range, and no repo facts show use of removed eslintrc/legacy APIs, custom rules, or invalid config patterns. The updated ESLint peer/engine requirements are therefore unlikely to fail CI from the information given."}

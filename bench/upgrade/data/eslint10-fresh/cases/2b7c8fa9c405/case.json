@@ -1,0 +1,47 @@
+{
+ "id": "2b7c8fa9c405",
+ "repo": "winpax/website",
+ "number": 56,
+ "title": "Update dependency eslint to v10",
+ "split": "dev",
+ "state": "open",
+ "merged": false,
+ "created_at": "2026-02-07T01:43:49Z",
+ "head_sha": "f0457671780c0c2478a1ffb2528bedcdf4a93bd8",
+ "base_sha": "34d2897cfd8222a5bbe1eeeb44b1f0b0cd0e94aa",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 150394696334,
+   "name": "Redirect rules - winpax-website",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 150394693522,
+   "name": "Header rules - winpax-website",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "netlify"
+  },
+  {
+   "id": 150394689717,
+   "name": "Pages changed - winpax-website",
+   "status": "completed",
+   "conclusion": "neutral",
+   "app": "netlify"
+  },
+  {
+   "id": 150394682738,
+   "name": "GitGuardian Security Checks",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "gitguardian"
+  }
+ ],
+ "base_checks": []
+}

@@ -1,0 +1,1 @@
+{"breaks": true, "klass": "ENGINE", "why": "The repo pins Node 16.20.2, but ESLint v10 requires Node ^20.19.0 || ^22.13.0 || >=24. CI will fail before linting due to unsupported Node engine."}

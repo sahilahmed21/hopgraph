@@ -33,7 +33,7 @@ def main(pkg: str, data: str, notes_path: str, split: str, cap: float) -> None:
             continue
         c = json.loads((d / "case.json").read_text(encoding="utf-8"))
         sp = root / "snapshots" / f"{c['id']}.json"
-        if c["split"] != split or not sp.exists() or c["id"] not in gold:
+        if split not in ("all", c["split"]) or not sp.exists() or c["id"] not in gold:
             continue
         snap = json.loads(sp.read_text(encoding="utf-8"))
         resolved = {n for lk in (snap["head"]["locks"] or snap["base"]["locks"]).values() for n in lk["resolved"]}

@@ -1,0 +1,55 @@
+{
+ "id": "ff7a0016e13e",
+ "repo": "tesserahq/tessera-ui",
+ "number": 47,
+ "title": "Update dependency eslint to v10",
+ "split": "test",
+ "state": "closed",
+ "merged": false,
+ "created_at": "2026-02-07T01:12:02Z",
+ "head_sha": "fb950eaed9618106e62d3913550f9e7f0d3922a4",
+ "base_sha": "0aa1ce798906983cb31ca477fe7f1715db246f43",
+ "files": [
+  "bun.lock",
+  "package.json"
+ ],
+ "head_checks": [
+  {
+   "id": 119793813511,
+   "name": "code-quality",
+   "status": "completed",
+   "conclusion": "failure",
+   "app": "github-actions"
+  },
+  {
+   "id": 119793812547,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ],
+ "base_checks": [
+  {
+   "id": 119038002888,
+   "name": "Push Docker image to Docker Hub",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119038002523,
+   "name": "typecheck",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  },
+  {
+   "id": 119038002349,
+   "name": "code-quality",
+   "status": "completed",
+   "conclusion": "success",
+   "app": "github-actions"
+  }
+ ]
+}

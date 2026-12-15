@@ -1,0 +1,1 @@
+{"breaks": false, "klass": "NONE", "why": "The repo already pins Node 24 and package.json engines to >=24, which satisfies ESLint v10's engine requirement. No repo facts show use of removed eslintrc config, old ESLint APIs, or outdated peer dependencies that would block installation or CI. The lockfile was updated and CI uses frozen install, so the upgrade appears consistent."}

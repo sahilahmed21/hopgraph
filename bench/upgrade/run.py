@@ -35,11 +35,11 @@ def main(pkg: str, data: str, split: str | None = None) -> None:
         if not (d / "case.json").exists():
             continue  # collector still writing this case
         c = json.loads((d / "case.json").read_text(encoding="utf-8"))
-        if split and c["split"] != split:
+        if split not in (None, "all") and c["split"] != split:
             continue
         out[c["id"]] = {"repo": c["repo"], **predict(http, c, pkg, root / "snapshots")}
         print(c["repo"], out[c["id"]]["state"], [f["rule"] for f in out[c["id"]]["findings"]], flush=True)
-    (root / f"predictions-{split or 'all'}.json").write_text(json.dumps(out, indent=1, sort_keys=True), encoding="utf-8")
+    (root / f"{os.environ.get('PRED_PREFIX', 'predictions')}-{split or 'all'}.json").write_text(json.dumps(out, indent=1, sort_keys=True), encoding="utf-8")
 
 
 if __name__ == "__main__":
