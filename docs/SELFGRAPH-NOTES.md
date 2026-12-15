@@ -8,6 +8,7 @@ Written for the walkthrough video and for the SelfGraph maintainers. Every row i
 |---|---|
 | `insert.text` with an LLM extractor | Builds the 2WikiMultiHopQA graph (37,185 entities, 25,330 relations). Its Evidence rows (paragraph to entity) are the graph signal behind the multi-hop gain. |
 | `insert.facts` into HydraDB | Loads the version graph and each case graph. The graph arm reads it with namespace-scoped equality queries. |
+| `check_answerable` | The live Q&A refuses a question that names a version the corpus lacks (the response says `gate: "selfgraph"` or `"rules"`). |
 | `insert.text(replace_source=True)` and `diff()` | Live PR check: the base commit, then the head commit, into one source; `diff()` lists the resolved packages the upgrade retired. Docs panel: section-level diffs, 39 of 39 matched our own comparison. |
 | `check_citations` | Flags a cited sentence the cited passage does not support, with no model call. |
 
@@ -25,7 +26,7 @@ Written for the walkthrough video and for the SelfGraph maintainers. Every row i
 | HydraDB 0.5.0 cannot delete or rewrite a namespace | Writing each live request would grow the store without bound | The live PR check uses SelfGraph's embedded SQLite store in a throwaway folder; HydraDB holds the benchmark and the recorded cases | `bench/upgrade/RESULTS.md` |
 | The default 64 MiB cache with 8 parallel writes was killed on the 512 MiB host | The deployed Q&A would not boot | A 16 MiB cache and one source at a time: the load takes about 48 s; peak memory 407 MiB with the graph loaded | README |
 | `source_diff` returns relation ids, and `relations.get` returns nothing for a retired one | The first version of the live diff could not say which package was retired | Read the relation objects from `diff("1970-01-01")` instead; the window is on when a write was made, not on `event_time` | probe on Dec 15 |
-| `check_answerable` scores term coverage of the entities in a graph | With only project, document and version entities it would misjudge content questions | Not used; stated as not used | README |
+| `check_answerable` does not know that a series such as `4.x` covers `4.7.3` | Used alone it failed the 10 series cases we tested, so it cannot decide a version question by itself | Our own matcher maps the question's version to a label in the corpus; `check_answerable` then decides whether `<project> <label>` exists, with the rules as fallback if the graph is not loaded. The two agree on 637 real labels and 1,252 made-up ones; on 12 cases SelfGraph was right and the rules were wrong (`postgresql 14.0.0` when the corpus has `14.0`) | `bench/answerable-agreement.md` |
 | `as_of` valid-time reads | Our two-commit model does not need them | Not used; stated as not used | README |
 
 ## What it costs, in numbers
