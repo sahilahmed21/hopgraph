@@ -4,7 +4,7 @@
 
 The review desk opens on the decisive finding. Select **See the import in the diff**, verify the pinned line, then copy the PR comment. A review link restores the finding and which items the reviewer included or marked unresolved.
 
-[Worked ESLint case](bench/eslint-case/summary.json) · [Sealed upgrade benchmark](bench/upgrade/RESULTS.md) · [Reproduce](#reproduce) · [Public deployment](https://sahilahmed21.github.io/hopgraph/)
+[Judge path: 60 seconds](JUDGING.md) · [Worked ESLint case](bench/eslint-case/summary.json) · [Sealed upgrade benchmark](bench/upgrade/RESULTS.md) · [Reproduce](#reproduce) · [Public deployment](https://sahilahmed21.github.io/hopgraph/)
 
 <a href="https://hopgraph.onrender.com"><img src="docs/img/hero.png" alt="HopGraph's pull-request comment for a Renovate ESLint 9 to 10 upgrade: the shared config imports @eslint/js, which ESLint 10 no longer installs" width="100%"></a>
 
