@@ -184,6 +184,25 @@ function chain(d) {
   return svg;
 }
 
+// Scoped Q&A: the graph side has no hop edges. HydraDB's version entity picks the passages, so draw that link.
+function scopeChain(d) {
+  const read = d.scope.reads[0], rows = Math.max(d.passages.length, 1), H = 44 + rows * 54;
+  const svg = sv('svg', { viewBox: '0 0 560 ' + H, class: 'graphsvg', role: 'img', 'aria-label': 'The version entity read from the graph store and the passages it scopes' });
+  const ink2 = css('--ink-2'), good = css('--good'), surface = css('--surface'), ink = css('--ink');
+  const mid = 44 + ((rows - 1) * 54) / 2;
+  svg.append(sv('text', { x: 110, y: 16, fill: ink2, 'font-size': 11, 'text-anchor': 'middle' }, 'read from the graph'));
+  svg.append(sv('text', { x: 450, y: 16, fill: ink2, 'font-size': 11, 'text-anchor': 'middle' }, 'passages in that scope'));
+  svg.append(sv('rect', { x: 48, y: mid - 20, width: 124, height: 40, rx: 7, fill: surface, stroke: good }));
+  svg.append(sv('text', { x: 110, y: mid + 4, fill: ink, 'font-size': 11, 'text-anchor': 'middle' }, short(read.entity.replace(/^[a-z]+:/, ''), 19)));
+  d.passages.forEach((p, i) => {
+    const y = 44 + i * 54;
+    svg.append(sv('path', { d: `M172,${mid} C300,${mid} 260,${y} ${388},${y}`, fill: 'none', stroke: good, 'stroke-width': 1.6, pathLength: 1, class: 'link' }));
+    svg.append(sv('rect', { x: 388, y: y - 16, width: 124, height: 32, rx: 7, fill: surface, stroke: good }));
+    svg.append(sv('text', { x: 450, y: y + 4, fill: ink, 'font-size': 11, 'text-anchor': 'middle' }, short(p.title || p.pid, 19)));
+  });
+  return svg;
+}
+
 // Relation paths HydraDB found between the entities the packed passages share (display only, never used for ranking).
 function relpaths(c) {
   const box = el('div', 'rels');
@@ -222,7 +241,7 @@ function paint(id, title, sub, d, isGraph) {
     'SelfGraph check_citations: ' + [d.citations.unknown.length ? 'cites passage ' + d.citations.unknown.join(', ') + ' that was not given' : '', d.citations.uncited ? d.citations.uncited + ' sentence(s) without a citation' : '',
       d.citations.unsupported.length ? d.citations.unsupported.map((u) => 'not in the cited passage: ' + u.missing.join(', ')).join('; ') : ''].filter(Boolean).join('; ')));
   c.append(el('div', 'answer', d.answer), chips);
-  if (d.passages.length) c.append(chain(d));
+  if (d.passages.length) c.append(isGraph && d.scope && d.scope.reads && d.scope.reads.length && !d.path.length ? scopeChain(d) : chain(d));
   if (isGraph && d.chain && d.chain.paths.length) c.append(relpaths(d.chain));
   d.passages.forEach((p) => {
     const row = el('div', 'p');
