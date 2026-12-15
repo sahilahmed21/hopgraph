@@ -4,7 +4,7 @@
 
 The review desk opens on the decisive finding. Select **See the import in the diff**, verify the pinned line, then copy the PR comment. A review link restores the finding and which items the reviewer included or marked unresolved.
 
-[Judge path: 60 seconds](JUDGING.md) · [Worked ESLint case](bench/eslint-case/summary.json) · [Sealed upgrade benchmark](bench/upgrade/RESULTS.md) · [Reproduce](#reproduce) · [Public deployment](https://sahilahmed21.github.io/hopgraph/)
+[Judge path: 60 seconds](JUDGING.md) · [Worked ESLint case](bench/eslint-case/summary.json) · [Sealed upgrade benchmark](bench/upgrade/RESULTS.md) · [Reproduce](#reproduce) · [Live site](https://hopgraph.onrender.com) · [Known issues](#known-issues)
 
 <a href="https://hopgraph.onrender.com"><img src="docs/img/hero.png" alt="HopGraph's pull-request comment for a Renovate ESLint 9 to 10 upgrade: the shared config imports @eslint/js, which ESLint 10 no longer installs" width="100%"></a>
 
@@ -70,13 +70,13 @@ Same text, same reader model, same 1,000-token budget on both sides. Every numbe
 <details>
 <summary><b>Full detail: hosting, what we use from SelfGraph and HydraDB, every measured number</b></summary>
 
-[Review a dependency upgrade](https://sahilahmed21.github.io/hopgraph/#review) · [Browse documentation cases](https://sahilahmed21.github.io/hopgraph/#library) · [Reproduce](#reproduce)
+[Check an upgrade PR (live)](https://hopgraph.onrender.com/#review) · [Browse documentation cases](https://hopgraph.onrender.com/#library) · [Reproduce](#reproduce)
 
 HopGraph helps engineers decide what to test before merging a dependency upgrade. The worked ESLint 9.39.5 → 10.17.0 review ties an upstream configuration change to two configs in a real Renovate PR. Inspect either finding, choose what to include, and copy a cited Markdown comment. The recorded review works with the backend offline.
 
 Build the current workbench with the command in [Reproduce](#reproduce), including `--docs-case bench/case-docs-version.json` for the legacy Node.js replay. Open the built release at `?finding=lookup#eslint-review`. The worked review links to the [original Renovate PR](https://github.com/tgmarinho/t3-stack-turbo/pull/815/files).
 
-**Check it in five minutes:** open the [site](https://sahilahmed21.github.io/hopgraph/), paste a `requirements.txt`, `package.json`, `Dockerfile` or `go.mod` into [Review your dependency file](https://sahilahmed21.github.io/hopgraph/#deps) (runs in your browser; unknown packages and versions outside the corpus are marked *not covered*), pick any project and two versions (the list is generated from the stored change records, no model); open a recorded question and compare vector RAG, a plain metadata filter and HopGraph side by side; then read [`AGENTS.md`](AGENTS.md) for each claim and how to check it. CI replays the VersionQA test run offline from a release bundle.
+**Check it in five minutes:** open the [site](https://hopgraph.onrender.com), paste a `requirements.txt`, `package.json`, `Dockerfile` or `go.mod` into [Review your dependency file](https://hopgraph.onrender.com/#deps) (runs in your browser; unknown packages and versions outside the corpus are marked *not covered*), pick any project and two versions (the list is generated from the stored change records, no model); open a recorded question and compare vector RAG, a plain metadata filter and HopGraph side by side; then read [`AGENTS.md`](AGENTS.md) for each claim and how to check it. CI replays the VersionQA test run offline from a release bundle.
 
 **Hosting:** `render.yaml` and `deploy/render.Dockerfile` run the API on Render's free plan (it sleeps after 15 minutes idle and a keep-awake workflow pings it). It serves the page, `POST /api/diff`, `POST /api/ask` and health. **Live Q&A is version-scoped retrieval over a slice of 9,205 passages (Node.js, Go, Kubernetes, PyTorch, ROS 2, TensorRT-LLM). Passages and vectors are held in memory. The version scope is read from HydraDB:** at boot SelfGraph (`insert.facts`) loads the version graph (393 sources, 91 entities) into HydraDB 0.5.0 one source at a time with a 16 MiB cache, takes about 48 s, checks every project entity against the corpus, and only then switches scope reads to HydraDB (each answer's `scope.store` says `hydradb`, or `memory` before the load finishes or if a read fails; `/api/meta` shows `scope_store`). HydraDB returns the same rows as the in-memory copy, so it does not change which passages are retrieved: it is the arm `graph-dict`, which ties a plain metadata filter. The store is rebuilt at every boot because HydraDB 0.5.0 cannot write to a reused store. The reader and the embedding call are Azure models. `/api/diff` is the live SelfGraph feature: `insert.text(replace_source=True)` and `source_diff` on SelfGraph's embedded SQLite store, no model call. In a 512 MiB test of the whole container (HydraDB, the API and the slice) peak memory was 407 MiB with the graph loaded; an earlier attempt with the default 64 MiB cache and 8 parallel writes was killed for lack of memory. Uploads for `/api/diff` still use the embedded SQLite store.
 
@@ -298,6 +298,22 @@ make eval READER=azure:<deployment> EMBEDDER=azure:<embedding deployment> RUN_ID
 **Verified on a clean machine by CI** (`.github/workflows/ci.yml`, every push): it downloads release `replay-v2` (105 MB: the cache entries every reported run uses, and the Evidence snapshots), checks SHA256, rebuilds both benchmark samples from the public datasets and checks their hashes against the committed manifests, replays every arm except the HydraDB one offline, and fails if any EM, F1, recall or all-gold number differs from `bench/report-w2-eval-1-replay.md`, `bench/report-eval-final-2.md`, `bench/report-w3-eval-2.md` or `bench/report-w3-dense3k-1.md`. The HydraDB arm needs the database volume; its answers are identical to the plain-dict control's in both reports, because both indexes return the same rows.
 
 Not verified: the Docker deployment (`deploy/docker-compose.prod.yml`) and the HydraDB arm in CI. We tried to load the graph into a fresh HydraDB in CI, could not finish it in time, and dropped that job. The HydraDB arm was checked locally: its answers equal the in-memory copy's on every question in both samples.
+
+## Known issues
+
+Things that do not work, or work less well than the rest of this page suggests, as of 15 December 2026.
+
+- **Cold start.** The live site is on Render's free plan. After idle time the first request can take about 30 seconds, and the keep-awake workflow does not always prevent it.
+- **Slow first minutes after a deploy.** HydraDB takes about 3.5 minutes to load the version graph after a restart. Until then `/api/meta` shows `scope_store.state: "loading"` and answers report `scope read from memory` instead of HydraDB. The retrieved passages are the same.
+- **A live upgrade check takes 18 to 35 seconds.** It fetches the repository and registry facts from GitHub and npm; a busy or rate-limited GitHub can make it slower or fail. It handles public npm repositories only (no pip, Go or Cargo upgrade checks).
+- **What the upgrade check misses.** Plugin crashes, config failures and lockfile failures (0 of 33 on the sealed test), and TypeScript 6 transfer (1 of 10 failures caught). When it cannot tell, it says "cannot determine".
+- **The live Q&A covers six projects** (Node.js, Go, Kubernetes, PyTorch, ROS 2, TensorRT-LLM) and 9,205 passages. Other versions or projects are refused. Passages and vectors are held in memory; only the version scope is read from HydraDB.
+- **The recorded GitHub Pages copy is stale.** `sahilahmed21.github.io/hopgraph` is a static export from before the live checks, the Engineering section and the architecture section. Use the Render site.
+- **One harmless 404.** The page requests `config.json`, which exists only in the static export. On the live server it returns 404 and the page falls back to its own origin.
+- **No `/api/status` endpoint.** Use `/api/meta`, `/healthz` or `/readyz`.
+- **`make` is not available on Windows.** The Makefile targets are plain Python commands; run the command shown in the target instead.
+- **HydraDB 0.5.0 cannot write to a reused store**, so the graph is rebuilt on every boot. More in [`docs/SELFGRAPH-NOTES.md`](docs/SELFGRAPH-NOTES.md).
+- **`make eval` replay needs the 105 MB `replay-v2` release**; a missing cache entry is an error rather than a silent fresh call.
 
 ## Honest limits
 

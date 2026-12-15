@@ -31,6 +31,9 @@ No model key, no spend, about 6 seconds. It checks the committed predictions aga
 
 ## Where it loses or ties
 
+Things that do not work yet (cold start, slow first minutes after a deploy, stale GitHub Pages copy, npm only): [Known issues](README.md#known-issues).
+
+
 - A model given our extracted registry facts ties the rules. The value is the structured extraction, a cited path per finding and a check that costs no model call.
 - The rules miss plugin crashes, config failures and lockfile failures (0 of 33 on the sealed test). A frozen TypeScript 6 transfer caught 1 of 10 failures.
 - A second round on 70 pull requests from repositories nobody had collected: 20.0% of greens flagged, 72.0% precision, 51.4% recall. One package, small sample.

@@ -2,7 +2,7 @@
 
 Date: 2026-12-13, about 13:45 IST. Deadline: 2026-12-15 09:00 IST (about 43 hours left).
 Companions: [RESEARCH.md](RESEARCH.md) (evidence; sections 11 and 12 drive this revision), [DESIGN.md](DESIGN.md) (phase-1 decisions), [components/](components/README.md) (C1 to C5).
-Labels used below: **Built** (code and tests exist), **Measured** (we ran it), **Proposed** (not built), **To validate** (an assumption with a named check).
+Labels used below: **Built** (code and tests exist), **Measured** (we ran it), **Proposed** (not built; as of 15 December 2026 every component below is built, except the deploy row, which was superseded), **To validate** (an assumption with a named check).
 
 ## 1. Executive summary
 
@@ -69,8 +69,8 @@ flowchart LR
     end
     subgraph Core["proveit core (shared by eval and API)"]
         R1["Dense / BM25 / Hybrid (Built)"]
-        G["DSGE retriever (Proposed)"]
-        X["GraphIndex port (Proposed)"]
+        G["DSGE retriever (Built)"]
+        X["GraphIndex port (Built)"]
         XH["HydraIndex: run_cypher on HydraDB"]
         XD["DictIndex: same Evidence rows in memory (plain control)"]
         P["shared pack() (Built)"]
@@ -99,15 +99,15 @@ flowchart LR
 | Gateway C1 (Keep) | Every LLM and embedding call; cache, ledger, spend cap, backoff | `cache/`, `llm_calls` | Unchanged |
 | Ingest C2 (Keep) | Build the graph; replay from cache into any store | `ingest_log` | Also the VM restore path |
 | Baselines C3 (Keep) | BM25, dense, hybrid | Dense matrix in memory | Dense also feeds DSGE seeds |
-| GraphIndex port (Proposed) | Three lookups: entities of a passage, passages of an entity, entity degree | None | Two backends, same contract |
-| HydraIndex (Proposed) | Implements the port with `run_cypher` equality queries, concurrent, namespace-scoped | None (reads HydraDB) | The graph work happens in HydraDB |
-| DictIndex (Proposed) | Implements the port from `Evidence` rows of the same snapshot | In-memory dicts | Plain-store control |
-| DSGE retriever (Proposed, replaces C4 as the headline graph arm) | Seeds, expansion, gating, ordering, path trace | None | Pure function of dense ranking plus GraphIndex answers |
+| GraphIndex port (Built) | Three lookups: entities of a passage, passages of an entity, entity degree | None | Two backends, same contract |
+| HydraIndex (Built) | Implements the port with `run_cypher` equality queries, concurrent, namespace-scoped | None (reads HydraDB) | The graph work happens in HydraDB |
+| DictIndex (Built) | Implements the port from `Evidence` rows of the same snapshot | In-memory dicts | Plain-store control |
+| DSGE retriever (Built, replaces C4 as the headline graph arm) | Seeds, expansion, gating, ordering, path trace | None | Pure function of dense ranking plus GraphIndex answers |
 | Old C4 + EntitySeeder (Keep as ablation) | "Entity-seeded, graph-first" row in the report | npz | Shows the failed design honestly |
 | Harness C5 (Extend) | Reader eval on HydraDB-backed arms, latency p50/p95, cost per question | `answers`, report | Add the declared tune grid and freeze file |
-| Demo API (Proposed) | Serve one question to RAG and DSGE, return answers, passages, path, timings, cost | None besides gateway cache and ledger | Read-only on HydraDB |
-| Demo page (Proposed) | One static HTML file, no build step | None | Served by the API |
-| Deploy (Proposed) | docker compose: hydradb, api, caddy on one Linux VM | HydraDB volume | Restored from local volume tarball or by replay |
+| Demo API (Built) | Serve one question to RAG and DSGE, return answers, passages, path, timings, cost | None besides gateway cache and ledger | Read-only on HydraDB |
+| Demo page (Built) | One static HTML file, no build step | None | Served by the API |
+| Deploy (Superseded: Render free plan, `render.yaml`) | originally docker compose (hydradb, api, caddy on one Linux VM); now a Render container that runs HydraDB and the API together | HydraDB volume | Restored from local volume tarball or by replay |
 
 ## 5. Core design decisions
 
