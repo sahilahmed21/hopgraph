@@ -244,7 +244,7 @@ section>.wrap>.lede{max-width:62ch;font-size:17px;line-height:1.55}
 
 /* story view / evidence view: same DOM, so the evidence scripts can still measure their charts */
 body[data-view=story] :is(#proof,#library,#lists,#evidence,#versionqa,#multihop,#how,#evaluate,#limits,#reproduce){position:absolute;inset-inline:0;height:0;overflow:hidden;visibility:hidden;padding:0;border:0;pointer-events:none}
-body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
+body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#also,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
 body[data-view=evidence] #proof{padding-top:56px}
 nav a[href="#proof"]{color:var(--ink)}
 
@@ -347,6 +347,18 @@ footer li{font-size:14.5px;line-height:1.55;color:var(--ink-2);padding-left:14px
 #upgrade-proof-strip span{font-size:14px;color:var(--ink-2)}
 #upgrade-proof-strip small{display:block;font-size:12px;color:var(--ink-2);margin-top:3px}
 #upgrade-score-table{margin:16px 0}
+.tradeoff-figure{margin:0 0 28px;max-width:760px}
+.tradeoff{width:100%;height:auto;display:block;font-family:var(--font-mono)}
+.tradeoff .grid{stroke:var(--line);stroke-width:1}
+.tradeoff .chance{stroke:var(--ink-2);stroke-width:1;stroke-dasharray:4 5}
+.tradeoff .tick{fill:var(--ink-2);font-size:11px}
+.tradeoff .axis{fill:var(--ink-2);font-size:12px}
+.tradeoff .whisker{stroke-width:1.5;opacity:.55}
+.tradeoff .whisker.own{stroke:var(--accent)}.tradeoff .whisker.other{stroke:var(--ink-2)}
+.tradeoff .dot.own{fill:var(--accent)}.tradeoff .dot.other{fill:var(--surface-2);stroke:var(--ink);stroke-width:1.5}
+.tradeoff .label{font-size:11px}.tradeoff .label.own{fill:var(--accent);font-weight:600}.tradeoff .label.other{fill:var(--ink)}
+.tradeoff-figure figcaption{color:var(--ink-2);font-size:14px;margin-top:8px;max-width:64ch}
+.also-head{padding-top:56px;border-top:1px solid var(--line)}
 .upgrade-score{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .upgrade-score th,.upgrade-score td{padding:12px;text-align:left;border-bottom:1px solid var(--line)}
 .upgrade-score small{display:block;line-height:1.4}

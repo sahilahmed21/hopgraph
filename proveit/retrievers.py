@@ -86,6 +86,46 @@ class Dense:
         return ctx
 
 
+class Dense2Hop:
+    """The vector index's own answer to multi-hop questions: dense retrieval, one LLM-written follow-up query
+    built from the top passages, then reciprocal rank fusion (k=60, depth 100, as in Hybrid) of the two rankings.
+    Every parameter is fixed in bench/prereg-baseline2.md and was not tuned on any question. The extra model
+    call is billed to this arm (`extra_usd`) and its time is part of `latency_ms`."""
+    name = "dense-2hop"
+    SYSTEM = ("You answer multi-hop questions by searching a passage collection in two steps. You see the question "
+              "and the passages the first search returned. Write ONE new search query that would find the passage "
+              "still missing, usually the one about an entity that the passages mention but do not describe. "
+              "Reply with the query only, on one line.")
+
+    def __init__(self, dense: Dense, gateway: Gateway, reader, seeds: int = 5, depth: int = 100):
+        self.dense, self.gw, self.reader, self.seeds, self.depth = dense, gateway, reader, seeds, depth
+
+    async def prepare(self, questions: list[dict]) -> None:
+        await self.dense.prepare(questions)
+
+    async def retrieve(self, question: str, budget_tokens: int) -> Context:
+        t = time.perf_counter()
+        first = await self.dense.passages(question)
+        shown = "\n\n".join(f"[{i}] {p.text}" for i, p in enumerate(first[: self.seeds], 1))
+        r = await self.gw.chat_full(self.reader, self.SYSTEM,
+                                    f"Question: {question}\n\nPassages:\n{shown}\n\nSearch query:", temperature=0.0)
+        lines = r["text"].strip().splitlines()
+        follow = lines[0].strip().strip('"') if lines else ""
+        second = await self.dense.passages(follow) if follow else []
+        fused: dict[str, float] = {}
+        by_pid: dict[str, Passage] = {}
+        for ranking in (first[: self.depth], second[: self.depth]):
+            for rank, p in enumerate(ranking):
+                fused[p.pid] = fused.get(p.pid, 0.0) + 1.0 / (RRF_K + rank + 1)
+                by_pid.setdefault(p.pid, p)
+        order = sorted(fused, key=lambda k: (-fused[k], k))
+        ctx = pack([Passage(k, by_pid[k].text, fused[k], "dense-2hop") for k in order], budget_tokens)
+        ctx.extra_usd = r["usd"]
+        ctx.trace = {"follow_up": follow, "empty_follow_up": not follow}
+        ctx.latency_ms = (time.perf_counter() - t) * 1000
+        return ctx
+
+
 class Hybrid:
     """Reciprocal rank fusion (k=60) of BM25 and dense over the top `depth` of each. The bar to beat."""
     name = "hybrid"

@@ -113,7 +113,7 @@ async def run_eval(questions: list[dict], arms: list[Retriever], gateway: Gatewa
             results.put(run_id, q["id"], arm.name, pids_json=json.dumps(ctx.pids), tokens=ctx.tokens,
                         retr_ms=retr_ms, e2e_ms=retr_ms + r["ms"], answer=r["text"].strip(),
                         em=em(r["text"], q["aliases"]), f1=f1(r["text"], q["aliases"]),
-                        recall=rec, all_gold=allg, cost_usd=r["usd"])
+                        recall=rec, all_gold=allg, cost_usd=r["usd"] + ctx.extra_usd)
             stats["written"] += 1
 
     # Warm per-question inputs (query embeddings) outside the timed retrieval, so no arm's latency pays for an API

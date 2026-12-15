@@ -27,6 +27,7 @@ class Context:
     passages: list[Passage] = field(default_factory=list)
     tokens: int = 0
     latency_ms: float = 0.0
+    extra_usd: float = 0.0  # model spend inside retrieval (e.g. a query-rewrite call); the harness adds it to the reader cost
     trace: dict = field(default_factory=dict)
 
     @property

@@ -105,6 +105,21 @@
   <details><summary>Run without Make</summary><pre><code>python -m bench.upgrade.bundle verify eslint bench/upgrade/data/eslint10-v3</code></pre></details>
   <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/upgrade/protocol.json">Frozen protocol and hashes</a></p>
 </div></section>
+<section id="fit"><div class="wrap">
+  <h2>Run it on your next three bump PRs</h2>
+  <p class="lede">For platform teams that triage Renovate or Dependabot updates across many repos. We have no customers yet; this is an offer to the first ones.</p>
+  <ol class="steps">
+    <li><b>Send three PRs</b>Public npm major bumps you have not merged. You get each finding with its cited path, or &ldquo;cannot determine&rdquo; when the inputs are missing.</li>
+    <li><b>Check it against your CI</b>When CI finishes, compare: which findings were right, and which red PRs we missed and why. The misses are published, not hidden.</li>
+    <li><b>Keep it or drop it</b>Keep it only if it saved a manual check. If it got something wrong, tell us and we add it to the public misses.</li>
+  </ol>
+  <p><a class="btn" href="https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot&amp;body=Public%20upgrade%20PRs%20(up%20to%203)%3A%20%0AWhat%20does%20your%20team%20need%20to%20verify%3F%20">Send us three PRs</a></p>
+  <p class="muted small">Opens a public GitHub issue draft. Use public PR links only.</p>
+</div></section>
+<section id="also" class="also-head"><div class="wrap">
+  <h2>The same graph reads documentation</h2>
+  <p class="lede">These tools run on stored release notes and the VersionQA-Software corpus. They are research tools: on VersionQA a plain metadata filter ties the graph, and the evidence section says so.</p>
+</div></section>
 <section id="docs-tools"><div class="wrap">
   <article class="upgrade-review" id="gen" aria-labelledby="gen-title">
     <div class="review-header">
@@ -218,17 +233,6 @@
   <p class="muted small">The cost shown is for both answers together.</p>
 </div></section>
 
-<section id="fit"><div class="wrap">
-  <h2>Try HopGraph on your next three upgrade PRs</h2>
-  <p class="lede">For platform teams that triage Renovate or Dependabot updates across repositories. Bring one public npm upgrade that needs a manual check.</p>
-  <ol class="steps">
-    <li><b>Pick the PRs</b>Start with up to three upcoming upgrades and one reviewer who knows the repo.</li>
-    <li><b>Compare the review</b>Check the cited notes against the workflow you use today. Record time, source accuracy and useful checks.</li>
-    <li><b>Follow the outcome</b>Compare the notes with CI once it runs and decide whether to use HopGraph on another PR.</li>
-  </ol>
-  <p><a class="btn" href="https://github.com/sahilahmed21/hopgraph/issues/new?title=Upgrade%20review%20pilot&amp;body=Public%20upgrade%20PR%3A%20%0AWhat%20does%20your%20team%20need%20to%20verify%3F%20">Request an upgrade pilot</a></p>
-  <p class="muted small">Opens a public GitHub issue draft. Use a public PR link.</p>
-</div></section>
 <section class="band" id="proof"><div class="wrap">
   <div class="proof-head">
     <div>
@@ -239,11 +243,12 @@
         <li><a href="#library">Cases</a></li><li><a href="#lists">Lists</a></li><li><a href="#evidence">2Wiki</a></li><li><a href="#versionqa">VersionQA</a></li><li><a href="#how">Pipeline</a></li><li><a href="#evaluate">Costs</a></li><li><a href="#limits">Limits</a></li><li><a href="#reproduce">Reproduce</a></li>
       </ul>
     </div>
-    <div class="clip"><video class="autoclip" src="static/hopgraph-short.mp4" poster="static/hopgraph-short-poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Launch cut: VersionQA-Software, vector RAG 0.636, HopGraph 0.826, metadata filter alone 0.810"></video></div>
+    <div><div class="clip"><video src="static/hopgraph-short.mp4" poster="static/hopgraph-short-poster.jpg" width="1920" height="1080" playsinline preload="none" controls aria-label="VersionQA research clip"></video></div>
+      <p class="muted small">VersionQA research clip. Vector RAG scored 63.6%, the metadata-only filter scored 81.0%, and the filter with the same change records and HopGraph each scored 82.6%.</p></div>
   </div>
   <div class="charts">
-    <img src="static/headline-dark.svg" alt="Bar charts: 2Wiki every needed source found 48.4% for vector RAG and 62.5% for HopGraph; VersionQA accuracy 0.636, 0.826 for a plain metadata filter and 0.826 for HopGraph; MultiHop-RAG 5.1% for vector RAG and 1.8% for HopGraph" width="880" height="560">
-    <img src="static/vqs-by-type-dark.svg" alt="VersionQA-Software accuracy by question type for vector RAG, a plain metadata filter and HopGraph" width="880" height="700">
+    <a href="static/headline-dark.svg"><img src="static/headline-dark.svg" alt="Full-size benchmark charts. On 2Wiki, complete evidence was 48.4% for vector RAG and 62.5% for HopGraph. On VersionQA, accuracy was 63.6% for vector RAG and 82.6% for both the filter with the same change records and HopGraph. On MultiHop-RAG, complete evidence was 5.1% for vector RAG and 1.8% for HopGraph." width="880" height="535" loading="lazy" decoding="async"></a>
+    <a href="static/vqs-by-type-dark.svg"><img src="static/vqs-by-type-dark.svg" alt="Full-size VersionQA accuracy chart by question type for vector RAG, a metadata-only filter, and HopGraph." width="880" height="702" loading="lazy" decoding="async"></a>
   </div>
 </div></section>
 <section id="library"><div class="wrap">

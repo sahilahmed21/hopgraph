@@ -136,7 +136,7 @@ def build_release(bundle: dict, out: Path, previous: Path | None = None, live_ap
         if previous:
             previous_index = (previous / "index.html").read_text(encoding="utf-8")
             # Retain the assets referenced by the preceding shell, including the legacy unversioned ones.
-            names = set(re.findall(r'"static/([a-zA-Z0-9._-]+\.(?:js|css|json))"', previous_index))
+            names = set(re.findall(r'"static/([a-zA-Z0-9._-]+\.(?:js|css|json|svg|png|jpe?g|webp|mp4))"', previous_index))
             names.add("results.json")
             for name in names:
                 source = previous / "static" / name

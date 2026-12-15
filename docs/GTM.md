@@ -28,6 +28,9 @@ Mintlify lists Pro at $450 a month billed annually ($540 monthly) with 10,000 cr
 | Same, vs a plain metadata filter with the same change records | 0.826 vs 0.826, same passages on 706 of 706 | **The graph does not beat the filter.** The gain is version scope plus change records |
 | Implicit "which version changed it" questions | 0.559 naive, 0.636 filter, 0.814 with change records | A post-hoc type slice |
 | Version listing | 0.140 naive, 0.907 filter, 0.869 graph | A plain filter beats the graph here |
+| **Upgrade review, sealed ESLint-10 test (187 PRs, gold = what CI did)** | False alarms on green PRs 41.6% vs 68.5% (keyword retrieval + model), 83.1% (embeddings + model), 100% (flag every major). Recall 63.3% | Ties a model given the same registry facts (62.5% precision vs 62.6%). Misses plugin, config and lockfile failures (0 of 33). Model reads from retrieval cost about $0.004 to $0.008 per PR; the detector makes no model call |
+| Upgrade review, second round on 70 PRs from repos nobody had collected | False alarms 20.0%, precision 72.0%, recall 51.4% | One package, small sample; precision gap vs keyword retrieval has an interval that includes zero |
+| Upgrade review, TypeScript 6 transfer (frozen detector) | Caught 1 of 10 failures, flagged 6 of 140 greens | Does not transfer for catching failures |
 | 2WikiMultiHopQA (Wikipedia, not software) | all sources found 62.5% vs 48.4%, F1 +0.063; replicated on 500 fresh questions | Templated questions; MuSiQue no gain; MultiHop-RAG a loss |
 
 Reports and the one-command replay are listed in `AGENTS.md`.
@@ -50,7 +53,7 @@ Bring one repo and up to three real dependency upgrades. Compare time to a usabl
 ## 8. Launch sequence
 
 1. Open directly on the homepage desk with the local lint failure selected. Go to the cited import, inspect the pinned source, and copy the comment. Send every launch surface to that same review.
-2. On the scoreboard, show the reduction in false alarms and the recall trade-off against flagging every major bump. Show the model tie, one missed CI failure, and the TypeScript transfer result. Replay the frozen ESLint bundle.
+2. On the scoreboard, start from the recall-against-false-alarms chart: retrieval and flag-every-major buy recall by flagging most green PRs; the rules flag fewer. Then show the reduction in false alarms against flagging every major bump. Show the model tie, one missed CI failure, and the TypeScript transfer result. Replay the frozen ESLint bundle.
 3. Invite maintainers reviewing shared tooling to bring one public PR. For five first-time reviewers, track whether they can cite the correct source and copy a usable note within 90 seconds. Record return use and willingness to pay as distinct signals.
 
 **Launch copy.** A routine ESLint bump broke lint. HopGraph traced it to an undeclared import in the repo's shared config. Follow the exact line, copy the review, and inspect the misses on held-out PRs. [Worked case](../bench/eslint-case/summary.json) · [Sealed results](../bench/upgrade/RESULTS.md)

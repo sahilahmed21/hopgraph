@@ -16,6 +16,54 @@
     LOCKFILE: 'Lockfile', PLUGIN_API: 'Plugin crash', CONFIG: 'Config failure', RULE_VIOLATION: 'Lint-rule failure',
     UNKNOWN: 'Cause unclassified'};
 
+
+  // Recall against false alarms, one dot per method. Drawn from the same data as the table, so the two cannot disagree.
+  function tradeoff(scores, host) {
+    const NS = 'http://www.w3.org/2000/svg';
+    const W = 640, H = 360, L = 56, R = 24, T = 16, B = 48;
+    const x = (v) => L + v * (W - L - R), y = (v) => H - B - v * (H - T - B);
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.setAttribute('class', 'tradeoff');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Recall against false alarms for each method. Up and to the left is better. ' +
+      Object.values(scores).map((s) => s.name + ': recall ' + percent(s.recall[2]) + ', false alarms ' + percent(s.false_positive_rate[2])).join('. ') + '.');
+    const add = (tag, attrs, text) => {
+      const node = document.createElementNS(NS, tag);
+      for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+      if (text) node.textContent = text;
+      svg.append(node);
+      return node;
+    };
+    for (const t of [0, 0.25, 0.5, 0.75, 1]) {
+      add('line', {x1: L, x2: W - R, y1: y(t), y2: y(t), class: 'grid'});
+      add('line', {x1: x(t), x2: x(t), y1: T, y2: H - B, class: 'grid'});
+      add('text', {x: L - 8, y: y(t) + 4, class: 'tick', 'text-anchor': 'end'}, Math.round(t * 100) + '%');
+      add('text', {x: x(t), y: H - B + 18, class: 'tick', 'text-anchor': 'middle'}, Math.round(t * 100) + '%');
+    }
+    add('line', {x1: x(0), y1: y(0), x2: x(1), y2: y(1), class: 'chance'});
+    add('text', {x: x(0.2), y: y(0.2) - 6, class: 'tick'}, 'flagging at random');
+    add('text', {x: (L + W - R) / 2, y: H - 6, class: 'axis', 'text-anchor': 'middle'}, 'False alarms on green PRs (lower is better)');
+    add('text', {x: 14, y: (T + H - B) / 2, class: 'axis', 'text-anchor': 'middle', transform: 'rotate(-90 14 ' + (T + H - B) / 2 + ')'}, 'Failures caught');
+    const nudge = {detector: [0, -24], llm_notes: [-10, 18], llm_notes_reg: [14, 16], rag_bm25: [12, 4], rag_dense: [-12, -8], flag_major: [-12, 4]};
+    const short = {detector: 'HopGraph rules', llm_notes: 'Model + notes', llm_notes_reg: 'Model + notes + facts', rag_bm25: 'Retrieval (keyword)', rag_dense: 'Retrieval (embeddings)', flag_major: 'Flag every major'};
+    for (const [key, score] of Object.entries(scores)) {
+      const fa = score.false_positive_rate, rc = score.recall;
+      const own = key === 'detector';
+      const cls = own ? 'own' : 'other';
+      add('line', {x1: x(fa[3][0]), x2: x(fa[3][1]), y1: y(rc[2]), y2: y(rc[2]), class: 'whisker ' + cls});
+      add('line', {x1: x(fa[2]), x2: x(fa[2]), y1: y(rc[3][0]), y2: y(rc[3][1]), class: 'whisker ' + cls});
+      add('circle', {cx: x(fa[2]), cy: y(rc[2]), r: own ? 7 : 5, class: 'dot ' + cls});
+      const [dx, dy] = nudge[key] || [10, 0];
+      add('text', {x: x(fa[2]) + dx, y: y(rc[2]) + dy, class: 'label ' + cls, 'text-anchor': dx === 0 ? 'middle' : dx < 0 ? 'end' : 'start'}, short[key] || score.name);
+    }
+    const figure = el('figure');
+    figure.className = 'tradeoff-figure';
+    const caption = el('figcaption', 'Up and to the left is better. Retrieval and flag-every-major catch more failures by flagging most green PRs too. Whiskers are 95% intervals. HopGraph and the models given the same facts overlap: this chart does not separate them.');
+    figure.append(svg, caption);
+    host.append(figure);
+  }
+
   function benchmark(data) {
     const strip = get('upgrade-proof-strip');
     const scores = data.scores;
@@ -62,6 +110,7 @@
     }
     const proof = get('upgrade-score-table');
     table.className = 'upgrade-score';
+    tradeoff(scores, proof);
     proof.append(el('p', scores.detector.n + ' matched PRs. Ranges are 95% Wilson intervals. Abstentions count as unflagged.'), table);
     const [, lower, upper] = data.paired.flag_major.fpr;
     proof.append(el('p', 'HopGraph reduced false alarms versus flagging every major bump. The paired 95% interval was ' +

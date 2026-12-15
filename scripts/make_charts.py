@@ -36,7 +36,7 @@ def mh_allgold():
 
 
 def svg(w, h, body, title):
-    return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w} {h}' role='img' aria-label='{escape(title)}' {FONT}>"
+    return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}' role='img' aria-label='{escape(title)}' {FONT}>"
             f"<title>{escape(title)}</title><rect width='{w}' height='{h}' fill='{BG}'/>{body}</svg>")
 
 
@@ -71,8 +71,6 @@ def legend(x, y, series):
 def headline():
     res = json.loads((ROOT / "proveit" / "web" / "results.json").read_text(encoding="utf-8"))
     arms = {a["id"]: a for a in res["benchmarks"]["2wiki"]["arms"]}
-    _, ty = vqs_table("## Accuracy by question type")
-    head, _ = vqs_table("## Accuracy by question type")
     arm_acc = {}
     t = (ROOT / "bench" / "report-vqs-test-1.md").read_text(encoding="utf-8")
     for m in re.finditer(r"^\| (naive|vfilter-diff|graph-dict) \| ([0-9.]+) \|", t, re.M):
@@ -81,9 +79,10 @@ def headline():
     pct = lambda v: f"{v:.1f}%"
     body = text(24, 34, "Where the graph helps, ties and loses", 20, INK, weight=700)
     body += text(24, 56, "Same text, same reader model and token budget on both sides. Every bar is read from a committed report.", 13, SUB)
-    ser1, ser2 = [("Vector RAG", GREY), ("HopGraph", ACC)], [("Vector RAG", GREY), ("Plain metadata filter", FLT), ("HopGraph", ACC)]
+    ser1 = [("Vector RAG", GREY), ("HopGraph", ACC)]
+    ser2 = [("Vector RAG", GREY), ("Filter + same change records", FLT), ("HopGraph", ACC)]
     y = 96
-    body += text(24, y, "2WikiMultiHopQA: questions with every needed source found (500 dev questions)", 14, INK, weight=700)
+    body += text(24, y, "2WikiMultiHopQA: questions with every needed source found (496 paired)", 14, INK, weight=700)
     b, y = bars(24, y + 14, 820, [("", [arms["dense"]["allgold"] * 100, arms["dsge"]["allgold"] * 100])], ser1, 100, pct)
     body += b + legend(24, y + 6, ser1)
     y += 46
@@ -94,8 +93,8 @@ def headline():
     body += text(24, y, "MultiHop-RAG (news): questions with every needed source found (488 paired)", 14, INK, weight=700)
     b, y = bars(24, y + 14, 820, [("", [mh_d * 100, mh_g * 100])], ser1, 100, pct)
     body += b + legend(24, y + 6, ser1)
-    body += text(24, y + 36, "On VersionQA the plain filter ties HopGraph, so the gain is version scope plus change records, not the graph. On news the graph loses.", 12, SUB)
-    return svg(880, y + 56, body, "Benchmark results: HopGraph wins on 2Wiki, ties a metadata filter on VersionQA, loses on MultiHop-RAG")
+    body += text(24, y + 36, "On VersionQA, HopGraph ties a filter with the same change records. On MultiHop-RAG, vector RAG retrieves more complete evidence.", 12, SUB)
+    return svg(880, y + 56, body, "HopGraph wins on 2Wiki, ties a filter with the same change records on VersionQA, and loses on MultiHop-RAG")
 
 
 def by_type():

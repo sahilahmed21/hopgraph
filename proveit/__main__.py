@@ -226,7 +226,7 @@ async def _eval(a) -> str:
     from .harness import Results, run_eval
     from .ingest import load_jsonl
     from .report import build_report
-    from .retrievers import Bm25, ClosedBook, Dense, Hybrid
+    from .retrievers import Bm25, ClosedBook, Dense, Dense2Hop, Hybrid
 
     prices = json.loads(os.environ.get("PROVEIT_PRICES", "{}"))
     qs = [q for q in load_jsonl(a.data / "questions.jsonl") if q["split"] == a.split]
@@ -244,7 +244,8 @@ async def _eval(a) -> str:
         emb = make_provider(a.embedder, prices)
         arms["dense"] = await Dense.build(corpus, gw, emb)
         arms["hybrid"] = Hybrid(arms["bm25"], arms["dense"])
-    graph_arms = {"graph", "graph+dense", "plain", "plain+dense"}
+        arms["dense-2hop"] = Dense2Hop(arms["dense"], gw, reader)
+    graph_arms ={"graph", "graph+dense", "plain", "plain+dense"}
     dsge_names = {"dsge", "dsge-dict"} & set(names)
     store = None
     if dsge_names:
