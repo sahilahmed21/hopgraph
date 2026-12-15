@@ -4,7 +4,7 @@ N_TUNE ?= 50
 N_EVAL ?=
 SEED ?= 0
 
-.PHONY: verify-upgrade charts test data tune serve eval-2wiki serve-2wiki
+.PHONY: case-graphs verify-upgrade charts test data tune serve eval-2wiki serve-2wiki
 
 test:
 	$(PY) -m pytest -q
@@ -64,6 +64,9 @@ eval-vqs:
 	$(PY) -m proveit.vqs_eval report --run-id vqs-replay --results results/vqs-replay.sqlite --out results/report-vqs-replay.md
 
 # Redraw the README charts from the committed reports (no model call).
+case-graphs:
+	python scripts/export_case_graphs.py
+
 charts:
 	python scripts/make_charts.py
 

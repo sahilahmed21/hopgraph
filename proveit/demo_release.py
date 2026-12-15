@@ -143,7 +143,7 @@ def build_release(bundle: dict, out: Path, previous: Path | None = None, live_ap
                 if source.is_file():
                     shutil.copy2(source, assets / name)
         for name in ("theme.css", "style.css", "depcheck.js", "app.js", "upgrade-live.js", "upgrade-review.js", "eslint-review.json",
-                     "upgrade-proof.js", "upgrade-proof.json",
+                     "upgrade-proof.js", "upgrade-proof.json", "case-graph.js", "case-graphs.json",
                      "results.json", "library.json", "review.json", "deps.json", "analysis.json",
                      "hopgraph-short.mp4", "hopgraph-short-poster.jpg", "headline-dark.svg", "vqs-by-type-dark.svg"):
             content = (WEB / name).read_bytes()

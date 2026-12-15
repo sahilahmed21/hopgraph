@@ -74,6 +74,12 @@
   </div>
   <div id="upgrade-proof-strip" aria-label="Sealed benchmark at a glance"></div>
 </div></section>
+<section id="graph"><div class="wrap">
+  <h2>The graph behind the finding</h2>
+  <p class="lede">Every node is an entity HopGraph wrote to HydraDB for this PR and every line is a relation between them. Slide between the base and the head commit to watch what the upgrade removed.</p>
+  <div id="case-graph-tabs" role="group" aria-label="Recorded cases"></div>
+  <div id="case-graph" aria-live="polite"><p class="muted">Loading the recorded graph&hellip;</p></div>
+</div></section>
 <section id="paste"><div class="wrap">
   <h2>Check another dependency PR</h2>
   <p class="lede">Check npm major bumps for undeclared imports, Node compatibility, peer ranges and stale lockfiles. The live check reads public GitHub data and registry metadata.</p>
@@ -409,6 +415,7 @@ make charts</code></pre>
 <script src="static/app.js" data-deps-url="static/deps.json" data-benchmark-url="static/results.json" data-library-url="static/library.json" data-review-url="static/review.json" data-analysis-url="static/analysis.json"></script>
 <script src="static/upgrade-live.js"></script>
 <script src="static/upgrade-review.js" data-review-url="static/eslint-review.json"></script>
+<script src="static/case-graph.js" data-graph-url="static/case-graphs.json"></script>
 <script src="static/upgrade-proof.js" data-proof-url="static/upgrade-proof.json"></script>
 <script>
 (() => {

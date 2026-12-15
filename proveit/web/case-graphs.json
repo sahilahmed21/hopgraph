@@ -1,0 +1,328 @@
+{
+ "esjs": {
+  "edges": [
+   {
+    "from": "file:tooling/eslint/base.js",
+    "range": null,
+    "to": "package:@eslint/compat",
+    "type": "IMPORTS"
+   },
+   {
+    "from": "file:tooling/eslint/base.js",
+    "range": null,
+    "to": "package:@eslint/js",
+    "type": "IMPORTS"
+   },
+   {
+    "from": "file:tooling/eslint/base.js",
+    "range": null,
+    "to": "package:eslint-plugin-import",
+    "type": "IMPORTS"
+   },
+   {
+    "from": "file:tooling/eslint/base.js",
+    "range": null,
+    "to": "package:eslint-plugin-turbo",
+    "type": "IMPORTS"
+   },
+   {
+    "from": "file:tooling/eslint/base.js",
+    "range": null,
+    "to": "package:typescript-eslint",
+    "type": "IMPORTS"
+   }
+  ],
+  "finding": {
+   "detail": "1 file(s) import @eslint/js; undeclared and no longer resolved",
+   "rule": "R1",
+   "subject": "@eslint/js"
+  },
+  "head_sha": "c6d3e39d3fc487db5d68466a44f52cf7afdfc857",
+  "nodes": [
+   {
+    "focus": true,
+    "id": "file:tooling/eslint/base.js",
+    "name": "tooling/eslint/base.js",
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "File"
+   },
+   {
+    "focus": false,
+    "id": "package:@eslint/compat",
+    "name": "@eslint/compat",
+    "resolved": {
+     "base": [
+      "1.4.1"
+     ],
+     "head": [
+      "1.4.1"
+     ]
+    },
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "Package"
+   },
+   {
+    "focus": true,
+    "id": "package:@eslint/js",
+    "name": "@eslint/js",
+    "resolved": {
+     "base": [
+      "9.39.5"
+     ],
+     "head": []
+    },
+    "sides": [
+     "base"
+    ],
+    "type": "Package"
+   },
+   {
+    "focus": false,
+    "id": "package:eslint",
+    "name": "eslint",
+    "resolved": {
+     "base": [
+      "9.39.5"
+     ],
+     "head": [
+      "10.17.0"
+     ]
+    },
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "Package"
+   },
+   {
+    "focus": false,
+    "id": "package:eslint-plugin-import",
+    "name": "eslint-plugin-import",
+    "resolved": {
+     "base": [
+      "2.32.0"
+     ],
+     "head": [
+      "2.32.0"
+     ]
+    },
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "Package"
+   },
+   {
+    "focus": false,
+    "id": "package:eslint-plugin-turbo",
+    "name": "eslint-plugin-turbo",
+    "resolved": {
+     "base": [
+      "2.11.14"
+     ],
+     "head": [
+      "2.11.14"
+     ]
+    },
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "Package"
+   },
+   {
+    "focus": false,
+    "id": "package:typescript-eslint",
+    "name": "typescript-eslint",
+    "resolved": {
+     "base": [
+      "8.75.0"
+     ],
+     "head": [
+      "8.75.0"
+     ]
+    },
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "Package"
+   }
+  ],
+  "number": 815,
+  "path": [
+   "file:tooling/eslint/base.js",
+   "package:@eslint/js"
+  ],
+  "pkg": "eslint",
+  "reason": "",
+  "repo": "tgmarinho/t3-stack-turbo",
+  "state": "breaks",
+  "totals": {
+   "entities": 228,
+   "relations": 515,
+   "shown": 7
+  },
+  "url": "https://github.com/tgmarinho/t3-stack-turbo/pull/815"
+ },
+ "gap": {
+  "edges": [],
+  "head_sha": "10f8011394a4349330760aa495a026c08b970b64",
+  "nodes": [],
+  "number": 449,
+  "path": [],
+  "pkg": "eslint",
+  "reason": "head lockfile or manifests unreadable",
+  "repo": "RichDom2185/glam-mailer",
+  "state": "cannot_determine",
+  "totals": {
+   "entities": 0,
+   "relations": 0,
+   "shown": 0
+  },
+  "url": "https://github.com/RichDom2185/glam-mailer/pull/449"
+ },
+ "peer": {
+  "edges": [
+   {
+    "from": "packageversion:@eslint-community/eslint-utils@4.10.1",
+    "range": "^6.0.0 || ^7.0.0 || >=8.0.0",
+    "to": "package:eslint",
+    "type": "PEER_REQUIRES"
+   },
+   {
+    "from": "packageversion:@eslint-community/eslint-utils@4.10.1",
+    "range": "^12.22.0 || ^14.17.0 || >=16.0.0",
+    "to": "runtime:node",
+    "type": "REQUIRES_ENGINE"
+   },
+   {
+    "from": "packageversion:eslint-config-prettier@10.1.9",
+    "range": ">=7.0.0",
+    "to": "package:eslint",
+    "type": "PEER_REQUIRES"
+   },
+   {
+    "from": "packageversion:eslint-plugin-react-hooks@7.1.1",
+    "range": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0",
+    "to": "package:eslint",
+    "type": "PEER_REQUIRES"
+   },
+   {
+    "from": "packageversion:eslint-plugin-react-hooks@7.1.1",
+    "range": ">=18",
+    "to": "runtime:node",
+    "type": "REQUIRES_ENGINE"
+   },
+   {
+    "from": "packageversion:eslint-plugin-react@7.37.5",
+    "range": "^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7",
+    "to": "package:eslint",
+    "type": "PEER_REQUIRES"
+   },
+   {
+    "from": "packageversion:eslint-plugin-react@7.37.5",
+    "range": ">=4",
+    "to": "runtime:node",
+    "type": "REQUIRES_ENGINE"
+   }
+  ],
+  "finding": {
+   "detail": "eslint-plugin-react@7.37.5 peer-requires eslint ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7; PR resolves eslint@10.17.0",
+   "rule": "R3",
+   "subject": "eslint-plugin-react"
+  },
+  "head_sha": "911b569957db7c51e9b094848229c3f60b519035",
+  "nodes": [
+   {
+    "focus": true,
+    "id": "package:eslint",
+    "name": "eslint",
+    "resolved": {
+     "base": [
+      "9.39.5"
+     ],
+     "head": [
+      "10.17.0"
+     ]
+    },
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "Package"
+   },
+   {
+    "focus": false,
+    "id": "packageversion:@eslint-community/eslint-utils@4.10.1",
+    "name": "@eslint-community/eslint-utils@4.10.1",
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "PackageVersion"
+   },
+   {
+    "focus": false,
+    "id": "packageversion:eslint-config-prettier@10.1.9",
+    "name": "eslint-config-prettier@10.1.9",
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "PackageVersion"
+   },
+   {
+    "focus": false,
+    "id": "packageversion:eslint-plugin-react-hooks@7.1.1",
+    "name": "eslint-plugin-react-hooks@7.1.1",
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "PackageVersion"
+   },
+   {
+    "focus": true,
+    "id": "packageversion:eslint-plugin-react@7.37.5",
+    "name": "eslint-plugin-react@7.37.5",
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "PackageVersion"
+   },
+   {
+    "focus": false,
+    "id": "runtime:node",
+    "name": "node",
+    "sides": [
+     "base",
+     "head"
+    ],
+    "type": "Runtime"
+   }
+  ],
+  "number": 30,
+  "path": [
+   "packageversion:eslint-plugin-react@7.37.5",
+   "package:eslint"
+  ],
+  "pkg": "eslint",
+  "reason": "",
+  "repo": "gerkoh/excalidraw-mac",
+  "state": "breaks",
+  "totals": {
+   "entities": 141,
+   "relations": 236,
+   "shown": 6
+  },
+  "url": "https://github.com/gerkoh/excalidraw-mac/pull/30"
+ }
+}
