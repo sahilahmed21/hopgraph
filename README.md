@@ -144,6 +144,24 @@ To check that the 2Wiki result is not a property of one sample, we wrote `bench/
 - The in-memory copy of the graph returns the same passages and answers as HydraDB on every question again, so HydraDB serves the graph correctly.
 - Reports: `bench/report-w3-eval-2.md`, `bench/report-w3-dense3k-1.md`, `bench/report-w3-h4.md`, `bench/mechanism-w3-eval-2.md`. One problem is recorded in the pre-registration (Amendment 2): the first HydraDB arm ran on an empty graph, because the local HydraDB volume had become read-only after a crash. It was rerun on a fresh volume from the same cached extraction.
 
+## A stronger vector baseline: dense search plus one model-written follow-up query
+
+Dense-only is a weak opponent for multi-hop questions, so we pre-registered a second one before running it ([`bench/prereg-baseline2.md`](bench/prereg-baseline2.md)): `dense-2hop` retrieves, asks the same reader model for one follow-up search query from the top 5 passages, retrieves again, and fuses the two rankings. Nothing in it was tuned. Both 2Wiki samples, same reader, same 1,000-token context, run once ([w2](bench/report-b2-w2.md), [w3](bench/report-b2-w3.md)).
+
+| sample | arm | F1 | all-gold | $/question | retrieval p50 | end-to-end p50 |
+|---|---|---|---|---|---|---|
+| w3 (499) | dense | 0.527 | 0.471 | 0.00055 | 15 ms | 1.7 s |
+| w3 | dense-2hop | 0.568 | 0.565 | 0.00100 | 3.0 s | 4.7 s |
+| w3 | **graph (DSGE)** | **0.598** | **0.607** | 0.00055 | 19 ms | 1.7 s |
+| w2 (496) | dense | 0.528 | 0.484 | 0.00055 | 14 ms | 1.7 s |
+| w2 | dense-2hop | 0.600 | 0.617 | 0.00100 | 3.0 s | 4.6 s |
+| w2 | **graph (DSGE)** | 0.591 | **0.625** | 0.00055 | 18 ms | 1.8 s |
+
+- **The model step helps vector search a lot.** `dense-2hop` beats dense by F1 +0.042 [+0.001, +0.082] (w3) and +0.072 [+0.033, +0.111] (w2).
+- **The graph's accuracy edge over it is not shown.** DSGE minus `dense-2hop`: F1 +0.030 [-0.007, +0.068] and all-gold +0.042 [-0.004, +0.086] on w3; F1 -0.009 [-0.048, +0.030] and all-gold +0.008 [-0.030, +0.046] on w2. Both intervals contain zero.
+- **What the graph does win is price and time.** It reaches the second hop with no model call at query time: 0.00055 against 0.00100 dollars per question (the extra call nearly doubles it), and about 1.7 s against 4.6 to 4.7 s end to end. Retrieval is 15 to 20 ms in memory against 3 s with the model call. Latency is from a live run at concurrency 4 on Azure, so read it as an order of magnitude. Graph retrieval on HydraDB itself is 160 ms (see Honest limits).
+- Cost uses the repository's assumed prices ($0.50 per million input and $2.00 per million output tokens). Graph build cost ($4.71 for 3,302 paragraphs) is not in these rows; the vector side has no build cost beyond embeddings.
+
 ## Why the graph helps on 2Wiki and not on MuSiQue
 
 `scripts/mechanism.py` compares, question by question, the passages each arm packed (`bench/mechanism-w2-eval-1.md`, `bench/mechanism-eval-final-2.md`).
@@ -243,7 +261,7 @@ Not verified: the Docker deployment (`deploy/docker-compose.prod.yml`) and the H
 
 - **Scope.** 2Wiki and MuSiQue are general Wikipedia questions, not an industry's documents. The industry result is VersionQA-Software (software documentation).
 - **2Wiki questions are templated from Wikidata.** Family and date relations are structured by construction, which favours a graph. Treat the 2Wiki gain as evidence for relation-style multi-hop questions, not for all text.
-- **The gain is modest.** F1 +0.063 over a dense baseline with the same reader and token budget. We did not add a reranker arm or tune the dense baseline (hybrid was no better than dense in our runs).
+- **The gain is modest.** F1 +0.063 over a dense baseline with the same reader and token budget. Against a vector index that spends one extra model call on a follow-up query, the graph's accuracy gain is not significant (section above); its edge there is cost and latency. We did not test a trained reranker or multi-round iterative retrieval, and we did not tune the dense baseline (hybrid was no better than dense in our runs).
 - **By-question-type results are post hoc.** The bridge and family-wording slices (`bench/by-type-w2.md`, `bench/by-type-w3.md`) were chosen after seeing the data. They point the same way on both samples, but the family-wording F1 gain on the fresh sample has a CI that crosses 0. Comparison questions are slightly worse with the graph. On 4-hop questions BM25 has the best F1 (0.783 vs DSGE 0.700) and every arm is near zero on all-gold.
 - **Latency.** Graph retrieval on HydraDB is much slower than dense (p50 about 160 ms one at a time vs about 10 ms; 0.7 s at 4 in flight, 3.2 s at 16 in flight on one node, `bench/load.md`). The reader call dominates end to end.
 - **Cost.** Per-question reader cost is equal at equal context. The "one third" comparison is a 1,000-token graph context against a 3,000-token dense context. Building the graph costs extra once: $4.71 for 3,302 paragraphs at assumed Azure prices (dense indexing is embeddings only).
