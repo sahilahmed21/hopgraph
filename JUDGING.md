@@ -59,9 +59,12 @@ HopGraph builds graphs with **SelfGraph** and stores them in **HydraDB**, then m
 | `insert.text` with an LLM extractor | Entity and relation extraction over about 3,300 paragraphs per sample. Its Evidence rows (paragraph to entity) are the graph signal behind the 2Wiki gain. | Benchmark |
 | `insert.facts`, `HydraDBStore` | Loads the version graph and the case graphs into HydraDB 0.5.0; the graph arm reads it with equality Cypher queries. Same passages as the in-memory copy on 496 of 499 questions for the link arm. | Benchmark and live Q&A |
 | `insert.text(replace_source=True)`, `source_diff` | The "Compare two versions" panel; 39 of 39 version diffs matched in the spike. No model call. | Live |
+| `insert.text(replace_source=True)`, `diff()` | Every live PR check writes the base then the head commit into one source and reads back the retired relations (about 1.5 s, embedded store). It names the dropped import but does not decide the verdict; the rules do. | Live PR check |
 | `check_citations` | Flags cited sentences the cited passage does not support. | Live Q&A |
 | Relation edges | Used as question-matchable facts in the link experiment (not a practical gain, reported). | Experiment |
 | `as_of`, `check_answerable` | Not used. | n/a |
+
+Problems we hit with SelfGraph and HydraDB, and how we worked round each: [`docs/SELFGRAPH-NOTES.md`](docs/SELFGRAPH-NOTES.md).
 
 ## What we did not win
 
