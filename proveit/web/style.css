@@ -244,7 +244,7 @@ section>.wrap>.lede{max-width:62ch;font-size:17px;line-height:1.55}
 
 /* story view / evidence view: same DOM, so the evidence scripts can still measure their charts */
 body[data-view=story] :is(#proof,#library,#lists,#evidence,#versionqa,#multihop,#how,#evaluate,#limits,#reproduce){position:absolute;inset-inline:0;height:0;overflow:hidden;visibility:hidden;padding:0;border:0;pointer-events:none}
-body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#graph,#also,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
+body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#engineering,#graph,#also,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
 body[data-view=evidence] #proof{padding-top:56px}
 nav a[href="#proof"]{color:var(--ink)}
 
@@ -450,3 +450,7 @@ footer li{font-size:14.5px;line-height:1.55;color:var(--ink-2);padding-left:14px
 .cg-list{margin-top:12px}
 @media(max-width:700px){.cg-svg{display:none}.cg-list{display:block}.cg-list[open]{display:block}}
 @media(prefers-reduced-motion:reduce){.cg-edge path,.cg-node,.cg-node rect{transition:none}}
+
+#engineering th,#engineering td{text-align:left}
+#engineering h2+.scroll,#engineering .scroll+p{margin-top:16px}
+#selfgraph-title{margin-top:40px}

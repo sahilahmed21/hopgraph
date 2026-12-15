@@ -111,6 +111,29 @@
   <details><summary>Run without Make</summary><pre><code>python -m bench.upgrade.bundle verify eslint bench/upgrade/data/eslint10-v3</code></pre></details>
   <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/bench/upgrade/protocol.json">Frozen protocol and hashes</a></p>
 </div></section>
+<section id="engineering"><div class="wrap">
+  <h2>Does the graph beat vector RAG?</h2>
+  <p class="lede">On 2WikiMultiHopQA, same text, same reader, same 1,000-token budget. HopGraph builds the graph with SelfGraph and reads it from HydraDB. Numbers are F1 differences with 95% intervals over 499 held-out questions; each row is rerun by a command in the repository.</p>
+  <div class="scroll"><table>
+    <tr><th>Reader</th><th>Graph minus dense</th><th>Graph minus a stronger baseline (a model writes one follow-up query)</th></tr>
+    <tr><td>gpt-5.4-mini</td><td>+0.071 [+0.039, +0.106]</td><td>+0.030 [−0.007, +0.068]: a tie</td></tr>
+    <tr><td>gpt-4o-mini</td><td>+0.066 [+0.037, +0.095]</td><td>+0.082 [+0.040, +0.125]: ahead</td></tr>
+    <tr><td>gpt-5.4-nano</td><td>+0.084 [+0.054, +0.116]</td><td>+0.038 [+0.000, +0.075]: borderline</td></tr>
+  </table></div>
+  <p>The graph beats plain vector search under all three readers. Against the stronger baseline it is clearly ahead for one reader, borderline for another and tied for the strongest. It costs about 55% as much per question and makes no model call at query time. We do not win everywhere: MuSiQue is a tie, MultiHop-RAG is a loss, and on VersionQA a plain metadata filter ties the graph at 0.826.</p>
+  <p><a href="https://github.com/sahilahmed21/hopgraph/blob/main/JUDGING.md">Judge path and every command</a> · <a href="https://github.com/sahilahmed21/hopgraph/blob/main/docs/RESEARCH.md">Research log</a></p>
+  <h2 id="selfgraph-title">Where SelfGraph does the work</h2>
+  <div class="scroll"><table>
+    <tr><th>SelfGraph feature</th><th>Used for</th></tr>
+    <tr><td><code>insert.text</code> with an extractor</td><td>The 2Wiki graph: 37,185 entities and 25,330 relations. Its Evidence rows are the signal behind the multi-hop gain.</td></tr>
+    <tr><td><code>insert.facts</code>, HydraDB store</td><td>Loads the version graph and each case graph into HydraDB. Same passages as the in-memory copy on 496 of 499 questions.</td></tr>
+    <tr><td><code>insert.text(replace_source=True)</code>, <code>diff()</code></td><td>Every live PR check: base commit, then head commit, then the retired relations. It names the dropped import; the rules decide the verdict.</td></tr>
+    <tr><td><code>source_diff</code></td><td>The compare panel below: 39 of 39 version diffs matched, with no model call.</td></tr>
+    <tr><td><code>check_citations</code></td><td>Flags a cited sentence its passage does not support.</td></tr>
+    <tr><td><code>as_of</code>, <code>check_answerable</code></td><td>Not used.</td></tr>
+  </table></div>
+  <p>HydraDB costs latency: retrieval p50 is 475 ms one query at a time against 46 ms in memory. <a href="https://github.com/sahilahmed21/hopgraph/blob/main/docs/SELFGRAPH-NOTES.md">The twelve problems we hit with SelfGraph and HydraDB, and what we did about each</a>.</p>
+</div></section>
 <section id="fit"><div class="wrap">
   <h2>Run it on your next three bump PRs</h2>
   <p class="lede">For platform teams that triage Renovate or Dependabot updates across many repos. We have no customers yet; this is an offer to the first ones.</p>
