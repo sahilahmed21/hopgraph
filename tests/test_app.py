@@ -252,3 +252,14 @@ def test_live_prompt_answers_get_selfgraph_citation_check():
     assert "citations" not in ask("The passages do not contain the answer.")  # an honest abstention has nothing to cite
     assert "citations" not in asyncio.run(Service(FakeArm("dense", ["p1"]), FakeArm("dsge", ["p1"]), Gw("x"), reader="r",
                                                   corpus=CORPUS, examples=[]).ask("Q?"))["graph"]  # frozen benchmark prompt: no check
+
+
+def test_index_html_ids_are_unique():
+    # getElementById returns the first match, so a repeated id sends one script's output into another section
+    import collections
+    import re
+
+    from proveit.app import WEB
+
+    ids = re.findall(r'\bid="([^"]+)"', (WEB / "index.html").read_text(encoding="utf-8"))
+    assert [i for i, n in collections.Counter(ids).items() if n > 1] == []

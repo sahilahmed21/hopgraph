@@ -244,7 +244,7 @@ section>.wrap>.lede{max-width:62ch;font-size:17px;line-height:1.55}
 
 /* story view / evidence view: same DOM, so the evidence scripts can still measure their charts */
 body[data-view=story] :is(#proof,#library,#lists,#evidence,#versionqa,#multihop,#how,#evaluate,#limits,#reproduce){position:absolute;inset-inline:0;height:0;overflow:hidden;visibility:hidden;padding:0;border:0;pointer-events:none}
-body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#architecture,#engineering,#graph,#also,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
+body[data-view=evidence] :is(#review,#paste,#upgrade-scoreboard,#upgrade-misses,#upgrade-reproduce,#architecture,#engineering,#case-graph-section,#also,#docs-tools,#measured,#deps,#compare,#ask,#fit){display:none}
 body[data-view=evidence] #proof{padding-top:56px}
 nav a[href="#proof"]{color:var(--ink)}
 
