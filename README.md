@@ -18,7 +18,7 @@ Those lint results came from local workspace runs. The showcase PR is separate f
 
 On 187 matched ESLint upgrade PRs, the rules caught **63.3%** of failures and flagged **41.6%** of green PRs. Flagging every major bump caught **100%** of failures and flagged **100%** of greens. Both model baselines given the same extracted facts were statistically indistinguishable from the rules; model-plus-retrieval over the raw repository text flagged **68.5%** (keyword) and **83.1%** (embeddings) of green PRs. On a second round of 70 PRs from repositories never collected, the rules flagged **20.0%** of greens at **72.0%** precision against **62.9%** and **74.3%** false alarms for retrieval ([details](bench/upgrade/RESULTS.md)). The frozen TypeScript 6 transfer caught **1 of 10** failures.
 
-The live analyzer uses an in-memory graph. A separate SelfGraph/HydraDB check returned the same verdicts as the dict control on 21 cases. [Full results](bench/upgrade/RESULTS.md) · [Frozen protocol](bench/upgrade/protocol.json)
+The verdict comes from the rules on an in-memory graph. Every live check also writes the base and head commits into SelfGraph's embedded store with `replace_source=True` and reads the retired and added relations back from `diff()`; the page shows it and it names the dropped import. A separate SelfGraph/HydraDB check returned the same verdicts as the dict control on 21 cases. [Full results](bench/upgrade/RESULTS.md) · [Frozen protocol](bench/upgrade/protocol.json)
 
 ## Try it
 
@@ -88,7 +88,7 @@ Build the current workbench with the command in [Reproduce](#reproduce), includi
 |---|---|---|
 | `insert.facts` with Evidence rows into HydraDB | `proveit/vqs.py` (`load_graph`) | Used in the benchmark graph arm |
 | `insert.text(facts=..., replace_source=True)` and `source_diff` | `proveit/versiondiff.py`, `POST /api/diff`, `scripts/sg_versions.py`, `bench/sgv-spike.md` | In the product: the "Compare your own two versions" panel runs it on SelfGraph's embedded SQLite store, no model call. Spike on Node.js docs: 39 of 39 version-to-version diffs match. Not used by the benchmark |
-| `diff()` | same spike | Called once, returns added and retired relations |
+| `diff()` | same spike; `proveit/upgrade/sg_diff.py` | Called once, returns added and retired relations. In the live PR check: base and head commits go through `insert.text(replace_source=True)` on the embedded SQLite store (no server, no model call, about 1.5 s on a 4,000-row case), and `diff()` lists the resolved packages the upgrade retired. It does not decide the verdict; it is a second reading that names the same dropped import |
 | `insert.facts` into HydraDB at boot, then scope reads | `proveit/vqs_live.py` (`attach_hydra`, `SwitchIndex`) | In the live Q&A: every answer's scope is read from HydraDB once the load is verified (`scope.store`) |
 | `check_citations` | `proveit/app.py` | In the live Q&A: the reader is asked to cite passage numbers, and SelfGraph checks each cited sentence against its passages, with no model call. It flags terms the cited passage does not hold, including a project name that only the scope states |
 | Valid time (`as_of`), `check_answerable` | not used | `check_answerable` judges term coverage of a graph of entities; ours holds only project, document and version entities, so it would misjudge content questions |

@@ -119,7 +119,7 @@ It abstained on 36 of 150 cases. With only 10 red cases the recall estimate is l
 Result: 21 cases (6 dev, 15 test) across two fresh containers, 3,375 entities and 8,174 relations, 0 mismatches, and identical verdicts.
 A HydraDB container with 512 MiB holds about 1,000 entities comfortably and fails near 3,800, so only the verdict-preserving slice is loaded (150 to 200 entities per case).
 One real finding: SelfGraph lowercases entity ids, so `src/App.vue` came back as `src/app.vue`. The original text is now stored in the entity name and read from there.
-The live route uses the dict backend: HydraDB 0.5.0 cannot delete or rewrite a namespace, so per-request writes would grow without bound.
+The live route's verdict uses the dict backend (the same rules, no HydraDB server), and each check also runs the base and head commits through SelfGraph's embedded store to show its `diff()` of retired and added relations (`proveit/upgrade/sg_diff.py`). It is not scored in the benchmark. The route avoids HydraDB because HydraDB 0.5.0 cannot delete or rewrite a namespace, so per-request writes would grow without bound.
 
 ## Honest limits
 

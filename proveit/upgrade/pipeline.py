@@ -25,7 +25,9 @@ def registry_for(http: Http, snap: dict, pkg: str) -> dict:
 
 def evaluate(http: Http, snap: dict, pkg: str) -> tuple[rules.Verdict, str | None, graph.DictGraph]:
     reg = registry_for(http, snap, pkg)
-    g = graph.DictGraph(graph.rows(snap, reg, pkg))
+    rs = graph.rows(snap, reg, pkg)
+    g = graph.DictGraph(rs)
+    g.source_rows = rs  # the live check hands the same rows to SelfGraph for its own base-to-head diff
     v = rules.evaluate(g, pkg, readable=readable(snap))
     return v, rules.new_version(g, pkg), g
 

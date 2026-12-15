@@ -7,7 +7,7 @@ from __future__ import annotations
 import re
 import time
 
-from . import pipeline, report, snapshot
+from . import pipeline, report, sg_diff, snapshot
 from .http import Http, Permanent, Refused, Transient
 
 PR_URL = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)/pull/(\d{1,7})(?:/(?:files|commits))?/?(?:[?#].*)?$")
@@ -50,8 +50,8 @@ def analyze(url: str, http: Http) -> dict:
     cands = pipeline.bumped(snap)
     out["detected"] = [b["pkg"] for b in cands]
     for b in cands[:MAX_PKGS]:
-        v, ver, _ = pipeline.evaluate(http, snap, b["pkg"])
-        out["bumped"].append({**b, "new_version": ver, "state": v.state, "reason": v.reason, "comment": report.render(b["pkg"], ver, v),
+        v, ver, g = pipeline.evaluate(http, snap, b["pkg"])
+        out["bumped"].append({**b, "selfgraph": sg_diff.run(g.source_rows, b["pkg"]), "new_version": ver, "state": v.state, "reason": v.reason, "comment": report.render(b["pkg"], ver, v),
                               "findings": [{"rule": f.rule, "class": f.klass, "subject": f.subject, "detail": f.detail, "path": list(f.path)} for f in v.findings]})
     if not cands:
         out["note"] = "No direct dependency in this PR moves to a new major version, so there is nothing to check."

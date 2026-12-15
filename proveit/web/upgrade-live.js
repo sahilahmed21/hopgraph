@@ -31,6 +31,12 @@
         list.append(li);
       }
       card.append(list);
+      const sg = b.selfgraph;
+      if (sg) {
+        card.append(el('p', `SelfGraph diff of the base and head commits: ${sg.retired.length} resolved package${sg.retired.length === 1 ? '' : 's'} retired` +
+          `${sg.retired.length ? ' (' + sg.retired.slice(0, 4).join(', ') + ')' : ''}, ${sg.added_total} added.` +
+          `${sg.confirms.length ? ' It confirms the finding: ' + sg.confirms.join(', ') + ' is still imported.' : ''}`, 'muted'));
+      }
       const note = el('textarea'); note.readOnly = true; note.rows = 8; note.value = b.comment; note.setAttribute('aria-label', 'PR comment Markdown');
       const copy = el('button', 'Copy PR comment', 'chip');
       copy.type = 'button';
