@@ -53,3 +53,36 @@ extraction about $5, readers about $2.
 
 All results go in `bench/report-*.md` with per-type tables, whatever the outcome. Answers are exported as bundles and
 rescored with `scripts/answers_bundle.py`. Nothing here is tuned on w3 or w4.
+
+## Results (w3, one run, 499 paired questions, $0.26; `bench/report-b6-w3.md`, `bench/answers/b6-w3.json.gz`)
+
+Part A chose variant B on w2 (all-gold 0.702 vs 0.618 `dense-2hop` and 0.626 `dsge-dict`, `bench/tune-2hop.md`).
+
+| w3 | F1 | all-gold | $/question |
+|---|---|---|---|
+| dense | 0.527 | 0.471 | 0.00055 |
+| dense-2hop | 0.568 | 0.565 | 0.00100 |
+| dsge-dict | 0.598 | 0.607 | 0.00055 |
+| dsge-2hop | 0.600 | 0.655 | 0.00099 |
+
+`dsge-2hop` minus `dense-2hop`: F1 +0.031 [+0.001, +0.062], all-gold +0.090 [+0.060, +0.122].
+`dsge-2hop` minus `dsge-dict`: F1 +0.001 [-0.036, +0.037], all-gold +0.048 [+0.002, +0.094].
+
+Rule outcome: the F1 lower bound is not above 0 against `dsge-dict`, so "ahead of both" is **not** claimed. The
+all-gold lower bound is above 0 against both, so the claim is: it puts all the gold passages in the context more often
+than either parent, at no gain in F1 over plain graph expansion, and at `dense-2hop`'s cost (about 1.8x `dsge-dict`).
+Stop rule 2 applies: Part C (fresh sample) was not run.
+
+Per type on w3 (exploratory, not the claim), F1 / all-gold:
+
+| type | n | dense-2hop | dsge-dict | dsge-2hop |
+|---|---|---|---|---|
+| compositional | 207 | 0.443 / 0.720 | 0.434 / 0.628 | 0.509 / 0.894 |
+| inference | 70 | 0.490 / 0.643 | 0.480 / 0.714 | 0.543 / 0.786 |
+| comparison | 124 | 0.763 / 0.613 | 0.855 / 0.935 | 0.782 / 0.581 |
+| bridge_comparison | 98 | 0.643 / 0.122 | 0.704 / 0.071 | 0.599 / 0.153 |
+
+The combination fixes what each parent was bad at on compositional and inference questions, and loses what graph
+expansion did well on comparison questions (all-gold 0.581 vs 0.935): the follow-up ranking dilutes the two named
+entities. A router by question type would be the next step; it was not tried, because choosing it on w3 would be tuning
+on the confirmation sample.

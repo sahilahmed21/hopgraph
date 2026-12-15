@@ -12,6 +12,7 @@ HopGraph: version-aware retrieval and a source-backed upgrade review for documen
 | 2WikiMultiHopQA: all sources found 62.5% vs 48.4% (dense), F1 +0.063 | `bench/report-w2-eval-1.md`, fresh sample `bench/report-w3-eval-2.md` | `make eval` |
 | MuSiQue: no gain; MultiHop-RAG: loss | `bench/report-eval-final-2.md`, `bench/report-mh-eval-2.md` | — |
 | Graph retrieval is 11x to 16x slower than dense | `bench/report-w2-latency-c1.md`, VersionQA report | — |
+| Graph expansion on the follow-up query (`dsge-2hop`) finds all gold passages more often than `dense-2hop` and plain graph expansion on w3 (all-gold +0.090 and +0.048, lower bounds above 0) but ties plain graph expansion on F1 (+0.001 [-0.036, +0.037]); "ahead of both" is not claimed | `bench/prereg-2hop.md`, `bench/report-b6-w3.md`, `bench/answers/b6-w3.json.gz` |
 | Against a vector arm with one model-written follow-up query (`dense-2hop`) the graph is clearly ahead for one reader, ahead on all-gold (borderline on F1) for a second, and tied for the third | `bench/report-b2-w3.md`, `bench/report-b3-4omini.md`, `bench/report-b3-nano.md`, `bench/prereg-baseline2.md` | `python scripts/answers_bundle.py verify bench/answers/<run>.json.gz data2wiki-c dense-2hop` |
 | The question-to-fact link adds 4 questions of 499 over plain graph expansion and is not claimed | `bench/prereg-link.md`, `bench/tune-link.md`, `bench/report-b4-w3.md` | same script on `bench/answers/b4-w3.json.gz` |
 

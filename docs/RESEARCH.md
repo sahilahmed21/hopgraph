@@ -170,3 +170,7 @@ Readers swapped on identical retrieval: DSGE minus dense F1 +0.071 [+0.039, +0.1
 ## 21. SelfGraph `check_answerable` as the live refusal gate (Executed; `bench/answerable-agreement.md`)
 
 The live Q&A asks `check_answerable` whether `<project> <version>` exists before it answers, with the rules matcher as fallback. On 2,000 registry and made-up version questions it agrees with the rules on all but 12 cases, and those 12 are releases the rules refused wrongly. Raw `check_answerable` does not know series labels (`4.x` for `4.7.3`), so label matching stays ours. No model call, no spend.
+
+## 22. Graph expansion on the follow-up query (Executed, w3, 499 paired questions; `bench/prereg-2hop.md`, `bench/report-b6-w3.md`)
+
+Pooled per-type check: plain DSGE beats `dense-2hop` on comparison questions (all-gold +0.295) and loses on compositional ones (-0.097). `dsge-2hop` (variant B, chosen on w2 retrieval only: all-gold 0.702 vs 0.618 and 0.626) gives on w3 F1 0.600, all-gold 0.655 against 0.568 / 0.565 for `dense-2hop` and 0.598 / 0.607 for plain DSGE. Paired: F1 +0.031 [+0.001, +0.062] and all-gold +0.090 [+0.060, +0.122] over `dense-2hop`; F1 +0.001 [-0.036, +0.037] and all-gold +0.048 [+0.002, +0.094] over plain DSGE. The pre-registered rule needed the F1 lower bound above 0 against both; it failed against plain DSGE, so Part C (fresh sample) was not run. It loses on comparison questions (all-gold 0.581 vs 0.935). Spend $0.26.

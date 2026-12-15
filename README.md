@@ -179,6 +179,18 @@ The graph beats dense under all three readers. Against the model-assisted baseli
 
 We pre-registered a link that matches the question to SelfGraph relation facts and seeds the expansion with the passages that mention them ([`bench/prereg-link.md`](bench/prereg-link.md)). It was tuned on w2 only, then run once on w3. It meets the written rule against `dense-2hop` on all-gold (+0.050 [+0.004, +0.096]) by a lower bound of 0.004, but it adds 4 questions of 499 over plain graph expansion and nothing on F1 (-0.003), so we do not claim it. Same arm on HydraDB: identical passages for 496 of 499 questions, retrieval p50 475 ms against 46 ms on dicts, one query at a time ([report](bench/report-b5-w3-hydra.md)).
 
+### Graph expansion on top of the follow-up query: more gold evidence, no F1 gain over the graph
+
+Per question type, plain graph expansion beats `dense-2hop` on comparison questions (all-gold +0.295 pooled, n=237) and loses on compositional ones (-0.097 [-0.142, -0.051], n=431), where the model-written follow-up finds the unnamed bridge entity. So we pre-registered a combined arm ([`bench/prereg-2hop.md`](bench/prereg-2hop.md)): graph expansion run on both the question and the follow-up, then rank fusion. Variant chosen on w2 (retrieval only), confirmed once on w3 ([report](bench/report-b6-w3.md)):
+
+| w3, gpt-5.4-mini, 499 questions | F1 | all-gold | $/question |
+|---|---|---|---|
+| dense-2hop | 0.568 | 0.565 | 0.00100 |
+| dsge-dict (graph) | 0.598 | 0.607 | 0.00055 |
+| dsge-2hop (both) | 0.600 | 0.655 | 0.00099 |
+
+Against `dense-2hop`: F1 +0.031 [+0.001, +0.062], all-gold +0.090 [+0.060, +0.122]. Against plain graph expansion: F1 +0.001 [-0.036, +0.037] (a tie), all-gold +0.048 [+0.002, +0.094]. Our pre-registered rule needed the F1 interval above zero against both, so we do **not** claim it is ahead of both; it finds all the gold passages more often, and costs about twice as much as plain graph expansion. It loses on comparison questions (all-gold 0.581 vs 0.935 for plain graph expansion). The fresh-sample confirmation was not run because the stop rule was not met.
+
 ## Why the graph helps on 2Wiki and not on MuSiQue
 
 `scripts/mechanism.py` compares, question by question, the passages each arm packed (`bench/mechanism-w2-eval-1.md`, `bench/mechanism-eval-final-2.md`).
