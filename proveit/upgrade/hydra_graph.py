@@ -85,12 +85,13 @@ async def read(sg, rs_shape: list[tuple]) -> list[tuple]:
     packages the writer produced), never their relations, so a relation lost in the store shows up as a parity failure."""
     out: list[tuple] = []
     root = await sg.neighbors("case:root", depth=1, direction="out", limit=HUB_LIMIT)
+    names = {n.entity.id: n.entity.name for n in root.neighbors}  # SelfGraph lowercases ids; the entity name keeps the original text
     for rel in root.relations:
-        t, o = rel.type, rel.to_entity
+        t, o = rel.type, names[rel.to_entity]
         if t.startswith("DECLARES_"):
-            out.append(("DECLARES", t[9:].lower(), o.split(":", 1)[1], {}))
+            out.append(("DECLARES", t[9:].lower(), o, {}))
         elif t.startswith("RESOLVES_"):
-            out.append(("RESOLVES_TO", t[9:].lower(), o.split(":", 1)[1], {}))
+            out.append(("RESOLVES_TO", t[9:].lower(), o, {}))
         elif t == "PINS_RUNTIME":
             out.append(("PINS_RUNTIME", rel.properties["version"], "node", {}))
     props = root.start.properties
@@ -99,13 +100,15 @@ async def read(sg, rs_shape: list[tuple]) -> list[tuple]:
     pkgs = sorted({o for r, _, o, _ in rs_shape if r == "IMPORTS"})
     for p in pkgs:
         res = await sg.neighbors(f"package:{p}", depth=1, direction="in", types=["IMPORTS"], limit=HUB_LIMIT)
-        out += [("IMPORTS", rel.from_entity.split(":", 1)[1], p, {}) for rel in res.relations]
+        nm = {n.entity.id: n.entity.name for n in res.neighbors}
+        out += [("IMPORTS", nm[rel.from_entity], p, {}) for rel in res.relations]
     pvs = sorted({o for r, _, o, _ in out if r == "RESOLVES_TO"})
     for pv in pvs:
         res = await sg.neighbors(f"packageversion:{pv}", depth=1, direction="out", limit=HUB_LIMIT)
+        nm = {n.entity.id: n.entity.name for n in res.neighbors}
         for rel in res.relations:
             if rel.type == "PEER_REQUIRES":
-                out.append(("PEER_REQUIRES", pv, rel.to_entity.split(":", 1)[1], {"range": rel.properties["range"]}))
+                out.append(("PEER_REQUIRES", pv, nm[rel.to_entity], {"range": rel.properties["range"]}))
             elif rel.type == "REQUIRES_ENGINE":
                 out.append(("REQUIRES_ENGINE", pv, "node", {"range": rel.properties["range"]}))
     return out

@@ -139,7 +139,7 @@ class DictGraph:
             elif rel == "PINS_RUNTIME":
                 self._pin = s
 
-    def importers(self, pkg): return sorted(self._imp.get(pkg, []))
+    def importers(self, pkg): return sorted(set(self._imp.get(pkg, [])))
     def declared(self, side): return set(self._decl[side])
     def resolved(self, side): return {k: set(v) for k, v in self._res[side].items()}
     def peers(self, pkg, ver): return dict(self._peer.get((pkg, ver), {}))
