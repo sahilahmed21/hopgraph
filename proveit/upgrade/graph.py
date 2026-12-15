@@ -82,8 +82,8 @@ def rows(snap: dict, registry: dict[str, dict], pkg: str | None = None) -> list[
                 out.append(("RESOLVES_TO", side, f"{k}@{v}", {}))
     out.append(("LOCK_STALE", "yes" if lock_stale(snap) else "no", "", {}))
     out.append(("PEER_POLICY", "fatal" if peer_fatal(snap) else "warn", "", {}))
-    for v, node in sorted(base["pins"].items()):
-        out.append(("PINS_RUNTIME", v, node, {}))
+    if base["pins"].get("node"):
+        out.append(("PINS_RUNTIME", base["pins"]["node"], "node", {}))
     seen = {o for r, _, o, _ in out if r == "RESOLVES_TO"}
     for pv in sorted(seen):
         name, _, ver = pv.rpartition("@")

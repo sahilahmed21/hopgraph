@@ -24,13 +24,15 @@ def main(pkg: str, data: str, notes_path: str, split: str, cap: float) -> None:
     cache.mkdir(exist_ok=True)
     ledger = {"usd": 0.0, "calls": 0}
     stem = pkg.split("/")[-1]
+    from bench.upgrade.label import label_dir
+    gold = {i for i, v in label_dir(root / "cases").items() if v["gold"]}  # only cases that will be scored cost tokens
     out = {"flag_major": {}, "llm_notes": {}, "llm_notes_reg": {}}
     for d in sorted((root / "cases").iterdir()):
         if not (d / "case.json").exists():
             continue
         c = json.loads((d / "case.json").read_text(encoding="utf-8"))
         sp = root / "snapshots" / f"{c['id']}.json"
-        if c["split"] != split or not sp.exists():
+        if c["split"] != split or not sp.exists() or c["id"] not in gold:
             continue
         snap = json.loads(sp.read_text(encoding="utf-8"))
         resolved = {n for lk in (snap["head"]["locks"] or snap["base"]["locks"]).values() for n in lk["resolved"]}

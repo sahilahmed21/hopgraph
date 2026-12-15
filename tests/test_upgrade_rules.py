@@ -5,13 +5,11 @@ from proveit.upgrade import rules as R
 def snap(base_res, head_res, imports, base_decl=(), head_decl=(), pin=None):
     def man(d): return [{"path": "package.json", "name": "r", "deps": {}, "dev": {n: "*" for n in d}, "peer": {}, "optional": {}, "engines": {}}]
     lk = lambda r: {"package-lock.json": {"kind": "npm", "resolved": {k: list(v) for k, v in r.items()}}}
-    return {"base": {"manifests": man(base_decl), "locks": lk(base_res), "imports": imports, "pins": {pin: pin} if pin else {}},
+    return {"base": {"manifests": man(base_decl), "locks": lk(base_res), "imports": imports, "pins": {"node": pin} if pin else {}},
             "head": {"manifests": man(head_decl), "locks": lk(head_res)}}
 
 
 def build(s, reg):
-    if s["base"]["pins"]:
-        s["base"]["pins"] = {"22.1.0": "22.1.0"}
     return G.DictGraph(G.rows(s, reg, "eslint"))
 
 

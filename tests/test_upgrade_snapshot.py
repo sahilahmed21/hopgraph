@@ -52,3 +52,15 @@ def test_ci_peer_flag_and_npmrc_read_from_base():
     b = snapshot.read_base(t)
     assert b["npmrc"] == {"legacy-peer-deps": "true"} and b["ci_peer_flag"] is True
     assert snapshot.read_base(tar({"package.json": "{}"}))["ci_peer_flag"] is False
+
+
+def test_head_read_quotes_non_ascii_paths():
+    seen = []
+
+    class H:
+        def get_bytes(self, url, **kw):
+            seen.append(url)
+            return b"{}"
+
+    snapshot.read_head(H(), "o/r", "a" * 40, ["packages/\u00e9t\u00e9/package.json"])
+    assert seen and seen[0].isascii() and "%C3%A9" in seen[0]

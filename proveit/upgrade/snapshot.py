@@ -9,6 +9,7 @@ import io
 import json
 import re
 import tarfile
+from urllib.parse import quote
 
 from . import facts
 from .http import Http, Permanent, Refused, Transient
@@ -82,7 +83,7 @@ def read_head(http: Http, repo: str, sha: str, changed: list[str]) -> dict:
         if _skip(path) or not (base == "package.json" or base in LOCKS):
             continue
         try:
-            text = http.get_bytes(f"https://api.github.com/repos/{repo}/contents/{path}?ref={sha}",
+            text = http.get_bytes(f"https://api.github.com/repos/{repo}/contents/{quote(path)}?ref={sha}",
                                   accept="application/vnd.github.raw").decode("utf-8", "replace")
         except (Permanent, Refused, Transient) as e:
             missing.append(f"{path}: {type(e).__name__}")
